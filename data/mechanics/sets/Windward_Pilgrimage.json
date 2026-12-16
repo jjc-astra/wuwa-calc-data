@@ -1,0 +1,43 @@
+{
+  "Windward Pilgrimage_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Windward Pilgrimage 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Windward Pilgrimage_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(Aero Erosion))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Windward Pilgrimage 5-pc",
+        "label": "Windward Pilgrimage",
+        "duration": 10,
+        "stat": "CR Rate",
+        "value": "10%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Windward Pilgrimage 5-pc Aero DMG",
+        "label": "Windward Pilgrimage",
+        "duration": 10,
+        "stat": "Aero DMG Bonus",
+        "value": "30%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

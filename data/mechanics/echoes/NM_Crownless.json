@@ -1,0 +1,74 @@
+{
+  "NM Crownless_Attack": {
+    "name": "NM Crownless",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [3.67]
+    },
+    "cancelTimings": [
+      {
+        "time": 11,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["264.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 41,
+    "cooldown": 12,
+    "maxCharges": 3,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 11,
+      "end": 11
+    }
+  },
+  "NM Crownless_Main Slot": {
+    "name": "NM Crownless_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Crownless_Havoc DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "NM Crownless_Basic DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Basic DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "NM Crownless_Main Slot (Own DMG)": {
+    "name": "NM Crownless_Main Slot (Own DMG)",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Crownless_Echo DMG",
+        "label": "NM Crownless",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1,
+        "applyTo": ["@NM Crownless(NM Crownless)"]
+      }
+    ]
+  }
+}

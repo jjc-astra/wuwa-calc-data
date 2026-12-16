@@ -1,0 +1,56 @@
+{
+  "Defiers Thorn_A Free Knight's Tarantella (HP)": {
+    "name": "A Free Knight's Tarantella (HP)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "A Free Knight's Tarantella HP %",
+        "label": "A Free Knight's Tarantella",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "HP %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Defiers Thorn_A Free Knight's Tarantella (DEF Ignore)": {
+    "name": "A Free Knight's Tarantella (DEF Ignore)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Basic])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "A Free Knight's Tarantella Ignore DEF",
+        "label": "A Free Knight's Tarantella",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "Ignore DEF",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Defiers Thorn_A Free Knight's Tarantella (Aero Erosion)": {
+    "name": "A Free Knight's Tarantella (Aero Erosion)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(A Free Knight's Tarantella Ignore DEF) && @Enemy.HasBuff(Aero Erosion))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "A Free Knight's Tarantella DMG Amp",
+        "label": "A Free Knight's Tarantella",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

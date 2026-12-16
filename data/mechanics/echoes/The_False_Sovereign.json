@@ -1,0 +1,70 @@
+{
+  "The False Sovereign_Attack": {
+    "name": "The False Sovereign",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Electro", "Echo"],
+    "hitResources": {
+      "energy": [0.76, 0.76, 0.76, 0.76]
+    },
+    "cancelTimings": [
+      {
+        "time": 29,
+        "hits": 4
+      }
+    ],
+    "hitMults": ["55.35%", "55.35%", "55.35%", "55.35%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 55,
+    "cooldown": 8,
+    "maxCharges": 2,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 25,
+      "end": 48
+    },
+    "hitFrames": [31, 40]
+  },
+  "The False Sovereign_Main Slot": {
+    "name": "The False Sovereign_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "The False Sovereign_Electro DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Electro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "The False Sovereign_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "The False Sovereign_Intro": {
+    "name": "The False Sovereign (Intro)",
+    "category": "Echo Skill",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Intro]",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Electro", "Echo"],
+    "hitMults": ["405.00%"],
+    "scalar": "ATK",
+    "damageTimeframe": {
+      "start": 80,
+      "end": 80
+    }
+  }
+}

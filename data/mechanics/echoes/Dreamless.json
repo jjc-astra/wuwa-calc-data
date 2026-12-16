@@ -1,0 +1,29 @@
+{
+  "Dreamless_Attack": {
+    "name": "Dreamless",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [0.84, 0.84, 0.84, 0.84, 0.84, 4.22]
+    },
+    "cancelTimings": [
+      {
+        "time": 110,
+        "hits": 6
+      }
+    ],
+    "hitMults": ["54.08%", "54.08%", "54.08%", "54.08%", "54.08%", "270.40%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 143,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 31,
+      "end": 129
+    },
+    "hitFrames": [39, 48, 54, 62]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Lumingloss_Pale Gale": {
+    "name": "Pale Gale",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "cooldown": 1,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Pale Gale Basic DMG Bonus",
+        "label": "Pale Gale",
+        "target": "@Equipper",
+        "duration": 10,
+        "stat": "Basic DMG Bonus",
+        "value": "20%/31%/42%/53%/64%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Pale Gale Heavy DMG Bonus",
+        "label": "Pale Gale",
+        "target": "@Equipper",
+        "duration": 10,
+        "stat": "Heavy DMG Bonus",
+        "value": "20%/31%/42%/53%/64%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

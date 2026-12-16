@@ -1,0 +1,38 @@
+{
+  "Tragicomedy_Fool's Warble (ATK)": {
+    "name": "Fool's Warble (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fool's Warble ATK %",
+        "label": "Fool's Warble",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Tragicomedy_Fool's Warble (Heavy DMG)": {
+    "name": "Fool's Warble (Heavy DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Basic], OnCast[Self, Intro])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fool's Warble Heavy DMG Bonus",
+        "label": "Fool's Warble",
+        "target": "@Equipper",
+        "duration": 3,
+        "stat": "Heavy DMG Bonus",
+        "value": "48%/60%/72%/84%/96%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Wildfire Mark_Blazing Starfire (ATK)": {
+    "name": "Blazing Starfire (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Blazing Starfire ATK %",
+        "label": "Blazing Starfire",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Wildfire Mark_Blazing Starfire (Liberation DMG)": {
+    "name": "Blazing Starfire (Liberation DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Liberation])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Blazing Starfire Liberation DMG Bonus",
+        "label": "Blazing Starfire",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Liberation DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Blazing Starfire Extends",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Wildfire Mark_Blazing Starfire (Extend)": {
+    "name": "Blazing Starfire (Extend)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Heavy] IF (@Self.HasBuff(Blazing Starfire Liberation DMG Bonus) && @Self.Tracker(Blazing Starfire Extends) < 1)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "extend",
+        "name": "Blazing Starfire Liberation DMG Bonus",
+        "target": "@Equipper",
+        "value": 4
+      },
+      {
+        "type": "tracker",
+        "name": "Blazing Starfire Extends",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Blazing Starfire Fusion DMG Bonus",
+        "label": "Blazing Starfire",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "Fusion DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

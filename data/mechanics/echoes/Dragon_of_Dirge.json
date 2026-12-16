@@ -1,0 +1,55 @@
+{
+  "Dragon of Dirge_Attack": {
+    "name": "Dragon of Dirge",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [0.51, 0.51, 0.51, 0.51, 0.51, 0.51, 0.51, 0.51, 0.51, 0.51, 0.51]
+    },
+    "cancelTimings": [
+      {
+        "time": 27,
+        "hits": 11
+      }
+    ],
+    "hitMults": ["36.81%", "36.81%", "36.81%", "36.81%", "36.81%", "36.81%", "36.81%", "36.81%", "36.81%", "36.81%", "36.81%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 108,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 46,
+      "end": 346
+    },
+    "hitFrames": [76, 106, 137, 167, 197, 226, 256, 287, 317]
+  },
+  "Dragon of Dirge_Main Slot": {
+    "name": "Dragon of Dirge_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dragon of Dirge_Fusion DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Dragon of Dirge_Basic DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Basic DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

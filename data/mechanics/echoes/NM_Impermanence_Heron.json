@@ -1,0 +1,54 @@
+{
+  "NM Impermanence Heron_Attack": {
+    "name": "NM Impermanence Heron",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56]
+    },
+    "cancelTimings": [
+      {
+        "time": 46,
+        "hits": 10
+      }
+    ],
+    "hitMults": ["40.50%", "40.50%", "40.50%", "40.50%", "40.50%", "40.50%", "40.50%", "40.50%", "40.50%", "40.50%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 122,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 11,
+      "end": 65
+    }
+  },
+  "NM Impermanence Heron_Main Slot": {
+    "name": "NM Impermanence Heron_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Impermanence Heron_Havoc DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "NM Impermanence Heron_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

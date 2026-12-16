@@ -1,0 +1,44 @@
+{
+  "Sound of True Name_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sound of True Name 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Sound of True Name_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Echo]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sound of True Name 5-pc",
+        "label": "Sound of True Name",
+        "duration": 5,
+        "stat": "CR Rate",
+        "value": "20%",
+        "applyTo": ["Echo"],
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Sound of True Name 5-pc Aero DMG",
+        "label": "Sound of True Name",
+        "duration": 5,
+        "stat": "Aero DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

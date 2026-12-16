@@ -1,0 +1,49 @@
+{
+  "Blazing Justice_Darkness Breaker (ATK)": {
+    "name": "Darkness Breaker (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Darkness Breaker ATK %",
+        "label": "Darkness Breaker",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Blazing Justice_Darkness Breaker (Basic Attack)": {
+    "name": "Darkness Breaker (Basic Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Basic]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Darkness Breaker Ignore DEF",
+        "label": "Darkness Breaker",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Ignore DEF",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Darkness Breaker Spectro Frazzle DMG Amp",
+        "label": "Darkness Breaker",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "DMG Amp",
+        "value": "50%/62.5%/75%/87.5%/100%",
+        "maxStacks": 1,
+        "applyTo": ["Spectro Frazzle"]
+      }
+    ]
+  }
+}

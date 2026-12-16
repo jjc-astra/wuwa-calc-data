@@ -1,7 +1,8 @@
 {
   "format": 2,
-  "hash": "8ee486cd355bb2b7",
+  "hash": "84cd612973f524b6",
   "build": "default",
+  "rotationType": "optimized",
   "author": "Astrais",
   "team": [
     {
@@ -78,8 +79,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -151,7 +152,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -242,8 +243,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -315,7 +316,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -350,6 +351,10 @@
           "mainStat": "DEF %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -360,10 +365,6 @@
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -375,6 +376,10 @@
           "mainStat": "Fusion DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -387,10 +392,6 @@
               "value": 10.9
             },
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "N/A",
               "value": ""
             }
@@ -400,16 +401,16 @@
           "mainStat": "ER %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -425,16 +426,16 @@
           "mainStat": "DEF %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -478,7 +479,7 @@
         "flatAtk": 350,
         "percentAtk": 0,
         "flatDef": 0,
-        "percentDef": 141.9,
+        "percentDef": 132.3,
         "critRate": 15,
         "critDamage": 75,
         "energyRegen": 68.8,
@@ -504,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 29519.123831775698,
-      "firstLoopDps": 33126.372670807454,
-      "avgLoopDps": 33126.372670807454,
-      "twoMinDps": 31302.591666666667
+      "openerDps": 29511.682134570765,
+      "firstLoopDps": 33031.92355117139,
+      "avgLoopDps": 33031.92355117139,
+      "twoMinDps": 31421.658333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 620465
+            "dmg": 624038
           },
           {
             "label": "Sanhua",
@@ -522,7 +523,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 52617
+            "dmg": 54734
           },
           {
             "label": "TuneBreak",
@@ -533,11 +534,11 @@
           "Lumi": [
             {
               "castType": "Intro",
-              "dmg": 13718
+              "dmg": 19827
             },
             {
               "castType": "Basic",
-              "dmg": 519990
+              "dmg": 517454
             },
             {
               "castType": "Liberation",
@@ -577,26 +578,30 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 44244
+              "dmg": 42845
             },
             {
               "castType": "Skill",
               "dmg": 1272
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3516
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 7.066666666666666,
+          "Mornye": 7.266666666666667,
           "Lumi": 17.866666666666667,
           "Sanhua": 3.6
         },
-        "duration": 28.533333333333335
+        "duration": 28.733333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 652271
+            "dmg": 656030
           },
           {
             "label": "Sanhua",
@@ -604,7 +609,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 67423
+            "dmg": 67736
           },
           {
             "label": "TuneBreak",
@@ -615,7 +620,7 @@
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 528050
+              "dmg": 525514
             },
             {
               "castType": "Echo",
@@ -623,7 +628,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 14216
+              "dmg": 20511
             },
             {
               "castType": "Liberation",
@@ -655,38 +660,42 @@
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2757
+              "dmg": 2496
             },
             {
               "castType": "Liberation",
-              "dmg": 55905
+              "dmg": 53901
             },
             {
               "castType": "Basic",
-              "dmg": 3258
+              "dmg": 2922
             },
             {
               "castType": "Skill",
-              "dmg": 2580
+              "dmg": 2312
             },
             {
               "castType": "Heavy",
-              "dmg": 2923
+              "dmg": 2589
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3516
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.333333333333333,
+          "Mornye": 5.533333333333333,
           "Lumi": 17.9,
           "Sanhua": 3.6
         },
-        "duration": 26.833333333333332
+        "duration": 27.033333333333335
       },
       "avgLoop": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 652271
+            "dmg": 656030
           },
           {
             "label": "Sanhua",
@@ -694,7 +703,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 67423
+            "dmg": 67736
           },
           {
             "label": "TuneBreak",
@@ -705,7 +714,7 @@
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 528050
+              "dmg": 525514
             },
             {
               "castType": "Echo",
@@ -713,7 +722,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 14216
+              "dmg": 20511
             },
             {
               "castType": "Liberation",
@@ -745,38 +754,42 @@
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2757
+              "dmg": 2496
             },
             {
               "castType": "Liberation",
-              "dmg": 55905
+              "dmg": 53901
             },
             {
               "castType": "Basic",
-              "dmg": 3258
+              "dmg": 2922
             },
             {
               "castType": "Skill",
-              "dmg": 2580
+              "dmg": 2312
             },
             {
               "castType": "Heavy",
-              "dmg": 2923
+              "dmg": 2589
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3516
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.333333333333333,
+          "Mornye": 5.533333333333334,
           "Lumi": 17.900000000000002,
           "Sanhua": 3.6
         },
-        "duration": 26.833333333333332
+        "duration": 27.03333333333333
       },
       "twoMin": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 2658661
+            "dmg": 2669580
           },
           {
             "label": "Sanhua",
@@ -784,7 +797,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 322309
+            "dmg": 325678
           },
           {
             "label": "TuneBreak",
@@ -795,11 +808,11 @@
           "Lumi": [
             {
               "castType": "Intro",
-              "dmg": 66737
+              "dmg": 90336
             },
             {
               "castType": "Basic",
-              "dmg": 2151904
+              "dmg": 2139224
             },
             {
               "castType": "Liberation",
@@ -835,30 +848,34 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 16975
+              "dmg": 15631
             },
             {
               "castType": "Heavy",
-              "dmg": 14850
+              "dmg": 13514
             },
             {
               "castType": "Liberation",
-              "dmg": 267864
+              "dmg": 258449
             },
             {
               "castType": "Skill",
-              "dmg": 11592
+              "dmg": 10520
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17580
             },
             {
               "castType": "Intro",
-              "dmg": 11028
+              "dmg": 9984
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 28.4,
-          "Lumi": 73.6,
-          "Sanhua": 18
+          "Mornye": 29.4,
+          "Lumi": 72.76666666666667,
+          "Sanhua": 17.833333333333332
         },
         "duration": 120
       }

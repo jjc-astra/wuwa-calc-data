@@ -1,0 +1,35 @@
+{
+  "Sun-sinking Eclipse_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sun-sinking Eclipse 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Sun-sinking Eclipse_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Basic], OnCast[Self, Heavy])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sun-sinking Eclipse 5-pc",
+        "label": "Sun-sinking Eclipse",
+        "duration": 15,
+        "stat": "Havoc DMG Bonus",
+        "value": "7.5%",
+        "maxStacks": 4,
+        "stackBehavior": "separate"
+      }
+    ]
+  }
+}

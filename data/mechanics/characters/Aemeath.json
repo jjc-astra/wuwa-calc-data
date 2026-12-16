@@ -1,0 +1,1805 @@
+{
+  "Aemeath_Basic Attack: Aemeath Stage 1": {
+    "name": "Basic Attack: Aemeath Stage 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.84],
+      "concerto": [1.67],
+      "tune": [0.2664],
+      "forte1": [3.29]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["46.35%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 23,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Aemeath_Basic Attack: Aemeath Stage 2": {
+    "name": "Basic Attack: Aemeath Stage 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 1), @Self.PrevAction == @Aemeath(Form Switch: Aemeath), @Self.PrevAction == @Aemeath(Mid-air Attack: Aemeath), @Self.PrevAction == @Aemeath(Seraphic Duet: Encore), @Self.PrevAction == @Aemeath(Sync Strike: Call of Dawn)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.25, 0.38, 0.63],
+      "concerto": [0.5, 0.75, 1.25],
+      "tune": [0.0799, 0.1198, 0.1996],
+      "forte1": [1.29, 1.93, 3.22]
+    },
+    "cancelTimings": [
+      {
+        "time": 23
+      }
+    ],
+    "hitMults": ["13.89%", "20.84%", "34.73%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 43,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 23
+    },
+    "hitFrames": [11]
+  },
+  "Aemeath_Basic Attack: Aemeath Stage 3": {
+    "name": "Basic Attack: Aemeath Stage 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 2), @Self.PrevAction == @Aemeath(Heavy Attack: Aemeath Charged II), @Self.PrevAction == @Aemeath(Intro: Songs Across the Universe), @Self.PrevAction == @System(Tune Break)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.17, 0.17, 0.17, 0.34, 0.84],
+      "concerto": [0.34, 0.34, 0.34, 0.67, 1.68],
+      "tune": [0.0536, 0.0536, 0.0536, 0.1071, 0.2676],
+      "forte1": [1.67, 1.67, 1.67, 3.33, 8.32]
+    },
+    "cancelTimings": [
+      {
+        "time": 27
+      }
+    ],
+    "hitMults": ["9.32%", "9.32%", "9.32%", "18.63%", "46.56%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 46,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 27
+    },
+    "hitFrames": [12, 18, 25]
+  },
+  "Aemeath_Basic Attack: Aemeath Stage 4": {
+    "name": "Basic Attack: Aemeath Stage 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.13, 0.13, 0.13, 0.13, 0.13, 1.82],
+      "concerto": [0.25, 0.25, 0.25, 0.25, 0.25, 3.63],
+      "tune": [0.0387, 0.0387, 0.0387, 0.0387, 0.0387, 0.5802],
+      "forte1": [1.17, 1.17, 1.17, 1.17, 1.17, 17.46]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Seraphic Duo",
+        "label": "Seraphic Duo",
+        "target": "@Self",
+        "duration": 5
+      }
+    ],
+    "hitMults": ["6.73%", "6.73%", "6.73%", "6.73%", "6.73%", "100.94%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 46
+    },
+    "hitFrames": [2, 11, 20, 29]
+  },
+  "Aemeath_Basic Attack: Mech Stage 1": {
+    "name": "Basic Attack: Mech Stage 1",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42],
+      "concerto": [0.84, 0.84, 0.84],
+      "tune": [0.1334, 0.1334, 0.1334],
+      "forte1": [2.15, 2.15, 2.15]
+    },
+    "cancelTimings": [
+      {
+        "time": 12,
+        "hits": 3
+      }
+    ],
+    "hitMults": ["23.20%", "23.20%", "23.20%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 33,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 28
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Basic Attack: Mech Stage 2": {
+    "name": "Basic Attack: Mech Stage 2",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 1), @Self.PrevAction == @Aemeath(Form Switch: Mech), @Self.PrevAction == @Aemeath(Sync Strike: Armament Merge), @Self.PrevAction == @Aemeath(Seraphic Duet: Overture), @Self.PrevAction == @Aemeath(Heavenfall Edict: Overdrive)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.34, 1.34],
+      "concerto": [0.67, 2.67],
+      "tune": [0.1068, 0.4269],
+      "forte1": [1.92, 7.68]
+    },
+    "cancelTimings": [
+      {
+        "time": 31
+      }
+    ],
+    "hitMults": ["18.57%", "74.26%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 47,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 31
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Basic Attack: Mech Stage 3": {
+    "name": "Basic Attack: Mech Stage 3",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 2), @Self.PrevAction == @Aemeath(Heavy Attack: Mech Charged II), @Self.PrevAction == @Aemeath(Intro: Debut of Meteoric Radiance), @Self.PrevAction == @System(Tune Break)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.21, 0.07, 0.07, 0.07, 0.07, 0.07, 0.07, 1.47],
+      "concerto": [0.42, 0.14, 0.14, 0.14, 0.14, 0.14, 0.14, 2.93],
+      "tune": [0.067, 0.0224, 0.0224, 0.0224, 0.0224, 0.0224, 0.0224, 0.4688],
+      "forte1": [1.99, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 13.87]
+    },
+    "cancelTimings": [
+      {
+        "time": 51
+      }
+    ],
+    "hitMults": ["11.65%", "3.89%", "3.89%", "3.89%", "3.89%", "3.89%", "3.89%", "81.54%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 51
+    },
+    "hitFrames": [10, 14, 19, 23, 28, 32],
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Basic Attack: Mech Stage 4": {
+    "name": "Basic Attack: Mech Stage 4",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.73, 1.7],
+      "concerto": [1.46, 3.39],
+      "tune": [0.2321, 0.5416],
+      "forte1": [6.99, 16.29]
+    },
+    "cancelTimings": [
+      {
+        "time": 38,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Seraphic Duo",
+        "label": "Seraphic Duo",
+        "target": "@Self",
+        "duration": 5
+      }
+    ],
+    "hitMults": ["40.38%", "94.21%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 62,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 38,
+      "end": 71
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Mid-air Attack: Aemeath": {
+    "name": "Mid-air Attack: Aemeath",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.55],
+      "concerto": [3.1],
+      "tune": [0.496],
+      "forte1": [11.71]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["86.29%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 49,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 53,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 42,
+      "end": 42
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Heavy Attack: Aemeath Charged II": {
+    "name": "Heavy Attack: Aemeath Charged II",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.HasBuff(@Aemeath(Instant Response)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "forte1": "(@Self.HasBuff(@Aemeath(Heavenfall Edict: Unbound)) ? 200 : 100)"
+    },
+    "hitResources": {
+      "energy": [0.21, 0.21, 0.21, 0.21, 3.34],
+      "concerto": [0.42, 0.42, 0.42, 0.42, 6.67],
+      "tune": [0.0667, 0.0667, 0.0667, 0.0667, 1.0669]
+    },
+    "cancelTimings": [
+      {
+        "time": 81
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Instant Response",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["11.60%", "11.60%", "11.60%", "11.60%", "185.60%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 95,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 44,
+      "end": 81
+    },
+    "hitFrames": [49, 60, 66]
+  },
+  "Aemeath_Heavy Attack: Mech Charged II": {
+    "name": "Heavy Attack: Mech Charged II",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.HasBuff(@Aemeath(Instant Response)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "forte1": "(@Self.HasBuff(@Aemeath(Heavenfall Edict: Unbound)) ? 200 : 100)"
+    },
+    "hitResources": {
+      "energy": [4.17],
+      "concerto": [8.34],
+      "tune": [1.3336]
+    },
+    "cancelTimings": [
+      {
+        "time": 40
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Instant Response",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["232.00%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 56,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 40,
+      "end": 40
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Form Switch: Mech": {
+    "name": "Form Switch: Mech",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42],
+      "concerto": [0.84, 0.84, 0.84],
+      "tune": [0.1334, 0.1334, 0.1334],
+      "forte1": [2.15, 2.15, 2.15]
+    },
+    "cancelTimings": [
+      {
+        "time": 12,
+        "hits": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Mech Form",
+        "label": "Mech Form",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["23.20%", "23.20%", "23.20%"],
+    "input": "Skill",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 33,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 28
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Form Switch: Aemeath": {
+    "name": "Form Switch: Aemeath",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.84],
+      "concerto": [1.67],
+      "tune": [0.2664],
+      "forte1": [3.29]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Mech Form",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["46.35%"],
+    "input": "Skill",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 23,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Sync Strike: Armament Merge": {
+    "name": "Sync Strike: Armament Merge",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 2), @Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 3), @Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 4), @Self.PrevAction == @Aemeath(Heavy Attack: Aemeath Charged II)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitResources": {
+      "energy": [1.21, 0.49, 0.73],
+      "concerto": [2.42, 0.97, 1.46],
+      "tune": [0.3868, 0.1548, 0.2321],
+      "forte1": [9.14, 3.66, 5.49]
+    },
+    "cancelTimings": [
+      {
+        "time": 65
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Mech Form",
+        "label": "Mech Form",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["67.29%", "26.92%", "40.38%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 79,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 65
+    },
+    "hitFrames": [44]
+  },
+  "Aemeath_Sync Strike: Call of Dawn": {
+    "name": "Sync Strike: Call of Dawn",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 2), @Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 3), @Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 4), @Self.PrevAction == @Aemeath(Heavy Attack: Mech Charged II)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitResources": {
+      "energy": [0.3, 0.3, 0.3, 2.06],
+      "concerto": [0.59, 0.59, 0.59, 4.11],
+      "tune": [0.0939, 0.0939, 0.0939, 0.6569],
+      "forte1": [2.22, 2.22, 2.22, 15.52]
+    },
+    "cancelTimings": [
+      {
+        "time": 59
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Mech Form",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["16.33%", "16.33%", "16.33%", "114.28%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 72,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 59
+    },
+    "hitFrames": [52, 56],
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Seraphic Duet: Overture": {
+    "name": "Seraphic Duet: Overture",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.HasBuff(@Aemeath(Seraphic Duo)) && @Self.SynchronizationRate >= 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "forte1": -100,
+      "forte2": 1
+    },
+    "hitResources": {
+      "energy": [0.25, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.34, 0.34, 0.34, 0.84, 0.84, 0.84],
+      "concerto": [0.5, 0.42, 0.42, 0.42, 0.42, 0.42, 0.42, 0.67, 0.67, 0.67, 1.67, 1.67, 1.67],
+      "tune": [0.08, 0.0667, 0.0667, 0.0667, 0.0667, 0.0667, 0.0667, 0.1067, 0.1067, 0.1067, 0.2667, 0.2667, 0.2667]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Seraphic Duo",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_Mech Form",
+        "label": "Mech Form",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["17.90%", "14.92%", "14.92%", "14.92%", "14.92%", "14.92%", "14.92%", "23.86%", "23.86%", "23.86%", "59.65%", "59.65%", "59.65%"],
+    "input": "Skill",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 180,
+    "freezeTime": 99,
+    "swapTiming": 180,
+    "motionStop": 99,
+    "damageTimeframe": {
+      "start": 0,
+      "end": 165
+    },
+    "hitFrames": [40, 44, 48, 52, 56, 60, 120, 124, 128, 153, 159],
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Seraphic Duet: Encore": {
+    "name": "Seraphic Duet: Encore",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.HasBuff(@Aemeath(Seraphic Duo)) && @Self.SynchronizationRate >= 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "forte1": -100,
+      "forte2": 1
+    },
+    "hitResources": {
+      "energy": [0.25, 0.25, 0.5, 0.5, 0.25, 0.25, 2.5, 0.5],
+      "concerto": [0.5, 0.5, 1, 1, 0.5, 0.5, 5, 1],
+      "tune": [0.08, 0.08, 0.16, 0.16, 0.08, 0.08, 0.8, 0.16]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Seraphic Duo",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Mech Form",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["17.90%", "17.90%", "35.79%", "35.79%", "17.90%", "17.90%", "178.93%", "35.79%"],
+    "input": "Skill",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 145,
+    "freezeTime": 60,
+    "swapTiming": 145,
+    "motionStop": 60,
+    "damageTimeframe": {
+      "start": 0,
+      "end": 124
+    },
+    "hitFrames": [6, 68, 80, 89, 101, 120],
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Heavenfall Edict: Overdrive": {
+    "name": "Heavenfall Edict: Overdrive",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Heavenfall Edict: Unbound)))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte1": 30,
+      "forte2": "(@Self.HasBuff(@Aemeath(Starlume Acceleration)) ? 2 : 1)"
+    },
+    "hitResources": {
+      "tune": [1.68, 2.24, 2.24, 2.24]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Mech Form",
+        "label": "Mech Form",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Starlume Acceleration",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_Stardust Resonance",
+        "label": "Stardust Resonance",
+        "target": "@Self",
+        "duration": 30,
+        "stacks": 2,
+        "maxStacks": 2
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_Heavenfall Edict: Unbound",
+        "label": "Heavenfall Edict: Unbound",
+        "target": "@Self",
+        "duration": 60
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_Seraphic Duet Enhancement",
+        "label": "Seraphic Duet Enhancement",
+        "target": "@Self",
+        "duration": 30
+      }
+    ],
+    "hitMults": ["200.80%", "267.74%", "267.74%", "267.74%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 262,
+    "cooldown": 25,
+    "freezeTime": 262,
+    "swapTiming": 262,
+    "motionStop": 262,
+    "damageTimeframe": {
+      "start": 214,
+      "end": 252
+    },
+    "hitFrames": [238, 245],
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Heavenfall Edict: Finale": {
+    "name": "Heavenfall Edict: Finale",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Heavenfall Edict: Unbound)) && @Self.SynchronizationRate >= 200 && @Self.ResonanceRate >= 4)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "concerto": 20
+    },
+    "hitResources": {
+      "energy": [20],
+      "tune": [8.4]
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -200
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -4
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Mech Form",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Heavenfall Edict: Unbound",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Seraphic Duo",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Instant Response",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Resonance Rate Full",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["1789.29%"],
+    "input": "Liberation",
+    "altInputs": ["Skill"],
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 340,
+    "cooldown": 25,
+    "freezeTime": 340,
+    "swapTiming": 340,
+    "motionStop": 340,
+    "damageTimeframe": {
+      "start": 260,
+      "end": 260
+    },
+    "stanceResult": "Grounded"
+  },
+  "Aemeath_Instant Response": {
+    "name": "Instant Response",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Seraphic Duet: Overture)], AfterHit(1)[@Aemeath(Seraphic Duet: Encore)], AfterHit(1)[@Aemeath(Heavenfall Edict: Overdrive)]) IF (@Self.HasBuff(@Aemeath(Heavenfall Edict: Unbound)) && @Self.ResonanceRate >= 4 && !@Self.HasBuff(@Aemeath(Resonance Rate Full)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Instant Response",
+        "label": "Instant Response",
+        "target": "@Self",
+        "duration": 60
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_Resonance Rate Full",
+        "label": "Resonance Rate Full",
+        "target": "@Self",
+        "duration": 60
+      }
+    ]
+  },
+  "Aemeath_Instant Response (End)": {
+    "name": "Instant Response (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Aemeath_Heavenfall Edict: Unbound]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Instant Response",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Resonance Rate Full",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Basic Attack: Aemeath Stage 3)": {
+    "name": "Resonance Mode (Basic Attack: Aemeath Stage 3)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Basic Attack: Aemeath Stage 3)], AfterHit(2)[@Aemeath(Basic Attack: Aemeath Stage 3)], AfterHit(3)[@Aemeath(Basic Attack: Aemeath Stage 3)], AfterHit(4)[@Aemeath(Basic Attack: Aemeath Stage 3)], AfterHit(5)[@Aemeath(Basic Attack: Aemeath Stage 3)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Basic Attack: Aemeath Stage 4)": {
+    "name": "Resonance Mode (Basic Attack: Aemeath Stage 4)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Basic Attack: Aemeath Stage 4)], AfterHit(2)[@Aemeath(Basic Attack: Aemeath Stage 4)], AfterHit(3)[@Aemeath(Basic Attack: Aemeath Stage 4)], AfterHit(4)[@Aemeath(Basic Attack: Aemeath Stage 4)], AfterHit(5)[@Aemeath(Basic Attack: Aemeath Stage 4)], AfterHit(6)[@Aemeath(Basic Attack: Aemeath Stage 4)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Basic Attack: Mech Stage 3)": {
+    "name": "Resonance Mode (Basic Attack: Mech Stage 3)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(2)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(3)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(4)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(5)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(6)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(7)[@Aemeath(Basic Attack: Mech Stage 3)], AfterHit(8)[@Aemeath(Basic Attack: Mech Stage 3)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Basic Attack: Mech Stage 4)": {
+    "name": "Resonance Mode (Basic Attack: Mech Stage 4)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Basic Attack: Mech Stage 4)], AfterHit(2)[@Aemeath(Basic Attack: Mech Stage 4)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Sync Strike: Armament Merge)": {
+    "name": "Resonance Mode (Sync Strike: Armament Merge)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Sync Strike: Armament Merge)], AfterHit(2)[@Aemeath(Sync Strike: Armament Merge)], AfterHit(3)[@Aemeath(Sync Strike: Armament Merge)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Sync Strike: Call of Dawn)": {
+    "name": "Resonance Mode (Sync Strike: Call of Dawn)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Sync Strike: Call of Dawn)], AfterHit(2)[@Aemeath(Sync Strike: Call of Dawn)], AfterHit(3)[@Aemeath(Sync Strike: Call of Dawn)], AfterHit(4)[@Aemeath(Sync Strike: Call of Dawn)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Intro: Songs Across the Universe)": {
+    "name": "Resonance Mode (Intro: Songs Across the Universe)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Intro: Songs Across the Universe)], AfterHit(2)[@Aemeath(Intro: Songs Across the Universe)], AfterHit(3)[@Aemeath(Intro: Songs Across the Universe)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode (Intro: Debut of Meteoric Radiance)": {
+    "name": "Resonance Mode (Intro: Debut of Meteoric Radiance)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Aemeath(Intro: Debut of Meteoric Radiance)], AfterHit(2)[@Aemeath(Intro: Debut of Meteoric Radiance)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode: Tune Rupture": {
+    "name": "Resonance Mode: Tune Rupture",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Inflict] IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Tune Rupture - Shifting",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Tune Rupture - Shifting Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Resonance Mode: Fusion Burst": {
+    "name": "Resonance Mode: Fusion Burst",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Inflict] IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fusion Burst",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Fusion Burst Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Fusion Burst Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Fusion Burst Upkeep (Cue)": {
+    "name": "Fusion Burst Upkeep (Cue)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTick(0.1) IF (@Self.Mode == 2 && @Enemy.BuffStacks(Fusion Burst) < 1 && @Self.Cooldown(Fusion Burst Upkeep) <= 0 && !@Self.HasBuff(Aemeath_Fusion Burst Upkeep Cue))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Fusion Burst Upkeep Cue",
+        "target": "@Self",
+        "duration": 1,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Aemeath_Fusion Burst Upkeep": {
+    "name": "Fusion Burst Upkeep",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Aemeath_Fusion Burst Upkeep Cue]",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Fusion Burst Upkeep",
+        "target": "@Self",
+        "value": 0.2
+      },
+      {
+        "type": "buff",
+        "name": "Fusion Burst",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Fusion Burst Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Fusion Burst Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Fusion Burst Early Burst": {
+    "name": "Fusion Burst Early Burst",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Fusion Burst Inflicted] IF (@Self.Mode == 2 && @Enemy.BuffStacks(Fusion Burst) > 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fusion Burst",
+        "target": "@Enemy",
+        "stacks": 20
+      }
+    ]
+  },
+  "Aemeath_Fusion Trail": {
+    "name": "Fusion Trail",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Fusion Burst Stack] IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Fusion Trail",
+        "label": "Fusion Trail",
+        "target": "@Enemy",
+        "duration": 30,
+        "stacks": 1,
+        "maxStacks": "(@Self.Sequence >= 6 ? 60 : 30)"
+      }
+    ]
+  },
+  "Aemeath_Fusion Trail (Sequence 6)": {
+    "name": "Fusion Trail (Sequence 6)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Fusion Burst Stack] IF (@Self.Mode == 2 && @Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Fusion Trail",
+        "label": "Fusion Trail",
+        "target": "@Enemy",
+        "duration": 30,
+        "stacks": 1,
+        "maxStacks": "(@Self.Sequence >= 6 ? 60 : 30)"
+      }
+    ]
+  },
+  "Aemeath_Rupturous Trail": {
+    "name": "Rupturous Trail",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit[TuneRupture] IF (@Self.Mode != 2 && @Move.Name != 'Seraphic Flumes (5)' && @Move.Name != 'Seraphic Flumes (10)')",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Rupturous Trail",
+        "label": "Rupturous Trail",
+        "target": "@Enemy",
+        "duration": 30,
+        "stacks": 10,
+        "maxStacks": "(@Self.Sequence >= 6 ? 60 : 30)"
+      }
+    ]
+  },
+  "Aemeath_Rupturous Trail (Sequence 6)": {
+    "name": "Rupturous Trail (Sequence 6)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit[TuneRupture] IF (@Self.Mode != 2 && @Move.Name != 'Seraphic Flumes (5)' && @Move.Name != 'Seraphic Flumes (10)' && @Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Rupturous Trail",
+        "label": "Rupturous Trail",
+        "target": "@Enemy",
+        "duration": 30,
+        "stacks": 10,
+        "maxStacks": "(@Self.Sequence >= 6 ? 60 : 30)"
+      }
+    ]
+  },
+  "Aemeath_Fusion Trail Burst (Overture) (Trigger)": {
+    "name": "Fusion Trail Burst (Overture) (Trigger)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Aemeath(Seraphic Duet: Overture)] IF (@Self.Mode == 2 && @Enemy.HasBuff(Fusion Burst))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Fusion Trail Burst (Overture) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Fusion Trail Burst (Overture)": {
+    "name": "Fusion Trail Burst (Overture)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Fusion Trail Burst (Overture) Trigger]",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion Burst"],
+    "hitMults": ["(100 * @StatusMult(Fusion Burst, (10 + @Self.Tracker(Negative Status Stacks))) / @StatusMult(Fusion Burst, Math.max(@Enemy.BuffStacks(Fusion Burst), 1)) * (1 + (@Self.Sequence >= 2 ? 0.15 : 0.1) * @Enemy.BuffStacks(@Aemeath(Fusion Trail)) + (@Self.HasBuff(@Aemeath(Stardust Resonance)) ? (@Self.Sequence >= 2 ? 4 : 2) : 0)))%"],
+    "damageTimeframe": {
+      "start": 15,
+      "end": 15
+    }
+  },
+  "Aemeath_Fusion Trail Burst (Encore) (Trigger)": {
+    "name": "Fusion Trail Burst (Encore) (Trigger)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Aemeath(Seraphic Duet: Encore)] IF (@Self.Mode == 2 && @Enemy.HasBuff(Fusion Burst))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Fusion Trail Burst (Encore) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Fusion Trail Burst (Encore)": {
+    "name": "Fusion Trail Burst (Encore)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Fusion Trail Burst (Encore) Trigger]",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion Burst"],
+    "hitMults": ["(100 * @StatusMult(Fusion Burst, (10 + @Self.Tracker(Negative Status Stacks))) / @StatusMult(Fusion Burst, Math.max(@Enemy.BuffStacks(Fusion Burst), 1)) * (1 + (@Self.Sequence >= 2 ? 0.15 : 0.1) * @Enemy.BuffStacks(@Aemeath(Fusion Trail)) + (@Self.HasBuff(@Aemeath(Stardust Resonance)) ? (@Self.Sequence >= 2 ? 4 : 2) : 0)))%"],
+    "damageTimeframe": {
+      "start": 21,
+      "end": 21
+    }
+  },
+  "Aemeath_Seraphic Flumes": {
+    "name": "Seraphic Flumes",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Aemeath(Seraphic Duet: Overture)], AfterHit(all)[@Aemeath(Seraphic Duet: Encore)]) IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Flumes",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Seraphic Flumes (5)": {
+    "name": "Seraphic Flumes (5)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Flumes] IF (!@Self.HasBuff(@Aemeath(Stardust Resonance)))",
+    "castTypes": ["TuneRupture"],
+    "dmgTypes": ["TuneRupture"],
+    "hitMults": ["(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.4 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.6 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.8 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%"],
+    "damageTimeframe": {
+      "start": 0,
+      "end": 14
+    }
+  },
+  "Aemeath_Seraphic Flumes (10)": {
+    "name": "Seraphic Flumes (10)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Flumes] IF (@Self.HasBuff(@Aemeath(Stardust Resonance)))",
+    "castTypes": ["TuneRupture"],
+    "dmgTypes": ["TuneRupture"],
+    "hitMults": ["(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.4 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.6 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 1.8 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%", "(109.35 * (1 + 0.04 * @Enemy.BuffStacks(@Aemeath(Rupturous Trail))) * (@Self.Sequence >= 2 ? 2 : 1) * (@Self.Sequence >= 6 ? 2.4 : 1))%"],
+    "damageTimeframe": {
+      "start": 0,
+      "end": 14
+    }
+  },
+  "Aemeath_Seraphic Duet (S6)": {
+    "name": "Seraphic Duet (S6)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Aemeath(Seraphic Duet: Overture)], OnCast[Self, @Aemeath(Seraphic Duet: Encore)]) IF (@Self.Sequence >= 6 && @Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Fusion Trail",
+        "label": "Fusion Trail",
+        "target": "@Enemy",
+        "duration": 30,
+        "stacks": 10,
+        "maxStacks": "(@Self.Sequence >= 6 ? 60 : 30)"
+      }
+    ]
+  },
+  "Aemeath_Seraphic Duet (S6, Tune Rupture)": {
+    "name": "Seraphic Duet (S6, Tune Rupture)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Aemeath(Seraphic Duet: Overture)], OnCast[Self, @Aemeath(Seraphic Duet: Encore)]) IF (@Self.Sequence >= 6 && @Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Rupturous Trail",
+        "label": "Rupturous Trail",
+        "target": "@Enemy",
+        "duration": 30,
+        "stacks": 10,
+        "maxStacks": "(@Self.Sequence >= 6 ? 60 : 30)"
+      }
+    ]
+  },
+  "Aemeath_Seraphic Duet (End)": {
+    "name": "Seraphic Duet (End)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Aemeath(Seraphic Duet: Overture)], AfterHit(all)[@Aemeath(Seraphic Duet: Encore)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Duet Finishing",
+        "label": "Seraphic Duet",
+        "target": "@Self",
+        "duration": 0.35
+      }
+    ]
+  },
+  "Aemeath_Seraphic Duet (Trails Spent)": {
+    "name": "Seraphic Duet (Trails Spent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Aemeath_Duet Finishing] IF (!@Self.HasBuff(@Aemeath(Seraphic Duet Enhancement)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Fusion Trail",
+        "target": "@Enemy",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Rupturous Trail",
+        "target": "@Enemy",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Aemeath_Seraphic Duet (Stardust Spent)": {
+    "name": "Seraphic Duet (Stardust Spent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Aemeath_Duet Finishing]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Seraphic Duet Enhancement",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Aemeath_Stardust Resonance",
+        "target": "@Self",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Before All Sounds": {
+    "name": "Before All Sounds",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Before All Sounds",
+        "label": "Before All Sounds",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "200%",
+        "applyTo": ["@Aemeath(Heavy Attack: Aemeath Charged II)", "@Aemeath(Heavy Attack: Mech Charged II)"]
+      }
+    ]
+  },
+  "Aemeath_Between the Stars: Tune Rupture (Per Resonator)": {
+    "name": "Between the Stars: Tune Rupture (Per Resonator)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Tune Rupture - Shifting Inflicted], OnHit[TuneRupture]) IF (!@Self.HasBuff(Aemeath_Between the Stars: Tune Rupture Mark))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars: Tune Rupture Mark",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Aemeath_Between the Stars: Tune Rupture Cue",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Between the Stars: Tune Rupture": {
+    "name": "Between the Stars: Tune Rupture",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Between the Stars: Tune Rupture Cue]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars Stack",
+        "label": "Between the Stars",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Aemeath_Between the Stars Crit DMG (Tune Rupture)": {
+    "name": "Between the Stars Crit DMG (Tune Rupture)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Mode != 2 && @Self.Sequence < 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars Tune Rupture",
+        "label": "Between the Stars",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "(20 * Math.min(@Self.BuffStacks(@Aemeath(Between the Stars Stack)), 3))%"
+      }
+    ]
+  },
+  "Aemeath_Between the Stars: Fusion Burst (Per Resonator)": {
+    "name": "Between the Stars: Fusion Burst (Per Resonator)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Fusion Burst Inflicted] IF (!@Self.HasBuff(Aemeath_Between the Stars: Fusion Burst Mark))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars: Fusion Burst Mark",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Aemeath_Between the Stars: Fusion Burst Cue",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Between the Stars: Fusion Burst": {
+    "name": "Between the Stars: Fusion Burst",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Aemeath_Between the Stars: Fusion Burst Cue]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars Stack",
+        "label": "Between the Stars",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Aemeath_Between the Stars Crit DMG (Fusion Burst)": {
+    "name": "Between the Stars Crit DMG (Fusion Burst)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Mode == 2 && @Self.Sequence < 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars Fusion Burst",
+        "label": "Between the Stars",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "(30 * Math.min(@Self.BuffStacks(@Aemeath(Between the Stars Stack)), 2))%"
+      }
+    ]
+  },
+  "Aemeath_Between the Stars (Finale)": {
+    "name": "Between the Stars (Finale)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence < 3 && @Self.BuffStacks(@Aemeath(Between the Stars Stack)) >= (@Self.Mode == 2 ? 2 : 3))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Between the Stars Finale",
+        "label": "Between the Stars",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "25%",
+        "applyTo": ["@Aemeath(Heavenfall Edict: Finale)"]
+      }
+    ]
+  },
+  "Aemeath_Intro: Songs Across the Universe": {
+    "name": "Intro: Songs Across the Universe",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 48,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Aemeath(Mech Form)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 40
+    },
+    "hitResources": {
+      "energy": [1, 1, 8],
+      "tune": [0.0774, 0.0774, 0.6189]
+    },
+    "cancelTimings": [
+      {
+        "time": 59
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Starlume Acceleration",
+        "label": "Starlume Acceleration",
+        "target": "@Self",
+        "duration": 15
+      }
+    ],
+    "hitMults": ["13.46%", "13.46%", "107.66%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 72,
+    "swapTiming": 60,
+    "motionStop": 49,
+    "damageTimeframe": {
+      "start": 52,
+      "end": 59
+    },
+    "hitFrames": [56]
+  },
+  "Aemeath_Intro: Debut of Meteoric Radiance": {
+    "name": "Intro: Debut of Meteoric Radiance",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 40,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Aemeath(Mech Form)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 40
+    },
+    "hitResources": {
+      "energy": [4, 6],
+      "tune": [0.3754, 0.5631]
+    },
+    "cancelTimings": [
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Starlume Acceleration",
+        "label": "Starlume Acceleration",
+        "target": "@Self",
+        "duration": 15
+      }
+    ],
+    "hitMults": ["65.30%", "97.95%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 74,
+    "swapTiming": 72,
+    "motionStop": 44,
+    "damageTimeframe": {
+      "start": 42,
+      "end": 60
+    }
+  },
+  "Aemeath_Outro: Silent Protection": {
+    "name": "Outro: Silent Protection",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Aemeath_Silent Protection Shifting",
+        "target": "@TeamOthers",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_Silent Protection",
+        "label": "Silent Protection",
+        "target": "@TeamOthers",
+        "duration": 20,
+        "stat": "DMG Amp",
+        "value": "10%",
+        "maxStacks": 1,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Aemeath_Silent Protection (Shifting)": {
+    "name": "Silent Protection (Shifting)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Tune Rupture - Shifting Inflicted], OnTrackerAdd[Fusion Burst Inflicted]) IF (@Self.HasBuff(@Aemeath(Silent Protection)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Silent Protection Shifting",
+        "label": "Silent Protection",
+        "target": "@Self",
+        "duration": 20,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Aemeath_Silent Protection (Upgrade)": {
+    "name": "Silent Protection (Upgrade)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Aemeath(Silent Protection)) && @Self.HasBuff(@Aemeath(Silent Protection Shifting)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Silent Protection Upgrade",
+        "label": "Silent Protection",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Aemeath_Tune Rupture Response - Starburst": {
+    "name": "Tune Rupture Response - Starburst",
+    "category": "Tune Break",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Tune Rupture - Interfered] IF (@Self.Mode != 2)",
+    "cooldown": 8,
+    "castTypes": ["TuneRupture"],
+    "dmgTypes": ["TuneRupture"],
+    "hitMults": ["596.43%"]
+  },
+  "Aemeath_Sequence 1: Gilded Glimmer of the First Dawn": {
+    "name": "Sequence 1: Gilded Glimmer of the First Dawn",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S1 Crit DMG",
+        "label": "Gilded Glimmer of the First Dawn",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "300%",
+        "applyTo": ["@Aemeath(Heavy Attack: Aemeath Charged II)", "@Aemeath(Heavy Attack: Mech Charged II)"]
+      }
+    ]
+  },
+  "Aemeath_Sequence 1: Gilded Glimmer of the First Dawn (Instant Response - Brilliance)": {
+    "name": "Sequence 1: Gilded Glimmer of the First Dawn (Instant Response - Brilliance)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_Instant Response",
+        "label": "Instant Response",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
+  },
+  "Aemeath_Sequence 2: Downy Notes of Snowfluff": {
+    "name": "Sequence 2: Downy Notes of Snowfluff",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S2 Seraphic Duet Mult",
+        "label": "Downy Notes of Snowfluff",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "100%",
+        "applyTo": ["@Aemeath(Seraphic Duet: Overture)", "@Aemeath(Seraphic Duet: Encore)"]
+      }
+    ]
+  },
+  "Aemeath_Sequence 3: Fervor Sightly Burns Bright as New": {
+    "name": "Sequence 3: Fervor Sightly Burns Bright as New",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S3 Finale Mult",
+        "label": "Fervor Sightly Burns Bright as New",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "100%",
+        "applyTo": ["@Aemeath(Heavenfall Edict: Finale)"]
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_S3 Overdrive Mult",
+        "label": "Fervor Sightly Burns Bright as New",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "40%",
+        "applyTo": ["@Aemeath(Heavenfall Edict: Overdrive)"]
+      }
+    ]
+  },
+  "Aemeath_Sequence 3: Fervor Sightly Burns Bright as New (Instant Response)": {
+    "name": "Sequence 3: Fervor Sightly Burns Bright as New (Instant Response)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Aemeath(Heavy Attack: Aemeath Charged II)], OnCast[Self, @Aemeath(Heavy Attack: Mech Charged II)]) IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aemeath_Inflict",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Aemeath_Sequence 3: Fervor Sightly Burns Bright as New (Tune Rupture)": {
+    "name": "Sequence 3: Fervor Sightly Burns Bright as New (Tune Rupture)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Tune Rupture - Shifting Inflicted], OnHit[TuneRupture]) IF (@Self.Sequence >= 3 && @Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S3 Crit DMG",
+        "label": "Fervor Sightly Burns Bright as New",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "60%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_S3 Finale Amp",
+        "label": "Fervor Sightly Burns Bright as New",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "25%",
+        "maxStacks": 1,
+        "applyTo": ["@Aemeath(Heavenfall Edict: Finale)"]
+      }
+    ]
+  },
+  "Aemeath_Sequence 3: Fervor Sightly Burns Bright as New (Fusion Burst)": {
+    "name": "Sequence 3: Fervor Sightly Burns Bright as New (Fusion Burst)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Fusion Burst Inflicted] IF (@Self.Sequence >= 3 && @Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S3 Crit DMG",
+        "label": "Fervor Sightly Burns Bright as New",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "60%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Aemeath_S3 Finale Amp",
+        "label": "Fervor Sightly Burns Bright as New",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "25%",
+        "maxStacks": 1,
+        "applyTo": ["@Aemeath(Heavenfall Edict: Finale)"]
+      }
+    ]
+  },
+  "Aemeath_Sequence 4: Ethereal Waltz on Binary Tides": {
+    "name": "Sequence 4: Ethereal Waltz on Binary Tides",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Aemeath(Intro: Songs Across the Universe)], OnCast[Self, @Aemeath(Intro: Debut of Meteoric Radiance)], OnCast[Self, @Aemeath(Sync Strike: Armament Merge)], OnCast[Self, @Aemeath(Sync Strike: Call of Dawn)], OnCast[Self, @Aemeath(Seraphic Duet: Overture)], OnCast[Self, @Aemeath(Seraphic Duet: Encore)]) IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S4 DMG Bonus",
+        "label": "Ethereal Waltz on Binary Tides",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Aemeath_Sequence 6: A Zephyr-Kissed Journey to You": {
+    "name": "Sequence 6: A Zephyr-Kissed Journey to You",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S6 Liberation DMG Taken",
+        "label": "A Zephyr-Kissed Journey to You",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Liberation DMG Taken",
+        "value": "40%"
+      }
+    ]
+  },
+  "Aemeath_Sequence 6: A Zephyr-Kissed Journey to You (Fusion Burst)": {
+    "name": "Sequence 6: A Zephyr-Kissed Journey to You (Fusion Burst)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && @Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aemeath_S6 Fusion Burst Crit",
+        "label": "A Zephyr-Kissed Journey to You",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion Burst Multiplicative Mult",
+        "value": "140%",
+        "maxStacks": 1,
+        "applyTo": ["Fusion Burst"]
+      }
+    ]
+  }
+}

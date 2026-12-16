@@ -1,0 +1,59 @@
+{
+  "Lethean Elegy_Underworld Requiem (ATK)": {
+    "name": "Underworld Requiem (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Underworld Requiem ATK %",
+        "label": "Underworld Requiem",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lethean Elegy_Underworld Requiem (Echo Skill)": {
+    "name": "Underworld Requiem (Echo Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Echo]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Underworld Requiem Skill DMG Bonus",
+        "label": "Underworld Requiem",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "Skill DMG Bonus",
+        "value": "32%/40%/48%/56%/64%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Underworld Requiem Echo DMG Amp",
+        "label": "Underworld Requiem",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "DMG Amp",
+        "value": "32%/40%/48%/56%/64%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      },
+      {
+        "type": "buff",
+        "name": "Underworld Requiem Ignore DEF",
+        "label": "Underworld Requiem",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "Ignore DEF",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

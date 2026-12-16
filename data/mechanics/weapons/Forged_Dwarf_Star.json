@@ -1,0 +1,71 @@
+{
+  "Forged Dwarf Star_Dissolution (ATK)": {
+    "name": "Dissolution (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dissolution ATK %",
+        "label": "Dissolution",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Forged Dwarf Star_Dissolution (Rank)": {
+    "name": "Dissolution (Rank)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Dissolution Rank",
+        "action": "set",
+        "value": "1/2/3/4/5"
+      }
+    ]
+  },
+  "Forged Dwarf Star_Dissolution (Liberation DMG)": {
+    "name": "Dissolution (Liberation DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Fusion Burst], OnTrackerAdd[Self, Fusion Burst Inflicted], OnBuffAdd[Self, Tune Strain - Shifting], OnTrackerAdd[Self, Tune Strain - Shifting Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dissolution Liberation DMG Bonus",
+        "label": "Dissolution",
+        "target": "@Equipper",
+        "duration": 5,
+        "stat": "Liberation DMG Bonus",
+        "value": "36%/45%/54%/63%/72%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Forged Dwarf Star_Dissolution (Team)": {
+    "name": "Dissolution (Team)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Tune Strain - Shifting Inflicted]) IF (@Team.HasBuff(Dissolution Liberation DMG Bonus))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dissolution Team ATK",
+        "label": "Dissolution (Team)",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "ATK %",
+        "value": "(18 + 6 * @Self.Tracker(Dissolution Rank))%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

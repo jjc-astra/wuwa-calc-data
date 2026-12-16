@@ -1,173 +1,374 @@
 {
   "Denia": {
-    "Main DPS": {
+    "Sub DPS": {
       "weapon": "Forged Dwarf Star",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Chromatic Foam",
-      "mainEcho": "Rem - Denia",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["ATK %", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 2, "ER %": 2, "Lib DMG": 2 }
+      "mainSet": "Reel of Spliced Memories",
+      "mainEcho": "Voidwing Moth",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Fusion DMG", "Fusion DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "Lib DMG": 2,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Sigrika": {
     "Main DPS": {
       "weapon": "Solsworn Ciphers",
+      "r0Weapon": "Abyss Surges",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Sound of True Name",
       "mainEcho": "Nameless Explorer",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["ATK %", "ER %"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 2, "ER %": 3, "ATK": 2 }
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["ER %", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Luuk": {
     "Main DPS": {
       "weapon": "Daybreakers Spine",
+      "r0Weapon": "Pulsation Bracer",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Rite of Gilded Revelation",
       "mainEcho": "Twin Nova - Nebulous Cannon",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Spectro DMG", "Spectro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 3, "ER %": 2, "Basic DMG": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Basic DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Aemeath": {
     "Main DPS": {
       "weapon": "Everbright Polestar",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Trailblazing Star",
       "mainEcho": "Sigilum",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Fusion DMG", "ATK %"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 2, "ER %": 2, "Lib DMG": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["ATK %", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "Lib DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Mornye": {
     "Main DPS": {
       "weapon": "Starfield Calibrator",
+      "r0Weapon": "Discord",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Halo of Starry Radiance",
       "mainEcho": "Reactor Husk",
-      "mainStats": { "cost4": "DEF %", "cost3": ["Fusion DMG", "ER %"], "cost1": ["DEF %", "DEF %"] },
-      "subStats": { "CR Rate": 2, "CR DMG": 5, "DEF %": 5, "ER %": 4 }
+      "mainStats": {
+        "cost4": "DEF %",
+        "cost3": ["Fusion DMG", "Fusion DMG"],
+        "cost1": ["DEF %", "DEF %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "DEF %": 5
+      }
     }
   },
   "Lynae": {
-    "Main DPS": {
+    "Sub DPS": {
       "weapon": "Spectrum Blaster",
+      "r0Weapon": "Static Mist",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Pact of Neonlight Leap",
       "mainEcho": "Hyvatia",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Spectro DMG", "Spectro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Skill DMG": 3, "ER %": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Spectro DMG", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Basic DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Buling": {
-    "Sub DPS": {
+    "Support": {
       "weapon": "Variation",
+      "r0Weapon": "Variation",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Rejuvenating Glow",
       "mainEcho": "Fallacy of No Return",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Electro DMG", "Electro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ER %": 2, "ATK %": 2, "ATK": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Electro DMG", "Electro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "Lib DMG": 2,
+        "ATK %": 2,
+        "HP %": 1,
+        "ATK": 2
+      }
     }
   },
   "Chisa": {
-    "Main DPS": {
+    "Sub DPS": {
       "weapon": "Kumokiri",
+      "r0Weapon": "Lustrous Razor",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Thread of Severed Fate",
-		"subSet": "Sun-sinking Eclipse",
-      "mainEcho": "Threnodian - Leviathan",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Havoc DMG", "Havoc DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Skill DMG": 3, "ER %": 2 }
+      "mainSet": "Moonlit Clouds",
+      "mainEcho": "Bell-Borne",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Havoc DMG", "Havoc DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "Lib DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Qiuyuan": {
-    "Main DPS": {
-      "weapon": "Emerald of Genesis",
+    "Sub DPS": {
+      "weapon": "Emerald Sentence",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sierra Gale",
-      "mainEcho": "Feilian Beringal",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Aero DMG", "Aero DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Moonlit Clouds",
+      "mainEcho": "Impermanence Heron",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Aero DMG", "Aero DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Heavy DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Galbrena": {
     "Main DPS": {
-      "weapon": "Static Mist",
+      "weapon": "Lux and Umbra",
+      "r0Weapon": "Phasic Homogenizer",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Molten Rift",
-      "mainEcho": "Inferno Rider",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Fusion DMG", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Flamewings Shadow",
+      "subSet": "Molten Rift",
+      "mainEcho": "Corrosaurus",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Fusion DMG", "Fusion DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Iuno": {
     "Main DPS": {
-      "weapon": "Abyss Surges",
+      "weapon": "Moongazers Sigil",
+      "r0Weapon": "Pulsation Bracer",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sierra Gale",
-      "mainEcho": "Feilian Beringal",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Aero DMG", "Aero DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Crown of Valor",
+      "subSet": "Sierra Gale",
+      "mainEcho": "Lady of the Sea",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Aero DMG", "Aero DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "Lib DMG": 2,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Augusta": {
     "Main DPS": {
-      "weapon": "Verdant Summit",
+      "weapon": "Thunderflare Dominion",
+      "r0Weapon": "Radiance Cleaver",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Void Thunder",
-      "mainEcho": "Thundering Mephis",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Electro DMG", "Electro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Lib DMG": 2 }
+      "mainSet": "Crown of Valor",
+      "subSet": "Void Thunder",
+      "mainEcho": "The False Sovereign",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Electro DMG", "Electro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "Heavy DMG": 2,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Phrolova": {
     "Main DPS": {
-      "weapon": "Stringmaster",
+      "weapon": "Lethean Elegy",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sun-sinking Eclipse",
-      "mainEcho": "Dreamless",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Havoc DMG", "Havoc DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Dream of the Lost",
+      "subSet": "Sun-sinking Eclipse",
+      "mainEcho": "NM Hecate",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Havoc DMG", "Havoc DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "Skill DMG": 2,
+        "HP %": 1
+      }
     }
   },
   "Lupa": {
-    "Main DPS": {
-      "weapon": "Verdant Summit",
+    "Support": {
+      "weapon": "Wildfire Mark",
+      "r0Weapon": "Radiance Cleaver",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Molten Rift",
-      "mainEcho": "Inferno Rider",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Fusion DMG", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Flaming Clawprint",
+      "mainEcho": "Lioness of Glory",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Fusion DMG", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Lib DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Cartethyia": {
     "Main DPS": {
-      "weapon": "Emerald of Genesis",
-      "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sierra Gale",
-      "mainEcho": "Feilian Beringal",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Aero DMG", "Aero DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "weapon": "Defiers Thorn",
+      "r0Weapon": "Emerald of Genesis",
+      "echoLayout": "4 4 1 1 1",
+      "mainSet": "Windward Pilgrimage",
+      "mainEcho": "Fleurdelys",
+      "mainStats": {
+        "cost4": ["CR Rate", "CR DMG"],
+        "cost1": ["HP %", "HP %", "HP %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "HP %": 2,
+        "Basic DMG": 2,
+        "Lib DMG": 2,
+        "ATK": 1,
+        "ATK %": 1
+      }
     }
   },
   "Ciaccona": {
-    "Main DPS": {
-      "weapon": "Static Mist",
+    "Sub DPS": {
+      "weapon": "Woodland Aria",
+      "r0Weapon": "Static Mist",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sierra Gale",
-      "mainEcho": "Feilian Beringal",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Aero DMG", "Aero DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Gusts of Welkin",
+      "mainEcho": "Fleurdelys",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Aero DMG", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Zani": {
     "Main DPS": {
-      "weapon": "Abyss Surges",
+      "weapon": "Blazing Justice",
+      "r0Weapon": "Abyss Surges",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Celestial Light",
-      "mainEcho": "Jue",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Spectro DMG", "Spectro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Eternal Radiance",
+      "mainEcho": "Capitaneus",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "Heavy DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Cantarella": {
@@ -182,52 +383,110 @@
   },
   "Brant": {
     "Main DPS": {
-      "weapon": "Blazing Brilliance",
+      "weapon": "Unflickering Valor",
+      "r0Weapon": "Laser Shearer",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Molten Rift",
-      "mainEcho": "Inferno Rider",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Fusion DMG", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Tidebreaking Courage",
+      "mainEcho": "Dragon of Dirge",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Fusion DMG", "Fusion DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "Basic DMG": 2,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Phoebe": {
-    "Main DPS": {
-      "weapon": "Stellar Symphony",
+    "Sub DPS": {
+      "weapon": "Luminous Hymn",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Celestial Light",
-      "mainEcho": "Jue",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Spectro DMG", "Spectro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Moonlit Clouds",
+      "mainEcho": "Impermanence Heron",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Roccia": {
-    "Main DPS": {
-      "weapon": "Abyss Surges",
+    "Sub DPS": {
+      "weapon": "Tragicomedy",
+      "r0Weapon": "Pulsation Bracer",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sun-sinking Eclipse",
-      "mainEcho": "Dreamless",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Havoc DMG", "Havoc DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Moonlit Clouds",
+      "mainEcho": "Impermanence Heron",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Havoc DMG", "Havoc DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Heavy DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Carlotta": {
     "Main DPS": {
-      "weapon": "Static Mist",
+      "weapon": "The Last Dance",
+      "r0Weapon": "Phasic Homogenizer",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Freezing Frost",
-      "mainEcho": "Lampylumen Myriad",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Glacio DMG", "Glacio DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Frosty Resolve",
+      "mainEcho": "Sentry Construct",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Glacio DMG", "Glacio DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Skill DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Lumi": {
     "Main DPS": {
       "weapon": "Radiance Cleaver",
+      "r0Weapon": "Radiance Cleaver",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Void Thunder",
       "mainEcho": "NM Thundering Mephis",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Electro DMG", "Electro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %":2, "ATK": 2, "Basic DMG": 2, "ER %": 1 }
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Electro DMG", "Electro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "Basic DMG": 2
+      }
     }
   },
   "Youhu": {
@@ -242,12 +501,24 @@
   },
   "Camellya": {
     "Main DPS": {
-      "weapon": "Emerald of Genesis",
+      "weapon": "Red Spring",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Sun-sinking Eclipse",
-      "mainEcho": "Dreamless",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Havoc DMG", "Havoc DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainEcho": "NM Crownless",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Havoc DMG", "Havoc DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Basic DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Shorekeeper": {
@@ -259,14 +530,13 @@
       "mainEcho": "Fallacy of No Return",
       "mainStats": {
         "cost4": "Healing Bonus",
-        "cost3": ["ER %", "ER %"],
+        "cost3": ["Spectro DMG", "Spectro DMG"],
         "cost1": ["HP %", "HP %"]
       },
       "subStats": {
-        "ER %": 5,
         "HP %": 5,
         "HP": 4,
-        "CR Rate": 3,
+        "CR Rate": 5,
         "ATK %": 2
       }
     }
@@ -283,32 +553,68 @@
   },
   "Zhezhi": {
     "Sub DPS": {
-      "weapon": "Stringmaster",
+      "weapon": "Cosmic Ripples",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Freezing Frost",
-      "mainEcho": "Lampylumen Myriad",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Glacio DMG", "Glacio DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Moonlit Clouds",
+      "mainEcho": "Impermanence Heron",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Glacio DMG", "Glacio DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "Basic DMG": 2,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Changli": {
     "Main DPS": {
       "weapon": "Blazing Brilliance",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Molten Rift",
-      "mainEcho": "Inferno Rider",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Fusion DMG", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Skill DMG": 3, "ER %": 2 }
+      "mainEcho": "NM Inferno Rider",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["ATK %", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Skill DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Jinhsi": {
     "Main DPS": {
       "weapon": "Ages of Harvest",
+      "r0Weapon": "Lustrous Razor",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Celestial Light",
       "mainEcho": "Jue",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Spectro DMG", "Spectro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Skill DMG": 3, "ER %": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Skill DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Yinlin": {
@@ -334,11 +640,23 @@
   "Verina": {
     "Support / Healer": {
       "weapon": "Variation",
+      "r0Weapon": "Variation",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Rejuvenating Glow",
-      "mainEcho": "Bell-Borne",
-      "mainStats": { "cost4": "Healing Bonus", "cost3": ["ER %", "ER %"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "ER %": 5, "ATK %": 5, "ATK": 4, "HP %": 3, "HP": 2 }
+      "mainEcho": "Fallacy of No Return",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Lib DMG": 2,
+        "HP %": 1,
+        "ATK": 2
+      }
     }
   },
   "Calcharo": {
@@ -354,11 +672,23 @@
   "Encore": {
     "Main DPS": {
       "weapon": "Stringmaster",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Molten Rift",
       "mainEcho": "Inferno Rider",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Fusion DMG", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Basic DMG": 3, "ER %": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Fusion DMG", "Fusion DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Basic DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Jianxin": {
@@ -382,13 +712,25 @@
     }
   },
   "Rover (Spectro)": {
-    "Main DPS": {
-      "weapon": "Emerald of Genesis",
+    "Support": {
+      "weapon": "Blazing Brilliance",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Celestial Light",
-      "mainEcho": "Jue",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Spectro DMG", "Spectro DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Skill DMG": 3, "ER %": 2 }
+      "mainSet": "Rejuvenating Glow",
+      "mainEcho": "Fallacy of No Return",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Lib DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Rover (Havoc)": {
@@ -414,11 +756,22 @@
   "Sanhua": {
     "Sub DPS": {
       "weapon": "Emerald of Genesis",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Moonlit Clouds",
       "mainEcho": "Impermanence Heron",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Glacio DMG", "Glacio DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK": 2, "ATK %": 2, "Lib DMG": 2, "ER %": 1 }
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Glacio DMG", "Glacio DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK": 2,
+        "ATK %": 2,
+        "Lib DMG": 2
+      }
     }
   },
   "Danjin": {
@@ -504,6 +857,7 @@
   "Rebecca": {
     "Main DPS": {
       "weapon": "Skull Thrasher",
+      "r0Weapon": "Phasic Homogenizer",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Shadow of Shattered Dreams",
       "subSet2a": "Void Thunder",
@@ -519,8 +873,7 @@
         "CR DMG": 5,
         "ATK %": 2,
         "ATK": 2,
-        "Basic DMG": 2,
-        "ER %": 1
+        "Basic DMG": 2
       }
     }
   },
@@ -541,14 +894,14 @@
         "CR DMG": 5,
         "ATK %": 2,
         "ATK": 2,
-        "Basic DMG": 2,
-        "ER %": 1
+        "Basic DMG": 2
       }
     }
   },
   "Hsin": {
     "Main DPS": {
       "weapon": "Blooming Jadehaven",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Heart of Sworn Vigil",
       "mainEcho": "Reminiscence - Suhsin the Inevitable",
@@ -562,8 +915,206 @@
         "CR DMG": 5,
         "ATK %": 2,
         "ATK": 2,
+        "Skill DMG": 2
+      }
+    }
+  },
+  "Lily": {
+    "Support / Healer": {
+      "weapon": "Lullaby",
+      "r0Weapon": "Cadenza",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Flower of Tinged Yearning",
+      "mainEcho": "Formrender",
+      "mainStats": {
+        "cost4": "HP %",
+        "cost3": ["Spectro DMG", "Spectro DMG"],
+        "cost1": ["HP %", "HP %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "HP %": 2,
+        "CR Rate": 5,
+        "Heavy DMG": 2,
+        "ATK %": 1,
+        "ATK": 2,
+        "HP": 1
+      }
+    }
+  },
+  "Jingran": {
+    "Main DPS": {
+      "weapon": "Thousandfold Deliverance",
+      "r0Weapon": "Radiance Cleaver",
+      "echoLayout": "4 4 1 1 1",
+      "mainSet": "Lamp of Nether Road",
+      "mainEcho": "Rustfire Chassis",
+      "mainStats": {
+        "cost4": ["CR DMG", "CR DMG"],
+        "cost1": ["HP %", "HP %", "HP %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "HP %": 2,
+        "Heavy DMG": 2,
+        "ATK %": 1,
+        "ATK": 2
+      }
+    }
+  },
+  "Qingxiao": {
+    "Main DPS": {
+      "weapon": "Glint of Clouds",
+      "r0Weapon": "Emerald of Genesis",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Heart of Evils Purge",
+      "mainEcho": "Calamity Effigy",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Aero DMG", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
+    }
+  },
+  "Suisui": {
+    "Support / Healer": {
+      "weapon": "Firstlights Herald",
+      "r0Weapon": "Variation",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "mainEcho": "Forbidden Bastion",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Glacio DMG", "Glacio DMG"],
+        "cost1": ["HP %", "HP %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "HP %": 2,
+        "HP": 2,
+        "ATK %": 1,
+        "ATK": 2
+      }
+    }
+  },
+  "Yangyang Xuanling": {
+    "Main DPS": {
+      "weapon": "Azure Oath",
+      "r0Weapon": "Emerald of Genesis",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "mainEcho": "Thousand-Puppet Pavilion",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Havoc DMG", "Havoc DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "Heavy DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
+    }
+  },
+  "Lucilla": {
+    "Sub DPS": {
+      "weapon": "Freeze Frame",
+      "r0Weapon": "Cosmic Ripples",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Wishes of Quiet Snowfall",
+      "mainEcho": "Glommoth",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Glacio DMG", "Glacio DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Basic DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
+    }
+  },
+  "Hiyuki": {
+    "Main DPS": {
+      "weapon": "Frostburn",
+      "r0Weapon": "Emerald of Genesis",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Wishes of Quiet Snowfall",
+      "mainEcho": "Threnodian - Voidborne Construct",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Glacio DMG", "Glacio DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR DMG": 5,
+        "CR Rate": 5,
+        "ATK %": 2,
+        "Lib DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
+    }
+  },
+  "Lucy": {
+    "Main DPS": {
+      "weapon": "Spectral Trigger",
+      "r0Weapon": "Phasic Homogenizer",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Shadow of Shattered Dreams",
+      "subSet2a": "Pact of Neonlight Leap",
+      "subSet2b": "Eternal Radiance",
+      "mainEcho": "NM Adam Smasher",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Spectro DMG", "ATK %"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "Heavy DMG": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
+    }
+  },
+  "Rover (Electro)": {
+    "Support": {
+      "weapon": "Emerald of Genesis",
+      "r0Weapon": "Emerald of Genesis",
+      "echoLayout": "4 3 3 1 1",
+      "mainSet": "Flash of Electric Reflection",
+      "mainEcho": "Soulfrayer",
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Electro DMG", "Electro DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
         "Skill DMG": 2,
-        "ER %": 1
+        "ATK": 2,
+        "HP %": 1
       }
     }
   }

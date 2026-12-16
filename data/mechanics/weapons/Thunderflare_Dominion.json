@@ -1,0 +1,57 @@
+{
+  "Thunderflare Dominion_Thunderblaze Eminence (ATK)": {
+    "name": "Thunderblaze Eminence (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thunderblaze Eminence ATK %",
+        "label": "Thunderblaze Eminence",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Thunderflare Dominion_Thunderblaze Eminence (Heavy DMG)": {
+    "name": "Thunderblaze Eminence (Heavy DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Skill])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thunderblaze Eminence Heavy DMG Bonus",
+        "label": "Thunderblaze Eminence",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "Heavy DMG Bonus",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Thunderflare Dominion_Thunderblaze Eminence (Shield)": {
+    "name": "Thunderblaze Eminence (Shield)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Shield]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thunderblaze Eminence Heavy Ignore DEF",
+        "label": "Thunderblaze Eminence",
+        "target": "@Equipper",
+        "duration": 7,
+        "stat": "Heavy Ignore DEF",
+        "value": "7.2%/8.4%/9.6%/10.8%/12%",
+        "maxStacks": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "Mech Abomination_Attack": {
+    "name": "Mech Abomination",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Electro", "Echo"],
+    "hitResources": {
+      "energy": [0.76, 1.52, 0]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mech Abomination_ATK %",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "ATK %",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["48.64%", "320.00%", "160.00%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 121
+    },
+    "hitFrames": [53]
+  }
+}

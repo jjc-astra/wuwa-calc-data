@@ -1,0 +1,54 @@
+{
+  "Lorelei_Attack": {
+    "name": "Lorelei",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [5.62]
+    },
+    "cancelTimings": [
+      {
+        "time": 30,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["405.00%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 140,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 49,
+      "end": 49
+    }
+  },
+  "Lorelei_Main Slot": {
+    "name": "Lorelei_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lorelei_Havoc DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Lorelei_Basic DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Basic DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

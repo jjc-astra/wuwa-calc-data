@@ -1,0 +1,1117 @@
+{
+  "Cantarella_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Cantarella(Mirage)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [1],
+      "concerto": [2],
+      "tune": [0.32]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["79.53%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 27,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    }
+  },
+  "Cantarella_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Cantarella(Mirage)) && @Self.PrevAction == @Cantarella(Basic Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.46, 0.46, 0.46, 0.46],
+      "concerto": [0.92, 0.92, 0.92, 0.92],
+      "tune": [0.1466, 0.1466, 0.1466, 0.1466]
+    },
+    "cancelTimings": [
+      {
+        "time": 35
+      }
+    ],
+    "hitMults": ["36.44%", "36.44%", "36.44%", "36.44%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 35
+    },
+    "hitFrames": [23, 29]
+  },
+  "Cantarella_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Cantarella(Mirage)) && ANY(@Self.PrevAction == @Cantarella(Basic Attack 2), @Self.PrevAction == @Cantarella(Intro: Ripple)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.92, 0.92],
+      "concerto": [1.83, 1.83],
+      "tune": [0.292, 0.292],
+      "forte1": [1, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 19
+      }
+    ],
+    "hitMults": ["72.57%", "72.57%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 19
+    }
+  },
+  "Cantarella_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.66, 0.99],
+      "concerto": [1.32, 1.98],
+      "tune": [0.2112, 0.3168]
+    },
+    "cancelTimings": [
+      {
+        "time": 51
+      }
+    ],
+    "hitMults": ["41.99%", "62.99%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 65,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 51
+    },
+    "stanceResult": "Grounded"
+  },
+  "Cantarella_Heavy Attack": {
+    "name": "Heavy Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Trance < 1 && !@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Havoc", "Heavy"],
+    "hitResources": {
+      "energy": [0.9, 0.9],
+      "concerto": [1.8, 1.8],
+      "tune": [0.2876, 0.2876]
+    },
+    "cancelTimings": [
+      {
+        "time": 18
+      }
+    ],
+    "hitMults": ["57.18%", "57.18%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 18
+    }
+  },
+  "Cantarella_Delusive Dive": {
+    "name": "Delusive Dive",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Trance >= 1 && !@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Havoc", "Heavy"],
+    "hitResources": {
+      "energy": [0.84, 0.84],
+      "concerto": [1.67, 1.67],
+      "tune": [0.2668, 0.2668]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Mirage",
+        "label": "Mirage",
+        "target": "@Self",
+        "duration": 8,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["53.05%", "53.05%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 43,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "Cantarella_Phantom Sting 1": {
+    "name": "Phantom Sting 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Cantarella(Mirage)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.45, 0.45, 0.45],
+      "concerto": [0.89, 0.89, 0.89],
+      "tune": [0.1422, 0.1422, 0.1422],
+      "forte1": [-1, 0, 0],
+      "forte2": [1, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 28
+      }
+    ],
+    "hitMults": ["35.33%", "35.33%", "35.33%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 34,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 37,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 47,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 28
+    },
+    "hitFrames": [21]
+  },
+  "Cantarella_Phantom Sting 2": {
+    "name": "Phantom Sting 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Cantarella(Mirage)) && @Self.PrevAction == @Cantarella(Phantom Sting 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.8, 0.8],
+      "concerto": [1.59, 1.59],
+      "tune": [0.2532, 0.2532],
+      "forte1": [-1, 0],
+      "forte2": [1, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 32
+      }
+    ],
+    "hitMults": ["62.93%", "62.93%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 32,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 41,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 32
+    }
+  },
+  "Cantarella_Phantom Sting 3": {
+    "name": "Phantom Sting 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Cantarella(Mirage)) && @Self.PrevAction == @Cantarella(Phantom Sting 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.82, 0.82, 0.82, 0.82],
+      "concerto": [1.63, 1.63, 1.63, 1.63],
+      "tune": [0.26, 0.26, 0.26, 0.26],
+      "forte1": [-1, 0, 0, 0],
+      "forte2": [1, 0, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 45
+      }
+    ],
+    "hitMults": ["64.62%", "64.62%", "64.62%", "64.62%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 48,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 82,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 19,
+      "end": 45
+    },
+    "hitFrames": [25, 27]
+  },
+  "Cantarella_Abysmal Vortex": {
+    "name": "Abysmal Vortex",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.66, 0.99],
+      "concerto": [1.32, 1.98],
+      "tune": [0.2112, 0.3168],
+      "forte1": [-1, 0],
+      "forte2": [1, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 51
+      }
+    ],
+    "hitMults": ["41.99%", "62.99%"],
+    "input": "Jump",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 51,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 65,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 51
+    },
+    "stanceResult": "Grounded"
+  },
+  "Cantarella_Mirage (Healing)": {
+    "name": "Mirage (Healing)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Cantarella(Phantom Sting 1)], AfterHit(1)[@Cantarella(Phantom Sting 2)], AfterHit(1)[@Cantarella(Phantom Sting 3)], AfterHit(1)[@Cantarella(Abysmal Vortex)])",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Mirage (End)": {
+    "name": "Mirage (End)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Self.HasBuff(@Cantarella(Mirage)) && @Self.Trance <= 0)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Cantarella_Mirage",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Cantarella_Graceful Step": {
+    "name": "Graceful Step",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 1
+    },
+    "hitResources": {
+      "energy": [0.78, 0.78],
+      "tune": [0.2468, 0.2468]
+    },
+    "cancelTimings": [
+      {
+        "time": 22
+      }
+    ],
+    "hitMults": ["73.60%", "73.60%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 37,
+        "priority": "@Default.BasicPriority - 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 38,
+    "cooldown": 6,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 22
+    }
+  },
+  "Cantarella_Flickering Reverie": {
+    "name": "Flickering Reverie",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Cantarella(Mirage)) && @Self.Shiver < 3)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [1.65],
+      "tune": [0.5264]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Flickering Reverie"
+      }
+    ],
+    "hitMults": ["196.23%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 28,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    }
+  },
+  "Cantarella_Perception Drain": {
+    "name": "Perception Drain",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "castResources": {
+      "concerto": 12,
+      "forte2": -3
+    },
+    "hitResources": {
+      "energy": [10.55, 10.55],
+      "tune": [2.8932, 2.8932]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Perception Drain"
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["667.99%", "667.99%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 80,
+    "cooldown": 18,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 41,
+      "end": 53
+    }
+  },
+  "Cantarella_Hazy Dream": {
+    "name": "Hazy Dream",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Cantarella(Flickering Reverie)], OnCast[Self, @Cantarella(Perception Drain)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Hazy Dream",
+        "label": "Hazy Dream",
+        "target": "@Enemy",
+        "duration": 6.5,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Cantarella_Hazy Dream Guard",
+        "target": "@Self",
+        "duration": "(@Self.Sequence >= 6 ? 1.2 : 0.01)",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Cantarella_Jolt (Trigger)": {
+    "name": "Jolt (Trigger)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(@Cantarella(Hazy Dream)) && !@Self.HasBuff(@Cantarella(Hazy Dream Guard)) && @Move.Name != 'Jolt' && @Move.Name != 'Dreamweaver')",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Cantarella_Jolt Trigger",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Cantarella_Hazy Dream",
+        "target": "@Enemy",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Cantarella_Jolt": {
+    "name": "Jolt",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Cantarella_Jolt Trigger]",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitMults": ["198.81%"]
+  },
+  "Cantarella_Hazy Dream (Cleared)": {
+    "name": "Hazy Dream (Cleared)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit IF (@Enemy.HasBuff(@Cantarella(Hazy Dream)) && @Active.Name != @Self.Name && @Hit.OnField)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Cantarella_Hazy Dream",
+        "target": "@Enemy",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Cantarella_Dreamweaver (Active DMG)": {
+    "name": "Dreamweaver (Active DMG)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit IF (@Self.HasBuff(@Cantarella(Diffusion)) && @Hit.OnField && @Move.Name != 'Dreamweaver' && @Move.Name != 'Jolt')",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Dreamweaver Window",
+        "target": "@Self",
+        "duration": 3,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Cantarella_Dreamweaver (Clock)": {
+    "name": "Dreamweaver (Clock)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTick(0.1) IF (@Self.HasBuff(@Cantarella(Diffusion)))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Cantarella_Dreamweaver Clock",
+        "action": "add",
+        "value": 0.1
+      }
+    ]
+  },
+  "Cantarella_Dreamweaver (Summon)": {
+    "name": "Dreamweaver (Summon)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Cantarella_Dreamweaver Clock] IF (@Self.HasBuff(@Cantarella(Diffusion)) && @Self.Tracker(Cantarella_Dreamweaver Clock) >= 0.999 && @Self.HasBuff(@Cantarella(Dreamweaver Window)) && @Self.Tracker(Cantarella_Dreamweaver Count) < (@Self.Sequence >= 5 ? 26 : 21))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Cantarella_Dreamweaver Clock",
+        "action": "set",
+        "value": "(@Self.Tracker(Cantarella_Dreamweaver Clock) > 1.15 ? 0 : @Self.Tracker(Cantarella_Dreamweaver Clock) - 1)"
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Dreamweaver Count",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Dreamweaver Cue",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Dreamweaver": {
+    "name": "Dreamweaver",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Cantarella_Dreamweaver Cue]",
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Havoc", "Basic", "Coordinated"],
+    "hitMults": ["14.54%"],
+    "damageTimeframe": {
+      "start": 5,
+      "end": 5
+    }
+  },
+  "Cantarella_Flowing Suffocation": {
+    "name": "Flowing Suffocation",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte1": 3
+    },
+    "hitResources": {
+      "tune": [4.8]
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Flowing Suffocation"
+      },
+      {
+        "type": "buff",
+        "name": "Cantarella_Diffusion",
+        "label": "Diffusion",
+        "target": "@Self",
+        "duration": 30,
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Dreamweaver Clock",
+        "action": "set",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Dreamweaver Count",
+        "action": "set",
+        "value": 0
+      }
+    ],
+    "hitMults": ["376.00%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 214,
+    "cooldown": 25,
+    "freezeTime": 214,
+    "swapTiming": 214,
+    "motionStop": 170,
+    "damageTimeframe": {
+      "start": 170,
+      "end": 170
+    }
+  },
+  "Cantarella_Poison": {
+    "name": "Poison",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Echo], OnTrackerAdd[Self, Echo Skill Cast])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Poison",
+        "label": "\"Poison\"",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "Havoc DMG Bonus",
+        "value": "6%",
+        "maxStacks": 2
+      }
+    ]
+  },
+  "Cantarella_Cure": {
+    "name": "Cure",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Cure",
+        "label": "\"Cure\"",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Healing Bonus",
+        "value": "20%"
+      }
+    ]
+  },
+  "Cantarella_Intro: Ripple": {
+    "name": "Intro: Ripple",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 33,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Havoc", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 1
+    },
+    "hitResources": {
+      "energy": [2.5, 2.5, 2.5, 2.5],
+      "tune": [0.2528, 0.2528, 0.2528, 0.2528]
+    },
+    "cancelTimings": [
+      {
+        "time": 54
+      }
+    ],
+    "hitMults": ["42.25%", "42.25%", "42.25%", "42.25%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 76,
+    "swapTiming": 80,
+    "motionStop": 30,
+    "damageTimeframe": {
+      "start": 36,
+      "end": 54
+    }
+  },
+  "Cantarella_Intro: Tidal Surge": {
+    "name": "Intro: Tidal Surge",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 36,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Cantarella(Mirage)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Havoc", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 1
+    },
+    "hitResources": {
+      "energy": [1, 1, 1, 7],
+      "tune": [0.1064, 0.1064, 0.1064, 0.7448]
+    },
+    "cancelTimings": [
+      {
+        "time": 48
+      }
+    ],
+    "hitMults": ["16.90%", "16.90%", "16.90%", "118.30%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 83,
+    "swapTiming": 80,
+    "motionStop": 49,
+    "damageTimeframe": {
+      "start": 26,
+      "end": 48
+    },
+    "hitFrames": [32, 35]
+  },
+  "Cantarella_Abyssal Rebirth (Echo) (Per Resonator)": {
+    "name": "Abyssal Rebirth (Echo) (Per Resonator)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Echo] IF (!@Self.HasBuff(Cantarella_Abyssal Rebirth Echo Mark))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Abyssal Rebirth Echo Mark",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Abyssal Rebirth Echo Cue",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Abyssal Rebirth (Echo)": {
+    "name": "Abyssal Rebirth (Echo)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Cantarella_Abyssal Rebirth Echo Cue]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Cantarella_Abyssal Rebirth Gain",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Abyssal Rebirth (Named Moves)": {
+    "name": "Abyssal Rebirth (Named Moves)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Echo Skill Cast]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Abyssal Rebirth Names",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 99,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource"
+      }
+    ]
+  },
+  "Cantarella_Abyssal Rebirth (Move)": {
+    "name": "Abyssal Rebirth (Move)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Cantarella_Abyssal Rebirth Names]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Cantarella_Abyssal Rebirth Gain",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Abyssal Rebirth": {
+    "name": "Abyssal Rebirth",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Cantarella_Abyssal Rebirth Gain]",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": "(@Self.HasBuff(@Cantarella(Abyssal Rebirth)) && @Self.Tracker(Cantarella_Abyssal Rebirth Gains) < 6 ? 6 : 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Abyssal Rebirth Gains",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Abyssal Rebirth (Start)": {
+    "name": "Abyssal Rebirth (Start)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Cantarella(Intro: Ripple)], OnCast[Self, @Cantarella(Intro: Tidal Surge)])",
+    "cooldown": 25,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Abyssal Rebirth",
+        "label": "Abyssal Rebirth",
+        "target": "@Self",
+        "duration": 25,
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Cantarella_Abyssal Rebirth Gains",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Cantarella_Abyssal Rebirth Echo Mark",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Cantarella_Abyssal Rebirth Names",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Cantarella_Outro: Gentle Tentacles": {
+    "name": "Outro: Gentle Tentacles",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Gentle Tentacles Havoc DMG",
+        "label": "Gentle Tentacles",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Havoc DMG Amp",
+        "value": "20%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Cantarella_Gentle Tentacles Skill DMG",
+        "label": "Gentle Tentacles",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Skill DMG Amp",
+        "value": "25%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Cantarella_Sequence 1: Embrace the Endless Waves (Skill)": {
+    "name": "Sequence 1: Embrace the Endless Waves (Skill)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_S1 Skill Mult",
+        "label": "Embrace the Endless Waves",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "50%",
+        "applyTo": ["@Cantarella(Graceful Step)", "@Cantarella(Flickering Reverie)", "@Cantarella(Perception Drain)"]
+      }
+    ]
+  },
+  "Cantarella_Sequence 1: Embrace the Endless Waves (Trance)": {
+    "name": "Sequence 1: Embrace the Endless Waves (Trance)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Cantarella(Graceful Step)], OnCast[Self, @Cantarella(Flickering Reverie)], OnCast[Self, @Cantarella(Perception Drain)]) IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 1
+      }
+    ]
+  },
+  "Cantarella_Sequence 2: Surrender to the Illusive Reverie (Jolt)": {
+    "name": "Sequence 2: Surrender to the Illusive Reverie (Jolt)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_S2 Jolt Mult",
+        "label": "Surrender to the Illusive Reverie",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "245%",
+        "applyTo": ["@Cantarella(Jolt)"]
+      }
+    ]
+  },
+  "Cantarella_Sequence 2: Surrender to the Illusive Reverie (Hazy Dream)": {
+    "name": "Sequence 2: Surrender to the Illusive Reverie (Hazy Dream)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Cantarella(Flowing Suffocation)] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Hazy Dream",
+        "label": "Hazy Dream",
+        "target": "@Enemy",
+        "duration": 6.5,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Cantarella_Hazy Dream Guard",
+        "target": "@Self",
+        "duration": "(@Self.Sequence >= 6 ? 1.2 : 0.01)",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Cantarella_Sequence 3: Gaze into the Abyss (Liberation)": {
+    "name": "Sequence 3: Gaze into the Abyss (Liberation)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_S3 Liberation Mult",
+        "label": "Gaze into the Abyss",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "370%",
+        "applyTo": ["@Cantarella(Flowing Suffocation)"]
+      }
+    ]
+  },
+  "Cantarella_Sequence 3: Gaze into the Abyss (Mirage)": {
+    "name": "Sequence 3: Gaze into the Abyss (Mirage)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Cantarella(Flowing Suffocation)] IF (@Self.Sequence >= 3 && !@Self.HasBuff(@Cantarella(Mirage)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_Mirage",
+        "label": "Mirage",
+        "target": "@Self",
+        "duration": 8,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Cantarella_Sequence 4: Behold Your Own Soul": {
+    "name": "Sequence 4: Behold Your Own Soul",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 4 && @Self.HasBuff(@Cantarella(Mirage)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_S4 Healing Bonus",
+        "label": "Behold Your Own Soul",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Healing Bonus",
+        "value": "25%"
+      }
+    ]
+  },
+  "Cantarella_Sequence 6: Fall Deeper into the Dream (Phantom Sting)": {
+    "name": "Sequence 6: Fall Deeper into the Dream (Phantom Sting)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_S6 Phantom Sting Mult",
+        "label": "Fall Deeper into the Dream",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "80%",
+        "applyTo": ["@Cantarella(Phantom Sting 1)", "@Cantarella(Phantom Sting 2)", "@Cantarella(Phantom Sting 3)"]
+      }
+    ]
+  },
+  "Cantarella_Sequence 6: Fall Deeper into the Dream (DEF Ignore)": {
+    "name": "Sequence 6: Fall Deeper into the Dream (DEF Ignore)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Cantarella(Flowing Suffocation)] IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cantarella_S6 DEF Ignore",
+        "label": "Fall Deeper into the Dream",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "Ignore DEF",
+        "value": "30%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

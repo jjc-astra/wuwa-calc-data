@@ -1,0 +1,56 @@
+{
+  "Ages of Harvest_Divine Blessing (DMG Bonus)": {
+    "name": "Divine Blessing (DMG Bonus)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Divine Blessing DMG Bonus",
+        "label": "Divine Blessing",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Ages of Harvest_Divine Blessing (Ageless Marking)": {
+    "name": "Divine Blessing (Ageless Marking)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Intro]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Divine Blessing Ageless Marking",
+        "label": "Ageless Marking",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "Skill DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Ages of Harvest_Divine Blessing (Ethereal Endowment)": {
+    "name": "Divine Blessing (Ethereal Endowment)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Divine Blessing Ethereal Endowment",
+        "label": "Ethereal Endowment",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "Skill DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

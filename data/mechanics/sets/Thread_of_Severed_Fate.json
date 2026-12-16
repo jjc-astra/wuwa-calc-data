@@ -1,0 +1,28 @@
+{
+  "Thread of Severed Fate_3-pc Effect": {
+    "name": "3-pc Effect",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Havoc Bane Inflicted]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thread of Severed Fate 3-pc",
+        "label": "Thread of Severed Fate",
+        "duration": 5,
+        "stat": "ATK %",
+        "value": "20%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Thread of Severed Fate 3-pc Liberation DMG",
+        "label": "Thread of Severed Fate",
+        "duration": 5,
+        "stat": "Liberation DMG Bonus",
+        "value": "30%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

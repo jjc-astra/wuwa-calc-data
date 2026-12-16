@@ -1,0 +1,50 @@
+{
+  "Rem - Denia_Attack": {
+    "name": "Rem - Denia",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [3.8]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rem - Denia_Window",
+        "label": "Rem - Denia",
+        "target": "@Self",
+        "duration": 15,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["273.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 35,
+      "end": 35
+    }
+  },
+  "Rem - Denia_Main Slot": {
+    "name": "Rem - Denia_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.HasBuff(Rem - Denia_Window))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rem - Denia_Fusion DMG Bonus",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "Fusion DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

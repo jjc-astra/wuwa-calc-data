@@ -1,0 +1,57 @@
+{
+  "Glint of Clouds_Evil's Scourge (ATK)": {
+    "name": "Evil's Scourge (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Evil's Scourge ATK %",
+        "label": "Evil's Scourge",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Glint of Clouds_Evil's Scourge (Aero DMG)": {
+    "name": "Evil's Scourge (Aero DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Tune Strain - Shifting Inflicted]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Evil's Scourge Aero DMG Bonus",
+        "label": "Evil's Scourge",
+        "target": "@Equipper",
+        "duration": "(@Self.BuffStacks(Evil's Scourge Aero DMG Bonus) >= 4 ? 30 : 2)",
+        "stat": "Aero DMG Bonus",
+        "value": "11.2%/14%/16.8%/19.6%/22.4%",
+        "maxStacks": 5
+      }
+    ]
+  },
+  "Glint of Clouds_Evil's Scourge (Max Stacks)": {
+    "name": "Evil's Scourge (Max Stacks)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.BuffStacks(Evil's Scourge Aero DMG Bonus) >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Evil's Scourge Aero Ignore DEF",
+        "label": "Evil's Scourge",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero Ignore DEF",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

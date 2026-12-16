@@ -1,0 +1,24 @@
+{
+  "Hecate_Attack": {
+    "name": "Hecate",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [0.63, 0.63, 0.63, 0.63, 0.63, 0.63, 0.63, 0.63, 0.63]
+    },
+    "hitMults": ["45.59%", "45.59%", "45.59%", "45.59%", "45.59%", "45.59%", "45.59%", "45.59%", "45.59%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 60
+    },
+    "hitFrames": [0, 0, 30, 30, 30, 60, 60]
+  }
+}

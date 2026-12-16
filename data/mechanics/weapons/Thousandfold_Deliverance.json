@@ -1,0 +1,92 @@
+{
+  "Thousandfold Deliverance_Hark, Spirits and Stars": {
+    "name": "Hark, Spirits and Stars",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hark, Spirits and Stars DMG Bonus",
+        "label": "Hark, Spirits and Stars",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%"
+      }
+    ]
+  },
+  "Thousandfold Deliverance_Hark, Spirits and Stars (Nature's Order)": {
+    "name": "Hark, Spirits and Stars (Nature's Order)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnTrackerAdd[Self, Shield])",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Nature's Order",
+        "label": "Nature's Order",
+        "target": "@Equipper",
+        "duration": 7,
+        "stat": "CR DMG",
+        "value": "4%/5%/6%/7%/8%",
+        "maxStacks": 6,
+        "removeOnSwap": true
+      },
+      {
+        "type": "buff",
+        "name": "Cradle of Life",
+        "label": "Cradle of Life",
+        "target": "@Equipper",
+        "duration": 7,
+        "maxStacks": 6,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Thousandfold Deliverance_Hark, Spirits and Stars (Nature's Order, Max Stacks)": {
+    "name": "Hark, Spirits and Stars (Nature's Order, Max Stacks)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.BuffStacks(Nature's Order) >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Nature's Order Crit Rate",
+        "label": "Nature's Order",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy CR Rate",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Thousandfold Deliverance_Hark, Spirits and Stars (Cradle of Life)": {
+    "name": "Hark, Spirits and Stars (Cradle of Life)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Heavy] IF (@Self.BuffStacks(Cradle of Life) >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Cradle of Life DEF Ignore",
+        "label": "Cradle of Life",
+        "target": "@Equipper",
+        "duration": 2,
+        "stat": "Heavy Ignore DEF",
+        "value": "15%/17.5%/20%/22.5%/25%",
+        "stacks": 2,
+        "maxStacks": 2
+      },
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Cradle of Life",
+        "target": "@Equipper",
+        "value": 2
+      }
+    ]
+  }
+}

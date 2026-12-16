@@ -1,0 +1,48 @@
+{
+  "Azure Oath_Unbending (DMG Bonus)": {
+    "name": "Unbending (DMG Bonus)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Unbending DMG Bonus",
+        "label": "Unbending",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Azure Oath_Unbending (Havoc Bane)": {
+    "name": "Unbending (Havoc Bane)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Havoc Bane], OnTrackerAdd[Self, Havoc Bane Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Unbending Heavy DMG Amp",
+        "label": "Unbending",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Heavy DMG Amp",
+        "value": "36%/45%/54%/63%/72%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Unbending Heavy Ignore DEF",
+        "label": "Unbending",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Heavy Ignore DEF",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

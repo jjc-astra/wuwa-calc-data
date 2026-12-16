@@ -21,6 +21,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -35,10 +39,6 @@
             {
               "name": "ATK",
               "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
             }
           ]
         },
@@ -79,8 +79,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "Basic DMG",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -185,66 +185,66 @@
           "mainStat": "CR Rate",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
               "name": "ER %",
               "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -351,6 +351,10 @@
           "mainStat": "DEF %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -361,10 +365,6 @@
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -376,6 +376,10 @@
           "mainStat": "Fusion DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -388,10 +392,6 @@
               "value": 10.9
             },
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "N/A",
               "value": ""
             }
@@ -401,16 +401,16 @@
           "mainStat": "ER %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -426,16 +426,16 @@
           "mainStat": "DEF %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -479,7 +479,7 @@
         "flatAtk": 350,
         "percentAtk": 0,
         "flatDef": 0,
-        "percentDef": 141.9,
+        "percentDef": 132.3,
         "critRate": 15,
         "critDamage": 75,
         "energyRegen": 68.8,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 71440.9915356711,
-      "firstLoopDps": 88074.87077534791,
-      "avgLoopDps": 83759.00596421471,
-      "twoMinDps": 78058.125
+      "openerDps": 71086.10640870617,
+      "firstLoopDps": 87907.23658051691,
+      "avgLoopDps": 83446.26242544732,
+      "twoMinDps": 77715.86666666667
     },
     "contribution": {
       "opener": {
@@ -519,11 +519,11 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 414142
+            "dmg": 405758
           },
           {
             "label": "Mornye",
-            "dmg": 52086
+            "dmg": 50687
           },
           {
             "label": "TuneBreak",
@@ -548,23 +548,23 @@
           "Rebecca": [
             {
               "castType": "Basic",
-              "dmg": 244358
+              "dmg": 227987
             },
             {
               "castType": "Intro",
-              "dmg": 17612
+              "dmg": 16312
             },
             {
               "castType": "Skill",
-              "dmg": 15410
+              "dmg": 14274
             },
             {
               "castType": "Outro",
-              "dmg": 7372
+              "dmg": 7042
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             }
           ],
           "Mornye": [
@@ -578,7 +578,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 44028
+              "dmg": 42629
             },
             {
               "castType": "Skill",
@@ -601,15 +601,15 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 544058
+            "dmg": 535686
           },
           {
             "label": "Mornye",
-            "dmg": 68324
+            "dmg": 65186
           },
           {
             "label": "TuneBreak",
-            "dmg": 150451
+            "dmg": 157745
           }
         ],
         "units": {
@@ -630,45 +630,45 @@
           "Rebecca": [
             {
               "castType": "Intro",
-              "dmg": 18761
+              "dmg": 17463
             },
             {
               "castType": "Basic",
-              "dmg": 242791
+              "dmg": 226425
             },
             {
               "castType": "TuneHack",
-              "dmg": 258780
+              "dmg": 269533
             },
             {
               "castType": "Skill",
-              "dmg": 16419
+              "dmg": 15283
             },
             {
               "castType": "Outro",
-              "dmg": 7307
+              "dmg": 6982
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2803
+              "dmg": 2543
             },
             {
               "castType": "Liberation",
-              "dmg": 56130
+              "dmg": 54126
             },
             {
               "castType": "Basic",
-              "dmg": 3622
+              "dmg": 3284
             },
             {
               "castType": "Skill",
-              "dmg": 2196
+              "dmg": 1992
             },
             {
               "castType": "Heavy",
-              "dmg": 3573
+              "dmg": 3241
             }
           ]
         },
@@ -687,15 +687,15 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 479395.5
+            "dmg": 471021
           },
           {
             "label": "Mornye",
-            "dmg": 68324
+            "dmg": 65186
           },
           {
             "label": "TuneBreak",
-            "dmg": 106569.5
+            "dmg": 110216.5
           }
         ],
         "units": {
@@ -716,45 +716,45 @@
           "Rebecca": [
             {
               "castType": "Intro",
-              "dmg": 18761
+              "dmg": 17463
             },
             {
               "castType": "Basic",
-              "dmg": 242791
+              "dmg": 226425
             },
             {
               "castType": "TuneHack",
-              "dmg": 194085
+              "dmg": 204838
             },
             {
               "castType": "Skill",
-              "dmg": 16419
+              "dmg": 15283
             },
             {
               "castType": "Outro",
-              "dmg": 7339.5
+              "dmg": 7012
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2803
+              "dmg": 2543
             },
             {
               "castType": "Liberation",
-              "dmg": 56130
+              "dmg": 54126
             },
             {
               "castType": "Basic",
-              "dmg": 3622
+              "dmg": 3284
             },
             {
               "castType": "Skill",
-              "dmg": 2196
+              "dmg": 1992
             },
             {
               "castType": "Heavy",
-              "dmg": 3573
+              "dmg": 3241
             }
           ]
         },
@@ -773,15 +773,15 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 2326666
+            "dmg": 2284958
           },
           {
             "label": "Mornye",
-            "dmg": 325382
+            "dmg": 311431
           },
           {
             "label": "TuneBreak",
-            "dmg": 488966
+            "dmg": 503554
           }
         ],
         "units": {
@@ -802,45 +802,45 @@
           "Rebecca": [
             {
               "castType": "Basic",
-              "dmg": 1215522
+              "dmg": 1133687
             },
             {
               "castType": "Intro",
-              "dmg": 92656
+              "dmg": 86164
             },
             {
               "castType": "Skill",
-              "dmg": 81086
+              "dmg": 75406
             },
             {
               "castType": "Outro",
-              "dmg": 31672
+              "dmg": 30206
             },
             {
               "castType": "TuneHack",
-              "dmg": 905730
+              "dmg": 959495
             }
           ],
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 18250
+              "dmg": 16898
             },
             {
               "castType": "Heavy",
-              "dmg": 17316
+              "dmg": 15988
             },
             {
               "castType": "Liberation",
-              "dmg": 268548
+              "dmg": 259133
             },
             {
               "castType": "Skill",
-              "dmg": 10056
+              "dmg": 9240
             },
             {
               "castType": "Intro",
-              "dmg": 11212
+              "dmg": 10172
             }
           ]
         },

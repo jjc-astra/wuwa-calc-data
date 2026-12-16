@@ -1,0 +1,49 @@
+{
+  "Fenrico_Attack": {
+    "name": "Fenrico",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitResources": {
+      "energy": [3.8]
+    },
+    "hitMults": ["273.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 22,
+      "end": 22
+    }
+  },
+  "Fenrico_Main Slot": {
+    "name": "Fenrico_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fenrico_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Fenrico_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "Twin Nova - Nebulous Cannon_Attack": {
+    "name": "Twin Nova - Nebulous Cannon",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [0.55, 0.55]
+    },
+    "cancelTimings": [
+      {
+        "time": 13,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["80.51%", "80.51%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 38,
+    "cooldown": 8,
+    "maxCharges": 2,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 11,
+      "end": 32
+    }
+  },
+  "Twin Nova - Nebulous Cannon_Main Slot": {
+    "name": "Twin Nova - Nebulous Cannon_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Twin Nova - Nebulous Cannon_Spectro DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Twin Nova - Nebulous Cannon_Basic DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Basic DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

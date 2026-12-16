@@ -1,0 +1,1291 @@
+{
+  "Galbrena_Slayer's Trigger 1": {
+    "name": "Slayer's Trigger 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.83],
+      "concerto": [1.16],
+      "tune": [0.2646],
+      "forte1": [5]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "hitMults": ["59.18%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 18,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    }
+  },
+  "Galbrena_Slayer's Trigger 2": {
+    "name": "Slayer's Trigger 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (ANY(@Self.PrevAction == @Galbrena(Slayer's Trigger 1), @Self.PrevAction == @Galbrena(Slayer's Trigger 4), @Self.PrevAction == @Galbrena(Volley of Death 1), @Self.PrevAction == @Galbrena(Intro: Hellflare Overload), @Self.PrevAction == @Galbrena(Hellfire Absolution)) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.37, 0.37, 1.11],
+      "concerto": [0.52, 0.52, 1.55],
+      "tune": [0.1176, 0.1176, 0.3528],
+      "forte1": [5, 5, 9]
+    },
+    "cancelTimings": [
+      {
+        "time": 32
+      }
+    ],
+    "hitMults": ["26.31%", "26.31%", "78.91%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 42,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 32
+    },
+    "hitFrames": [16]
+  },
+  "Galbrena_Slayer's Trigger 3": {
+    "name": "Slayer's Trigger 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (ANY(@Self.PrevAction == @Galbrena(Slayer's Trigger 2), @Self.PrevAction == @Galbrena(Volley of Death 2), @Self.PrevAction == @Galbrena(Volley of Death 3), @Self.PrevAction == @Galbrena(Mid-air Attack: Ashfall Barrage)) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.4, 0.6, 0.4, 0.6],
+      "concerto": [0.56, 0.84, 0.56, 0.84],
+      "tune": [0.1279, 0.1918, 0.1279, 0.1918],
+      "forte1": [5, 5, 5, 5]
+    },
+    "cancelTimings": [
+      {
+        "time": 37
+      }
+    ],
+    "hitMults": ["28.60%", "42.89%", "28.60%", "42.89%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 48,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 37
+    },
+    "hitFrames": [22, 28]
+  },
+  "Galbrena_Slayer's Trigger 4": {
+    "name": "Slayer's Trigger 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (@Self.PrevAction == @Galbrena(Slayer's Trigger 3) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 4)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [2.49],
+      "concerto": [3.48],
+      "tune": [0.7952],
+      "forte1": [15]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "hitMults": ["177.86%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 59,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 30
+    }
+  },
+  "Galbrena_Seraphic Execution 1": {
+    "name": "Seraphic Execution 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [1],
+      "concerto": [5.54],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.5821 : 0.2374)"],
+      "forte2": [-5]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["58.99%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 18,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    }
+  },
+  "Galbrena_Seraphic Execution 2": {
+    "name": "Seraphic Execution 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (ANY(@Self.PrevAction == @Galbrena(Seraphic Execution 1), @Self.PrevAction == @Galbrena(Ascent of Malice), @Self.PrevAction == @Galbrena(Hellfire Absolution), @Self.PrevAction == @Galbrena(Flamewing Verdict 1), @Self.PrevAction == @Galbrena(Intro: Hellflare Overload)) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.4, 0.4, 1.2],
+      "concerto": [1.39, 1.39, 4.17],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.2747 : 0.112)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.2747 : 0.112)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.824 : 0.336)"],
+      "forte2": [-3, -3, -3]
+    },
+    "cancelTimings": [
+      {
+        "time": 38
+      }
+    ],
+    "hitMults": ["27.84%", "27.84%", "83.51%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 42,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 19,
+      "end": 38
+    },
+    "hitFrames": [28]
+  },
+  "Galbrena_Seraphic Execution 3": {
+    "name": "Seraphic Execution 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (ANY(@Self.PrevAction == @Galbrena(Seraphic Execution 2), @Self.PrevAction == @Galbrena(Seraphic Execution 5), @Self.PrevAction == @Galbrena(Flamewing Verdict 2), @Self.PrevAction == @Galbrena(Flamewing Verdict 3), @Self.PrevAction == @Galbrena(Mid-air Attack: Hellsent Barrage)) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.34, 0.34, 0.34, 2.32],
+      "concerto": [0.88, 0.88, 0.88, 6.15],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.24 : 0.0979)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.24 : 0.0979)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.24 : 0.0979)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 1.6796 : 0.6849)"],
+      "forte2": [-2, -2, -2, -12]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "hitMults": ["24.32%", "24.32%", "24.32%", "170.21%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 72,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 53
+    },
+    "hitFrames": [24, 30]
+  },
+  "Galbrena_Seraphic Execution 4": {
+    "name": "Seraphic Execution 4",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (@Self.PrevAction == @Galbrena(Seraphic Execution 3) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 4)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [0.26, 0.26, 0.26, 1.78],
+      "concerto": [0.77, 0.77, 0.77, 5.39],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.1791 : 0.0731)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.1791 : 0.0731)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.1791 : 0.0731)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 1.2535 : 0.5112)"],
+      "forte2": [-2, -2, -2, -7]
+    },
+    "cancelTimings": [
+      {
+        "time": 49
+      }
+    ],
+    "hitMults": ["18.15%", "18.15%", "18.15%", "127.02%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 57,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 49
+    },
+    "hitFrames": [17, 24]
+  },
+  "Galbrena_Seraphic Execution 5": {
+    "name": "Seraphic Execution 5",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && (@Self.PrevAction == @Galbrena(Seraphic Execution 4) || (@Self.PrevAction == @Galbrena(Hellstride) && @Self.Tracker(Galbrena_Held Step) == 5)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [0.93, 2.15],
+      "concerto": [2.54, 5.92],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.664 : 0.2708)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 1.5492 : 0.6317)"],
+      "forte2": [-7, -13]
+    },
+    "cancelTimings": [
+      {
+        "time": 36,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["67.28%", "156.99%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 4,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 83,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 36,
+      "end": 66
+    }
+  },
+  "Galbrena_Volley of Death 1": {
+    "name": "Volley of Death 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.75, 0.75],
+      "concerto": [1.05, 1.05],
+      "tune": [0.2383, 0.2383],
+      "forte1": [0, 10]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["53.30%", "53.30%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 35,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 16
+    }
+  },
+  "Galbrena_Volley of Death 2": {
+    "name": "Volley of Death 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && ANY(@Self.PrevAction == @Galbrena(Volley of Death 1), @Self.PrevAction == @Galbrena(Intro: Hellflare Overload)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.49, 0.49],
+      "concerto": [0.68, 0.68],
+      "tune": [0.1547, 0.1547],
+      "forte1": [7, 7]
+    },
+    "cancelTimings": [
+      {
+        "time": 13
+      }
+    ],
+    "hitMults": ["34.59%", "34.59%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 22,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 2,
+      "end": 13
+    }
+  },
+  "Galbrena_Volley of Death 3": {
+    "name": "Volley of Death 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Self.PrevAction == @Galbrena(Volley of Death 2))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [0.24, 0.24, 0.24, 1.65],
+      "concerto": [0.33, 0.33, 0.33, 2.3],
+      "tune": [0.075, 0.075, 0.075, 0.5249],
+      "forte1": [5, 5, 5, 4]
+    },
+    "cancelTimings": [
+      {
+        "time": 30,
+        "hits": 4
+      }
+    ],
+    "hitMults": ["16.77%", "16.77%", "16.77%", "117.39%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 57
+    }
+  },
+  "Galbrena_Flamewing Verdict 1": {
+    "name": "Flamewing Verdict 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.87, 0.87],
+      "concerto": [3.3, 3.3],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.5844 : 0.2383)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.5844 : 0.2383)"],
+      "forte2": [-5, -5]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["59.22%", "59.22%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 35,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 16
+    }
+  },
+  "Galbrena_Flamewing Verdict 2": {
+    "name": "Flamewing Verdict 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && ANY(@Self.PrevAction == @Galbrena(Flamewing Verdict 1), @Self.PrevAction == @Galbrena(Intro: Hellflare Overload)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.61, 0.61],
+      "concerto": [2.93, 2.93],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.3784 : 0.1543)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.3784 : 0.1543)"],
+      "forte2": [-4, -4]
+    },
+    "cancelTimings": [
+      {
+        "time": 13
+      }
+    ],
+    "hitMults": ["38.35%", "38.35%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 22,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 2,
+      "end": 13
+    }
+  },
+  "Galbrena_Flamewing Verdict 3": {
+    "name": "Flamewing Verdict 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Self.PrevAction == @Galbrena(Flamewing Verdict 2))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [0.25, 0.25, 0.25, 1.74],
+      "concerto": [0.77, 0.77, 0.77, 5.33],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.1745 : 0.0712)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.1745 : 0.0712)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 0.1745 : 0.0712)", "(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 1.2214 : 0.4981)"],
+      "forte2": [-3, -3, -3, -4]
+    },
+    "cancelTimings": [
+      {
+        "time": 30,
+        "hits": 4
+      }
+    ],
+    "hitMults": ["17.69%", "17.69%", "17.69%", "123.77%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 72,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 63
+    },
+    "hitFrames": [39, 48]
+  },
+  "Galbrena_Mid-air Attack: Ashfall Barrage": {
+    "name": "Mid-air Attack: Ashfall Barrage",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [2],
+      "concerto": [2.8],
+      "tune": [0.64],
+      "forte1": [10]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "hitMults": ["143.15%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 52,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 46,
+      "end": 46
+    },
+    "stanceResult": "Grounded"
+  },
+  "Galbrena_Mid-air Attack: Hellsent Barrage": {
+    "name": "Mid-air Attack: Hellsent Barrage",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [2],
+      "concerto": [2.8],
+      "tune": ["(@Self.HasBuff(@Galbrena(Hellfire Absolution)) ? 1.5696 : 0.64)"],
+      "forte2": [-12]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "hitMults": ["159.05%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 52,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 46,
+      "end": 46
+    },
+    "stanceResult": "Grounded"
+  },
+  "Galbrena_Hellstride": {
+    "name": "Hellstride",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (!(@Self.PrevAction == @Galbrena(Hellstride)) && @Self.PrevAction != null)",
+    "castTypes": ["Dodge"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Galbrena_Held Step",
+        "action": "set",
+        "value": "((@Self.PrevAction == @Galbrena(Slayer's Trigger 1) || @Self.PrevAction == @Galbrena(Slayer's Trigger 4) || @Self.PrevAction == @Galbrena(Volley of Death 1) || @Self.PrevAction == @Galbrena(Intro: Hellflare Overload) || @Self.PrevAction == @Galbrena(Hellfire Absolution)) ? 2 : (@Self.PrevAction == @Galbrena(Slayer's Trigger 2) || @Self.PrevAction == @Galbrena(Volley of Death 2) || @Self.PrevAction == @Galbrena(Volley of Death 3) || @Self.PrevAction == @Galbrena(Mid-air Attack: Ashfall Barrage)) ? 3 : (@Self.PrevAction == @Galbrena(Slayer's Trigger 3)) ? 4 : (@Self.PrevAction == @Galbrena(Seraphic Execution 1) || @Self.PrevAction == @Galbrena(Ascent of Malice) || @Self.PrevAction == @Galbrena(Hellfire Absolution) || @Self.PrevAction == @Galbrena(Flamewing Verdict 1) || @Self.PrevAction == @Galbrena(Intro: Hellflare Overload)) ? 2 : (@Self.PrevAction == @Galbrena(Seraphic Execution 2) || @Self.PrevAction == @Galbrena(Seraphic Execution 5) || @Self.PrevAction == @Galbrena(Flamewing Verdict 2) || @Self.PrevAction == @Galbrena(Flamewing Verdict 3) || @Self.PrevAction == @Galbrena(Mid-air Attack: Hellsent Barrage)) ? 3 : (@Self.PrevAction == @Galbrena(Seraphic Execution 3)) ? 4 : (@Self.PrevAction == @Galbrena(Seraphic Execution 4)) ? 5 : 0)"
+      }
+    ],
+    "hitMults": ["100"],
+    "input": "Dodge",
+    "stanceReq": "Grounded",
+    "priority": "@Default.DodgePriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 19,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 24,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 4
+    },
+    "scalar": ""
+  },
+  "Galbrena_Encroach": {
+    "name": "Encroach",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Self.Sinflame < 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [1.98, 4.61],
+      "concerto": [0.67, 1.55],
+      "tune": [0.1512, 0.3527],
+      "forte1": [5, 5]
+    },
+    "cancelTimings": [
+      {
+        "time": 17,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["10.74%", "25.04%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 17,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 66,
+    "cooldown": 5,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 32
+    },
+    "shareCooldownWith": "Ravage",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 17
+      }
+    ]
+  },
+  "Galbrena_Ravage": {
+    "name": "Ravage",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [1.98, 4.61],
+      "concerto": [0.67, 1.55],
+      "tune": [0.1512, 0.3527],
+      "forte2": [-5, -5]
+    },
+    "cancelTimings": [
+      {
+        "time": 17,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["10.74%", "25.04%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 2"
+      },
+      {
+        "time": 32,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "cooldown": 5,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 32
+    },
+    "shareCooldownWith": "Encroach",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 17
+      }
+    ]
+  },
+  "Galbrena_Ascent of Malice": {
+    "name": "Ascent of Malice",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Self.Sinflame >= 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": -100,
+      "forte2": 100
+    },
+    "hitResources": {
+      "energy": [7.38, 7.38],
+      "tune": [0.2794, 0.2794]
+    },
+    "cancelTimings": [
+      {
+        "time": 22,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Demon Hypostasis",
+        "label": "Demon Hypostasis",
+        "target": "@Self",
+        "duration": 50,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["51.57%", "51.57%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 39,
+    "cooldown": 13,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 22,
+      "end": 70
+    },
+    "stanceResult": "Grounded"
+  },
+  "Galbrena_Afterflame (Echo) (Per Resonator)": {
+    "name": "Afterflame (Echo) (Per Resonator)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Echo] IF (!@Self.HasBuff(Galbrena_Afterflame Echo Mark))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Afterflame Echo Mark",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Galbrena_Afterflame Echo Cue",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Galbrena_Afterflame (Echo)": {
+    "name": "Afterflame (Echo)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Galbrena_Afterflame Echo Cue]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Galbrena_Afterflame Gain",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Galbrena_Afterflame (Named Moves)": {
+    "name": "Afterflame (Named Moves)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Echo Skill Cast]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Afterflame Names",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 99,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource"
+      }
+    ]
+  },
+  "Galbrena_Afterflame (Move)": {
+    "name": "Afterflame (Move)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Galbrena_Afterflame Names]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Galbrena_Afterflame Gain",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Galbrena_Afterflame": {
+    "name": "Afterflame",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Galbrena_Afterflame Gain]",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": "(@Self.HasBuff(@Galbrena(Demon Hypostasis)) ? 0 : 8)"
+      }
+    ]
+  },
+  "Galbrena_Demon Hypostasis (Spent)": {
+    "name": "Demon Hypostasis (Spent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)) && @Self.PurgingFlame <= 0)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Demon Hypostasis",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Hellfire Absolution",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -100
+      },
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": -40
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Afterflame Echo Mark",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Afterflame Names",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Galbrena_Demon Hypostasis (Expired)": {
+    "name": "Demon Hypostasis (Expired)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Galbrena_Demon Hypostasis]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Hellfire Absolution",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -100
+      },
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": -40
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Afterflame Echo Mark",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Galbrena_Afterflame Names",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Galbrena_Afterflame (DMG)": {
+    "name": "Afterflame (DMG)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Afterflame DMG",
+        "label": "Afterflame",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Taken",
+        "value": "(1.5 * @Self.Afterflame)%",
+        "maxStacks": 1,
+        "applyTo": ["@Galbrena(Seraphic Execution 1)", "@Galbrena(Seraphic Execution 2)", "@Galbrena(Seraphic Execution 3)", "@Galbrena(Seraphic Execution 4)", "@Galbrena(Seraphic Execution 5)", "@Galbrena(Flamewing Verdict 1)", "@Galbrena(Flamewing Verdict 2)", "@Galbrena(Flamewing Verdict 3)", "@Galbrena(Mid-air Attack: Hellsent Barrage)", "@Galbrena(Ravage)"]
+      }
+    ]
+  },
+  "Galbrena_Burning Drive": {
+    "name": "Burning Drive",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Galbrena(Intro: Hellflare Overload)], OnCast[Self, @Galbrena(Hellstride)], OnCast[Self, @Galbrena(Seraphic Execution 4)], OnCast[Self, @Galbrena(Encroach)], OnCast[Self, @Galbrena(Ascent of Malice)], OnCast[Self, @Galbrena(Ravage)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Burning Drive",
+        "label": "Burning Drive",
+        "target": "@Self",
+        "duration": 4,
+        "stat": "ATK %",
+        "value": "(@Self.Sequence >= 2 ? 90 : 20)%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Galbrena_Hellfire Absolution": {
+    "name": "Hellfire Absolution",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [0.84, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873, 0.6873]
+    },
+    "cancelTimings": [
+      {
+        "time": 156,
+        "hits": 12
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Hellfire Absolution",
+        "label": "Hellfire Absolution",
+        "target": "@Self",
+        "duration": 14,
+        "stat": "Multiplicative Mult",
+        "value": "85%",
+        "maxStacks": 1,
+        "applyTo": ["@Galbrena(Seraphic Execution 1)", "@Galbrena(Seraphic Execution 2)", "@Galbrena(Seraphic Execution 3)", "@Galbrena(Seraphic Execution 4)", "@Galbrena(Seraphic Execution 5)", "@Galbrena(Flamewing Verdict 1)", "@Galbrena(Flamewing Verdict 2)", "@Galbrena(Flamewing Verdict 3)", "@Galbrena(Mid-air Attack: Hellsent Barrage)"]
+      }
+    ],
+    "hitMults": ["110.90%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%", "90.74%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 195,
+    "cooldown": 25,
+    "freezeTime": 210,
+    "swapTiming": 210,
+    "motionStop": 210,
+    "damageTimeframe": {
+      "start": 156,
+      "end": 258
+    },
+    "hitFrames": [174, 182, 191, 199, 208, 216, 224, 233, 241, 250],
+    "stanceResult": "Grounded"
+  },
+  "Galbrena_Intro: Hellflare Overload": {
+    "name": "Intro: Hellflare Overload",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 38,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.4208],
+      "forte1": [10]
+    },
+    "cancelTimings": [
+      {
+        "time": 51
+      }
+    ],
+    "hitMults": ["94.12%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 51,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 66,
+    "swapTiming": 47,
+    "motionStop": 29,
+    "damageTimeframe": {
+      "start": 33,
+      "end": 33
+    }
+  },
+  "Galbrena_Outro: Ashen Pursuit": {
+    "name": "Outro: Ashen Pursuit",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Fusion", "Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "hitMults": ["79.50%", "79.50%", "79.50%", "556.50%"],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0,
+    "damageTimeframe": {
+      "start": 1,
+      "end": 34
+    },
+    "hitFrames": [9, 19]
+  },
+  "Galbrena_Fated End (Intro)": {
+    "name": "Fated End (Intro)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Galbrena(Intro: Hellflare Overload)]",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Basic Attack)": {
+    "name": "Fated End (Basic Attack)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Galbrena(Slayer's Trigger 1)], AfterHit(1)[@Galbrena(Slayer's Trigger 2)], AfterHit(1)[@Galbrena(Slayer's Trigger 3)], AfterHit(1)[@Galbrena(Slayer's Trigger 4)])",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Seraphic Execution)": {
+    "name": "Fated End (Seraphic Execution)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Galbrena(Seraphic Execution 1)], AfterHit(1)[@Galbrena(Seraphic Execution 2)], AfterHit(1)[@Galbrena(Seraphic Execution 3)], AfterHit(1)[@Galbrena(Seraphic Execution 4)], AfterHit(1)[@Galbrena(Seraphic Execution 5)])",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Volley of Death)": {
+    "name": "Fated End (Volley of Death)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Galbrena(Volley of Death 1)], AfterHit(1)[@Galbrena(Volley of Death 2)], AfterHit(1)[@Galbrena(Volley of Death 3)])",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Flamewing Verdict)": {
+    "name": "Fated End (Flamewing Verdict)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Galbrena(Flamewing Verdict 1)], AfterHit(1)[@Galbrena(Flamewing Verdict 2)], AfterHit(1)[@Galbrena(Flamewing Verdict 3)])",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Mid-air Attack)": {
+    "name": "Fated End (Mid-air Attack)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Galbrena(Mid-air Attack: Ashfall Barrage)], AfterHit(1)[@Galbrena(Mid-air Attack: Hellsent Barrage)])",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Hellstride)": {
+    "name": "Fated End (Hellstride)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Galbrena(Hellstride)]",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Encroach / Ravage)": {
+    "name": "Fated End (Encroach / Ravage)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Galbrena(Encroach)], AfterHit(1)[@Galbrena(Ravage)])",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Ascent of Malice)": {
+    "name": "Fated End (Ascent of Malice)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Galbrena(Ascent of Malice)]",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End (Resonance Liberation)": {
+    "name": "Fated End (Resonance Liberation)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Galbrena(Hellfire Absolution)]",
+    "cooldown": 5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End",
+        "label": "Fated End",
+        "target": "@Enemy",
+        "duration": 5.5,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Galbrena_Fated End": {
+    "name": "Fated End",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_Fated End DMG Amp",
+        "label": "Fated End",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "(5 * @Enemy.BuffStacks(@Galbrena(Fated End)))%",
+        "applyTo": ["@Galbrena(Intro: Hellflare Overload)", "@Galbrena(Slayer's Trigger 1)", "@Galbrena(Slayer's Trigger 2)", "@Galbrena(Slayer's Trigger 3)", "@Galbrena(Slayer's Trigger 4)", "@Galbrena(Seraphic Execution 1)", "@Galbrena(Seraphic Execution 2)", "@Galbrena(Seraphic Execution 3)", "@Galbrena(Seraphic Execution 4)", "@Galbrena(Seraphic Execution 5)", "@Galbrena(Volley of Death 1)", "@Galbrena(Volley of Death 2)", "@Galbrena(Volley of Death 3)", "@Galbrena(Flamewing Verdict 1)", "@Galbrena(Flamewing Verdict 2)", "@Galbrena(Flamewing Verdict 3)", "@Galbrena(Mid-air Attack: Ashfall Barrage)", "@Galbrena(Mid-air Attack: Hellsent Barrage)", "@Galbrena(Hellstride)", "@Galbrena(Encroach)", "@Galbrena(Ravage)", "@Galbrena(Ascent of Malice)", "@Galbrena(Hellfire Absolution)", "@Galbrena(Outro: Ashen Pursuit)"]
+      }
+    ]
+  },
+  "Galbrena_Sequence 1: Heart of Defiance Ever Ablaze": {
+    "name": "Sequence 1: Heart of Defiance Ever Ablaze",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 1 && @Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_S1 Crit DMG",
+        "label": "Heart of Defiance Ever Ablaze",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "(2 * @Self.Afterflame)%",
+        "maxStacks": 1,
+        "applyTo": ["@Galbrena(Seraphic Execution 1)", "@Galbrena(Seraphic Execution 2)", "@Galbrena(Seraphic Execution 3)", "@Galbrena(Seraphic Execution 4)", "@Galbrena(Seraphic Execution 5)", "@Galbrena(Flamewing Verdict 1)", "@Galbrena(Flamewing Verdict 2)", "@Galbrena(Flamewing Verdict 3)", "@Galbrena(Mid-air Attack: Hellsent Barrage)", "@Galbrena(Ravage)"]
+      }
+    ]
+  },
+  "Galbrena_Sequence 3: Hunter's Blood Oath Rekindled": {
+    "name": "Sequence 3: Hunter's Blood Oath Rekindled",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_S3 Liberation Mult",
+        "label": "Hunter's Blood Oath Rekindled",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "130%",
+        "applyTo": ["@Galbrena(Hellfire Absolution)"]
+      }
+    ]
+  },
+  "Galbrena_Sequence 4: Carry Forth This Fading Spark": {
+    "name": "Sequence 4: Carry Forth This Fading Spark",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Echo], OnTrackerAdd[Echo Skill Cast]) IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_S4 DMG Bonus",
+        "label": "Carry Forth This Fading Spark",
+        "target": "@Team",
+        "duration": 20,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Galbrena_Sequence 5: Though Light Fades": {
+    "name": "Sequence 5: Though Light Fades",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_S5 Skill Mult",
+        "label": "Though Light Fades",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "150%",
+        "applyTo": ["@Galbrena(Encroach)", "@Galbrena(Ascent of Malice)", "@Galbrena(Ravage)"]
+      }
+    ]
+  },
+  "Galbrena_Sequence 6: I Remain Who I am": {
+    "name": "Sequence 6: I Remain Who I am",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_S6 Mult",
+        "label": "I Remain Who I am",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "60%",
+        "applyTo": ["@Galbrena(Seraphic Execution 1)", "@Galbrena(Seraphic Execution 2)", "@Galbrena(Seraphic Execution 3)", "@Galbrena(Seraphic Execution 4)", "@Galbrena(Seraphic Execution 5)", "@Galbrena(Flamewing Verdict 1)", "@Galbrena(Flamewing Verdict 2)", "@Galbrena(Flamewing Verdict 3)", "@Galbrena(Mid-air Attack: Hellsent Barrage)"]
+      }
+    ]
+  },
+  "Galbrena_Sequence 6: I Remain Who I am (Eternal Hypostasis)": {
+    "name": "Sequence 6: I Remain Who I am (Eternal Hypostasis)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && @Self.HasBuff(@Galbrena(Demon Hypostasis)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Galbrena_S6 Fusion DMG",
+        "label": "I Remain Who I am",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Amp",
+        "value": "(0.875 * @Self.Afterflame)%",
+        "maxStacks": 1,
+        "applyTo": ["@Galbrena(Seraphic Execution 1)", "@Galbrena(Seraphic Execution 2)", "@Galbrena(Seraphic Execution 3)", "@Galbrena(Seraphic Execution 4)", "@Galbrena(Seraphic Execution 5)", "@Galbrena(Flamewing Verdict 1)", "@Galbrena(Flamewing Verdict 2)", "@Galbrena(Flamewing Verdict 3)", "@Galbrena(Mid-air Attack: Hellsent Barrage)", "@Galbrena(Ravage)"]
+      }
+    ]
+  }
+}

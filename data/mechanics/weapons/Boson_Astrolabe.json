@@ -1,0 +1,48 @@
+{
+  "Boson Astrolabe_Path Observer (ATK)": {
+    "name": "Path Observer (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Path Observer ATK %",
+        "label": "Path Observer",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Boson Astrolabe_Path Observer (Tune Break)": {
+    "name": "Path Observer (Tune Break)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[TuneBreak]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Path Observer Tune Break ATK",
+        "label": "Path Observer",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "ATK %",
+        "value": "12%/13.5%/15%/16.5%/18%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Path Observer Basic DMG Bonus",
+        "label": "Path Observer",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "Basic DMG Bonus",
+        "value": "12%/13.5%/15%/16.5%/18%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

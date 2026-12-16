@@ -1,0 +1,54 @@
+{
+  "Sentry Construct_Attack": {
+    "name": "Sentry Construct",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "hitResources": {
+      "energy": [5.62]
+    },
+    "cancelTimings": [
+      {
+        "time": 31,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["405.00%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 82,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 50,
+      "end": 50
+    }
+  },
+  "Sentry Construct_Main Slot": {
+    "name": "Sentry Construct_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sentry Construct_Glacio DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Sentry Construct_Skill DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Skill DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "Whispers of Sirens_From the Deep (ATK)": {
+    "name": "From the Deep (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "From the Deep ATK %",
+        "label": "From the Deep",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Whispers of Sirens_From the Deep (Window)": {
+    "name": "From the Deep (Window)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Basic])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "From the Deep Echo Window",
+        "label": "Echo Window",
+        "target": "@Equipper",
+        "duration": 10
+      }
+    ]
+  },
+  "Whispers of Sirens_From the Deep (Echo Skill)": {
+    "name": "From the Deep (Echo Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Echo], OnTrackerAdd[Self, Echo Skill Cast]) IF (@Self.HasBuff(From the Deep Echo Window))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "From the Deep Stacks",
+        "target": "@Equipper",
+        "duration": 10,
+        "maxStacks": 2,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource",
+        "removeOnSwap": true
+      },
+      {
+        "type": "buff",
+        "name": "From the Deep Basic DMG Bonus",
+        "label": "From the Deep",
+        "target": "@Equipper",
+        "duration": 10,
+        "stat": "Basic DMG Bonus",
+        "value": "40%/50%/60%/70%/80%",
+        "removeOnSwap": true,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Whispers of Sirens_From the Deep (Max Stacks)": {
+    "name": "From the Deep (Max Stacks)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.BuffStacks(From the Deep Stacks) >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "From the Deep Havoc Ignore RES",
+        "label": "From the Deep",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc Ignore RES",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

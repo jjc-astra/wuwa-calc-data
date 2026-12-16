@@ -1,0 +1,52 @@
+{
+  "Flash of Electric Reflection_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flash of Electric Reflection 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Electro DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Flash of Electric Reflection_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Electro Flare], OnTrackerAdd[Self, Electro Flare Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flash of Electric Reflection 5-pc",
+        "label": "Flash of Electric Reflection",
+        "duration": 15,
+        "stat": "Electro DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Flash of Electric Reflection_5-pc Effect (Outro)": {
+    "name": "5-pc Effect (Outro)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(Flash of Electric Reflection 5-pc))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flash of Electric Reflection 5-pc Outro",
+        "label": "Flash of Electric Reflection",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "Electro DMG Bonus",
+        "value": "25%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "Rustfire Chassis_Attack": {
+    "name": "Rustfire Chassis",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [3.8, 0, 0, 0, 0, 0]
+    },
+    "hitMults": ["10.20%", "0.37%", "0.37%", "0.37%", "0.37%", "0.37%"],
+    "scalar": "HP",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 24,
+      "end": 67
+    },
+    "hitFrames": [24, 30, 36, 65]
+  },
+  "Rustfire Chassis_Main Slot": {
+    "name": "Rustfire Chassis_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rustfire Chassis_Fusion DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Rustfire Chassis_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

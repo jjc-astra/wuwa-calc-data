@@ -1,0 +1,62 @@
+{
+  "Calamity Effigy_Attack": {
+    "name": "Calamity Effigy",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitResources": {
+      "energy": [5.62]
+    },
+    "cancelTimings": [
+      {
+        "time": 61,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["405.00%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 124,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 80,
+      "end": 80
+    }
+  },
+  "Calamity Effigy_Main Slot": {
+    "name": "Calamity Effigy_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Calamity Effigy_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Calamity Effigy_Main Slot (Tune Strain)": {
+    "name": "Calamity Effigy_Main Slot (Tune Strain)",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Tune Strain - Shifting], OnTrackerAdd[Self, Tune Strain - Shifting Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Calamity Effigy_Tune Strain Aero DMG",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "Aero DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

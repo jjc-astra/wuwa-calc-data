@@ -1,0 +1,65 @@
+{
+  "Veritys Handle_Ad Veritatem (DMG Bonus)": {
+    "name": "Ad Veritatem (DMG Bonus)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Ad Veritatem DMG Bonus",
+        "label": "Ad Veritatem",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Veritys Handle_Ad Veritatem (Liberation)": {
+    "name": "Ad Veritatem (Liberation)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Ad Veritatem Liberation DMG Bonus",
+        "label": "Ad Veritatem",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Liberation DMG Bonus",
+        "value": "48%/60%/72%/84%/96%",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Ad Veritatem Extends",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Veritys Handle_Ad Veritatem (Extend)": {
+    "name": "Ad Veritatem (Extend)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill] IF (@Self.HasBuff(Ad Veritatem Liberation DMG Bonus) && @Self.Tracker(Ad Veritatem Extends) < 3)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "extend",
+        "name": "Ad Veritatem Liberation DMG Bonus",
+        "target": "@Equipper",
+        "value": 5
+      },
+      {
+        "type": "tracker",
+        "name": "Ad Veritatem Extends",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  }
+}

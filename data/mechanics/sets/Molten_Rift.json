@@ -1,0 +1,34 @@
+{
+  "Molten Rift_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Molten Rift 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Molten Rift_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Molten Rift 5-pc",
+        "label": "Molten Rift",
+        "duration": 15,
+        "stat": "Fusion DMG Bonus",
+        "value": "30%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

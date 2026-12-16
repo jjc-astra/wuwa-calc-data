@@ -1,0 +1,38 @@
+{
+  "Static Mist_Stormy Resolution (Energy Regen)": {
+    "name": "Stormy Resolution (Energy Regen)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution ER %",
+        "label": "Stormy Resolution",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "12.8%/16%/19.2%/22.4%/25.6%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Static Mist_Stormy Resolution (Outro)": {
+    "name": "Stormy Resolution (Outro)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution Incoming ATK",
+        "label": "Stormy Resolution",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "ATK %",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

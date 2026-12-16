@@ -1,0 +1,57 @@
+{
+  "Solsworn Ciphers_Sunward (ATK)": {
+    "name": "Sunward (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sunward ATK %",
+        "label": "Sunward",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Solsworn Ciphers_Sunward (Echo DMG)": {
+    "name": "Sunward (Echo DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Echo])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sunward Echo DMG Amp",
+        "label": "Sunward",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "DMG Amp",
+        "value": "32%/40%/48%/56%/64%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Solsworn Ciphers_Sunward (DEF Ignore)": {
+    "name": "Sunward (DEF Ignore)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Echo]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sunward Aero Ignore DEF",
+        "label": "Sunward",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Aero Ignore DEF",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

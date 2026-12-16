@@ -1,0 +1,52 @@
+{
+  "Frosty Resolve_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Frosty Resolve 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Skill DMG Bonus",
+        "value": "12%"
+      }
+    ]
+  },
+  "Frosty Resolve_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Frosty Resolve 5-pc",
+        "label": "Frosty Resolve",
+        "duration": 15,
+        "stat": "Glacio DMG Bonus",
+        "value": "22.5%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Frosty Resolve_5-pc Effect (Liberation)": {
+    "name": "5-pc Effect (Liberation)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Frosty Resolve 5-pc Skill DMG",
+        "label": "Frosty Resolve",
+        "duration": 5,
+        "stat": "Skill DMG Bonus",
+        "value": "18%",
+        "maxStacks": 2,
+        "stackBehavior": "separate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "Flower of Tinged Yearning_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flower of Tinged Yearning 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Healing Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Flower of Tinged Yearning_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Heal]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flower of Tinged Yearning 5-pc",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "ATK %",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Flower of Tinged Yearning_5-pc Effect (Unison)": {
+    "name": "5-pc Effect (Unison)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Unison], OnTrackerAdd[Unison Response]) IF (@Self.HasBuff(Flower of Tinged Yearning 5-pc))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flower of Tinged Yearning 5-pc (Unison)",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Flower of Tinged Yearning_5-pc Effect (End)": {
+    "name": "5-pc Effect (End)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Flower of Tinged Yearning 5-pc]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Flower of Tinged Yearning 5-pc (Unison)",
+        "target": "@Team",
+        "value": "ALL"
+      }
+    ]
+  }
+}

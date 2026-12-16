@@ -1,0 +1,54 @@
+{
+  "NM Kelpie_Attack": {
+    "name": "NM Kelpie",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "hitResources": {
+      "energy": [2.81]
+    },
+    "cancelTimings": [
+      {
+        "time": 72,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["405.00%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 138,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 91,
+      "end": 91
+    }
+  },
+  "NM Kelpie_Main Slot": {
+    "name": "NM Kelpie_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Kelpie_Glacio DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "NM Kelpie_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

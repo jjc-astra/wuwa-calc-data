@@ -1,0 +1,56 @@
+{
+  "Pact of Neonlight Leap_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Pact of Neonlight Leap 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Pact of Neonlight Leap_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Pact of Neonlight Leap 5-pc",
+        "label": "Pact of Neonlight Leap",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "ATK %",
+        "value": "15%",
+        "removeOnSwap": true,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Pact of Neonlight Leap_5-pc Effect (Tune Break Boost)": {
+    "name": "5-pc Effect (Tune Break Boost)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnSwapIn IF (@Self.HasBuff(Pact of Neonlight Leap 5-pc))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Pact of Neonlight Leap 5-pc Tune Break Boost",
+        "label": "Pact of Neonlight Leap",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "ATK %",
+        "value": "Math.min(@Self.Stat(tuneBreakBoost) * 0.3, 15)%",
+        "removeOnSwap": true,
+        "maxStacks": 1
+      }
+    ]
+  }
+}

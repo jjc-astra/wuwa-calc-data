@@ -1,0 +1,48 @@
+{
+  "Mourning Aix_Attack": {
+    "name": "Mourning Aix",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [2.46, 3.69]
+    },
+    "cancelTimings": [
+      {
+        "time": 57,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mourning Aix_Spectro DMG Bonus",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "Spectro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Mourning Aix_Liberation DMG Bonus",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "Liberation DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["157.44%", "236.16%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 102,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 23,
+      "end": 68
+    }
+  }
+}

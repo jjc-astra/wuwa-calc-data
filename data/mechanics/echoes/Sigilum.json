@@ -1,0 +1,40 @@
+{
+  "Sigilum_Attack": {
+    "name": "Sigilum",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [0.23, 2.13]
+    },
+    "hitMults": ["68.40%", "205.20%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 25,
+      "end": 55
+    }
+  },
+  "Sigilum_Main Slot": {
+    "name": "Sigilum_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Name == 'Aemeath')",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sigilum_Liberation DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Liberation DMG Bonus",
+        "value": "25%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

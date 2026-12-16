@@ -79,8 +79,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -152,7 +152,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -243,8 +243,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -316,7 +316,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -388,12 +388,12 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
               "name": "ATK %",
               "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -413,8 +413,8 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -480,7 +480,7 @@
         "percentAtk": 17.2,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 22.5,
+        "critRate": 7.5,
         "critDamage": 0,
         "energyRegen": 78,
         "healingBonus": 26.4,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 75854.25048669695,
-      "firstLoopDps": 82444.28005284016,
-      "avgLoopDps": 83084.5174173508,
-      "twoMinDps": 83622.725
+      "openerDps": 75771.94029850746,
+      "firstLoopDps": 82328.79788639366,
+      "avgLoopDps": 82968.13845129799,
+      "twoMinDps": 83507.975
     },
     "contribution": {
       "opener": {
@@ -519,11 +519,11 @@
           },
           {
             "label": "Sanhua",
-            "dmg": 77864
+            "dmg": 76404
           },
           {
             "label": "Shorekeeper",
-            "dmg": 14406
+            "dmg": 13752
           },
           {
             "label": "TuneBreak",
@@ -552,33 +552,33 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 35249
+              "dmg": 34936
             },
             {
               "castType": "Intro",
-              "dmg": 6309
+              "dmg": 5839
             },
             {
               "castType": "Echo",
-              "dmg": 9095
+              "dmg": 8418
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 7522
+              "dmg": 7326
             },
             {
               "castType": "Skill",
-              "dmg": 1365
+              "dmg": 1275
             },
             {
               "castType": "Heavy",
-              "dmg": 1690
+              "dmg": 1575
             },
             {
               "castType": "Echo",
-              "dmg": 3829
+              "dmg": 3576
             }
           ]
         },
@@ -597,11 +597,11 @@
           },
           {
             "label": "Sanhua",
-            "dmg": 99261
+            "dmg": 97801
           },
           {
             "label": "Shorekeeper",
-            "dmg": 33552
+            "dmg": 32098
           },
           {
             "label": "TuneBreak",
@@ -634,15 +634,15 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 39918
+              "dmg": 39605
             },
             {
               "castType": "Intro",
-              "dmg": 6309
+              "dmg": 5839
             },
             {
               "castType": "Echo",
-              "dmg": 9095
+              "dmg": 8418
             }
           ],
           "Shorekeeper": [
@@ -652,19 +652,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 4720
+              "dmg": 3991
             },
             {
               "castType": "Skill",
-              "dmg": 1749
+              "dmg": 1479
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             },
             {
               "castType": "Heavy",
-              "dmg": 1095
+              "dmg": 930
             }
           ]
         },
@@ -683,11 +683,11 @@
           },
           {
             "label": "Sanhua",
-            "dmg": 99261
+            "dmg": 97801
           },
           {
             "label": "Shorekeeper",
-            "dmg": 33552
+            "dmg": 32098
           },
           {
             "label": "TuneBreak",
@@ -720,15 +720,15 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 39918
+              "dmg": 39605
             },
             {
               "castType": "Intro",
-              "dmg": 6309
+              "dmg": 5839
             },
             {
               "castType": "Echo",
-              "dmg": 9095
+              "dmg": 8418
             }
           ],
           "Shorekeeper": [
@@ -738,19 +738,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 4720
+              "dmg": 3991
             },
             {
               "castType": "Skill",
-              "dmg": 1749
+              "dmg": 1479
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             },
             {
               "castType": "Heavy",
-              "dmg": 1095
+              "dmg": 930
             }
           ]
         },
@@ -769,11 +769,11 @@
           },
           {
             "label": "Sanhua",
-            "dmg": 474908
+            "dmg": 467608
           },
           {
             "label": "Shorekeeper",
-            "dmg": 170199
+            "dmg": 163729
           },
           {
             "label": "TuneBreak",
@@ -802,15 +802,15 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 194921
+              "dmg": 193356
             },
             {
               "castType": "Intro",
-              "dmg": 31545
+              "dmg": 29195
             },
             {
               "castType": "Echo",
-              "dmg": 45475
+              "dmg": 42090
             },
             {
               "castType": "Skill",
@@ -820,19 +820,19 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 26402
+              "dmg": 23290
             },
             {
               "castType": "Skill",
-              "dmg": 8361
+              "dmg": 7191
             },
             {
               "castType": "Heavy",
-              "dmg": 6070
+              "dmg": 5295
             },
             {
               "castType": "Echo",
-              "dmg": 21441
+              "dmg": 20028
             },
             {
               "castType": "Liberation",

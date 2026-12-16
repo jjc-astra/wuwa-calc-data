@@ -1,0 +1,59 @@
+{
+  "NM Mourning Aix_Attack": {
+    "name": "NM Mourning Aix",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [3.8]
+    },
+    "hitMults": ["273.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 80,
+      "end": 80
+    }
+  },
+  "NM Mourning Aix_Main Slot": {
+    "name": "NM Mourning Aix_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Mourning Aix_Spectro DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "NM Mourning Aix_Main Slot (Spectro Frazzle)": {
+    "name": "NM Mourning Aix_Main Slot (Spectro Frazzle)",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Mourning Aix_Frazzle DMG",
+        "label": "NM Mourning Aix",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "(@Enemy.HasBuff(Spectro Frazzle) ? 100 : 0)%",
+        "maxStacks": 1,
+        "applyTo": ["@NM Mourning Aix(NM Mourning Aix)"]
+      }
+    ]
+  }
+}

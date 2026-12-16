@@ -1,0 +1,44 @@
+{
+  "Lamp of Nether Road_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lamp of Nether Road 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "HP %",
+        "value": "10%"
+      }
+    ]
+  },
+  "Lamp of Nether Road_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Shield]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lamp of Nether Road 5-pc",
+        "label": "Lamp of Nether Road",
+        "duration": 5,
+        "stat": "CR Rate",
+        "value": "5%",
+        "maxStacks": 4
+      },
+      {
+        "type": "buff",
+        "name": "Lamp of Nether Road 5-pc Fusion DMG",
+        "label": "Lamp of Nether Road",
+        "duration": 5,
+        "stat": "Fusion DMG Bonus",
+        "value": "(@Self.BuffStacks(Lamp of Nether Road 5-pc) >= 4 ? 15 : 0)%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

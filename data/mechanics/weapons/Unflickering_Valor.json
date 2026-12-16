@@ -1,0 +1,56 @@
+{
+  "Unflickering Valor_Laughter Prevails (Crit Rate)": {
+    "name": "Laughter Prevails (Crit Rate)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Laughter Prevails CR Rate",
+        "label": "Laughter Prevails",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Unflickering Valor_Laughter Prevails (Liberation)": {
+    "name": "Laughter Prevails (Liberation)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Laughter Prevails Liberation Basic DMG",
+        "label": "Laughter Prevails",
+        "target": "@Equipper",
+        "duration": 10,
+        "stat": "Basic DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Unflickering Valor_Laughter Prevails (Basic Attack)": {
+    "name": "Laughter Prevails (Basic Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Laughter Prevails Basic DMG Bonus",
+        "label": "Laughter Prevails",
+        "target": "@Equipper",
+        "duration": 4,
+        "stat": "Basic DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

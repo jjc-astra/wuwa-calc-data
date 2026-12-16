@@ -1,0 +1,43 @@
+{
+  "Heart of Evils Purge_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Heart of Evils Purge 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Heart of Evils Purge_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Tune Strain - Shifting], OnTrackerAdd[Tune Strain - Shifting Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Heart of Evils Purge 5-pc",
+        "label": "Heart of Evils Purge",
+        "duration": 15,
+        "stat": "CR DMG",
+        "value": "20%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Heart of Evils Purge 5-pc Aero DMG",
+        "label": "Heart of Evils Purge",
+        "duration": 15,
+        "stat": "Aero DMG Bonus",
+        "value": "30%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

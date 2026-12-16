@@ -1,0 +1,50 @@
+{
+  "Capitaneus_Attack": {
+    "name": "Capitaneus",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [1.65, 0.82, 0.82, 0.82, 0.82]
+    },
+    "hitMults": ["118.80%", "59.40%", "59.40%", "59.40%", "59.40%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 41,
+      "end": 43
+    },
+    "hitFrames": [43, 43, 43]
+  },
+  "Capitaneus_Main Slot": {
+    "name": "Capitaneus_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Capitaneus_Spectro DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Capitaneus_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

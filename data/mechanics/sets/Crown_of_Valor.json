@@ -1,0 +1,29 @@
+{
+  "Crown of Valor_3-pc Effect": {
+    "name": "3-pc Effect",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Shield]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Crown of Valor 3-pc",
+        "label": "Crown of Valor",
+        "duration": 4,
+        "stat": "ATK %",
+        "value": "6%",
+        "maxStacks": 5
+      },
+      {
+        "type": "buff",
+        "name": "Crown of Valor 3-pc Crit DMG",
+        "label": "Crown of Valor",
+        "duration": 4,
+        "stat": "CR DMG",
+        "value": "4%",
+        "maxStacks": 5
+      }
+    ]
+  }
+}

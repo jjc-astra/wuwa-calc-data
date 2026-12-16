@@ -1,0 +1,816 @@
+{
+  "Rover (Aero)_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.76],
+      "concerto": [2.41],
+      "tune": [0.2408]
+    },
+    "cancelTimings": [
+      {
+        "time": 7
+      }
+    ],
+    "hitMults": ["35.31%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 19,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 7,
+      "end": 7
+    }
+  },
+  "Rover (Aero)_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == \"Rover (Aero)_Basic Attack 1\")",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.92, 0.92],
+      "concerto": [2.94, 2.94],
+      "tune": [0.2936, 0.2936]
+    },
+    "cancelTimings": [
+      {
+        "time": 31
+      }
+    ],
+    "hitMults": ["43.05%", "43.05%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 44,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 15,
+      "end": 31
+    }
+  },
+  "Rover (Aero)_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Basic Attack 2\", @Self.PrevAction == \"Rover (Aero)_Heavy Attack\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [2.24, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "concerto": [7.15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "tune": [0.7144, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "forte1": [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    "hitMults": ["55.05%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 56,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 132
+    },
+    "hitFrames": [36, 40, 44, 48, 52, 56, 60, 64, 68, 72, 76, 80, 84, 88, 92, 96, 100, 104, 108, 112, 116, 120, 124, 128]
+  },
+  "Rover (Aero)_Basic Attack 4": {
+    "name": "Basic Attack 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Basic Attack 3\", @Self.PrevAction == \"Rover (Aero)_Mid-air Attack\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.64],
+      "concerto": [5.24],
+      "tune": [0.5232],
+      "forte1": [10]
+    },
+    "cancelTimings": [
+      {
+        "time": 23
+      }
+    ],
+    "hitMults": ["76.72%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 44,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 23,
+      "end": 23
+    }
+  },
+  "Rover (Aero)_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.52],
+      "concerto": [9.6],
+      "tune": [0.96]
+    },
+    "cancelTimings": [
+      {
+        "time": 38
+      }
+    ],
+    "hitMults": ["140.76%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 38,
+      "end": 38
+    },
+    "stanceResult": "Grounded"
+  },
+  "Rover (Aero)_Heavy Attack": {
+    "name": "Heavy Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
+    "hitResources": {
+      "energy": [0.39, 0.39, 0.39],
+      "concerto": [1.23, 1.23, 1.23],
+      "tune": [0.1222, 0.1222, 0.1222]
+    },
+    "cancelTimings": [
+      {
+        "time": 2,
+        "hits": 3
+      }
+    ],
+    "hitMults": ["17.91%", "17.91%", "17.91%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 31,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 2,
+      "end": 21
+    },
+    "hitFrames": [11]
+  },
+  "Rover (Aero)_Heavy Attack: Razor Wind": {
+    "name": "Heavy Attack: Razor Wind",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Basic Attack 3\", @Self.PrevAction == \"Rover (Aero)_Heavy Attack\"))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
+    "hitResources": {
+      "energy": [0.78, 0.95],
+      "concerto": [2.49, 3.04],
+      "tune": [0.2481, 0.3032]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["36.37%", "44.46%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 38,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 20
+    },
+    "stanceResult": "Midair"
+  },
+  "Rover (Aero)_Cloudburst Dance 1": {
+    "name": "Cloudburst Dance 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Awakening Gale\", @Self.PrevAction == \"Rover (Aero)_Intro: Relentless Squall\", @Self.PrevAction == \"Rover (Aero)_Heavy Attack: Razor Wind\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Skill"],
+    "hitResources": {
+      "energy": [0.92],
+      "concerto": [2.93],
+      "tune": [0.2928],
+      "forte1": [25]
+    },
+    "cancelTimings": [
+      {
+        "time": 11
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["128.80%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 11,
+      "end": 11
+    }
+  },
+  "Rover (Aero)_Cloudburst Dance 2": {
+    "name": "Cloudburst Dance 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.PrevAction == \"Rover (Aero)_Cloudburst Dance 1\")",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Skill"],
+    "hitResources": {
+      "energy": [1.01],
+      "concerto": [3.22],
+      "tune": [0.3216],
+      "forte1": [25]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["141.47%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 25,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 27,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Rover (Aero)_Awakening Gale": {
+    "name": "Awakening Gale",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.Windstrings < 120)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [2, 3],
+      "tune": [0.3021, 0.4532]
+    },
+    "cancelTimings": [
+      {
+        "time": 41
+      }
+    ],
+    "hitMults": ["66.44%", "99.66%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 62,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "cooldown": 3,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 41
+    },
+    "stanceResult": "Midair"
+  },
+  "Rover (Aero)_Skyfall Severance": {
+    "name": "Skyfall Severance",
+    "category": "Resonance Skill",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 5
+    },
+    "hitResources": {
+      "energy": [0.34, 0.34, 0.34, 1.5],
+      "tune": [0.1067, 0.1067, 0.1067, 0.48]
+    },
+    "cancelTimings": [
+      {
+        "time": 45
+      }
+    ],
+    "hitMults": ["23.37%", "23.37%", "23.37%", "105.15%"],
+    "input": "Skill",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 56,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 9,
+      "end": 45
+    },
+    "hitFrames": [19, 28],
+    "stanceResult": "Grounded"
+  },
+  "Rover (Aero)_Skyfall Severance: Aero Erosion (+1)": {
+    "name": "Skyfall Severance: Aero Erosion (+1)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Rover (Aero)(Skyfall Severance)], AfterHit(2)[@Rover (Aero)(Skyfall Severance)], AfterHit(3)[@Rover (Aero)(Skyfall Severance)], AfterHit(4)[@Rover (Aero)(Skyfall Severance)]) IF (Math.floor(Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) / 1) - Math.floor(Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) / 2) * 2 == 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aero Erosion",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Aero Erosion Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Skyfall Severance: Aero Erosion (+2)": {
+    "name": "Skyfall Severance: Aero Erosion (+2)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Rover (Aero)(Skyfall Severance)], AfterHit(2)[@Rover (Aero)(Skyfall Severance)], AfterHit(3)[@Rover (Aero)(Skyfall Severance)], AfterHit(4)[@Rover (Aero)(Skyfall Severance)]) IF (Math.floor(Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) / 2) - Math.floor(Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) / 4) * 2 == 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aero Erosion",
+        "target": "@Enemy",
+        "stacks": 2
+      },
+      {
+        "type": "tracker",
+        "name": "Aero Erosion Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Skyfall Severance: Aero Erosion (+4)": {
+    "name": "Skyfall Severance: Aero Erosion (+4)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Rover (Aero)(Skyfall Severance)], AfterHit(2)[@Rover (Aero)(Skyfall Severance)], AfterHit(3)[@Rover (Aero)(Skyfall Severance)], AfterHit(4)[@Rover (Aero)(Skyfall Severance)]) IF (Math.floor(Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) / 4) - Math.floor(Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) / 8) * 2 == 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Aero Erosion",
+        "target": "@Enemy",
+        "stacks": 4
+      },
+      {
+        "type": "tracker",
+        "name": "Aero Erosion Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Skyfall Severance (Removed)": {
+    "name": "Skyfall Severance (Removed)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Rover (Aero)(Skyfall Severance)], AfterHit(2)[@Rover (Aero)(Skyfall Severance)], AfterHit(3)[@Rover (Aero)(Skyfall Severance)], AfterHit(4)[@Rover (Aero)(Skyfall Severance)]) IF (Math.min(@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Havoc Bane) + @Enemy.BuffStacks(Fusion Burst) + @Enemy.BuffStacks(Glacio Chafe) + @Enemy.BuffStacks(Electro Flare), 7) > 0)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Havoc Bane",
+        "target": "@Enemy",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Fusion Burst",
+        "target": "@Enemy",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Electro Flare",
+        "target": "@Enemy",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Rover (Aero)_Unbound Flow": {
+    "name": "Unbound Flow",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.Windstrings >= 120)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 20,
+      "forte1": -60
+    },
+    "hitResources": {
+      "energy": [2, 2, 2, 2, 2],
+      "tune": [0.597, 0.597, 0.597, 0.597, 0.597]
+    },
+    "cancelTimings": [
+      {
+        "time": 6,
+        "hits": 5
+      }
+    ],
+    "hitMults": ["34.30%", "34.30%", "34.30%", "34.30%", "34.30%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 27
+    },
+    "hitFrames": [11, 17, 22],
+    "stanceResult": "Grounded"
+  },
+  "Rover (Aero)_Unbound Flow (Stage 2)": {
+    "name": "Unbound Flow (Stage 2)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.PrevAction == \"Rover (Aero)_Unbound Flow\")",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 20,
+      "forte1": -60
+    },
+    "hitResources": {
+      "energy": [20],
+      "tune": [2.8288]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "hitMults": ["723.03%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 34,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 36,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    },
+    "stanceResult": "Grounded"
+  },
+  "Rover (Aero)_Unbound Flow (Stage 2) (Off-Field)": {
+    "name": "Unbound Flow (Stage 2) (Off-Field)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnSwapOut[Self] IF (@Self.PrevAction == \"Rover (Aero)_Unbound Flow\" && @Self.Windstrings >= 60)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "hitMults": ["723.03%"],
+    "hitResources": {
+      "energy": [20],
+      "tune": [2.8288]
+    },
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -60
+      },
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 20
+      }
+    ]
+  },
+  "Rover (Aero)_Omega Storm": {
+    "name": "Omega Storm",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "energy": -100,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [4.8]
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["536.79%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 211,
+    "cooldown": 24,
+    "freezeTime": 211,
+    "swapTiming": 211,
+    "motionStop": 211,
+    "damageTimeframe": {
+      "start": 147,
+      "end": 147
+    },
+    "stanceResult": "Grounded"
+  },
+  "Rover (Aero)_Omega Storm (Cartethyia)": {
+    "name": "Omega Storm (Cartethyia)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Rover (Aero)(Omega Storm)] IF (@Self.Tracker(Cartethyia Present) >= 1)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 25
+      }
+    ]
+  },
+  "Rover (Aero)_Intro: Relentless Squall": {
+    "name": "Intro: Relentless Squall",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 34,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 20
+    },
+    "hitResources": {
+      "energy": [4, 6],
+      "tune": [0.4586, 0.6879]
+    },
+    "cancelTimings": [
+      {
+        "time": 56
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_Sand in the Storm",
+        "label": "Sand in the Storm",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "ATK %",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["79.53%", "119.29%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 85,
+    "swapTiming": 67,
+    "motionStop": 30,
+    "damageTimeframe": {
+      "start": 37,
+      "end": 56
+    },
+    "stanceResult": "Midair"
+  },
+  "Rover (Aero)_Outro: Storm's Echo": {
+    "name": "Outro: Storm's Echo",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_Aeolian Realm Active",
+        "label": "Aeolian Realm",
+        "target": "@Self",
+        "duration": 30,
+        "maxStacks": 1
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Rover (Aero)_Aeolian Realm": {
+    "name": "Aeolian Realm",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "AfterHit IF (@Self.HasBuff(Rover Aero_Aeolian Realm Active))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover (Aero)_Aeolian Realm",
+        "label": "Aeolian Realm",
+        "target": "@Enemy",
+        "duration": 10,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Aeolian Realm (Start)": {
+    "name": "Aeolian Realm (Start)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Rover (Aero)_Aeolian Realm]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aero Erosion Stacks",
+        "action": "add",
+        "value": 3
+      }
+    ]
+  },
+  "Rover (Aero)_Aeolian Realm (End)": {
+    "name": "Aeolian Realm (End)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Rover (Aero)_Aeolian Realm]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Aero Erosion Stacks",
+        "action": "add",
+        "value": -3
+      }
+    ]
+  },
+  "Rover (Aero)_Sequence 2: Glimmers Fade into the Dark": {
+    "name": "Sequence 2: Glimmers Fade into the Dark",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Rover (Aero)(Unbound Flow)], OnCast[Self, @Rover (Aero)(Unbound Flow (Stage 2))]) IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_S2 Healing",
+        "label": "Glimmers Fade into the Dark",
+        "target": "@Self",
+        "duration": 30,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Sequence 2: Glimmers Fade into the Dark (Healing)": {
+    "name": "Sequence 2: Glimmers Fade into the Dark (Healing)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTick(3) IF (@Self.Sequence >= 2 && @Self.HasBuff(Rover Aero_S2 Healing))",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Sequence 3: Illusions Collapse in a Grip": {
+    "name": "Sequence 3: Illusions Collapse in a Grip",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_S3 Aero DMG",
+        "label": "Illusions Collapse in a Grip",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "15%"
+      }
+    ]
+  },
+  "Rover (Aero)_Sequence 4: Boundaries Shatter in an Instant": {
+    "name": "Sequence 4: Boundaries Shatter in an Instant",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Rover (Aero)(Cloudburst Dance 1)], OnCast[Self, @Rover (Aero)(Cloudburst Dance 2)]) IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_S4 Skill DMG",
+        "label": "Boundaries Shatter in an Instant",
+        "target": "@Self",
+        "duration": 5,
+        "stat": "Skill DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Rover (Aero)_Sequence 5: Life and Death Intertwine": {
+    "name": "Sequence 5: Life and Death Intertwine",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_S5 Mult",
+        "label": "Life and Death Intertwine",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "20%",
+        "applyTo": ["@Rover (Aero)(Omega Storm)"]
+      }
+    ]
+  },
+  "Rover (Aero)_Sequence 6: All Crumble in the Wind": {
+    "name": "Sequence 6: All Crumble in the Wind",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rover Aero_S6 Mult",
+        "label": "All Crumble in the Wind",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "30%",
+        "applyTo": ["@Rover (Aero)(Unbound Flow)", "@Rover (Aero)(Unbound Flow (Stage 2))", "@Rover (Aero)(Unbound Flow (Stage 2) (Off-Field))"]
+      }
+    ]
+  }
+}

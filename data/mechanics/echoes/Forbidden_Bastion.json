@@ -1,0 +1,40 @@
+{
+  "Forbidden Bastion_Attack": {
+    "name": "Forbidden Bastion",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "hitResources": {
+      "energy": [3.3]
+    },
+    "hitMults": ["237.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 34
+    }
+  },
+  "Forbidden Bastion_Main Slot": {
+    "name": "Forbidden Bastion_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Forbidden Bastion_Healing Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Healing Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "Hyvatia_Attack": {
+    "name": "Hyvatia",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hyvatia_Window",
+        "label": "Hyvatia",
+        "target": "@Self",
+        "duration": 15,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 185,
+      "end": 250
+    },
+    "hitFrames": [192, 198, 205, 211, 216, 223, 238, 244]
+  },
+  "Hyvatia_Main Slot": {
+    "name": "Hyvatia_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.HasBuff(Hyvatia_Window))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hyvatia_DMG Bonus",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

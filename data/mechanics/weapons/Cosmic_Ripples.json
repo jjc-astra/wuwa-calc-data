@@ -1,0 +1,39 @@
+{
+  "Cosmic Ripples_Stormy Resolution (Energy Regen)": {
+    "name": "Stormy Resolution (Energy Regen)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution ER %",
+        "label": "Stormy Resolution",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "12.8%/16%/19.2%/22.4%/25.6%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Cosmic Ripples_Stormy Resolution (Basic Attack)": {
+    "name": "Stormy Resolution (Basic Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution Basic DMG Bonus",
+        "label": "Stormy Resolution",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Basic DMG Bonus",
+        "value": "3.2%/4%/4.8%/5.6%/6.4%",
+        "maxStacks": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "Threnodian - Leviathan_Attack": {
+    "name": "Threnodian - Leviathan",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [0.91, 0.91]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Threnodian - Leviathan_Core of Collapse",
+        "label": "Core of Collapse",
+        "target": "@Self",
+        "duration": 15,
+        "stacks": 8,
+        "maxStacks": 8
+      }
+    ],
+    "hitMults": ["131.04%", "131.04%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 19,
+      "end": 91
+    }
+  },
+  "Threnodian - Leviathan_Main Slot": {
+    "name": "Threnodian - Leviathan_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Threnodian - Leviathan_Havoc DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Threnodian - Leviathan_Liberation DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Liberation DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Threnodian - Leviathan_Core of Collapse (Trigger)": {
+    "name": "Core of Collapse (Trigger)",
+    "category": "Echo Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit IF (@Self.HasBuff(Threnodian - Leviathan_Core of Collapse) && @Hit.OnField)",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Threnodian - Leviathan_Core of Collapse Hits",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Threnodian - Leviathan_Core of Collapse": {
+    "name": "Core of Collapse",
+    "category": "Echo Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Threnodian - Leviathan_Core of Collapse Hits]",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [0.17]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Threnodian - Leviathan_Core of Collapse",
+        "target": "@Self",
+        "value": 1
+      }
+    ],
+    "hitMults": ["24.57%"],
+    "scalar": "ATK"
+  },
+  "Threnodian - Leviathan_Main Slot (Havoc Bane)": {
+    "name": "Threnodian - Leviathan_Main Slot (Havoc Bane)",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Threnodian - Leviathan_Core of Collapse DMG",
+        "label": "Core of Collapse",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "(@Enemy.HasBuff(Havoc Bane) ? 100 : 0)%",
+        "maxStacks": 1,
+        "applyTo": ["@Threnodian - Leviathan(Core of Collapse)"]
+      }
+    ]
+  }
+}

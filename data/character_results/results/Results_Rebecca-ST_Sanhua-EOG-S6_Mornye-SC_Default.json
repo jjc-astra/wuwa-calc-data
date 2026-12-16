@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e65af79f524c2388",
+  "hash": "550587a97ea5189d",
   "build": "default",
   "rotationType": "linear",
   "author": "Astrais",
@@ -79,8 +79,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -152,7 +152,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -243,8 +243,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -316,7 +316,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -351,6 +351,10 @@
           "mainStat": "DEF %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -361,10 +365,6 @@
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -376,6 +376,10 @@
           "mainStat": "Fusion DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -388,10 +392,6 @@
               "value": 10.9
             },
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "N/A",
               "value": ""
             }
@@ -401,16 +401,16 @@
           "mainStat": "ER %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -426,16 +426,16 @@
           "mainStat": "DEF %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "N/A",
@@ -479,7 +479,7 @@
         "flatAtk": 350,
         "percentAtk": 0,
         "flatDef": 0,
-        "percentDef": 141.9,
+        "percentDef": 132.3,
         "critRate": 15,
         "critDamage": 75,
         "energyRegen": 68.8,
@@ -505,29 +505,29 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 43174.41860465116,
-      "firstLoopDps": 51492.09710047202,
-      "avgLoopDps": 51110.992638857904,
-      "twoMinDps": 50452.75833333333
+      "openerDps": 42850.26642984014,
+      "firstLoopDps": 50898.865153538056,
+      "avgLoopDps": 50857.89684304135,
+      "twoMinDps": 50417.833333333336
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 945319
+            "dmg": 944823
           },
           {
             "label": "Sanhua",
-            "dmg": 121557
+            "dmg": 111750
           },
           {
             "label": "Mornye",
-            "dmg": 52086
+            "dmg": 54605
           },
           {
             "label": "TuneBreak",
-            "dmg": 87763
+            "dmg": 95057
           }
         ],
         "units": {
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 741587
+              "dmg": 730338
             },
             {
               "castType": "Heavy",
@@ -550,7 +550,7 @@
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             },
             {
               "castType": "Skill",
@@ -560,23 +560,23 @@
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 6052
+              "dmg": 5533
             },
             {
               "castType": "Skill",
-              "dmg": 17863
+              "dmg": 16366
             },
             {
               "castType": "Liberation",
-              "dmg": 39598
+              "dmg": 36278
             },
             {
               "castType": "Heavy",
-              "dmg": 48696
+              "dmg": 44898
             },
             {
               "castType": "Echo",
-              "dmg": 9348
+              "dmg": 8675
             }
           ],
           "Mornye": [
@@ -590,45 +590,49 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 44028
+              "dmg": 42629
             },
             {
               "castType": "Skill",
               "dmg": 1272
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3918
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 7.166666666666667,
+          "Mornye": 7.366666666666666,
           "Sanhua": 3.4,
           "Rebecca": 17.383333333333333
         },
-        "duration": 27.95
+        "duration": 28.15
       },
       "firstLoop": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 967836
+            "dmg": 967150
           },
           {
             "label": "Sanhua",
-            "dmg": 140026
+            "dmg": 130219
           },
           {
             "label": "Mornye",
-            "dmg": 77088
+            "dmg": 78349
           },
           {
             "label": "TuneBreak",
-            "dmg": 87763
+            "dmg": 95057
           }
         ],
         "units": {
           "Rebecca": [
             {
               "castType": "Outro",
-              "dmg": 2483
+              "dmg": 2674
             },
             {
               "castType": "Skill",
@@ -644,89 +648,93 @@
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             },
             {
               "castType": "Basic",
-              "dmg": 763154
+              "dmg": 751524
             }
           ],
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 7066
+              "dmg": 6547
             },
             {
               "castType": "Skill",
-              "dmg": 20797
+              "dmg": 19299
             },
             {
               "castType": "Liberation",
-              "dmg": 46100
+              "dmg": 42781
             },
             {
               "castType": "Heavy",
-              "dmg": 56118
+              "dmg": 52321
             },
             {
               "castType": "Echo",
-              "dmg": 9945
+              "dmg": 9271
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 3400
+              "dmg": 3108
             },
             {
               "castType": "Liberation",
-              "dmg": 62866
+              "dmg": 60623
             },
             {
               "castType": "Basic",
-              "dmg": 4060
+              "dmg": 3680
             },
             {
               "castType": "Skill",
-              "dmg": 2460
+              "dmg": 2232
             },
             {
               "castType": "Heavy",
-              "dmg": 4302
+              "dmg": 3902
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4804
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.283333333333333,
+          "Mornye": 5.533333333333333,
           "Sanhua": 3.4,
           "Rebecca": 16.033333333333335
         },
-        "duration": 24.716666666666665
+        "duration": 24.966666666666665
       },
       "avgLoop": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 968002.6666666666
+            "dmg": 967189.3333333334
           },
           {
             "label": "Sanhua",
-            "dmg": 140026
+            "dmg": 130219
           },
           {
             "label": "Mornye",
-            "dmg": 77156
+            "dmg": 78417
           },
           {
             "label": "TuneBreak",
-            "dmg": 87763
+            "dmg": 95057
           }
         ],
         "units": {
           "Rebecca": [
             {
               "castType": "Outro",
-              "dmg": 2634.3333333333335
+              "dmg": 2698
             },
             {
               "castType": "Skill",
@@ -742,82 +750,86 @@
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             },
             {
               "castType": "Basic",
-              "dmg": 763154
+              "dmg": 751524
             }
           ],
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 7066
+              "dmg": 6547
             },
             {
               "castType": "Skill",
-              "dmg": 20797
+              "dmg": 19299
             },
             {
               "castType": "Liberation",
-              "dmg": 46100
+              "dmg": 42781
             },
             {
               "castType": "Heavy",
-              "dmg": 56118
+              "dmg": 52321
             },
             {
               "castType": "Echo",
-              "dmg": 9945
+              "dmg": 9271
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 3400
+              "dmg": 3108
             },
             {
               "castType": "Liberation",
-              "dmg": 62934
+              "dmg": 60691
             },
             {
               "castType": "Basic",
-              "dmg": 4060
+              "dmg": 3680
             },
             {
               "castType": "Skill",
-              "dmg": 2460
+              "dmg": 2232
             },
             {
               "castType": "Heavy",
-              "dmg": 4302
+              "dmg": 3902
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4804
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.472222222222222,
+          "Mornye": 5.555555555555556,
           "Sanhua": 3.4,
           "Rebecca": 16.033333333333335
         },
-        "duration": 24.905555555555555
+        "duration": 24.98888888888889
       },
       "twoMin": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 4573111
+            "dmg": 4573922
           },
           {
             "label": "Sanhua",
-            "dmg": 681661
+            "dmg": 632626
           },
           {
             "label": "Mornye",
-            "dmg": 360744
+            "dmg": 368307
           },
           {
             "label": "TuneBreak",
-            "dmg": 438815
+            "dmg": 475285
           }
         ],
         "units": {
@@ -832,7 +844,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 3551823
+              "dmg": 3498678
             },
             {
               "castType": "Heavy",
@@ -840,7 +852,7 @@
             },
             {
               "castType": "TuneHack",
-              "dmg": 646950
+              "dmg": 700715
             },
             {
               "castType": "Skill",
@@ -848,58 +860,62 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10613
+              "dmg": 10804
             }
           ],
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 34316
+              "dmg": 31721
             },
             {
               "castType": "Skill",
-              "dmg": 101051
+              "dmg": 93562
             },
             {
               "castType": "Liberation",
-              "dmg": 223998
+              "dmg": 207402
             },
             {
               "castType": "Heavy",
-              "dmg": 273168
+              "dmg": 254182
             },
             {
               "castType": "Echo",
-              "dmg": 49128
+              "dmg": 45759
             }
           ],
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 20002
+              "dmg": 18482
             },
             {
               "castType": "Heavy",
-              "dmg": 20232
+              "dmg": 18632
             },
             {
               "castType": "Liberation",
-              "dmg": 295798
+              "dmg": 285427
             },
             {
               "castType": "Skill",
-              "dmg": 11112
+              "dmg": 10200
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23134
             },
             {
               "castType": "Intro",
-              "dmg": 13600
+              "dmg": 12432
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 29.15,
+          "Mornye": 29.6,
           "Sanhua": 17,
-          "Rebecca": 73.85
+          "Rebecca": 73.4
         },
         "duration": 120
       }

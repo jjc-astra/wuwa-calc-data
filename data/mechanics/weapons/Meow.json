@@ -1,0 +1,76 @@
+{
+  "Meow_Old Dreams, New Light (HP)": {
+    "name": "Old Dreams, New Light (HP)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Old Dreams, New Light HP %",
+        "label": "Old Dreams, New Light",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "HP %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Meow_Old Dreams, New Light (Concerto)": {
+    "name": "Old Dreams, New Light (Concerto)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "target": "@Equipper",
+        "value": "8/10/12/14/16"
+      }
+    ]
+  },
+  "Meow_Old Dreams, New Light (Final Blaze)": {
+    "name": "Old Dreams, New Light (Final Blaze)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, HP Consumed]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Old Dreams, New Light Final Blaze",
+        "label": "Final Blaze",
+        "target": "@Equipper",
+        "duration": 10,
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Meow_Old Dreams, New Light (Team ATK)": {
+    "name": "Old Dreams, New Light (Team ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Old Dreams, New Light Final Blaze] IF (@Self.BuffStacks(Old Dreams, New Light Final Blaze) >= 3)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Old Dreams, New Light Final Blaze",
+        "target": "@Equipper",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Old Dreams, New Light Team ATK",
+        "label": "Old Dreams, New Light",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "ATK %",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

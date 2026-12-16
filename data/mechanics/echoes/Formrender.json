@@ -1,0 +1,40 @@
+{
+  "Formrender_Attack": {
+    "name": "Formrender",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Fusion", "Echo"],
+    "hitResources": {
+      "energy": [3.8]
+    },
+    "hitMults": ["273.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 39,
+      "end": 39
+    }
+  },
+  "Formrender_Main Slot": {
+    "name": "Formrender_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Formrender_Energy Regen",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

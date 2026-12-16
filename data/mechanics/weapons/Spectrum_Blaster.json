@@ -1,0 +1,56 @@
+{
+  "Spectrum Blaster_Attendance Exemption Protocol (ATK)": {
+    "name": "Attendance Exemption Protocol (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Attendance Exemption Protocol ATK %",
+        "label": "Attendance Exemption Protocol",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Spectrum Blaster_Attendance Exemption Protocol (Basic DMG)": {
+    "name": "Attendance Exemption Protocol (Basic DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], AfterHit[Self, Basic])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Attendance Exemption Protocol Basic DMG Bonus",
+        "label": "Attendance Exemption Protocol",
+        "target": "@Equipper",
+        "duration": 4,
+        "stat": "Basic DMG Bonus",
+        "value": "36%/45%/54%/63%/72%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Spectrum Blaster_Attendance Exemption Protocol (Shifting)": {
+    "name": "Attendance Exemption Protocol (Shifting)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Self, Tune Rupture - Shifting Inflicted], OnTrackerAdd[Self, Tune Strain - Shifting Inflicted]) IF (@Move.CastTypes.includes('Basic'))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Attendance Exemption Protocol DMG Bonus",
+        "label": "Attendance Exemption Protocol",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 3
+      }
+    ]
+  }
+}

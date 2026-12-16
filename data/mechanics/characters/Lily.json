@@ -1,0 +1,1104 @@
+{
+  "Lily_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1],
+      "concerto": [2.6],
+      "tune": [0.32],
+      "forte1": [49]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["63.62%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 24,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Lily_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lily(Basic Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.46, 0.46, 0.46, 0.46],
+      "concerto": [1.2, 1.2, 1.2, 1.2],
+      "tune": [0.1466, 0.1466, 0.1466, 0.1466],
+      "forte1": [22, 22, 22, 22]
+    },
+    "cancelTimings": [
+      {
+        "time": 28
+      }
+    ],
+    "hitMults": ["29.15%", "29.15%", "29.15%", "29.15%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 44,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 28
+    },
+    "hitFrames": [16, 22]
+  },
+  "Lily_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Lily(Basic Attack 2), @Self.PrevAction == @Lily(Intro: First Bloom), @Self.PrevAction == @Lily(Intro: Eternal Bloom)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1.5],
+      "concerto": [3.9],
+      "tune": [0.48],
+      "forte1": [72]
+    },
+    "cancelTimings": [
+      {
+        "time": 14,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["95.43%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 36,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 29,
+      "end": 29
+    }
+  },
+  "Lily_Basic Attack 4": {
+    "name": "Basic Attack 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lily(Basic Attack 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.61, 0.61, 0.61, 0.61],
+      "concerto": [1.58, 1.58, 1.58, 1.58],
+      "tune": [0.1934, 0.1934, 0.1934, 0.1934],
+      "forte1": [28, 28, 28, 28]
+    },
+    "cancelTimings": [
+      {
+        "time": 26,
+        "hits": 4
+      }
+    ],
+    "hitMults": ["38.45%", "38.45%", "38.45%", "38.45%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 72,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 57
+    },
+    "hitFrames": [39, 48]
+  },
+  "Lily_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1.8],
+      "concerto": [4.68],
+      "tune": [0.576],
+      "forte1": [81]
+    },
+    "cancelTimings": [
+      {
+        "time": 37,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["114.52%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 37,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 56,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 43,
+      "end": 43
+    },
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 43
+      }
+    ]
+  },
+  "Lily_Nightmare Blend": {
+    "name": "Nightmare Blend",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Lily(Woven Phantasm)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "castResources": {
+      "energy": 2.5,
+      "concerto": 8
+    },
+    "hitResources": {
+      "tune": [0.7736],
+      "forte1": [130]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Woven Phantasm",
+        "label": "Woven Phantasm",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["159.05%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 32,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 40,
+    "cooldown": 13,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 30
+    },
+    "shareCooldownWith": "Reverie Blend"
+  },
+  "Lily_Reverie Blend": {
+    "name": "Reverie Blend",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Lily(Woven Phantasm)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "castResources": {
+      "energy": 2.5,
+      "concerto": 8
+    },
+    "hitResources": {
+      "tune": [0.7736],
+      "forte1": [130]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Woven Phantasm",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["159.05%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 32,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 40,
+    "cooldown": 13,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 30
+    },
+    "shareCooldownWith": "Nightmare Blend"
+  },
+  "Lily_Heavy Attack: Woven Fairytale": {
+    "name": "Heavy Attack: Woven Fairytale",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (!@Self.HasBuff(@Lily(Woven Phantasm)) && @Self.DreamPerfume >= @Self.MaxDreamPerfume)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "forte1": -300
+    },
+    "hitResources": {
+      "energy": [0.45, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78],
+      "tune": [0.1, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727],
+      "concerto": [0, 10, 0, 0, 0, 0, 10, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0],
+      "forte2": [0, 0, 38, 0, 38, 38, 0, 38, 38, 0, 38, 38, 0, 38, 38, 0, 38, 38, 0, 38]
+    },
+    "cancelTimings": [
+      {
+        "time": 140,
+        "hits": 6,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Fairytale's Finale)] IF (@Self.Sequence >= 3 && @Self.HasBuff(@Lily(Deep Dream Fragrance)))"
+      },
+      {
+        "time": 152,
+        "hits": 7,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Fairytale's Finale)] IF (@Self.Sequence >= 3)"
+      },
+      {
+        "time": 200,
+        "hits": 11,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Fairytale's Finale)] IF (@Self.Sequence < 3 && @Self.HasBuff(@Lily(Deep Dream Fragrance)))"
+      },
+      {
+        "time": 236,
+        "hits": 14,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Fairytale's Finale)] IF (@Self.Sequence < 3)"
+      }
+    ],
+    "hitMults": ["24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 312,
+    "freezeTime": 56,
+    "freezeStart": 1,
+    "swapTiming": 57,
+    "motionStop": 57,
+    "damageTimeframe": {
+      "start": 70,
+      "end": 304
+    },
+    "hitFrames": [88, 100, 112, 124, 136, 148, 160, 172, 184, 196, 208, 220, 232, 244, 256, 268, 280, 292]
+  },
+  "Lily_Heavy Attack: Woven Phantasm": {
+    "name": "Heavy Attack: Woven Phantasm",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lily(Woven Phantasm)) && @Self.DreamPerfume >= @Self.MaxDreamPerfume)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": -300
+    },
+    "hitResources": {
+      "energy": [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6],
+      "tune": [0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333],
+      "concerto": [0, 0, 0, 10, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "forte2": [0, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24]
+    },
+    "cancelTimings": [
+      {
+        "time": 90,
+        "hits": 7,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Phantasm's End)] IF (@Self.Sequence >= 3 && @Self.HasBuff(@Lily(Deep Dream Fragrance)))"
+      },
+      {
+        "time": 120,
+        "hits": 10,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Phantasm's End)] IF (@Self.Sequence >= 3)"
+      },
+      {
+        "time": 165,
+        "hits": 14,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Phantasm's End)] IF (@Self.Sequence < 3 && @Self.HasBuff(@Lily(Deep Dream Fragrance)))"
+      },
+      {
+        "time": 225,
+        "hits": 20,
+        "triggerRule": "OnCast[@Lily(Heavy Attack: Phantasm's End)] IF (@Self.Sequence < 3)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 264,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 250
+    }
+  },
+  "Lily_Woven Healing": {
+    "name": "Woven Healing",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(2)[@Lily(Heavy Attack: Woven Fairytale)], AfterHit(7)[@Lily(Heavy Attack: Woven Fairytale)], AfterHit(4)[@Lily(Heavy Attack: Woven Phantasm)])",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lily_Deep Dream Fragrance": {
+    "name": "Deep Dream Fragrance",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lily(Heavy Attack: Woven Fairytale)], OnCast[Self, @Lily(Heavy Attack: Woven Phantasm)]) IF (@Self.HasBuff(@Lily(Deep Dream Fragrance)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Deep Dream Fragrance",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": 100
+      }
+    ]
+  },
+  "Lily_Dreambell Chime (Unspent)": {
+    "name": "Dreambell Chime (Unspent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnSwapOut[Self] IF (@Self.DreambellChime > 0)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": "@Self.DreambellChime"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": "-@Self.DreambellChime"
+      }
+    ]
+  },
+  "Lily_Heavy Attack: Fairytale's Finale": {
+    "name": "Heavy Attack: Fairytale's Finale",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.PrevAction == @Lily(Heavy Attack: Woven Fairytale))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "forte2": -300
+    },
+    "hitResources": {
+      "energy": [20],
+      "concerto": [10],
+      "tune": [0.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "hitMults": ["35.79%"],
+    "scalar": "HP",
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 46,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 97,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 98,
+    "swapTiming": 46,
+    "damageTimeframe": {
+      "start": 46,
+      "end": 46
+    }
+  },
+  "Lily_Heavy Attack: Phantasm's End": {
+    "name": "Heavy Attack: Phantasm's End",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.PrevAction == @Lily(Heavy Attack: Woven Phantasm))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "forte2": -300
+    },
+    "hitResources": {
+      "energy": [20],
+      "concerto": [10],
+      "tune": [0.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["35.79%"],
+    "scalar": "HP",
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 43,
+    "swapTiming": 16,
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Lily_Sillage": {
+    "name": "Sillage",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lily(Heavy Attack: Fairytale's Finale)], OnCast[Self, @Lily(Heavy Attack: Phantasm's End)])",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Sillage",
+        "label": "Sillage",
+        "target": "@Self",
+        "duration": 6
+      }
+    ]
+  },
+  "Lily_Woven Scent (Intro)": {
+    "name": "Woven Scent (Intro)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lily(Intro: Eternal Bloom)]",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 10
+      }
+    ]
+  },
+  "Lily_Woven Scent (Finisher)": {
+    "name": "Woven Scent (Finisher)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lily(Heavy Attack: Fairytale's Finale)], OnCast[Self, @Lily(Heavy Attack: Phantasm's End)])",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 15
+      }
+    ]
+  },
+  "Lily_Into the Dream Cradle": {
+    "name": "Into the Dream Cradle",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "castResources": {
+      "energy": -175,
+      "concerto": 20
+    },
+    "cancelTimings": [
+      {
+        "time": 302
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Slumberland",
+        "label": "Slumberland",
+        "target": "@Self",
+        "duration": 50
+      },
+      {
+        "type": "buff",
+        "name": "Lily_Cradle Lullaby",
+        "label": "Cradle Lullaby",
+        "target": "@Self",
+        "duration": 25
+      },
+      {
+        "type": "buff",
+        "name": "Lily_Eternal Bloom",
+        "label": "Eternal Bloom",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "priorityTimeline": [
+      {
+        "time": 302,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 302,
+    "cooldown": 25,
+    "freezeTime": 302,
+    "swapTiming": 302,
+    "motionStop": 302
+  },
+  "Lily_Wake Up": {
+    "name": "Wake Up",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.PrevAction == @Lily(Into the Dream Cradle))",
+    "castTypes": ["Utility"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 30,
+    "swapTiming": "@Default.SwapTime"
+  },
+  "Lily_Slumberland (Healing)": {
+    "name": "Slumberland (Healing)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTick(3) IF (@Self.HasBuff(@Lily(Slumberland)))",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lily_Dream Aroma": {
+    "name": "Dream Aroma",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnCast[Intro] IF (@Self.HasBuff(@Lily(Cradle Lullaby)) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Dream Aroma",
+        "label": "Dream Aroma",
+        "target": "@Team",
+        "duration": 25,
+        "stat": "ATK %",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 190, 0) * 0.1, 7)%",
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Lily_Dream Aroma (Return)": {
+    "name": "Dream Aroma (Return)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnSwapIn[Self] IF (@Move.Name != 'Into the Dream Cradle')",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Cradle Lullaby",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Dream Aroma",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Dream Aroma Crit Rate",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Dream Aroma Crit DMG",
+        "target": "@Team",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lily_Dream Aroma (End)": {
+    "name": "Dream Aroma (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Lily_Cradle Lullaby]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Cradle Lullaby",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Dream Aroma",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Dream Aroma Crit Rate",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Dream Aroma Crit DMG",
+        "target": "@Team",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lily_Dreamland of Flowers (Crit)": {
+    "name": "Dreamland of Flowers (Crit)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_ER Crit Rate",
+        "label": "Dreamland of Flowers",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 100, 0) * 0.5, 80)%",
+        "applyTo": ["@Lily(Heavy Attack: Fairytale's Finale)", "@Lily(Heavy Attack: Phantasm's End)", "@Lily(Intro: Eternal Bloom)"]
+      },
+      {
+        "type": "buff",
+        "name": "Lily_ER Crit DMG",
+        "label": "Dreamland of Flowers",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 100, 0), 160)%",
+        "applyTo": ["@Lily(Heavy Attack: Fairytale's Finale)", "@Lily(Heavy Attack: Phantasm's End)", "@Lily(Intro: Eternal Bloom)"]
+      }
+    ]
+  },
+  "Lily_Intro: First Bloom": {
+    "name": "Intro: First Bloom",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Lily(Eternal Bloom)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [0.86, 0.86, 0.86, 0.86],
+      "tune": [0.2734, 0.2734, 0.2734, 0.2734]
+    },
+    "cancelTimings": [
+      {
+        "time": 28
+      }
+    ],
+    "hitMults": ["54.36%", "54.36%", "54.36%", "54.36%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 44,
+    "swapTiming": 44,
+    "motionStop": 44,
+    "damageTimeframe": {
+      "start": 6,
+      "end": 28
+    },
+    "hitFrames": [16, 22]
+  },
+  "Lily_Intro: Eternal Bloom": {
+    "name": "Intro: Eternal Bloom",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 76,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Lily(Eternal Bloom)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [3.42],
+      "tune": [8.2936],
+      "forte1": [130]
+    },
+    "cancelTimings": [
+      {
+        "time": 80,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Eternal Bloom",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Slumberland",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Lily_Deep Dream Fragrance",
+        "label": "Deep Dream Fragrance",
+        "target": "@Self",
+        "duration": 8
+      }
+    ],
+    "hitMults": ["36.10%"],
+    "scalar": "HP",
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 81,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 82,
+    "swapTiming": 81,
+    "motionStop": 82,
+    "damageTimeframe": {
+      "start": 87,
+      "end": 87
+    }
+  },
+  "Lily_Outro: Blooming Fragrance": {
+    "name": "Outro: Blooming Fragrance",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Blooming Fragrance",
+        "label": "Blooming Fragrance",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Amp",
+        "value": "25%",
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Lily_Silvered Dream": {
+    "name": "Silvered Dream",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(@Lily(Sillage)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lily_Sillage",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Lily_Silvered Dream ATK",
+        "action": "set",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 190, 0) * 0.1, 7)"
+      },
+      {
+        "type": "buff",
+        "name": "Lily_Silvered Dream",
+        "label": "Silvered Dream",
+        "target": "@Active",
+        "duration": 30,
+        "stat": "CR Rate",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 190, 0) / 7, 10)%",
+        "applyTo": ["Echo"],
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Lily_Silvered Dream Crit DMG",
+        "label": "Silvered Dream",
+        "target": "@Active",
+        "duration": 30,
+        "stat": "CR DMG",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 190, 0) / 3.5, 20)%",
+        "applyTo": ["Echo"],
+        "startsOnIntro": true
+      }
+    ]
+  },
+  "Lily_Silvered Dream (Unison Boon)": {
+    "name": "Silvered Dream (Unison Boon)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnSwapIn IF (@Self.HasBuff(@Lily(Silvered Dream)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Silvered Dream (Unison Boon)",
+        "label": "Silvered Dream (Unison Boon)",
+        "target": "@Self",
+        "duration": 30,
+        "stat": "ATK %",
+        "value": "(@Self.HasBuff(@Lily(Silvered Dream)) ? @Self.Tracker(Lily_Silvered Dream ATK) * Math.min(@Self.BuffStacks(Unison Boon), 4) : 0)%",
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Lily_Sequence 1: Look, White Flowers from the Ruins of Dreams": {
+    "name": "Sequence 1: Look, White Flowers from the Ruins of Dreams",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Intro] IF (@Self.Sequence >= 1 && @Self.HasBuff(@Lily(Cradle Lullaby)) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Dream Aroma",
+        "target": "@Team"
+      }
+    ]
+  },
+  "Lily_Sequence 2: Listen, a Requiem from the Dream Cradle": {
+    "name": "Sequence 2: Listen, a Requiem from the Dream Cradle",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Intro] IF (@Self.Sequence >= 2 && @Self.HasBuff(@Lily(Cradle Lullaby)) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_Dream Aroma Crit Rate",
+        "label": "Dream Aroma",
+        "target": "@Team",
+        "duration": 25,
+        "stat": "CR Rate",
+        "value": "2%",
+        "stacks": 2,
+        "maxStacks": 4
+      },
+      {
+        "type": "buff",
+        "name": "Lily_Dream Aroma Crit DMG",
+        "label": "Dream Aroma",
+        "target": "@Team",
+        "duration": 25,
+        "stat": "CR DMG",
+        "value": "6%",
+        "stacks": 2,
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Lily_Sequence 3: May Your Soul Wander No More (Start)": {
+    "name": "Sequence 3: May Your Soul Wander No More (Start)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 170
+      }
+    ]
+  },
+  "Lily_Sequence 3: May Your Soul Wander No More (Intro)": {
+    "name": "Sequence 3: May Your Soul Wander No More (Intro)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Lily(Intro: Eternal Bloom)] IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 170
+      }
+    ]
+  },
+  "Lily_Sequence 3: May Your Soul Wander No More (Liberation)": {
+    "name": "Sequence 3: May Your Soul Wander No More (Liberation)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lily(Into the Dream Cradle)] IF (@Self.Sequence >= 3)",
+    "cooldown": 25,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 10
+      }
+    ]
+  },
+  "Lily_Sequence 3: May Your Soul Wander No More (Finisher)": {
+    "name": "Sequence 3: May Your Soul Wander No More (Finisher)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lily(Heavy Attack: Fairytale's Finale)], AfterHit(1)[@Lily(Heavy Attack: Phantasm's End)]) IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": 10
+      }
+    ]
+  },
+  "Lily_Sequence 3: May Your Soul Wander No More (Dreambell Chime)": {
+    "name": "Sequence 3: May Your Soul Wander No More (Dreambell Chime)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_S3 Fairytale Chime",
+        "label": "May Your Soul Wander No More",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Forte Buildup Rate",
+        "value": "163.2%",
+        "applyTo": ["@Lily(Heavy Attack: Woven Fairytale)"]
+      },
+      {
+        "type": "buff",
+        "name": "Lily_S3 Phantasm Chime",
+        "label": "May Your Soul Wander No More",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Forte Buildup Rate",
+        "value": "108.34%",
+        "applyTo": ["@Lily(Heavy Attack: Woven Phantasm)"]
+      }
+    ]
+  },
+  "Lily_Sequence 3: May Your Soul Wander No More (Concerto)": {
+    "name": "Sequence 3: May Your Soul Wander No More (Concerto)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(2)[@Lily(Heavy Attack: Woven Fairytale)], AfterHit(7)[@Lily(Heavy Attack: Woven Fairytale)], AfterHit(1)[@Lily(Heavy Attack: Woven Phantasm)], AfterHit(4)[@Lily(Heavy Attack: Woven Phantasm)]) IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 5
+      }
+    ]
+  },
+  "Lily_Sequence 6: May My Reverie Never End": {
+    "name": "Sequence 6: May My Reverie Never End",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lily_S6 Finisher DMG",
+        "label": "May My Reverie Never End",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "100%",
+        "applyTo": ["@Lily(Heavy Attack: Fairytale's Finale)", "@Lily(Heavy Attack: Phantasm's End)"]
+      },
+      {
+        "type": "buff",
+        "name": "Lily_S6 Eternal Bloom DMG",
+        "label": "May My Reverie Never End",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "700%",
+        "applyTo": ["@Lily(Intro: Eternal Bloom)"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Bloodpacts Pledge_Harmonious Vibrancy (Heal)": {
+    "name": "Harmonious Vibrancy (Heal)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Heal]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Harmonious Vibrancy Skill DMG Bonus",
+        "label": "Harmonious Vibrancy",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Skill DMG Bonus",
+        "value": "10%/14%/18%/22%/26%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Bloodpacts Pledge_Harmonious Vibrancy (Unbound Flow)": {
+    "name": "Harmonious Vibrancy (Unbound Flow)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Rover (Aero)(Unbound Flow)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Harmonious Vibrancy Aero DMG Amp",
+        "label": "Harmonious Vibrancy",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "Aero DMG Amp",
+        "value": "10%/14%/18%/22%/26%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

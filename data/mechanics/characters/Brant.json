@@ -1,0 +1,1003 @@
+{
+  "Brant_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.75],
+      "concerto": [1.5],
+      "tune": [0.2392],
+      "forte1": ["(1.3 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "hitMults": ["50.53%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 19,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    }
+  },
+  "Brant_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Brant(Basic Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.75, 0.75],
+      "concerto": [1.5, 1.5],
+      "tune": [0.24, 0.24],
+      "forte1": ["(1.31 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.31 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 24
+      }
+    ],
+    "hitMults": ["50.70%", "50.70%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 37,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 9,
+      "end": 24
+    }
+  },
+  "Brant_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Brant(Basic Attack 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.33, 0.33, 0.33, 0.49, 0.49],
+      "concerto": [0.66, 0.66, 0.66, 0.98, 0.98],
+      "tune": [0.1044, 0.1044, 0.1044, 0.1566, 0.1566],
+      "forte1": ["(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.85 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.85 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "hitMults": ["22.06%", "22.06%", "22.06%", "33.08%", "33.08%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 13,
+      "end": 46
+    },
+    "hitFrames": [19, 25, 38]
+  },
+  "Brant_Basic Attack 4": {
+    "name": "Basic Attack 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Brant(Basic Attack 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.42, 0.34, 0.34, 0.34, 0.34, 0.34],
+      "concerto": [0.83, 0.67, 0.67, 0.67, 0.67, 0.67],
+      "tune": [0.1326, 0.1061, 0.1061, 0.1061, 0.1061, 0.1061],
+      "forte1": ["(0.72 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 52,
+        "hits": 6
+      }
+    ],
+    "hitMults": ["28.02%", "22.42%", "22.42%", "22.42%", "22.42%", "22.42%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 65
+    },
+    "hitFrames": [52, 55, 59, 62]
+  },
+  "Brant_Heavy Attack": {
+    "name": "Heavy Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [2.93],
+      "concerto": [5.85],
+      "tune": [0.9352],
+      "forte1": ["(7.25 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["197.55%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 47,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    }
+  },
+  "Brant_Rhapsodic Riff": {
+    "name": "Rhapsodic Riff",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Basic Attack 2), @Self.PrevAction == @Brant(Basic Attack 4), @Self.PrevAction == @Brant(Mid-air Attack 4)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [2.5],
+      "concerto": [5],
+      "tune": [0.8],
+      "forte1": ["(6.2 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "hitMults": ["168.99%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 60,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 66,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 53,
+      "end": 53
+    }
+  },
+  "Brant_Mid-air Attack 1": {
+    "name": "Mid-air Attack 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Brant(Interlude Applause)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.82],
+      "concerto": [3.64],
+      "tune": [0.5816],
+      "forte1": ["(4.51 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 13
+      }
+    ],
+    "hitMults": ["122.86%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 16,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 13,
+      "end": 13
+    }
+  },
+  "Brant_Mid-air Attack 1 (Charged)": {
+    "name": "Mid-air Attack 1 (Charged)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Brant(Interlude Applause)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.82, 0.5, 0.74, 0.62, 0.62, 0.62, 0.62, 0.62, 0.62],
+      "concerto": [3.64, 0.99, 1.48, 1.23, 1.23, 1.23, 1.23, 1.23, 1.23],
+      "tune": [0.5816, 0.1574, 0.236, 0.1967, 0.1967, 0.1967, 0.1967, 0.1967, 0.1967],
+      "forte1": ["(4.51 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.22 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.83 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 146
+      }
+    ],
+    "hitMults": ["122.86%", "33.25%", "49.87%", "41.56%", "41.56%", "41.56%", "41.56%", "41.56%", "41.56%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 146,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 155,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 13,
+      "end": 146
+    },
+    "hitFrames": [51, 66, 86, 96, 109, 121, 133]
+  },
+  "Brant_Mid-air Attack 2": {
+    "name": "Mid-air Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 1), @Self.PrevAction == @Brant(Mid-air Attack 1 (Flip))) || @Self.HasBuff(@Brant(Interlude Applause)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.26, 1.26],
+      "concerto": [2.52, 2.52],
+      "tune": [0.402, 0.402],
+      "forte1": ["(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Brant_Interlude Applause",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["84.92%", "84.92%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 54,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 27,
+      "end": 46
+    }
+  },
+  "Brant_Mid-air Attack 2 (Charged)": {
+    "name": "Mid-air Attack 2 (Charged)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 1), @Self.PrevAction == @Brant(Mid-air Attack 1 (Flip))) || @Self.HasBuff(@Brant(Interlude Applause)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.26, 1.26, 0.49, 0.49, 0.49, 0.49, 0.49, 0.49],
+      "concerto": [2.52, 2.52, 0.98, 0.98, 0.98, 0.98, 0.98, 0.98],
+      "tune": [0.402, 0.402, 0.1556, 0.1556, 0.1556, 0.1556, 0.1556, 0.1556],
+      "forte1": ["(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 106
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Brant_Interlude Applause",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["84.92%", "84.92%", "32.87%", "32.87%", "32.87%", "32.87%", "32.87%", "32.87%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 106,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 114,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 27,
+      "end": 106
+    },
+    "hitFrames": [46, 56, 65, 75, 86, 96]
+  },
+  "Brant_Mid-air Attack 3": {
+    "name": "Mid-air Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 2), @Self.PrevAction == @Brant(Mid-air Attack 2 (Flip))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42, 0.42, 0.42, 0.42],
+      "concerto": [0.84, 0.84, 0.84, 0.84, 0.84, 0.84],
+      "tune": [0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333],
+      "forte1": ["(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 44
+      }
+    ],
+    "hitMults": ["28.17%", "28.17%", "28.17%", "28.17%", "28.17%", "28.17%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 44
+    }
+  },
+  "Brant_Mid-air Attack 4": {
+    "name": "Mid-air Attack 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Brant(Mid-air Attack 3 (Flip)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.51, 0.38, 0.38, 0.38, 1.13],
+      "concerto": [3.01, 0.76, 0.76, 0.76, 2.26],
+      "tune": [0.4806, 0.1202, 0.1202, 0.1202, 0.3605],
+      "forte1": ["(3.73 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.8 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 42,
+        "hits": 5
+      }
+    ],
+    "hitMults": ["101.53%", "25.39%", "25.39%", "25.39%", "76.15%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 73,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 42,
+      "end": 91
+    },
+    "hitFrames": [66, 71, 76],
+    "stanceResult": "Grounded"
+  },
+  "Brant_Mid-air Attack 1 (Flip)": {
+    "name": "Mid-air Attack 1 (Flip)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 1), @Self.PrevAction == @Brant(Mid-air Attack 1 (Charged))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.5, 0.88],
+      "concerto": [1, 1.75],
+      "tune": [0.16, 0.28],
+      "forte1": ["(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["33.80%", "59.15%"],
+    "input": "Basic",
+    "inputType": "Release",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 31,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "Brant_Mid-air Attack 2 (Flip)": {
+    "name": "Mid-air Attack 2 (Flip)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 2), @Self.PrevAction == @Brant(Mid-air Attack 2 (Charged))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.5, 0.88],
+      "concerto": [1, 1.75],
+      "tune": [0.16, 0.28],
+      "forte1": ["(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["33.80%", "59.15%"],
+    "input": "Basic",
+    "inputType": "Release",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 29,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "Brant_Mid-air Attack 3 (Flip)": {
+    "name": "Mid-air Attack 3 (Flip)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Brant(Mid-air Attack 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.5, 0.88],
+      "concerto": [1, 1.75],
+      "tune": [0.16, 0.28],
+      "forte1": ["(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["33.80%", "59.15%"],
+    "input": "Basic",
+    "inputType": "Release",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 29,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "Brant_Anchors Aweigh!": {
+    "name": "Anchors Aweigh!",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.Bravo < 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [4.31, 2.87],
+      "tune": [0.6096, 0.4064],
+      "forte1": ["(4.73 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.15 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 23
+      }
+    ],
+    "hitMults": ["200.35%", "133.57%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 40,
+    "cooldown": 4,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 9,
+      "end": 23
+    },
+    "stanceResult": "Midair"
+  },
+  "Brant_Plunging Attack": {
+    "name": "Plunging Attack",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.Bravo < 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.55],
+      "concerto": [3.1],
+      "tune": [0.496],
+      "forte1": ["(3.83 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 32
+      }
+    ],
+    "hitMults": ["104.78%"],
+    "input": "Skill",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 32,
+      "end": 32
+    },
+    "stanceResult": "Grounded"
+  },
+  "Brant_Returned from Ashes": {
+    "name": "Returned from Ashes",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.Bravo >= 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "castResources": {
+      "concerto": 20,
+      "forte1": -100
+    },
+    "hitResources": {
+      "energy": [0.75, 0.75, 1.5, 3, 3, 21],
+      "concerto": [0.75, 0.75, 1.5, 3, 3, 21],
+      "tune": [0.158, 0.158, 0.316, 0.632, 0.632, 4.424]
+    },
+    "cancelTimings": [
+      {
+        "time": 115
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Shield",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["47.22%", "47.22%", "94.44%", "188.87%", "188.87%", "1322.09%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 138,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 15,
+      "end": 115
+    },
+    "hitFrames": [29, 49, 107, 110],
+    "stanceResult": "Grounded"
+  },
+  "Brant_Waves of Acclaims": {
+    "name": "Waves of Acclaims",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (Math.floor(Math.round(@Self.Bravo * 100) / 2500) > @Self.Tracker(Brant_Bravo Quarters))",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Brant_Bravo Quarters",
+        "action": "set",
+        "value": "Math.floor(Math.round(@Self.Bravo * 100) / 2500)"
+      }
+    ]
+  },
+  "Brant_Waves of Acclaims (Bravo Spent)": {
+    "name": "Waves of Acclaims (Bravo Spent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Brant(Returned from Ashes)]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Brant_Bravo Quarters",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Brant_Theatrical Moment": {
+    "name": "Theatrical Moment",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (!@Self.HasBuff(@Brant(Aflame)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_Theatrical Moment",
+        "label": "Theatrical Moment",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 150, 0) * 12, 1560)"
+      }
+    ]
+  },
+  "Brant_\"My\" Moment": {
+    "name": "\"My\" Moment",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Brant(Aflame)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_My Moment",
+        "label": "\"My\" Moment",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 150, 0) * 20, 2600)"
+      }
+    ]
+  },
+  "Brant_Trial by Fire and Tide": {
+    "name": "Trial by Fire and Tide",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_Trial by Fire and Tide",
+        "label": "Trial by Fire and Tide",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "15%"
+      }
+    ]
+  },
+  "Brant_To the Horizon": {
+    "name": "To the Horizon",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "energy": -175,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [0.6, 0.6, 0.6, 0.6, 2.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 5
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["85.06%", "85.06%", "85.06%", "85.06%", "340.21%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 236,
+    "cooldown": 24,
+    "freezeTime": 236,
+    "swapTiming": 236,
+    "motionStop": 144,
+    "damageTimeframe": {
+      "start": 120,
+      "end": 146
+    },
+    "hitFrames": [125, 130, 135]
+  },
+  "Brant_Aflame": {
+    "name": "Aflame",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Brant(To the Horizon)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_Aflame",
+        "label": "Aflame",
+        "target": "@Self",
+        "duration": 12,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Brant_Aflame (End)": {
+    "name": "Aflame (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Brant(Returned from Ashes)]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Brant_Aflame",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Brant_Intro: Applaud for Me!": {
+    "name": "Intro: Applaud for Me!",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 40,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "tune": [0.96, 0.24],
+      "forte1": [20, 5]
+    },
+    "cancelTimings": [
+      {
+        "time": 89
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_Interlude Applause",
+        "label": "Interlude Applause",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1,
+        "removeOnSwap": true
+      }
+    ],
+    "hitMults": ["202.79%", "50.70%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 108,
+    "swapTiming": 107,
+    "motionStop": 71,
+    "damageTimeframe": {
+      "start": 77,
+      "end": 89
+    },
+    "stanceResult": "Midair"
+  },
+  "Brant_Outro: The Course is Set!": {
+    "name": "Outro: The Course is Set!",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_The Course is Set! Fusion DMG",
+        "label": "The Course is Set!",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Fusion DMG Amp",
+        "value": "20%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Brant_The Course is Set! Skill DMG",
+        "label": "The Course is Set!",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Skill DMG Amp",
+        "value": "25%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Brant_Sequence 1: By Currents and Winds": {
+    "name": "Sequence 1: By Currents and Winds",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Brant(Intro: Applaud for Me!)], OnCast[Self, @Brant(Mid-air Attack 1 (Flip))], OnCast[Self, @Brant(Mid-air Attack 2 (Flip))], OnCast[Self, @Brant(Mid-air Attack 3 (Flip))]) IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_S1 DMG",
+        "label": "By Currents and Winds",
+        "target": "@Self",
+        "duration": 5,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Brant_Sequence 2: For Smiles and Cheers": {
+    "name": "Sequence 2: For Smiles and Cheers",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_S2 Crit Rate",
+        "label": "For Smiles and Cheers",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "30%",
+        "applyTo": ["@Brant(Mid-air Attack 1)", "@Brant(Mid-air Attack 2)", "@Brant(Mid-air Attack 3)", "@Brant(Mid-air Attack 4)", "@Brant(Mid-air Attack 1 (Charged))", "@Brant(Mid-air Attack 2 (Charged))", "@Brant(Mid-air Attack 1 (Flip))", "@Brant(Mid-air Attack 2 (Flip))", "@Brant(Mid-air Attack 3 (Flip))", "@Brant(Returned from Ashes)"]
+      }
+    ]
+  },
+  "Brant_Sequence 2: For Smiles and Cheers (Outro)": {
+    "name": "Sequence 2: For Smiles and Cheers (Outro)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Brant(Outro: The Course is Set!)] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_S2 Blasts",
+        "label": "For Smiles and Cheers",
+        "target": "@Self",
+        "duration": 20,
+        "stacks": 2,
+        "maxStacks": 2
+      }
+    ]
+  },
+  "Brant_For Smiles and Cheers (Blast) (Trigger)": {
+    "name": "For Smiles and Cheers (Blast) (Trigger)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Skill] IF (@Self.HasBuff(@Brant(S2 Blasts)) && @Active.Name != @Self.Name)",
+    "cooldown": 1,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Brant_For Smiles and Cheers (Blast) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Brant_For Smiles and Cheers (Blast)": {
+    "name": "For Smiles and Cheers (Blast)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Brant_For Smiles and Cheers (Blast) Trigger]",
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitMults": ["440.00%"],
+    "damageTimeframe": {
+      "start": 3,
+      "end": 3
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Brant_S2 Blasts",
+        "target": "@Self",
+        "value": 1
+      }
+    ]
+  },
+  "Brant_Sequence 3: Through Storms I Sail": {
+    "name": "Sequence 3: Through Storms I Sail",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_S3 Mult",
+        "label": "Through Storms I Sail",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "42%",
+        "applyTo": ["@Brant(Returned from Ashes)"]
+      }
+    ]
+  },
+  "Brant_Sequence 4: To Freedom I Sing": {
+    "name": "Sequence 4: To Freedom I Sing",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Brant(Returned from Ashes)] IF (@Self.Sequence >= 4)",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Brant_Sequence 5: All the World's an Actor's Stage": {
+    "name": "Sequence 5: All the World's an Actor's Stage",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic] IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_S5 Basic DMG",
+        "label": "All the World's an Actor's Stage",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "Basic DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Brant_Sequence 6: All the World's a Captain's Carnevale": {
+    "name": "Sequence 6: All the World's a Captain's Carnevale",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Brant_S6 Mult",
+        "label": "All the World's a Captain's Carnevale",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "30%",
+        "applyTo": ["@Brant(Mid-air Attack 1)", "@Brant(Mid-air Attack 2)", "@Brant(Mid-air Attack 3)", "@Brant(Mid-air Attack 4)", "@Brant(Mid-air Attack 1 (Charged))", "@Brant(Mid-air Attack 2 (Charged))", "@Brant(Mid-air Attack 1 (Flip))", "@Brant(Mid-air Attack 2 (Flip))", "@Brant(Mid-air Attack 3 (Flip))"]
+      }
+    ]
+  },
+  "Brant_All the World's a Captain's Carnevale (Blast)": {
+    "name": "All the World's a Captain's Carnevale (Blast)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Brant(Returned from Ashes)] IF (@Self.Sequence >= 6)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitMults": ["804.59%"],
+    "damageTimeframe": {
+      "start": 158,
+      "end": 158
+    }
+  }
+}

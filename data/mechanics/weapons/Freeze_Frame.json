@@ -1,0 +1,48 @@
+{
+  "Freeze Frame_Light's Offering (ATK)": {
+    "name": "Light's Offering (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Light's Offering ATK %",
+        "label": "Light's Offering",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Freeze Frame_Light's Offering (Glacio Chafe)": {
+    "name": "Light's Offering (Glacio Chafe)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Light's Offering Glacio DMG Bonus",
+        "label": "Light's Offering",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "Glacio DMG Bonus",
+        "value": "30%/37.5%/45%/52.5%/60%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Light's Offering Team ATK",
+        "label": "Light's Offering",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "ATK %",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

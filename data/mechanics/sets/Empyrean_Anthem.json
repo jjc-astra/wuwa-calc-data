@@ -1,0 +1,53 @@
+{
+  "Empyrean Anthem_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Empyrean Anthem 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "10%"
+      }
+    ]
+  },
+  "Empyrean Anthem_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Empyrean Anthem 5-pc",
+        "label": "Empyrean Anthem",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "80%",
+        "applyTo": ["Coordinated"],
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Empyrean Anthem_5-pc Effect (Coordinated Attack)": {
+    "name": "5-pc Effect (Coordinated Attack)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Coordinated]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Empyrean Anthem 5-pc ATK",
+        "label": "Empyrean Anthem",
+        "target": "@Active",
+        "duration": 4,
+        "stat": "ATK %",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

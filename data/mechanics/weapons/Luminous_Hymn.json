@@ -1,0 +1,67 @@
+{
+  "Luminous Hymn_Homebuilder's Anthem (ATK)": {
+    "name": "Homebuilder's Anthem (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Homebuilder's Anthem ATK %",
+        "label": "Homebuilder's Anthem",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Luminous Hymn_Homebuilder's Anthem (Spectro Frazzle)": {
+    "name": "Homebuilder's Anthem (Spectro Frazzle)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(Spectro Frazzle))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Homebuilder's Anthem Basic DMG Bonus",
+        "label": "Homebuilder's Anthem",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Basic DMG Bonus",
+        "value": "14%/17.5%/21%/24.5%/28%",
+        "maxStacks": 3
+      },
+      {
+        "type": "buff",
+        "name": "Homebuilder's Anthem Heavy DMG Bonus",
+        "label": "Homebuilder's Anthem",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Heavy DMG Bonus",
+        "value": "14%/17.5%/21%/24.5%/28%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Luminous Hymn_Homebuilder's Anthem (Outro)": {
+    "name": "Homebuilder's Anthem (Outro)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Homebuilder's Anthem Spectro Frazzle DMG Amp",
+        "label": "Homebuilder's Anthem",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Spectro Frazzle DMG Amp",
+        "value": "30%/37.5%/45%/52.5%/60%",
+        "maxStacks": 1,
+        "applyTo": ["Spectro Frazzle"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,952 @@
+{
+  "format": 2,
+  "hash": "b14366e2d4a3109c",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "アント・クラッシャー",
+  "team": [
+    {
+      "index": 0,
+      "character": "Hsin",
+      "sequence": 0,
+      "mode": "mode2",
+      "weapon": "Blooming Jadehaven",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Heart of Sworn Vigil",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reminiscence - Suhsin the Inevitable",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Rover (Electro)",
+      "sequence": 2,
+      "mode": "None",
+      "weapon": "Emerald of Genesis",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flash of Electric Reflection",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Soulfrayer",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Buling",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Variation",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 67519.1393442623,
+      "firstLoopDps": 72427.16710182767,
+      "avgLoopDps": 72528.4725848564,
+      "twoMinDps": 65401.208333333336
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 1347143
+          },
+          {
+            "label": "Rover (Electro)",
+            "dmg": 190462
+          },
+          {
+            "label": "Buling",
+            "dmg": 25685
+          },
+          {
+            "label": "System",
+            "dmg": 21489
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Skill",
+              "dmg": 1113810
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18128
+            },
+            {
+              "castType": "Basic",
+              "dmg": 94383
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31485
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 7848
+            },
+            {
+              "castType": "Electro Flare",
+              "dmg": 81489
+            }
+          ],
+          "Rover (Electro)": [
+            {
+              "castType": "Intro",
+              "dmg": 6445
+            },
+            {
+              "castType": "Basic",
+              "dmg": 23738
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13122
+            },
+            {
+              "castType": "Skill",
+              "dmg": 92785
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 54372
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Basic",
+              "dmg": 5000
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1747
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1713
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 2773
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 14452
+            }
+          ]
+        },
+        "fieldTime": {
+          "Hsin": 11.55,
+          "Buling": 5.366666666666666,
+          "Rover (Electro)": 7.483333333333333
+        },
+        "duration": 24.4
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 1481523
+          },
+          {
+            "label": "Rover (Electro)",
+            "dmg": 224732
+          },
+          {
+            "label": "Buling",
+            "dmg": 41564
+          },
+          {
+            "label": "System",
+            "dmg": 38800
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Liberation",
+              "dmg": 23430
+            },
+            {
+              "castType": "Outro",
+              "dmg": 9454
+            },
+            {
+              "castType": "Basic",
+              "dmg": 98331
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18128
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1107837
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31485
+            },
+            {
+              "castType": "Electro Flare",
+              "dmg": 192858
+            }
+          ],
+          "Rover (Electro)": [
+            {
+              "castType": "Intro",
+              "dmg": 8701
+            },
+            {
+              "castType": "Basic",
+              "dmg": 27872
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15405
+            },
+            {
+              "castType": "Skill",
+              "dmg": 108926
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 63828
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Liberation",
+              "dmg": 22281
+            },
+            {
+              "castType": "Intro",
+              "dmg": 2958
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7448
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3015
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1970
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3892
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 6.7,
+          "Rover (Electro)": 7.483333333333333,
+          "Hsin": 11.35
+        },
+        "duration": 25.533333333333335
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 1481523
+          },
+          {
+            "label": "Rover (Electro)",
+            "dmg": 224732
+          },
+          {
+            "label": "Buling",
+            "dmg": 41564
+          },
+          {
+            "label": "System",
+            "dmg": 41386.666666666664
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Liberation",
+              "dmg": 23430
+            },
+            {
+              "castType": "Outro",
+              "dmg": 9454
+            },
+            {
+              "castType": "Basic",
+              "dmg": 98331
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18128
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1107837
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31485
+            },
+            {
+              "castType": "Electro Flare",
+              "dmg": 192858
+            }
+          ],
+          "Rover (Electro)": [
+            {
+              "castType": "Intro",
+              "dmg": 8701
+            },
+            {
+              "castType": "Basic",
+              "dmg": 27872
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15405
+            },
+            {
+              "castType": "Skill",
+              "dmg": 108926
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 63828
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Liberation",
+              "dmg": 22281
+            },
+            {
+              "castType": "Intro",
+              "dmg": 2958
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7448
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3015
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1970
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3892
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 6.7,
+          "Rover (Electro)": 7.483333333333333,
+          "Hsin": 11.35
+        },
+        "duration": 25.53333333333333
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 6148145
+          },
+          {
+            "label": "Rover (Electro)",
+            "dmg": 1089390
+          },
+          {
+            "label": "Buling",
+            "dmg": 190929
+          },
+          {
+            "label": "System",
+            "dmg": 168929
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Skill",
+              "dmg": 4689414
+            },
+            {
+              "castType": "Intro",
+              "dmg": 90640
+            },
+            {
+              "castType": "Basic",
+              "dmg": 419067
+            },
+            {
+              "castType": "Echo",
+              "dmg": 157425
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 93720
+            },
+            {
+              "castType": "Electro Flare",
+              "dmg": 660063
+            },
+            {
+              "castType": "Outro",
+              "dmg": 37816
+            }
+          ],
+          "Rover (Electro)": [
+            {
+              "castType": "Intro",
+              "dmg": 41249
+            },
+            {
+              "castType": "Basic",
+              "dmg": 135226
+            },
+            {
+              "castType": "Echo",
+              "dmg": 74742
+            },
+            {
+              "castType": "Skill",
+              "dmg": 528489
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 309684
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Basic",
+              "dmg": 34792
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13807
+            },
+            {
+              "castType": "Echo",
+              "dmg": 9593
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18341
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 102564
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11832
+            }
+          ]
+        },
+        "fieldTime": {
+          "Hsin": 50.416666666666664,
+          "Buling": 32.166666666666664,
+          "Rover (Electro)": 37.416666666666664
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

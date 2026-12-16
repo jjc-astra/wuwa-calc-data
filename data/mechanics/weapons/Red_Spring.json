@@ -1,0 +1,59 @@
+{
+  "Red Spring_Beyond the Cycle (ATK)": {
+    "name": "Beyond the Cycle (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Beyond the Cycle ATK %",
+        "label": "Beyond the Cycle",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Red Spring_Beyond the Cycle (Basic Attack)": {
+    "name": "Beyond the Cycle (Basic Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic]",
+    "cooldown": 1,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Beyond the Cycle Basic DMG Bonus",
+        "label": "Beyond the Cycle",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "Basic DMG Bonus",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Red Spring_Beyond the Cycle (Concerto)": {
+    "name": "Beyond the Cycle (Concerto)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Partial Concerto Consumed]",
+    "cooldown": 1,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Beyond the Cycle Concerto Basic DMG",
+        "label": "Beyond the Cycle",
+        "target": "@Equipper",
+        "duration": 10,
+        "stat": "Basic DMG Bonus",
+        "value": "40%/50%/60%/70%/80%",
+        "removeOnSwap": true,
+        "maxStacks": 1
+      }
+    ]
+  }
+}

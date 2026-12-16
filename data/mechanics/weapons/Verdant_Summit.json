@@ -1,0 +1,38 @@
+{
+  "Verdant Summit_Swordsworn (DMG Bonus)": {
+    "name": "Swordsworn (DMG Bonus)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Swordsworn DMG Bonus",
+        "label": "Swordsworn",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Verdant Summit_Swordsworn (Heavy DMG)": {
+    "name": "Swordsworn (Heavy DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Liberation])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Swordsworn Heavy DMG Bonus",
+        "label": "Swordsworn",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "Heavy DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 2
+      }
+    ]
+  }
+}

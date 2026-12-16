@@ -8,24 +8,7 @@
     "hitResources": {
       "energy": [0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23, 0.23]
     },
-    "hitMults": [
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%",
-      "17.10%"
-    ],
+    "hitMults": ["17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%", "17.10%"],
     "scalar": "ATK",
     "input": "Echo",
     "priority": "@Default.EchoPriority",
@@ -36,6 +19,28 @@
       "start": 15,
       "end": 60
     }
+  },
+  "NM Adam Smasher_Attack (Lucy)": {
+    "name": "NM Adam Smasher (Lucy)",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [3.8]
+    },
+    "hitMults": ["273.60%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 15,
+      "end": 60
+    },
+    "triggerRule": "IF (@Self.Name == 'Lucy')"
   },
   "NM Adam Smasher_Main Slot": {
     "name": "NM Adam Smasher_Main Slot",

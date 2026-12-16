@@ -1,0 +1,960 @@
+{
+  "Phoebe_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1],
+      "concerto": [1.99],
+      "tune": [0.3184]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["29.53%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 26,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Phoebe_Chamuel's Star 1": {
+    "name": "Chamuel's Star 1",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1],
+      "concerto": [1.99],
+      "tune": [0.3184]
+    },
+    "cancelTimings": [
+      {
+        "time": 18
+      }
+    ],
+    "hitMults": ["59.35%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 22,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 18
+    }
+  },
+  "Phoebe_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Phoebe(Basic Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.6, 0.74],
+      "concerto": [1.2, 1.47],
+      "tune": [0.192, 0.2347]
+    },
+    "cancelTimings": [
+      {
+        "time": 26
+      }
+    ],
+    "hitMults": ["22.37%", "27.34%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 33,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 26
+    }
+  },
+  "Phoebe_Chamuel's Star 2": {
+    "name": "Chamuel's Star 2",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)) && @Self.PrevAction == @Phoebe(Chamuel's Star 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.67, 0.67],
+      "concerto": [1.34, 1.34],
+      "tune": [0.2134, 0.2134]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["39.77%", "39.77%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority + 1",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 32,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 120
+    }
+  },
+  "Phoebe_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Phoebe(Basic Attack 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.37],
+      "concerto": [0.73, 0.73, 0.73, 0.73, 0.73, 0.73, 0.73, 0.73],
+      "tune": [0.1164, 0.1164, 0.1164, 0.1164, 0.1164, 0.1164, 0.1164, 0.1164]
+    },
+    "cancelTimings": [
+      {
+        "time": 36,
+        "hits": 8
+      }
+    ],
+    "hitMults": ["14.24%", "14.24%", "14.24%", "14.24%", "14.24%", "14.24%", "14.24%", "14.24%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 36,
+      "end": 78
+    }
+  },
+  "Phoebe_Chamuel's Star 3": {
+    "name": "Chamuel's Star 3",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)) && @Self.PrevAction == @Phoebe(Chamuel's Star 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.49, 0.49, 0.49, 0.49, 0.49, 0.49],
+      "concerto": [0.97, 0.97, 0.97, 0.97, 0.97, 0.97],
+      "tune": [0.1552, 0.1552, 0.1552, 0.1552, 0.1552, 0.1552]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 6
+      }
+    ],
+    "hitMults": ["28.93%", "28.93%", "28.93%", "28.93%", "28.93%", "28.93%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority + 1",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 61,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 36,
+      "end": 66
+    }
+  },
+  "Phoebe_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1.5, 1.5],
+      "concerto": [3, 3],
+      "tune": [0.48, 0.48]
+    },
+    "cancelTimings": [
+      {
+        "time": 62
+      }
+    ],
+    "hitMults": ["46.23%", "46.23%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 62,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 111,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 37,
+      "end": 62
+    },
+    "stanceResult": "Grounded"
+  },
+  "Phoebe_Heavy Attack": {
+    "name": "Heavy Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.7, 0.7, 0.7, 0.7],
+      "concerto": [1.39, 1.39, 1.39, 1.39],
+      "tune": [0.2218, 0.2218, 0.2218, 0.2218]
+    },
+    "cancelTimings": [
+      {
+        "time": 40,
+        "hits": 4
+      }
+    ],
+    "hitMults": ["41.35%", "41.35%", "41.35%", "41.35%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 61,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 40,
+      "end": 67
+    }
+  },
+  "Phoebe_Refracted Holy Light (Trigger)": {
+    "name": "Refracted Holy Light (Trigger)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Phoebe(Basic Attack 1)], AfterHit(1)[@Phoebe(Basic Attack 2)], AfterHit(2)[@Phoebe(Basic Attack 2)], AfterHit(1)[@Phoebe(Basic Attack 3)], AfterHit(2)[@Phoebe(Basic Attack 3)], AfterHit(3)[@Phoebe(Basic Attack 3)], AfterHit(4)[@Phoebe(Basic Attack 3)], AfterHit(5)[@Phoebe(Basic Attack 3)], AfterHit(6)[@Phoebe(Basic Attack 3)], AfterHit(7)[@Phoebe(Basic Attack 3)], AfterHit(8)[@Phoebe(Basic Attack 3)]) IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)))",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phoebe_Refracted Holy Light Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phoebe_Refracted Holy Light": {
+    "name": "Refracted Holy Light",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phoebe_Refracted Holy Light Trigger]",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitMults": ["14.92%", "14.92%"],
+    "damageTimeframe": {
+      "start": 6,
+      "end": 18
+    }
+  },
+  "Phoebe_To Where Light Shines": {
+    "name": "To Where Light Shines",
+    "category": "Resonance Skill",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "hitResources": {
+      "energy": [0.57, 0.57],
+      "concerto": [1.14, 1.14],
+      "tune": [0.336, 0.336]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Ring of Mirrors",
+        "label": "Ring of Mirrors",
+        "target": "@Self",
+        "duration": 30,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phoebe_Teleport",
+        "label": "Teleport",
+        "target": "@Self",
+        "duration": 12,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["62.63%", "62.63%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 37,
+      "end": 44
+    }
+  },
+  "Phoebe_To Where Light Shines (Teleport)": {
+    "name": "To Where Light Shines (Teleport)",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)) && @Self.HasBuff(@Phoebe(Teleport)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "hitResources": {
+      "energy": [0.57, 0.57],
+      "concerto": [1.14, 1.14],
+      "tune": [0.336, 0.336]
+    },
+    "cancelTimings": [
+      {
+        "time": 53,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phoebe_Teleport",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["62.63%", "62.63%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 91,
+    "cooldown": 0.7,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 53,
+      "end": 59
+    }
+  },
+  "Phoebe_Prayer": {
+    "name": "Prayer",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTick(1)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 5
+      }
+    ]
+  },
+  "Phoebe_Prayer (Start)": {
+    "name": "Prayer (Start)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 120
+      }
+    ]
+  },
+  "Phoebe_Starflash Ready": {
+    "name": "Starflash Ready",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Phoebe(Basic Attack 3)], OnCast[Self, @Phoebe(Chamuel's Star 3)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Starflash Ready",
+        "label": "Starflash Ready",
+        "target": "@Self",
+        "duration": 5,
+        "maxStacks": 1,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Phoebe_Absolution Litany": {
+    "name": "Absolution Litany",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.DivineVoice <= 0)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "concerto": 10,
+      "forte2": 60,
+      "forte1": -120
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [3.2872]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Absolution",
+        "label": "Absolution",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phoebe_Confession",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phoebe_Silent Prayer RES",
+        "target": "@Enemy",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phoebe_Silent Prayer Frazzle",
+        "target": "@Enemy",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["638.19%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 66,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 48,
+      "end": 48
+    }
+  },
+  "Phoebe_Utter Confession": {
+    "name": "Utter Confession",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.DivineVoice <= 0)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "castResources": {
+      "concerto": 40,
+      "forte2": 60,
+      "forte1": -120
+    },
+    "hitResources": {
+      "energy": [18],
+      "tune": [2.472]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Confession",
+        "label": "Confession",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phoebe_Absolution",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["187.88%"],
+    "input": "Skill",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 66,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 48,
+      "end": 48
+    }
+  },
+  "Phoebe_Heavy Attack: Starflash": {
+    "name": "Heavy Attack: Starflash",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Phoebe(Starflash Ready)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "forte2": "(@Self.HasBuff(@Phoebe(Absolution)) ? -15 : -30)"
+    },
+    "hitResources": {
+      "energy": [1.53, 1.53, 1.53],
+      "concerto": [1.38, 1.38, 1.38],
+      "tune": [0.6467, 0.6467, 0.6467]
+    },
+    "cancelTimings": [
+      {
+        "time": 28,
+        "hits": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phoebe_Starflash Ready",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["82.69%", "82.69%", "82.69%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 28,
+      "end": 40
+    }
+  },
+  "Phoebe_Spectro Frazzle (Absolution Litany / Utter Confession)": {
+    "name": "Spectro Frazzle (Absolution Litany / Utter Confession)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Phoebe(Absolution Litany)], AfterHit(1)[@Phoebe(Utter Confession)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Spectro Frazzle Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phoebe_Spectro Frazzle (Starflash)": {
+    "name": "Spectro Frazzle (Starflash)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Phoebe(Heavy Attack: Starflash)] IF (@Self.HasBuff(@Phoebe(Confession)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "stacks": 5
+      },
+      {
+        "type": "tracker",
+        "name": "Spectro Frazzle Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phoebe_Starflash (Absolution Enhancement)": {
+    "name": "Starflash (Absolution Enhancement)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Phoebe(Absolution)) && @Enemy.HasBuff(Spectro Frazzle))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Starflash Amp",
+        "label": "Absolution Enhancement",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "256%",
+        "applyTo": ["@Phoebe(Heavy Attack: Starflash)"]
+      }
+    ]
+  },
+  "Phoebe_Revelation": {
+    "name": "Revelation",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Phoebe(Absolution)) || @Self.HasBuff(@Phoebe(Confession)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Revelation",
+        "label": "Revelation",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "12%"
+      }
+    ]
+  },
+  "Phoebe_Dawn of Enlightenment": {
+    "name": "Dawn of Enlightenment",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [4.8]
+    },
+    "hitMults": ["401.60%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 220,
+    "cooldown": 25,
+    "freezeTime": 220,
+    "swapTiming": 220,
+    "motionStop": 218,
+    "damageTimeframe": {
+      "start": 186,
+      "end": 186
+    },
+    "stanceResult": "Grounded"
+  },
+  "Phoebe_Dawn of Enlightenment (Enhancements)": {
+    "name": "Dawn of Enlightenment (Enhancements)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Phoebe(Absolution)) || (@Self.HasBuff(@Phoebe(Confession)) && @Self.Sequence >= 1))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Dawn of Enlightenment Mult",
+        "label": "Status Enhancement",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "(@Self.HasBuff(@Phoebe(Absolution)) ? (@Self.Sequence >= 1 ? 480 : 255) : 90)%",
+        "applyTo": ["@Phoebe(Dawn of Enlightenment)"]
+      }
+    ]
+  },
+  "Phoebe_Spectro Frazzle (Dawn of Enlightenment)": {
+    "name": "Spectro Frazzle (Dawn of Enlightenment)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Phoebe(Dawn of Enlightenment)] IF (@Self.HasBuff(@Phoebe(Confession)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "stacks": 8
+      },
+      {
+        "type": "tracker",
+        "name": "Spectro Frazzle Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phoebe_Intro: Golden Grace": {
+    "name": "Intro: Golden Grace",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 53,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.8]
+    },
+    "cancelTimings": [
+      {
+        "time": 45
+      }
+    ],
+    "hitMults": ["198.81%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 69,
+        "priority": "@Default.SkillPriority + 5"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 98,
+    "swapTiming": 69,
+    "motionStop": 46,
+    "damageTimeframe": {
+      "start": 45,
+      "end": 45
+    }
+  },
+  "Phoebe_Outro: Attentive Heart": {
+    "name": "Outro: Attentive Heart",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Spectro", "Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "hitMults": ["66.06%", "66.06%", "66.06%", "66.06%", "66.06%", "66.06%", "66.06%", "66.06%"],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0,
+    "damageTimeframe": {
+      "start": 30,
+      "end": 135
+    }
+  },
+  "Phoebe_Attentive Heart (Absolution Enhancement)": {
+    "name": "Attentive Heart (Absolution Enhancement)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Phoebe(Absolution)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Attentive Heart Mult",
+        "label": "Absolution Enhancement",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "255%",
+        "applyTo": ["@Phoebe(Outro: Attentive Heart)"]
+      }
+    ]
+  },
+  "Phoebe_Silent Prayer": {
+    "name": "Silent Prayer",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Phoebe(Outro: Attentive Heart)] IF (@Self.HasBuff(@Phoebe(Confession)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_Silent Prayer RES",
+        "label": "Silent Prayer",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Spectro Reduce RES",
+        "value": "10%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phoebe_Silent Prayer Frazzle",
+        "label": "Silent Prayer",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Spectro Frazzle DMG Amp",
+        "value": "(@Self.Sequence >= 2 ? 220 : 100)%",
+        "maxStacks": 1,
+        "applyTo": ["Spectro Frazzle"]
+      }
+    ]
+  },
+  "Phoebe_Silent Prayer (Spectro Frazzle Interval)": {
+    "name": "Silent Prayer (Spectro Frazzle Interval)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@System(Spectro Frazzle Tick)] IF (@Enemy.HasBuff(@Phoebe(Silent Prayer Frazzle)) && @Enemy.HasBuff(Spectro Frazzle))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "extend",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "value": 0.75
+      }
+    ]
+  },
+  "Phoebe_Sequence 1: Warm Light and Bedside Wishes": {
+    "name": "Sequence 1: Warm Light and Bedside Wishes",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Phoebe(Dawn of Enlightenment)] IF (@Self.Sequence >= 1 && @Self.HasBuff(@Phoebe(Confession)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "stacks": 8
+      },
+      {
+        "type": "tracker",
+        "name": "Spectro Frazzle Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "stacks": 8
+      },
+      {
+        "type": "tracker",
+        "name": "Spectro Frazzle Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phoebe_Sequence 2: A Boat Adrift in Tears": {
+    "name": "Sequence 2: A Boat Adrift in Tears",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 2 && @Self.HasBuff(@Phoebe(Absolution)) && @Enemy.HasBuff(Spectro Frazzle))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_S2 Outro DMG Amp",
+        "label": "A Boat Adrift in Tears",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "120%",
+        "applyTo": ["@Phoebe(Outro: Attentive Heart)"]
+      }
+    ]
+  },
+  "Phoebe_Sequence 3: Daisy Wreaths and Dreams": {
+    "name": "Sequence 3: Daisy Wreaths and Dreams",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 3 && (@Self.HasBuff(@Phoebe(Absolution)) || @Self.HasBuff(@Phoebe(Confession))))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_S3 Mult",
+        "label": "Daisy Wreaths and Dreams",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "(@Self.HasBuff(@Phoebe(Absolution)) ? 91 : 249)%",
+        "applyTo": ["@Phoebe(Heavy Attack: Starflash)", "@Phoebe(Starflash (Ring of Mirrors))"]
+      }
+    ]
+  },
+  "Phoebe_Sequence 4: Ringing Bells on Wings Aloft": {
+    "name": "Sequence 4: Ringing Bells on Wings Aloft",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic] IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_S4 Spectro RES",
+        "label": "Ringing Bells on Wings Aloft",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Spectro Reduce RES",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phoebe_Sequence 5: Prayer to the Distant Light": {
+    "name": "Sequence 5: Prayer to the Distant Light",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Phoebe(Intro: Golden Grace)] IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_S5 Spectro DMG",
+        "label": "Prayer to the Distant Light",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "Spectro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phoebe_Sequence 6: Whispering Chirps in Silence": {
+    "name": "Sequence 6: Whispering Chirps in Silence",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Phoebe(To Where Light Shines)] IF (@Self.Sequence >= 6 && (@Self.HasBuff(@Phoebe(Absolution)) || @Self.HasBuff(@Phoebe(Confession))))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phoebe_S6 ATK",
+        "label": "Whispering Chirps in Silence",
+        "target": "@Self",
+        "duration": 20,
+        "stat": "ATK %",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phoebe_Starflash (Ring of Mirrors)": {
+    "name": "Starflash (Ring of Mirrors)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Phoebe(To Where Light Shines)] IF (@Self.Sequence >= 6 && (@Self.HasBuff(@Phoebe(Absolution)) || @Self.HasBuff(@Phoebe(Confession))))",
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitMults": ["82.69%", "82.69%", "82.69%"],
+    "damageTimeframe": {
+      "start": 28,
+      "end": 40
+    }
+  },
+  "Phoebe_Sequence 6: Whispering Chirps in Silence (Spectro Frazzle)": {
+    "name": "Sequence 6: Whispering Chirps in Silence (Spectro Frazzle)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Phoebe(Starflash (Ring of Mirrors))] IF (@Self.Sequence >= 6 && @Self.HasBuff(@Phoebe(Confession)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spectro Frazzle",
+        "target": "@Enemy",
+        "stacks": 5
+      },
+      {
+        "type": "tracker",
+        "name": "Spectro Frazzle Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  }
+}

@@ -18,7 +18,7 @@ without the hook (e.g. on GitHub); then it commits, and you need to pull.
 
 A submission is one file: the site's Export Rotation dialog downloads `rotations/<name>.json`, the
 rotation, the roster and target (`enemy`) as submitted, and its settings, plus a short `hash` of
-those. Set `rotationType` to `"linear"` (shown as Default) or `"quickswap"`, in the dialog or by hand; without one it shows as Optimized.
+those. Set `rotationType` to `"linear"` (shown as Default), `"optimized"` or `"quickswap"`, in the dialog or by hand; without one it shows as Unclassified, and only under Any.
 
 Everything else is generated; don't edit it by hand:
 

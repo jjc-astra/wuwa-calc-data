@@ -1,0 +1,51 @@
+{
+  "Lingering Tunes_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lingering Tunes 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "10%"
+      }
+    ]
+  },
+  "Lingering Tunes_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnTick(1.5) IF (@Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lingering Tunes 5-pc",
+        "label": "Lingering Tunes",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "5%",
+        "maxStacks": 4
+      }
+    ]
+  },
+  "Lingering Tunes_5-pc Effect (Outro)": {
+    "name": "5-pc Effect (Outro)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lingering Tunes 5-pc Outro DMG",
+        "label": "Lingering Tunes",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Outro DMG Bonus",
+        "value": "60%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

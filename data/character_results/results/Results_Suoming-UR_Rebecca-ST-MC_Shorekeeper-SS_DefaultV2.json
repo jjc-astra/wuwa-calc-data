@@ -2,7 +2,7 @@
   "format": 2,
   "hash": "4652fff428004be4",
   "build": "default",
-  "rotationType": "linear",
+  "rotationType": "optimized",
   "author": "Astrais",
   "team": [
     {
@@ -79,8 +79,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -152,7 +152,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -185,66 +185,66 @@
           "mainStat": "CR Rate",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
               "name": "ER %",
               "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -388,12 +388,12 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
               "name": "ATK %",
               "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -413,8 +413,8 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -480,7 +480,7 @@
         "percentAtk": 17.2,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 22.5,
+        "critRate": 7.5,
         "critDamage": 0,
         "energyRegen": 78,
         "healingBonus": 26.4,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 78627.78450363196,
-      "firstLoopDps": 87361.44,
-      "avgLoopDps": 87361.44,
-      "twoMinDps": 82681.3
+      "openerDps": 78290.23002421307,
+      "firstLoopDps": 87024.04,
+      "avgLoopDps": 87024.04,
+      "twoMinDps": 82323.48333333334
     },
     "contribution": {
       "opener": {
@@ -519,11 +519,11 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 425563
+            "dmg": 416892
           },
           {
             "label": "Shorekeeper",
-            "dmg": 13612
+            "dmg": 12989
           },
           {
             "label": "TuneBreak",
@@ -548,41 +548,41 @@
           "Rebecca": [
             {
               "castType": "Intro",
-              "dmg": 17789
+              "dmg": 16532
             },
             {
               "castType": "Basic",
-              "dmg": 242258
+              "dmg": 226281
             },
             {
               "castType": "Heavy",
-              "dmg": 27099
+              "dmg": 25221
             },
             {
               "castType": "Outro",
-              "dmg": 9027
+              "dmg": 8715
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 7008
+              "dmg": 6823
             },
             {
               "castType": "Skill",
-              "dmg": 1240
+              "dmg": 1155
             },
             {
               "castType": "Heavy",
-              "dmg": 1535
+              "dmg": 1435
             },
             {
               "castType": "Echo",
-              "dmg": 3829
+              "dmg": 3576
             }
           ]
         },
@@ -601,11 +601,11 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 410715
+            "dmg": 403453
           },
           {
             "label": "Shorekeeper",
-            "dmg": 34819
+            "dmg": 33646
           },
           {
             "label": "TuneBreak",
@@ -630,27 +630,27 @@
           "Rebecca": [
             {
               "castType": "Intro",
-              "dmg": 14174
+              "dmg": 13234
             },
             {
               "castType": "Basic",
-              "dmg": 226920
+              "dmg": 212253
             },
             {
               "castType": "Skill",
-              "dmg": 16532
+              "dmg": 15440
             },
             {
               "castType": "Heavy",
-              "dmg": 14591
+              "dmg": 13651
             },
             {
               "castType": "Outro",
-              "dmg": 9108
+              "dmg": 8732
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             }
           ],
           "Shorekeeper": [
@@ -660,19 +660,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5726
+              "dmg": 5293
             },
             {
               "castType": "Skill",
-              "dmg": 1905
+              "dmg": 1630
             },
             {
               "castType": "Heavy",
-              "dmg": 1200
+              "dmg": 1025
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             }
           ]
         },
@@ -691,11 +691,11 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 410715
+            "dmg": 403453
           },
           {
             "label": "Shorekeeper",
-            "dmg": 34819
+            "dmg": 33646
           },
           {
             "label": "TuneBreak",
@@ -720,27 +720,27 @@
           "Rebecca": [
             {
               "castType": "Intro",
-              "dmg": 14174
+              "dmg": 13234
             },
             {
               "castType": "Basic",
-              "dmg": 226920
+              "dmg": 212253
             },
             {
               "castType": "Skill",
-              "dmg": 16532
+              "dmg": 15440
             },
             {
               "castType": "Heavy",
-              "dmg": 14591
+              "dmg": 13651
             },
             {
               "castType": "Outro",
-              "dmg": 9108
+              "dmg": 8732
             },
             {
               "castType": "TuneHack",
-              "dmg": 129390
+              "dmg": 140143
             }
           ],
           "Shorekeeper": [
@@ -750,19 +750,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5726
+              "dmg": 5293
             },
             {
               "castType": "Skill",
-              "dmg": 1905
+              "dmg": 1630
             },
             {
               "castType": "Heavy",
-              "dmg": 1200
+              "dmg": 1025
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             }
           ]
         },
@@ -781,11 +781,11 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 2063717
+            "dmg": 2026094
           },
           {
             "label": "Shorekeeper",
-            "dmg": 152888
+            "dmg": 147573
           },
           {
             "label": "TuneBreak",
@@ -810,45 +810,45 @@
           "Rebecca": [
             {
               "castType": "Intro",
-              "dmg": 74485
+              "dmg": 69468
             },
             {
               "castType": "Basic",
-              "dmg": 1149938
+              "dmg": 1075293
             },
             {
               "castType": "Heavy",
-              "dmg": 85463
+              "dmg": 79825
             },
             {
               "castType": "Outro",
-              "dmg": 40753
+              "dmg": 39033
             },
             {
               "castType": "TuneHack",
-              "dmg": 646950
+              "dmg": 700715
             },
             {
               "castType": "Skill",
-              "dmg": 66128
+              "dmg": 61760
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 29912
+              "dmg": 27995
             },
             {
               "castType": "Skill",
-              "dmg": 8860
+              "dmg": 7675
             },
             {
               "castType": "Heavy",
-              "dmg": 6335
+              "dmg": 5535
             },
             {
               "castType": "Echo",
-              "dmg": 21441
+              "dmg": 20028
             },
             {
               "castType": "Liberation",

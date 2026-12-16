@@ -168,7 +168,13 @@
       "start": 21,
       "end": 43
     },
-    "hitFrames": [25, 29, 35, 39]
+    "hitFrames": [25, 29, 35, 39],
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 6
+      }
+    ]
   },
   "Hsin_Mid-air Attack: Answering Form": {
     "name": "Mid-air Attack: Answering Form",
@@ -462,10 +468,65 @@
     "triggerRule": "OnCast[Self, @Hsin(Formshift)] IF (@Self.Mode == 2)",
     "effects": [
       {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
         "type": "buff",
         "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 5
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
       },
       {
         "type": "buff",
@@ -492,10 +553,21 @@
     "triggerRule": "AfterHit(1)[@Hsin(Realm Protector)] IF (@Self.Mode == 2)",
     "effects": [
       {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
         "type": "buff",
         "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 1
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
       }
     ]
   },
@@ -506,10 +578,65 @@
     "triggerRule": "ANY(AfterHit(1)[@Hsin(Pillars Aligned)], AfterHit(1)[@Hsin(Stilling All Horizons)]) IF (@Self.Mode == 2)",
     "effects": [
       {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
         "type": "buff",
         "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 5
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
       }
     ]
   },
@@ -569,7 +696,13 @@
       "start": 4,
       "end": 32
     },
-    "hitFrames": [10]
+    "hitFrames": [10],
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 3
+      }
+    ]
   },
   "Hsin_Illumining Form 2": {
     "name": "Illumining Form 2",
@@ -993,10 +1126,21 @@
         "value": 1
       },
       {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
         "type": "buff",
         "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 1
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
       }
     ]
   },
@@ -1311,14 +1455,13 @@
     "name": "Resonance Mode: Electro Flare",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "OnBuffAdd[Electro Flare] IF (@Self.Mode == 2)",
+    "triggerRule": "OnStart IF (@Self.Mode == 2)",
     "effects": [
       {
-        "type": "buff",
-        "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 0,
-        "expireBehavior": "keep"
+        "type": "tracker",
+        "name": "Electro Flare Kept",
+        "action": "set",
+        "value": 1
       }
     ]
   },
@@ -1346,21 +1489,8 @@
     "name": "Heartward by Moon: Electro Flare",
     "category": "Resonance Skill",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Hsin(Heartward by Moon: Answering Form)], AfterHit(all)[@Hsin(Heartward by Moon: Illumining Form)]) IF (@Self.Mode == 2 && @Self.HeartofThunder > 0)",
+    "triggerRule": "OnTrackerAdd[Hsin_Heart of Thunder Released]",
     "dmgTypes": ["Electro Flare"],
-    "effects": [
-      {
-        "type": "tracker",
-        "name": "Hsin_Released Heart of Thunder",
-        "action": "set",
-        "value": "@Self.HeartofThunder"
-      },
-      {
-        "type": "resource",
-        "name": "forte3",
-        "value": "-@Self.HeartofThunder"
-      }
-    ],
     "hitMults": ["((@Self.Sequence >= 1 ? 42 : 35) * @Self.Tracker(Hsin_Released Heart of Thunder))%"]
   },
   "Hsin_Intro: Answering Form": {
@@ -1713,10 +1843,21 @@
     ],
     "effects": [
       {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
         "type": "buff",
         "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 1
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
       }
     ],
     "hitMults": ["7.88%", "7.88%", "7.88%", "7.88%", "126.02%"],
@@ -1754,10 +1895,21 @@
     ],
     "effects": [
       {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
         "type": "buff",
         "name": "Electro Flare",
-        "target": "@Enemy",
-        "stacks": 1
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
       }
     ],
     "hitMults": ["11.42%", "39.97%", "11.42%", "39.97%", "11.42%", "39.97%", "11.42%", "39.97%", "11.42%", "11.42%"],
@@ -1785,7 +1937,7 @@
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
-      "start": 0,
+      "start": 1,
       "end": 5
     }
   },
@@ -1815,7 +1967,7 @@
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
-      "start": 0,
+      "start": 1,
       "end": 5
     }
   },
@@ -1839,14 +1991,8 @@
         "target": "@TeamOthers",
         "duration": 30,
         "stat": "DMG Amp",
-        "value": "20%"
-      },
-      {
-        "type": "buffAction",
-        "action": "remove",
-        "name": "Hsin_Shared Light",
-        "target": "@Team",
-        "value": "ALL"
+        "value": "20%",
+        "startsOnIntro": true
       }
     ]
   },
@@ -1870,7 +2016,8 @@
         "target": "@TeamOthers",
         "duration": 20,
         "stat": "Electro DMG Amp",
-        "value": "20%"
+        "value": "20%",
+        "startsOnIntro": true
       }
     ]
   },
@@ -1887,6 +2034,22 @@
         "label": "Shared Light",
         "target": "@Self",
         "duration": "@Default.PermanentDuration"
+      }
+    ]
+  },
+  "Hsin_Herself a Thousand Lanterns (No Shared Light)": {
+    "name": "Herself a Thousand Lanterns (No Shared Light)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnSwapIn IF (@Self.HasBuff(@Hsin(Herself a Thousand Lanterns)) && !@Self.HasBuff(@Hsin(Shared Light)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hsin_Herself a Thousand Lanterns",
+        "target": "@Self",
+        "value": "ALL"
       }
     ]
   },
@@ -1959,7 +2122,7 @@
     "name": "Gleaning Simple Joys (Thunderglow)",
     "category": "Inherent Skill",
     "isPassive": true,
-    "triggerRule": "OnBuffAdd[Electro Flare] IF (@Self.Mode == 2 && !@Self.HasBuff(@Hsin(Heart Manifest)) && @Active.Name != @Self.Name)",
+    "triggerRule": "OnTrackerAdd[Electro Flare Stack] IF (@Self.Mode == 2 && !@Self.HasBuff(@Hsin(Heart Manifest)) && @Active.Name != @Self.Name)",
     "effects": [
       {
         "type": "buff",
@@ -1996,7 +2159,7 @@
         "name": "Electro Flare",
         "target": "@Enemy",
         "stacks": 16,
-        "maxStacks": 16
+        "maxStacks": "Math.min(10 + @Self.Tracker(Negative Status Stacks), 16)"
       }
     ]
   },
@@ -2104,7 +2267,7 @@
         "label": "A Dream of Return Among the Hills",
         "target": "@Self",
         "duration": 6,
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "(20 + 15 * Math.min(@Self.BuffStacks(Unison Boon), 4))%",
         "applyTo": ["@Hsin(Pillars Across Heaven)"]
       }
@@ -2174,6 +2337,59 @@
         "action": "add",
         "value": 1,
         "source": "Hsin: S6"
+      }
+    ]
+  },
+  "Hsin_Heartward by Moon: Electro Flare (Trigger)": {
+    "name": "Heartward by Moon: Electro Flare (Trigger)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Hsin(Heartward by Moon: Answering Form)], AfterHit(all)[@Hsin(Heartward by Moon: Illumining Form)]) IF (@Self.Mode == 2 && @Self.HeartofThunder > 0)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Hsin_Released Heart of Thunder",
+        "action": "set",
+        "value": "@Self.HeartofThunder"
+      },
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": "-@Self.HeartofThunder"
+      },
+      {
+        "type": "tracker",
+        "name": "Hsin_Heart of Thunder Released",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hsin_Tides of Succession (Rover: Electro)": {
+    "name": "Tides of Succession (Rover: Electro)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnCast[@Rover (Electro)(Intro: Thunderous Fury)] IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hsin_Tides of Succession (Rover)",
+        "label": "Tides of Succession",
+        "target": "@Self",
+        "duration": 30,
+        "stat": "Electro DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Hsin_Tides of Succession (Rover)",
+        "label": "Tides of Succession",
+        "target": "Rover (Electro)",
+        "duration": 30,
+        "stat": "Electro DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
       }
     ]
   }

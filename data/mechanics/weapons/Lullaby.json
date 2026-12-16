@@ -1,0 +1,106 @@
+{
+  "Lullaby_Dreamland Solace (HP)": {
+    "name": "Dreamland Solace (HP)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dreamland Solace HP",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "HP %",
+        "value": "12%/15%/18%/21%/24%"
+      }
+    ]
+  },
+  "Lullaby_Dreamland Solace (Rank)": {
+    "name": "Dreamland Solace (Rank)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lullaby Rank",
+        "action": "set",
+        "value": "1/2/3/4/5"
+      }
+    ]
+  },
+  "Lullaby_Dreamland Solace (Concerto)": {
+    "name": "Dreamland Solace (Concerto)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "target": "@Equipper",
+        "value": "8/10/12/14/16"
+      }
+    ]
+  },
+  "Lullaby_Dreamland Solace (Heavy Attack Healing)": {
+    "name": "Dreamland Solace (Heavy Attack Healing)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Heal] IF (@Active.Name == @Self.Name && @Move.CastTypes.includes('Heavy'))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Soothed Soul",
+        "label": "Soothed Soul",
+        "target": "@Team",
+        "duration": 30,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Dreamland Solace Echo DMG",
+        "target": "@Active",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Lullaby_Dreamland Solace (Unison)": {
+    "name": "Dreamland Solace (Unison)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Unison], OnTrackerAdd[Unison Response]) IF (@Self.HasBuff(Soothed Soul))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dreamland Solace ATK",
+        "target": "@Self",
+        "duration": 30,
+        "stat": "ATK %",
+        "value": "(12 + 4 * @Self.Tracker(Lullaby Rank))%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lullaby_Dreamland Solace (End)": {
+    "name": "Dreamland Solace (End)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Soothed Soul]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Dreamland Solace ATK",
+        "target": "@Team",
+        "value": "ALL"
+      }
+    ]
+  }
+}

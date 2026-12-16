@@ -1,0 +1,50 @@
+{
+  "Threnodian - Voidborne Construct_Attack": {
+    "name": "Threnodian - Voidborne Construct",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "hitResources": {
+      "energy": [0.12, 0.12, 0.12, 0.12, 0.12, 1.36]
+    },
+    "hitMults": ["21.88%", "21.88%", "21.88%", "21.88%", "21.88%", "164.16%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 33,
+      "end": 91
+    },
+    "hitFrames": [42, 51, 60, 69]
+  },
+  "Threnodian - Voidborne Construct_Main Slot": {
+    "name": "Threnodian - Voidborne Construct_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Threnodian - Voidborne Construct_Glacio DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Threnodian - Voidborne Construct_Liberation DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Liberation DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

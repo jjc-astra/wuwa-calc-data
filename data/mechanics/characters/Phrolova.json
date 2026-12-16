@@ -1,0 +1,1809 @@
+{
+  "Phrolova_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.84, 0.84],
+      "concerto": [1.68, 1.68],
+      "tune": [0.2688, 0.2688]
+    },
+    "cancelTimings": [
+      {
+        "time": 35
+      }
+    ],
+    "hitMults": ["53.45%", "53.45%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 44,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 35
+    }
+  },
+  "Phrolova_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)) && (ANY(@Self.PrevAction == @Phrolova(Basic Attack 1), @Self.PrevAction == @Phrolova(Heavy Attack)) || @Prev.Unit != @Self.Name))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [1.5],
+      "concerto": [3],
+      "tune": [0.48]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "hitMults": ["95.43%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 36,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    }
+  },
+  "Phrolova_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)) && (ANY(@Self.PrevAction == @Phrolova(Basic Attack 2), @Self.PrevAction == @Phrolova(Intro: Suite of Quietus), @Self.PrevAction == @Phrolova(Intro: Suite of Immortality))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [0.52, 0.52, 0.52, 0.52, 0.52, 0.52],
+      "concerto": [1.03, 1.03, 1.03, 1.03, 1.03, 1.03],
+      "tune": [0.1644, 0.1644, 0.1644, 0.1644, 0.1644, 0.1644]
+    },
+    "cancelTimings": [
+      {
+        "time": 30,
+        "hits": 1
+      },
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Reincarnate",
+        "label": "Reincarnate",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["32.69%", "32.69%", "32.69%", "32.69%", "32.69%", "32.69%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      }
+    ],
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 81,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 60
+    }
+  },
+  "Phrolova_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Basic"],
+    "hitResources": {
+      "energy": [2],
+      "concerto": [4],
+      "tune": [0.64]
+    },
+    "cancelTimings": [
+      {
+        "time": 48
+      }
+    ],
+    "hitMults": ["127.24%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 48,
+      "end": 48
+    },
+    "stanceResult": "Grounded"
+  },
+  "Phrolova_Heavy Attack": {
+    "name": "Heavy Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Havoc", "Heavy"],
+    "hitResources": {
+      "energy": [1.26, 1.26],
+      "concerto": [2.51, 2.51],
+      "tune": [0.4016, 0.4016]
+    },
+    "cancelTimings": [
+      {
+        "time": 49
+      }
+    ],
+    "hitMults": ["79.85%", "79.85%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 62,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 49
+    }
+  },
+  "Phrolova_Scarlet Coda": {
+    "name": "Scarlet Coda",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.VolatileNote >= 6 && !@Self.HasBuff(@Phrolova(Resolving Chord)) && !@Self.HasBuff(@Phrolova(Maestro)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "castResources": {
+      "concerto": 40
+    },
+    "hitResources": {
+      "energy": [0.35, 0.35, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 5.19],
+      "tune": [0.8307, 0.8307, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 12.4602]
+    },
+    "cancelTimings": [
+      {
+        "time": 139
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Scarlet Coda"
+      }
+    ],
+    "hitMults": ["(33.01 * (1 + 0.125 * @Self.Aftersound))%", "(33.01 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(495.10 * (1 + 0.125 * @Self.Aftersound))%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 172,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 139
+    },
+    "hitFrames": [41, 59, 66, 73, 80, 87, 95, 102, 109]
+  },
+  "Phrolova_Resolving Chord": {
+    "name": "Resolving Chord",
+    "category": "Basic Attack",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Phrolova(Scarlet Coda)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Resolving Chord",
+        "label": "Resolving Chord",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phrolova_Whispers in a Fleeting Dream": {
+    "name": "Whispers in a Fleeting Dream",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Reincarnate)) && !@Self.HasBuff(@Phrolova(Maestro)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [6.67, 6.67],
+      "tune": [0.2132, 0.2132]
+    },
+    "cancelTimings": [
+      {
+        "time": 18,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Reincarnate",
+        "label": "Reincarnate",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["105.97%", "105.97%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 32,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 34,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 48
+    }
+  },
+  "Phrolova_Movement of Fate and Finality": {
+    "name": "Movement of Fate and Finality",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Reincarnate)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "hitResources": {
+      "energy": [0.24, 0.24, 0.24, 0.24, 0.75, 0.75, 0.75],
+      "concerto": [0.75, 0.75, 0.75, 0.75, 2.34, 2.34, 2.34],
+      "tune": [0.0762, 0.0762, 0.0762, 0.0762, 0.2371, 0.2371, 0.2371]
+    },
+    "cancelTimings": [
+      {
+        "time": 2,
+        "hits": 7
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Reincarnate",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["37.88%", "37.88%", "37.88%", "37.88%", "117.83%", "117.83%", "117.83%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 92,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 67
+    },
+    "hitFrames": [14, 20, 26, 53, 60]
+  },
+  "Phrolova_Murmurs in a Haunting Dream": {
+    "name": "Murmurs in a Haunting Dream",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Reincarnate)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "hitResources": {
+      "energy": [0.15, 0.15, 0.15, 0.15, 0.3, 2.05],
+      "concerto": [0.5, 0.5, 0.5, 0.5, 1, 7],
+      "tune": [0.0467, 0.0467, 0.0467, 0.0467, 0.0934, 0.6536]
+    },
+    "cancelTimings": [
+      {
+        "time": 38,
+        "hits": 6
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Reincarnate",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["23.21%", "23.21%", "23.21%", "23.21%", "46.41%", "324.82%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 79,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 81
+    },
+    "hitFrames": [16, 22, 28, 38]
+  },
+  "Phrolova_Volatile Note - Strings": {
+    "name": "Volatile Note - Strings",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Phrolova(Basic Attack 3)], AfterHit(1)[@Phrolova(Movement of Fate and Finality)]) IF (!@Self.HasBuff(@Phrolova(Resolving Chord)))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": "(@Self.VolatileNote >= 6 ? ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 100000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 100000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 1000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 1000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 100 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 100) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 10) : (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 1 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1) * 1)))))) : @Self.Tracker(Phrolova_Volatile Notes)) * 10 + (@Self.HasBuff(@Phrolova(Accidental)) ? 3 : 1)"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": "(@Self.VolatileNote >= 6 ? 0 : 1)"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Accidental",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Phrolova_Volatile Note - Winds": {
+    "name": "Volatile Note - Winds",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Phrolova(Whispers in a Fleeting Dream)], AfterHit(1)[@Phrolova(Murmurs in a Haunting Dream)]) IF (!@Self.HasBuff(@Phrolova(Resolving Chord)))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": "(@Self.VolatileNote >= 6 ? ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 100000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 100000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 1000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 1000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 100 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 100) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 10) : (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 1 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1) * 1)))))) : @Self.Tracker(Phrolova_Volatile Notes)) * 10 + (@Self.HasBuff(@Phrolova(Accidental)) ? 3 : 2)"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": "(@Self.VolatileNote >= 6 ? 0 : 1)"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Accidental",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Phrolova_Accidental": {
+    "name": "Accidental",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Echo], OnTrackerAdd[Self, Echo Skill Cast], OnCast[Self, @Phrolova(Intro: Suite of Quietus)], OnCast[Self, @Phrolova(Intro: Suite of Immortality)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Accidental",
+        "label": "Accidental",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phrolova_Aftersound": {
+    "name": "Aftersound",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Aftersound Gained] IF (@Self.Aftersound < 24)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Octet (Overflow)": {
+    "name": "Octet (Overflow)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Aftersound Gained] IF (@Self.Aftersound >= 24)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Octet Overflow",
+        "label": "Octet (Overflow)",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "1%",
+        "maxStacks": 100
+      }
+    ]
+  },
+  "Phrolova_Octet": {
+    "name": "Octet",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Octet",
+        "label": "Octet",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "(@Self.Aftersound * 2.5)%"
+      }
+    ]
+  },
+  "Phrolova_Octet (Start)": {
+    "name": "Octet (Start)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 10
+      }
+    ]
+  },
+  "Phrolova_Hecate Cue (Echo) (Per Resonator)": {
+    "name": "Hecate Cue (Echo) (Per Resonator)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnCast[Echo] IF (!@Self.HasBuff(Phrolova_Hecate Cue Echo Mark))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Hecate Cue Echo Mark",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Cue Echo Cue",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Hecate Cue (Echo)": {
+    "name": "Hecate Cue (Echo)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Cue Echo Cue]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Cue Gain",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Hecate Cue (Named Moves)": {
+    "name": "Hecate Cue (Named Moves)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Echo Skill Cast]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_Hecate Cue Names",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 99,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource"
+      }
+    ]
+  },
+  "Phrolova_Hecate Cue (Move)": {
+    "name": "Hecate Cue (Move)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Phrolova_Hecate Cue Names]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Cue Gain",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Hecate Cue": {
+    "name": "Hecate Cue",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Cue Gain]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Queue",
+        "action": "add",
+        "value": "(@Self.HasBuff(@Phrolova(Maestro)) && @Active.Name != @Self.Name && @Self.Tracker(Phrolova_Hecate Echoes) < 10 ? 1 : 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Echoes",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Waltz of Forsaken Depths": {
+    "name": "Waltz of Forsaken Depths",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Resolving Chord)))",
+    "castTypes": ["Liberation"],
+    "castResources": {
+      "concerto": 20
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Resolving Chord",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Hecate Cue Echo Mark",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Hecate Cue Names",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Busy",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Step",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Queue",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Echoes",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Maestro",
+        "label": "Maestro",
+        "target": "@Self",
+        "duration": 24,
+        "stat": "ATK %",
+        "value": "120%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Maestro Note 1",
+        "target": "@Self",
+        "duration": 4,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Maestro Note 2",
+        "target": "@Self",
+        "duration": 8,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Maestro Note 3",
+        "target": "@Self",
+        "duration": 12,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Maestro Note 4",
+        "target": "@Self",
+        "duration": 16,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Maestro Note 5",
+        "target": "@Self",
+        "duration": 20,
+        "maxStacks": 1
+      }
+    ],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 255,
+    "freezeTime": 225,
+    "swapTiming": 225,
+    "motionStop": 225,
+    "stanceResult": "Grounded"
+  },
+  "Phrolova_Maestro (Next Volatile Note)": {
+    "name": "Maestro (Next Volatile Note)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffExpire[Phrolova_Maestro Note 1], OnBuffExpire[Phrolova_Maestro Note 2], OnBuffExpire[Phrolova_Maestro Note 3], OnBuffExpire[Phrolova_Maestro Note 4], OnBuffExpire[Phrolova_Maestro Note 5])",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": "@Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) * Math.pow(10, @Self.VolatileNote - 1)"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -1
+      }
+    ]
+  },
+  "Phrolova_Maestro (End)": {
+    "name": "Maestro (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Phrolova_Maestro]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 1",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 2",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 3",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 4",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 5",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -6
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Curtain Call Ready",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Curtain Call Ready",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phrolova_Curtain Call": {
+    "name": "Curtain Call",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) || @Self.HasBuff(@Phrolova(Resolving Chord)))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Havoc", "Liberation"],
+    "hitResources": {
+      "energy": [2.93],
+      "concerto": [5.85],
+      "tune": [0.936]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Resolving Chord",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 1",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 2",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 3",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 4",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 5",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -6
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Curtain Call Ready",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["465.22%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority - 1",
+    "priorityTimeline": [
+      {
+        "time": 47,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 83,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 42,
+      "end": 42
+    },
+    "stanceResult": "Grounded"
+  },
+  "Phrolova_Curtain Call (Swap In)": {
+    "name": "Curtain Call (Swap In)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnSwapIn[Self] IF ((@Self.HasBuff(@Phrolova(Maestro)) || @Self.HasBuff(@Phrolova(Curtain Call Ready))) && !@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Havoc", "Liberation"],
+    "hitMults": ["465.22%"],
+    "hitResources": {
+      "energy": [2.93],
+      "concerto": [5.85],
+      "tune": [0.936]
+    },
+    "damageTimeframe": {
+      "start": 42,
+      "end": 42
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Resolving Chord",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 1",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 2",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 3",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 4",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 5",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -6
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Curtain Call Ready",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Phrolova_Basic Attack - Hecate 1": {
+    "name": "Basic Attack - Hecate 1",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "cancelTimings": [
+      {
+        "time": 10
+      }
+    ],
+    "hitMults": ["27.84%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 40,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 10
+    }
+  },
+  "Phrolova_Basic Attack - Hecate 2": {
+    "name": "Basic Attack - Hecate 2",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "cancelTimings": [
+      {
+        "time": 22
+      }
+    ],
+    "hitMults": ["13.92%", "13.92%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 49,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 22
+    }
+  },
+  "Phrolova_Enhanced Attack - Hecate: Strings": {
+    "name": "Enhanced Attack - Hecate: Strings",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 1 && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "cancelTimings": [
+      {
+        "time": 56
+      }
+    ],
+    "hitMults": ["104.38%", "243.55%"],
+    "input": "Basic",
+    "priority": "@Default.SkillPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 97,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 56
+    }
+  },
+  "Phrolova_Enhanced Attack - Hecate: Winds": {
+    "name": "Enhanced Attack - Hecate: Winds",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 2 && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "cancelTimings": [
+      {
+        "time": 56
+      }
+    ],
+    "hitMults": ["104.38%", "243.55%"],
+    "input": "Basic",
+    "priority": "@Default.SkillPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 71,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 56
+    }
+  },
+  "Phrolova_Enhanced Attack - Hecate: Cadenza": {
+    "name": "Enhanced Attack - Hecate: Cadenza",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 3 && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "cancelTimings": [
+      {
+        "time": 56
+      }
+    ],
+    "hitMults": ["104.38%", "243.55%"],
+    "input": "Basic",
+    "priority": "@Default.SkillPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 71,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 56
+    }
+  },
+  "Phrolova_Hecate (Clock)": {
+    "name": "Hecate (Clock)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTick(0.1) IF (@Self.HasBuff(@Phrolova(Maestro)) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "add",
+        "value": 0.1
+      }
+    ]
+  },
+  "Phrolova_Enhanced Attack - Hecate: Strings (Off-Field)": {
+    "name": "Enhanced Attack - Hecate: Strings (Off-Field)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) > 0 && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 1 && (@Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) || @Self.Tracker(Phrolova_Hecate Step) > 0))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitMults": ["104.38%", "243.55%"],
+    "damageTimeframe": {
+      "start": 26,
+      "end": 56
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "set",
+        "value": "Math.max(@Self.Tracker(Phrolova_Hecate Clock) - @Self.Tracker(Phrolova_Hecate Busy), 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Busy",
+        "action": "set",
+        "value": 1.5167
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Step",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Queue",
+        "action": "add",
+        "value": -1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Enhanced Attack - Hecate: Winds (Off-Field)": {
+    "name": "Enhanced Attack - Hecate: Winds (Off-Field)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) > 0 && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 2 && (@Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) || @Self.Tracker(Phrolova_Hecate Step) > 0))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitMults": ["99.16%", "231.37%"],
+    "damageTimeframe": {
+      "start": 26,
+      "end": 56
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "set",
+        "value": "Math.max(@Self.Tracker(Phrolova_Hecate Clock) - @Self.Tracker(Phrolova_Hecate Busy), 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Busy",
+        "action": "set",
+        "value": 1.1833
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Step",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Queue",
+        "action": "add",
+        "value": -1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Enhanced Attack - Hecate: Cadenza (Off-Field)": {
+    "name": "Enhanced Attack - Hecate: Cadenza (Off-Field)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) > 0 && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 3 && (@Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) || @Self.Tracker(Phrolova_Hecate Step) > 0))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitMults": ["104.38%", "243.55%"],
+    "damageTimeframe": {
+      "start": 26,
+      "end": 56
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "set",
+        "value": "Math.max(@Self.Tracker(Phrolova_Hecate Clock) - @Self.Tracker(Phrolova_Hecate Busy), 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Busy",
+        "action": "set",
+        "value": 1.1833
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Step",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Queue",
+        "action": "add",
+        "value": -1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Basic Attack - Hecate 1 (Off-Field)": {
+    "name": "Basic Attack - Hecate 1 (Off-Field)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) <= 0 && @Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) && @Self.Tracker(Phrolova_Hecate Step) != 1)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitMults": ["27.84%"],
+    "damageTimeframe": {
+      "start": 10,
+      "end": 10
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "set",
+        "value": "Math.max(@Self.Tracker(Phrolova_Hecate Clock) - @Self.Tracker(Phrolova_Hecate Busy), 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Busy",
+        "action": "set",
+        "value": 0.7
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Step",
+        "action": "set",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Basic Attack - Hecate 2 (Off-Field)": {
+    "name": "Basic Attack - Hecate 2 (Off-Field)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) <= 0 && @Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) && @Self.Tracker(Phrolova_Hecate Step) == 1)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitMults": ["13.92%", "13.92%"],
+    "damageTimeframe": {
+      "start": 4,
+      "end": 22
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Clock",
+        "action": "set",
+        "value": "Math.max(@Self.Tracker(Phrolova_Hecate Clock) - @Self.Tracker(Phrolova_Hecate Busy), 0)"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Busy",
+        "action": "set",
+        "value": 2.2167
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Step",
+        "action": "set",
+        "value": 2
+      }
+    ]
+  },
+  "Phrolova_Intro: Suite of Quietus": {
+    "name": "Intro: Suite of Quietus",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 36,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Phrolova(Maestro)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Havoc", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [4, 6],
+      "tune": [0.4055, 0.6082]
+    },
+    "cancelTimings": [
+      {
+        "time": 59,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Curtain Call Ready",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["80.61%", "120.91%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 80,
+    "swapTiming": 76,
+    "motionStop": 38,
+    "damageTimeframe": {
+      "start": 43,
+      "end": 62
+    }
+  },
+  "Phrolova_Intro: Suite of Immortality": {
+    "name": "Intro: Suite of Immortality",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 10,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Phrolova(Maestro)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Havoc", "Skill"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.96]
+    },
+    "cancelTimings": [
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Resolving Chord",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 1",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 2",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 3",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 4",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Maestro Note 5",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -6
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Curtain Call Ready",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["596.43%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 93,
+    "swapTiming": 90,
+    "motionStop": 56,
+    "damageTimeframe": {
+      "start": 60,
+      "end": 60
+    }
+  },
+  "Phrolova_Outro: Unfinished Piece": {
+    "name": "Outro: Unfinished Piece",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Hecate Queue",
+        "action": "add",
+        "value": "(@Self.HasBuff(@Phrolova(Maestro)) ? 2 : 0)"
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Unfinished Piece Havoc DMG",
+        "label": "Unfinished Piece",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Havoc DMG Amp",
+        "value": "20%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Phrolova_Unfinished Piece Heavy DMG",
+        "label": "Unfinished Piece",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Heavy DMG Amp",
+        "value": "25%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Phrolova_Sequence 1: A Key to Netherworld's Secrets": {
+    "name": "Sequence 1: A Key to Netherworld's Secrets",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S1 Mult",
+        "label": "A Key to Netherworld's Secrets",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "80%",
+        "applyTo": ["@Phrolova(Movement of Fate and Finality)", "@Phrolova(Murmurs in a Haunting Dream)"]
+      }
+    ]
+  },
+  "Phrolova_Sequence 1: A Key to Netherworld's Secrets (Volatile Notes)": {
+    "name": "Sequence 1: A Key to Netherworld's Secrets (Volatile Notes)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": "(@Self.VolatileNote >= 6 ? ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 100000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 100000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 1000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 1000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 100 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 100) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 10) : (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 1 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1) * 1)))))) : @Self.Tracker(Phrolova_Volatile Notes)) * 10 + (@Self.HasBuff(@Phrolova(Accidental)) ? 3 : 3)"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": "(@Self.VolatileNote >= 6 ? 0 : 1)"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Accidental",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": "(@Self.VolatileNote >= 6 ? ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000000) * 100000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 100000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100000) * 10000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10000) * 1000 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 1000) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1000) * 100 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 100) : ((Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10) != 3 ? (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 100) * 10 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 10) : (Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 10) * 1 + @Self.Tracker(Phrolova_Volatile Notes) - Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / 1) * 1)))))) : @Self.Tracker(Phrolova_Volatile Notes)) * 10 + (@Self.HasBuff(@Phrolova(Accidental)) ? 3 : 3)"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": "(@Self.VolatileNote >= 6 ? 0 : 1)"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Phrolova_Accidental",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Phrolova_Sequence 2: A Rope Tied to a Life Beyond": {
+    "name": "Sequence 2: A Rope Tied to a Life Beyond",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S2 Mult",
+        "label": "A Rope Tied to a Life Beyond",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "75%",
+        "applyTo": ["@Phrolova(Scarlet Coda)"]
+      }
+    ]
+  },
+  "Phrolova_Sequence 2: A Rope Tied to a Life Beyond (Aftersound)": {
+    "name": "Sequence 2: A Rope Tied to a Life Beyond (Aftersound)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Phrolova(Scarlet Coda)] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Phrolova_Sequence 3: A Dagger to Cut Clean Obsessions": {
+    "name": "Sequence 3: A Dagger to Cut Clean Obsessions",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S3 Echo DMG",
+        "label": "A Dagger to Cut Clean Obsessions",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "80%",
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Phrolova_Sequence 3: A Dagger to Cut Clean Obsessions (Cadenza)": {
+    "name": "Sequence 3: A Dagger to Cut Clean Obsessions (Cadenza)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Phrolova(Scarlet Coda)] IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Volatile Notes",
+        "action": "set",
+        "value": 333333
+      }
+    ]
+  },
+  "Phrolova_Sequence 4: A Torch Illuminating the Path": {
+    "name": "Sequence 4: A Torch Illuminating the Path",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Echo], OnTrackerAdd[Self, Echo Skill Cast]) IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S4 DMG",
+        "label": "A Torch Illuminating the Path",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Phrolova_Sequence 6: A Night to Depart From Eternal Rest": {
+    "name": "Sequence 6: A Night to Depart From Eternal Rest",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S6 Mult",
+        "label": "A Night to Depart From Eternal Rest",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "24%",
+        "applyTo": ["@Phrolova(Enhanced Attack - Hecate: Strings)", "@Phrolova(Enhanced Attack - Hecate: Strings (Off-Field))", "@Phrolova(Enhanced Attack - Hecate: Winds)", "@Phrolova(Enhanced Attack - Hecate: Winds (Off-Field))", "@Phrolova(Enhanced Attack - Hecate: Cadenza)", "@Phrolova(Enhanced Attack - Hecate: Cadenza (Off-Field))"]
+      }
+    ]
+  },
+  "Phrolova_Sequence 6: A Night to Depart From Eternal Rest (Off-Field)": {
+    "name": "Sequence 6: A Night to Depart From Eternal Rest (Off-Field)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && @Self.HasBuff(@Phrolova(Maestro)) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S6 DMG Taken",
+        "label": "A Night to Depart From Eternal Rest",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Taken",
+        "value": "40%"
+      }
+    ]
+  },
+  "Phrolova_Sequence 6: A Night to Depart From Eternal Rest (On-Field)": {
+    "name": "Sequence 6: A Night to Depart From Eternal Rest (On-Field)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && @Self.HasBuff(@Phrolova(Maestro)) && !(@Active.Name != @Self.Name))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Phrolova_S6 Havoc DMG",
+        "label": "A Night to Depart From Eternal Rest",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "60%"
+      }
+    ]
+  },
+  "Phrolova_Apparition of Beyond - Hecate": {
+    "name": "Apparition of Beyond - Hecate",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Phrolova(Movement of Fate and Finality)], OnCast[Self, @Phrolova(Murmurs in a Haunting Dream)]) IF (@Self.Sequence >= 6)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitMults": ["216.42%"],
+    "damageTimeframe": {
+      "start": 70,
+      "end": 70
+    }
+  },
+  "Phrolova_Sequence 6: A Night to Depart From Eternal Rest (Aftersound)": {
+    "name": "Sequence 6: A Night to Depart From Eternal Rest (Aftersound)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Phrolova(Apparition of Beyond - Hecate)] IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Phrolova_Aftersound Gained",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  }
+}

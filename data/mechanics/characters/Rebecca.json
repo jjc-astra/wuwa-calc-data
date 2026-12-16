@@ -627,6 +627,9 @@
       {
         "time": 45,
         "triggerRule": "OnSwapOut"
+      },
+      {
+        "time": 70
       }
     ],
     "effects": [
@@ -848,7 +851,8 @@
         "duration": 14,
         "stat": "DMG Amp",
         "value": "15%",
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       },
       {
         "type": "tracker",
@@ -863,8 +867,9 @@
         "target": "@Next",
         "duration": 14,
         "stat": "Heavy DMG Amp",
-        "value": "(Math.min(Math.floor((@Move.GameTimeStart - @Self.Tracker(Overlimit Start)) / 12) + 1, 70) * 0.5)%",
-        "removeOnSwap": true
+        "value": "((@Active.Name == 'Lucy' ? 70 : Math.min(Math.floor((@Move.GameTimeStart - @Self.Tracker(Overlimit Start)) / 12) + 1, 70)) * 0.5)%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
       }
     ],
     "priority": "@Default.OutroPriority",
@@ -877,10 +882,23 @@
     "triggerRule": "OnCast[Self, @Rebecca(Outro: Preem Choom)]",
     "dmgTypes": ["Electro", "Outro"],
     "hitMults": ["2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%", "2.50%"],
-    "hitCondition": "IF (@Team.HasBuff(@Rebecca(Edgerunner Bonds)))",
+    "hitCondition": "IF (@Team.HasBuff(@Rebecca(Edgerunner Bonds)) && @Active.Name != 'Lucy')",
     "damageTimeframe": {
       "start": 12,
       "end": 839
+    }
+  },
+  "Rebecca_Preem Choom: Turret (Lucy)": {
+    "name": "Preem Choom: Turret (Lucy)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Rebecca(Outro: Preem Choom)]",
+    "dmgTypes": ["Electro", "Outro"],
+    "hitMults": ["8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%", "8.75%"],
+    "hitCondition": "IF (@Team.HasBuff(@Rebecca(Edgerunner Bonds)) && @Active.Name == 'Lucy')",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 240
     }
   },
   "Rebecca_Switch Gears!": {
@@ -909,7 +927,7 @@
         "name": "Rebecca_Huntress Crit DMG",
         "label": "Huntress",
         "duration": "@Default.PermanentDuration",
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "30%"
       }
     ]
@@ -1091,7 +1109,7 @@
         "label": "A Girl Gets What She Wants!",
         "target": "@Self",
         "duration": 12,
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "30%"
       },
       {
@@ -1140,7 +1158,7 @@
     "name": "Tag, You're It! (Tune Break Boost)",
     "category": "Inherent Skill",
     "isPassive": true,
-    "triggerRule": "OnTrackerAdd[Self, Hack - Shifting Inflicted]",
+    "triggerRule": "OnTrackerAdd[Hack - Shifting Inflicted]",
     "effects": [
       {
         "type": "buff",
@@ -1151,7 +1169,8 @@
         "stat": "Tune Break Boost",
         "value": "30"
       }
-    ]
+    ],
+    "actsForUnit": true
   },
   "Rebecca_Left an Opening!": {
     "name": "Left an Opening!",
@@ -1263,7 +1282,7 @@
         "label": "Got Ya Covered!",
         "target": "@Self",
         "duration": 12,
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "18%"
       },
       {

@@ -1,0 +1,44 @@
+{
+  "Flaming Clawprint_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flaming Clawprint 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Flaming Clawprint_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flaming Clawprint 5-pc",
+        "label": "Flaming Clawprint",
+        "target": "@Team",
+        "duration": 35,
+        "stat": "Fusion DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Flaming Clawprint 5-pc Liberation DMG",
+        "label": "Flaming Clawprint",
+        "duration": 35,
+        "stat": "Liberation DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

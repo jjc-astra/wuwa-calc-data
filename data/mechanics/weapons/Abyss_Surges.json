@@ -1,0 +1,56 @@
+{
+  "Abyss Surges_Stormy Resolution (Energy Regen)": {
+    "name": "Stormy Resolution (Energy Regen)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution ER %",
+        "label": "Stormy Resolution",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "12.8%/16%/19.2%/22.4%/25.6%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Abyss Surges_Stormy Resolution (Skill)": {
+    "name": "Stormy Resolution (Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Skill]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution Basic DMG Bonus",
+        "label": "Stormy Resolution",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Basic DMG Bonus",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Abyss Surges_Stormy Resolution (Basic Attack)": {
+    "name": "Stormy Resolution (Basic Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Stormy Resolution Skill DMG Bonus",
+        "label": "Stormy Resolution",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Skill DMG Bonus",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

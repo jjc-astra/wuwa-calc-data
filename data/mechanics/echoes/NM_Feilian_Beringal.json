@@ -1,0 +1,50 @@
+{
+  "NM Feilian Beringal_Attack": {
+    "name": "NM Feilian Beringal",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitResources": {
+      "energy": [2.28, 0.3, 0.3, 0.3, 0.3, 0.3]
+    },
+    "hitMults": ["164.16%", "21.88%", "21.88%", "21.88%", "21.88%", "21.88%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 75,
+      "end": 216
+    },
+    "hitFrames": [96, 126, 156, 186]
+  },
+  "NM Feilian Beringal_Main Slot": {
+    "name": "NM Feilian Beringal_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Feilian Beringal_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "NM Feilian Beringal_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

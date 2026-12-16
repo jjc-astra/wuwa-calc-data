@@ -1,0 +1,50 @@
+{
+  "Soulfrayer_Attack": {
+    "name": "Soulfrayer",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Electro", "Echo"],
+    "hitResources": {
+      "energy": [1.26, 1.26, 1.26]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Soulfrayer_Window",
+        "label": "Soulfrayer",
+        "target": "@Self",
+        "duration": 15,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["91.18%", "91.18%", "91.18%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 0
+    }
+  },
+  "Soulfrayer_Main Slot": {
+    "name": "Soulfrayer_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.HasBuff(Soulfrayer_Window))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Soulfrayer_Electro DMG",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "Electro DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

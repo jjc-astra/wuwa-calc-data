@@ -505,7 +505,8 @@
         "stat": "Basic DMG Amp",
         "value": "38%",
         "duration": 14,
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       }
     ],
     "priority": "@Default.OutroPriority",
@@ -521,7 +522,7 @@
         "type": "buff",
         "name": "Sanhua_S1 Crit Rate",
         "duration": 10,
-        "stat": "Crit Rate",
+        "stat": "CR Rate",
         "value": "15%"
       }
     ]
@@ -572,7 +573,7 @@
         "type": "buff",
         "name": "Sanhua_S5 Detonate Crit DMG",
         "applyTo": ["@Sanhua(Ice Thorn Burst)", "@Sanhua(Ice Prism Burst)", "@Sanhua(Glacier Burst)", "@Sanhua(Ice Thorn Auto-Burst)", "@Sanhua(Ice Prism Auto-Burst)", "@Sanhua(Glacier Auto-Burst)"],
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "100%",
         "duration": "@Default.PermanentDuration"
       }

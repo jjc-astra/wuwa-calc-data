@@ -1,0 +1,1597 @@
+{
+  "Hiyuki_Present Self 1": {
+    "name": "Present Self 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.64, 0.64],
+      "concerto": [1.22, 1.22],
+      "tune": [0.2168, 0.2168]
+    },
+    "cancelTimings": [
+      {
+        "time": 25
+      }
+    ],
+    "hitMults": ["37.72%", "37.72%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 32,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 25
+    }
+  },
+  "Hiyuki_Present Self 2": {
+    "name": "Present Self 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Present Self 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [1.53],
+      "concerto": [2.92],
+      "tune": [0.5188]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["90.25%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 38,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 20
+    }
+  },
+  "Hiyuki_Present Self 3": {
+    "name": "Present Self 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Present Self 2), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Present Self)), @Self.PrevAction == @System(Tune Break)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "castResources": {
+      "forte1": 100
+    },
+    "hitResources": {
+      "energy": [0.09, 0.09, 0.09, 0.09, 0.09, 1.67],
+      "concerto": [0.16, 0.16, 0.16, 0.16, 0.16, 3.19],
+      "tune": [0.0283, 0.0283, 0.0283, 0.0283, 0.0283, 0.5655]
+    },
+    "cancelTimings": [
+      {
+        "time": 40
+      }
+    ],
+    "hitMults": ["4.92%", "4.92%", "4.92%", "4.92%", "4.92%", "98.37%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 53,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 9,
+      "end": 40
+    },
+    "hitFrames": [15, 21, 27, 33]
+  },
+  "Hiyuki_Present Self Mid-air Attack": {
+    "name": "Present Self Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [2.17],
+      "concerto": [4.15],
+      "tune": [0.7368]
+    },
+    "cancelTimings": [
+      {
+        "time": 37
+      }
+    ],
+    "hitMults": ["128.18%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 37,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 52,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 37,
+      "end": 37
+    },
+    "stanceResult": "Grounded"
+  },
+  "Hiyuki_Heavy Attack: Frost Splinter": {
+    "name": "Heavy Attack: Frost Splinter",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "forte1": -300
+    },
+    "hitResources": {
+      "energy": [1.31, 1.31, 2.61],
+      "concerto": [2.5, 2.5, 4.99],
+      "tune": [0.4432, 0.4432, 0.8864]
+    },
+    "cancelTimings": [
+      {
+        "time": 105
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Inward Vision Ready",
+        "label": "Foreclaiming: Inward Vision",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "removeOnSwap": true
+      }
+    ],
+    "hitMults": ["79.31%", "79.31%", "158.61%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 5"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 132,
+    "swapTiming": 120,
+    "damageTimeframe": {
+      "start": 28,
+      "end": 105
+    },
+    "hitFrames": [44]
+  },
+  "Hiyuki_Skill - Present Self": {
+    "name": "Skill - Present Self",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42, 0.42, 1.66],
+      "concerto": [0.8, 0.8, 0.8, 0.8, 3.17],
+      "tune": [0.1408, 0.1408, 0.1408, 0.1408, 0.5632]
+    },
+    "cancelTimings": [
+      {
+        "time": 61
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Skill Primer",
+        "label": "Present Self",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "removeOnSwap": true
+      }
+    ],
+    "hitMults": ["24.50%", "24.50%", "24.50%", "24.50%", "97.98%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 85,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 61
+    },
+    "hitFrames": [16, 20, 25]
+  },
+  "Hiyuki_Present Self (Dedication)": {
+    "name": "Present Self (Dedication)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Hiyuki(Present Self 3)] IF (@Self.HasBuff(@Hiyuki(Skill Primer)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Skill Primer",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 100
+      }
+    ]
+  },
+  "Hiyuki_Foreclaimed Self 1": {
+    "name": "Foreclaimed Self 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.84],
+      "concerto": [1.6],
+      "tune": [0.2832],
+      "forte2": [10]
+    },
+    "cancelTimings": [
+      {
+        "time": 10
+      }
+    ],
+    "hitMults": ["49.27%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 22,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 10
+    }
+  },
+  "Hiyuki_Foreclaimed Self 2": {
+    "name": "Foreclaimed Self 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.68, 0.68],
+      "concerto": [1.3, 1.3],
+      "tune": [0.23, 0.23],
+      "forte2": [8, 7]
+    },
+    "cancelTimings": [
+      {
+        "time": 29
+      }
+    ],
+    "hitMults": ["40.02%", "40.02%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 35,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 29
+    }
+  },
+  "Hiyuki_Foreclaimed Self 3": {
+    "name": "Foreclaimed Self 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @System(Tune Break)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.43, 0.43, 0.43, 0.43, 1.14],
+      "concerto": [0.82, 0.82, 0.82, 0.82, 2.17],
+      "tune": [0.1446, 0.1446, 0.1446, 0.1446, 0.3856],
+      "forte2": [5, 5, 5, 5, 12]
+    },
+    "cancelTimings": [
+      {
+        "time": 10,
+        "hits": 5
+      }
+    ],
+    "hitMults": ["25.16%", "25.16%", "25.16%", "25.16%", "67.08%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 74,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 58
+    },
+    "hitFrames": [16, 22, 28]
+  },
+  "Hiyuki_Foreclaimed Self 4": {
+    "name": "Foreclaimed Self 4",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.51, 0.51, 0.51, 0.51, 0.51],
+      "concerto": [0.97, 0.97, 0.97, 0.97, 0.97],
+      "tune": [0.172, 0.172, 0.172, 0.172, 0.172],
+      "forte2": [6, 6, 6, 6, 6]
+    },
+    "cancelTimings": [
+      {
+        "time": 44
+      }
+    ],
+    "hitMults": ["29.93%", "29.93%", "29.93%", "29.93%", "29.93%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 65,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 44
+    },
+    "hitFrames": [16, 28, 36]
+  },
+  "Hiyuki_Foreclaimed Self 5": {
+    "name": "Foreclaimed Self 5",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self 4))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.21, 1.85],
+      "concerto": [0.4, 3.54],
+      "tune": [0.07, 0.6293],
+      "forte2": [24, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 23,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["12.17%", "109.47%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 4,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 82,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 17,
+      "end": 70
+    }
+  },
+  "Hiyuki_Foreclaimed Self Mid-air Attack 1": {
+    "name": "Foreclaimed Self Mid-air Attack 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.49, 0.49, 0.65],
+      "concerto": [0.94, 0.94, 1.25],
+      "tune": [0.1657, 0.1657, 0.2209],
+      "forte2": [6, 6, 7]
+    },
+    "cancelTimings": [
+      {
+        "time": 38
+      }
+    ],
+    "hitMults": ["28.83%", "28.83%", "38.43%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 46,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 38
+    },
+    "hitFrames": [30]
+  },
+  "Hiyuki_Foreclaimed Self Mid-air Attack 2": {
+    "name": "Foreclaimed Self Mid-air Attack 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [0.45, 0.45, 0.45, 0.45],
+      "concerto": [0.85, 0.85, 0.85, 0.85],
+      "tune": [0.15, 0.15, 0.15, 0.15],
+      "forte2": [5, 5, 5, 5]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["26.09%", "26.09%", "26.09%", "26.09%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 42
+    },
+    "hitFrames": [17, 32]
+  },
+  "Hiyuki_Foreclaimed Self Mid-air Attack 3": {
+    "name": "Foreclaimed Self Mid-air Attack 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [1.89],
+      "concerto": [3.61],
+      "tune": [0.6416],
+      "forte2": [22]
+    },
+    "cancelTimings": [
+      {
+        "time": 35
+      }
+    ],
+    "hitMults": ["111.60%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 35,
+      "end": 35
+    },
+    "stanceResult": "Grounded"
+  },
+  "Hiyuki_Foreclaimed Self Heavy Attack": {
+    "name": "Foreclaimed Self Heavy Attack",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.WhiteoutBitterfrost < 3)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [1.81],
+      "concerto": [3.47],
+      "tune": [0.616],
+      "forte2": [21]
+    },
+    "cancelTimings": [
+      {
+        "time": 34
+      }
+    ],
+    "hitMults": ["107.16%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 47,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 34
+    }
+  },
+  "Hiyuki_Heavy Attack: Bitterfrost": {
+    "name": "Heavy Attack: Bitterfrost",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.WhiteoutBitterfrost >= 3)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "concerto": 10,
+      "forte4": -3,
+      "forte5": 1
+    },
+    "hitResources": {
+      "energy": [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 6.4],
+      "tune": [0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 6.72]
+    },
+    "hitMults": ["15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "493.05%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.LibPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 150,
+    "freezeTime": 150,
+    "swapTiming": 150,
+    "motionStop": 150,
+    "damageTimeframe": {
+      "start": 10,
+      "end": 132
+    },
+    "hitFrames": [17, 24, 32, 39, 46, 53, 60]
+  },
+  "Hiyuki_Frostblight: Jade Cleave": {
+    "name": "Frostblight: Jade Cleave",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [2.5, 2.5, 2.5, 2.5],
+      "concerto": [0.75, 0.75, 0.75, 0.75],
+      "tune": [0.1328, 0.1328, 0.1328, 0.1328],
+      "forte2": [75, 0, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 34
+      }
+    ],
+    "hitMults": ["66.01%", "66.01%", "66.01%", "66.01%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 39,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 34
+    },
+    "hitFrames": [23, 29],
+    "stanceResult": "Midair",
+    "maxCharges": 2,
+    "shareCooldownWith": "Frostblight: Petalfall"
+  },
+  "Hiyuki_Frostblight: Petalfall": {
+    "name": "Frostblight: Petalfall",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [2.06, 2.06, 2.06, 2.06, 2.06],
+      "concerto": [0.73, 0.73, 0.73, 0.73, 0.73],
+      "tune": [0.1288, 0.1288, 0.1288, 0.1288, 0.1288],
+      "forte2": [75, 0, 0, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 34
+      }
+    ],
+    "hitMults": ["64.02%", "64.02%", "64.02%", "64.02%", "64.02%"],
+    "input": "Skill",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 34
+    },
+    "hitFrames": [20, 26, 29],
+    "maxCharges": 2,
+    "shareCooldownWith": "Frostblight: Jade Cleave"
+  },
+  "Hiyuki_Iai Stance": {
+    "name": "Iai Stance",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Frostheart >= 100 && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self 4), @Self.PrevAction == @Hiyuki(Foreclaimed Self 5), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Self.PrevAction == @Hiyuki(Frostblight: Jade Cleave), @Self.PrevAction == @Hiyuki(Frostblight: Petalfall), @Self.PrevAction == @Hiyuki(Basic Attack: Iai), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
+    "castTypes": ["Dodge"],
+    "input": "Dodge",
+    "altInputs": ["Skill"],
+    "priority": "@Default.DodgePriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 30,
+    "swapTiming": "@Default.SwapTime"
+  },
+  "Hiyuki_Basic Attack: Iai": {
+    "name": "Basic Attack: Iai",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Iai Stance), @Self.PrevAction == @Hiyuki(Basic Attack: Iai)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "forte2": -100
+    },
+    "hitResources": {
+      "energy": [1.12, 0.19, 0.19, 0.19, 0.19],
+      "concerto": [2.15, 0.36, 0.36, 0.36, 0.36],
+      "tune": [0.3807, 0.0635, 0.0635, 0.0635, 0.0635]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 5
+      }
+    ],
+    "hitMults": ["283.82%", "47.31%", "47.31%", "47.31%", "47.31%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 15,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 41,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 2,
+      "end": 31
+    },
+    "hitFrames": [15, 20, 26]
+  },
+  "Hiyuki_Foreclaiming: Inward Vision": {
+    "name": "Foreclaiming: Inward Vision",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.HasBuff(@Hiyuki(Inward Vision Ready)))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [8.4]
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": 50
+      },
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": 3
+      },
+      {
+        "type": "resource",
+        "name": "forte4",
+        "value": -3
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Inward Vision Ready",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Hiyuki_Foreclaimed Self",
+        "label": "Foreclaimed Self",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["397.62%"],
+    "input": "Liberation",
+    "stanceReq": "Grounded",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 240,
+    "cooldown": 25,
+    "freezeTime": 240,
+    "swapTiming": 240,
+    "motionStop": 240,
+    "damageTimeframe": {
+      "start": 210,
+      "end": 210
+    }
+  },
+  "Hiyuki_Foreclaiming: Blade Liberation": {
+    "name": "Foreclaiming: Blade Liberation",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.SnowforgedBlade < 3)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte4",
+        "value": -3
+      }
+    ],
+    "hitMults": ["198.81%", "795.24%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 360,
+    "cooldown": 25,
+    "freezeTime": 360,
+    "swapTiming": 360,
+    "motionStop": 360,
+    "damageTimeframe": {
+      "start": 216,
+      "end": 270
+    },
+    "stanceResult": "Grounded"
+  },
+  "Hiyuki_Foreclaiming: Blade Liberation (3 Snowforged Blades)": {
+    "name": "Foreclaiming: Blade Liberation (3 Snowforged Blades)",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.SnowforgedBlade >= 3)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte5": -3
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte4",
+        "value": -3
+      }
+    ],
+    "hitMults": ["675.95%", "2703.82%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 360,
+    "cooldown": 25,
+    "freezeTime": 360,
+    "swapTiming": 360,
+    "motionStop": 360,
+    "damageTimeframe": {
+      "start": 216,
+      "end": 270
+    },
+    "stanceResult": "Grounded"
+  },
+  "Hiyuki_Foreclaiming: Blade Liberation (1 Snowforged Blade)": {
+    "name": "Foreclaiming: Blade Liberation (1 Snowforged Blade)",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.SnowforgedBlade >= 1)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte5": -1
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte4",
+        "value": -3
+      }
+    ],
+    "hitMults": ["357.86%", "1431.43%"],
+    "input": "Liberation",
+    "inputType": "Hold",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 360,
+    "cooldown": 25,
+    "freezeTime": 360,
+    "swapTiming": 360,
+    "motionStop": 360,
+    "damageTimeframe": {
+      "start": 216,
+      "end": 270
+    },
+    "stanceResult": "Grounded"
+  },
+  "Hiyuki_Foreclaiming: Blade Liberation (2 Snowforged Blades)": {
+    "name": "Foreclaiming: Blade Liberation (2 Snowforged Blades)",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.SnowforgedBlade >= 2)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte5": -2
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -300
+      },
+      {
+        "type": "resource",
+        "name": "forte4",
+        "value": -3
+      }
+    ],
+    "hitMults": ["516.91%", "2067.62%"],
+    "input": "Liberation",
+    "inputType": "Hold",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 360,
+    "cooldown": 25,
+    "freezeTime": 360,
+    "swapTiming": 360,
+    "motionStop": 360,
+    "damageTimeframe": {
+      "start": 216,
+      "end": 270
+    },
+    "stanceResult": "Grounded"
+  },
+  "Hiyuki_Foreclaimed Self (End)": {
+    "name": "Foreclaimed Self (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation)], AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation (3 Snowforged Blades))], AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation (1 Snowforged Blade))], AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation (2 Snowforged Blades))])",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Foreclaimed Self",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Hiyuki_Glacio Chafe (1 Stack)": {
+    "name": "Glacio Chafe (1 Stack)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(6)[@Hiyuki(Present Self 3)], AfterHit(3)[@Hiyuki(Heavy Attack: Frost Splinter)], AfterHit(5)[@Hiyuki(Foreclaimed Self 3)], AfterHit(5)[@Hiyuki(Foreclaimed Self 4)], AfterHit(1)[@Hiyuki(Foreclaimed Self 5)], AfterHit(4)[@Hiyuki(Foreclaimed Self Mid-air Attack 2)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Attack 3)], AfterHit(9)[@Hiyuki(Heavy Attack: Bitterfrost)], AfterHit(1)[@Hiyuki(Intro: Frostedge (Present Self))], AfterHit(1)[@Hiyuki(Intro: Frostedge (Foreclaimed Self))])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Glacio Chafe (Inward Vision)": {
+    "name": "Glacio Chafe (Inward Vision)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Hiyuki(Foreclaiming: Inward Vision)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 4
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Hiyuki_Frostbind",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Frostharden Iai": {
+    "name": "Frostharden Iai",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Hiyuki(Basic Attack: Iai)] IF (@Self.FrosthardenIai > 0)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": -1
+      },
+      {
+        "type": "resource",
+        "name": "forte4",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Hiyuki_Frostharden Iai",
+        "label": "Frostharden Iai",
+        "target": "@Self",
+        "duration": 2
+      }
+    ]
+  },
+  "Hiyuki_Frostharden Iai (Glacio Chafe)": {
+    "name": "Frostharden Iai (Glacio Chafe)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Hiyuki(Basic Attack: Iai)] IF (@Self.HasBuff(@Hiyuki(Frostharden Iai)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Frostharden Iai",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 3
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Frostbind (Inward Vision)": {
+    "name": "Frostbind (Inward Vision)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Hiyuki_Frostbind] IF (@Enemy.BuffStacks(Glacio Chafe) >= 10)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "value": 10
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Consumed",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Frostbind (Iai)": {
+    "name": "Frostbind (Iai)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(3)[@Hiyuki(Basic Attack: Iai)] IF (@Enemy.BuffStacks(Glacio Chafe) >= 10)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "value": 10
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Consumed",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Glacio Bite (Conversion)": {
+    "name": "Glacio Bite (Conversion)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Glacio Bite",
+        "action": "set",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Glacio Bite": {
+    "name": "Glacio Bite",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Glacio Chafe Stack]",
+    "dmgTypes": ["Glacio Chafe"],
+    "hitMults": ["(@StatusMult(Glacio Chafe, (10 + @Self.Tracker(Negative Status Stacks))) / @StatusMult(Glacio Chafe, Math.max(@Enemy.BuffStacks(Glacio Chafe), 1)) * 100)%"]
+  },
+  "Hiyuki_Snow Rust": {
+    "name": "Snow Rust",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Glacio Chafe Inflicted], OnTrackerAdd[Havoc Bane Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Snow Rust",
+        "label": "Snow Rust",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 3,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource"
+      }
+    ]
+  },
+  "Hiyuki_Fine Snow": {
+    "name": "Fine Snow",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.BuffStacks(@Hiyuki(Snow Rust)) >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Fine Snow Crit DMG",
+        "label": "Fine Snow",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "40%"
+      }
+    ]
+  },
+  "Hiyuki_Fine Snow (Glacio Bite)": {
+    "name": "Fine Snow (Glacio Bite)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.BuffStacks(@Hiyuki(Snow Rust)) >= 1 && @Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Fine Snow Glacio Bite DMG",
+        "label": "Fine Snow",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio Chafe DMG Amp",
+        "value": "(@Self.BuffStacks(@Hiyuki(Snow Rust)) >= 3 ? 60 : 30)%",
+        "maxStacks": 1,
+        "applyTo": ["Glacio Chafe"]
+      }
+    ]
+  },
+  "Hiyuki_Fine Snow (Detonation)": {
+    "name": "Fine Snow (Detonation)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Glacio Chafe Stack] IF (@Self.Sequence < 6 && @Self.BuffStacks(@Hiyuki(Snow Rust)) >= 2 && @Active.Name == @Self.Name)",
+    "dmgTypes": ["Glacio Chafe"],
+    "hitMults": ["(10200 * (@Self.Sequence >= 3 ? 5.88 : 1) / @StatusMult(Glacio Chafe, Math.max(@Enemy.BuffStacks(Glacio Chafe), 1)) * 100)%"]
+  },
+  "Hiyuki_Fine Snow (Detonation, Sequence 6)": {
+    "name": "Fine Snow (Detonation, Sequence 6)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Glacio Chafe Stack] IF (@Self.Sequence >= 6 && @Self.BuffStacks(@Hiyuki(Snow Rust)) >= 2 && @Active.Name == @Self.Name)",
+    "dmgTypes": ["Glacio Chafe"],
+    "hitMults": ["(10200 * (@Self.Sequence >= 3 ? 5.88 : 1) / @StatusMult(Glacio Chafe, Math.max(@Enemy.BuffStacks(Glacio Chafe), 1)) * 100)%"]
+  },
+  "Hiyuki_Ephemeral Realm": {
+    "name": "Ephemeral Realm",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte5",
+        "value": "(@Self.Sequence >= 2 ? 3 : 1)"
+      }
+    ]
+  },
+  "Hiyuki_Intro: Frostedge (Present Self)": {
+    "name": "Intro: Frostedge (Present Self)",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 30,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 200
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.8976]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["156.15%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "swapTiming": 60,
+    "motionStop": 36,
+    "damageTimeframe": {
+      "start": 42,
+      "end": 42
+    }
+  },
+  "Hiyuki_Intro: Frostedge (Foreclaimed Self)": {
+    "name": "Intro: Frostedge (Foreclaimed Self)",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 30,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.8976]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["156.15%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 64,
+        "priority": "@Default.BasicPriority - 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 68,
+    "swapTiming": 60,
+    "motionStop": 36,
+    "damageTimeframe": {
+      "start": 42,
+      "end": 42
+    }
+  },
+  "Hiyuki_Outro: Snowlight Blessing": {
+    "name": "Outro: Snowlight Blessing",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Snowlight Blessing",
+        "label": "Snowlight Blessing",
+        "target": "@TeamOthers",
+        "duration": 20,
+        "stat": "Glacio DMG Amp",
+        "value": "(@Enemy.HasBuff(Glacio Chafe) ? 20 : 0)%",
+        "maxStacks": 1,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Hiyuki_Sequence 1: Springless": {
+    "name": "Sequence 1: Springless",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S1 Foreclaimed Mult",
+        "label": "Springless",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "120%",
+        "applyTo": ["@Hiyuki(Foreclaimed Self 1)", "@Hiyuki(Foreclaimed Self 2)", "@Hiyuki(Foreclaimed Self 3)", "@Hiyuki(Foreclaimed Self 4)", "@Hiyuki(Foreclaimed Self 5)", "@Hiyuki(Foreclaimed Self Mid-air Attack 1)", "@Hiyuki(Foreclaimed Self Mid-air Attack 2)", "@Hiyuki(Foreclaimed Self Mid-air Attack 3)", "@Hiyuki(Foreclaimed Self Heavy Attack)"]
+      }
+    ]
+  },
+  "Hiyuki_Sequence 1: Springless (Inward Vision)": {
+    "name": "Sequence 1: Springless (Inward Vision)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Hiyuki(Foreclaiming: Inward Vision)] IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S1 Glacio Chafe 1",
+        "label": "Springless",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buff",
+        "name": "Hiyuki_S1 Glacio Chafe 2",
+        "label": "Springless",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
+  },
+  "Hiyuki_Sequence 1: Springless (Stage 1)": {
+    "name": "Sequence 1: Springless (Stage 1)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Hiyuki(Foreclaimed Self 1)] IF (@Self.Sequence >= 1 && @Self.HasBuff(@Hiyuki(S1 Glacio Chafe 1)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_S1 Glacio Chafe 1",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Sequence 1: Springless (Stage 2)": {
+    "name": "Sequence 1: Springless (Stage 2)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Hiyuki(Foreclaimed Self 2)] IF (@Self.Sequence >= 1 && @Self.HasBuff(@Hiyuki(S1 Glacio Chafe 2)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_S1 Glacio Chafe 2",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Hiyuki_Sequence 2: To Burn Cold in Silence": {
+    "name": "Sequence 2: To Burn Cold in Silence",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S2 Iai Mult",
+        "label": "To Burn Cold in Silence",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "125%",
+        "applyTo": ["@Hiyuki(Basic Attack: Iai)"]
+      }
+    ]
+  },
+  "Hiyuki_Sequence 2: To Burn Cold in Silence (Inward Vision)": {
+    "name": "Sequence 2: To Burn Cold in Silence (Inward Vision)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Hiyuki(Foreclaiming: Inward Vision)] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S2 Frostheart",
+        "label": "To Burn Cold in Silence",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 2,
+        "maxStacks": 2
+      }
+    ]
+  },
+  "Hiyuki_Sequence 2: To Burn Cold in Silence (Frostheart)": {
+    "name": "Sequence 2: To Burn Cold in Silence (Frostheart)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Hiyuki(Frostblight: Jade Cleave)], OnCast[Self, @Hiyuki(Frostblight: Petalfall)]) IF (@Self.Sequence >= 2 && @Self.HasBuff(@Hiyuki(S2 Frostheart)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Hiyuki_S2 Frostheart",
+        "target": "@Self",
+        "value": 1
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": 50
+      }
+    ]
+  },
+  "Hiyuki_Sequence 3: No Self, No Bound": {
+    "name": "Sequence 3: No Self, No Bound",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S3 Heavy Mult",
+        "label": "No Self, No Bound",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "160%",
+        "applyTo": ["@Hiyuki(Heavy Attack: Frost Splinter)", "@Hiyuki(Heavy Attack: Bitterfrost)"]
+      }
+    ]
+  },
+  "Hiyuki_Sequence 3: No Self, No Bound (Snow Rust)": {
+    "name": "Sequence 3: No Self, No Bound (Snow Rust)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Snow Rust",
+        "label": "Snow Rust",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Hiyuki_Sequence 4: Like Reeds on Tides": {
+    "name": "Sequence 4: Like Reeds on Tides",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Hiyuki(Skill - Present Self)], OnCast[Self, @Hiyuki(Frostblight: Jade Cleave)], OnCast[Self, @Hiyuki(Frostblight: Petalfall)]) IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S4 DMG Bonus",
+        "label": "Like Reeds on Tides",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Hiyuki_Sequence 5: Vessel of Thousand Wishes": {
+    "name": "Sequence 5: Vessel of Thousand Wishes",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S5 Skill Mult",
+        "label": "Vessel of Thousand Wishes",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "80%",
+        "applyTo": ["@Hiyuki(Skill - Present Self)", "@Hiyuki(Frostblight: Jade Cleave)", "@Hiyuki(Frostblight: Petalfall)"]
+      }
+    ]
+  },
+  "Hiyuki_Sequence 6: Into a Night Without End": {
+    "name": "Sequence 6: Into a Night Without End",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S6 Liberation Crit DMG",
+        "label": "Into a Night Without End",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "500%",
+        "applyTo": ["@Hiyuki(Foreclaiming: Inward Vision)", "@Hiyuki(Foreclaiming: Blade Liberation)", "@Hiyuki(Foreclaiming: Blade Liberation (3 Snowforged Blades))", "@Hiyuki(Foreclaiming: Blade Liberation (1 Snowforged Blade))", "@Hiyuki(Foreclaiming: Blade Liberation (2 Snowforged Blades))"]
+      }
+    ]
+  },
+  "Hiyuki_Sequence 6: Into a Night Without End (Snow Rust 2)": {
+    "name": "Sequence 6: Into a Night Without End (Snow Rust 2)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && @Self.BuffStacks(@Hiyuki(Snow Rust)) >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S6 Crit DMG",
+        "label": "Into a Night Without End",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "40%"
+      }
+    ]
+  },
+  "Hiyuki_Sequence 6: Into a Night Without End (Snow Rust 3)": {
+    "name": "Sequence 6: Into a Night Without End (Snow Rust 3)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && @Self.BuffStacks(@Hiyuki(Snow Rust)) >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_S6 Glacio Bite DMG",
+        "label": "Into a Night Without End",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio Chafe DMG Amp",
+        "value": "25%",
+        "maxStacks": 1,
+        "applyTo": ["Glacio Chafe"]
+      }
+    ]
+  }
+}

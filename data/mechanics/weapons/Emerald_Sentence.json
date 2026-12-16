@@ -1,0 +1,74 @@
+{
+  "Emerald Sentence_When A Heart Settles (ATK)": {
+    "name": "When A Heart Settles (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "When A Heart Settles ATK %",
+        "label": "When A Heart Settles",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Emerald Sentence_When A Heart Settles (Window)": {
+    "name": "When A Heart Settles (Window)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Basic])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "When A Heart Settles Echo Window",
+        "label": "Echo Window",
+        "target": "@Equipper",
+        "duration": 10
+      }
+    ]
+  },
+  "Emerald Sentence_When A Heart Settles (Echo Skill)": {
+    "name": "When A Heart Settles (Echo Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Echo], OnTrackerAdd[Self, Echo Skill Cast]) IF (@Self.HasBuff(When A Heart Settles Echo Window))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "When A Heart Settles Stacks",
+        "target": "@Equipper",
+        "duration": 12,
+        "stat": "Heavy DMG Bonus",
+        "value": "30%/37.5%/45%/52.5%/60%",
+        "maxStacks": 2,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource",
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Emerald Sentence_When A Heart Settles (Intro)": {
+    "name": "When A Heart Settles (Intro)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Intro]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "When A Heart Settles Echo DMG Bonus",
+        "label": "When A Heart Settles",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "Flamewings Shadow_3-pc Effect (Echo Skill)": {
+    "name": "3-pc Effect (Echo Skill)",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Echo]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flamewings Shadow 3-pc Heavy",
+        "label": "Flamewings Shadow",
+        "duration": 6,
+        "stat": "Heavy CR Rate",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Flamewings Shadow_3-pc Effect (Heavy Attack)": {
+    "name": "3-pc Effect (Heavy Attack)",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Heavy]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flamewings Shadow 3-pc Echo",
+        "label": "Flamewings Shadow",
+        "duration": 6,
+        "stat": "CR Rate",
+        "value": "20%",
+        "applyTo": ["Echo"],
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Flamewings Shadow_3-pc Effect (Both)": {
+    "name": "3-pc Effect (Both)",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Flamewings Shadow 3-pc Heavy) && @Self.HasBuff(Flamewings Shadow 3-pc Echo))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Flamewings Shadow 3-pc Fusion DMG",
+        "label": "Flamewings Shadow",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "16%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

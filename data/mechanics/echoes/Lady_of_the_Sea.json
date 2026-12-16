@@ -1,0 +1,50 @@
+{
+  "Lady of the Sea_Attack": {
+    "name": "Lady of the Sea",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitResources": {
+      "energy": [0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 2.28]
+    },
+    "hitMults": ["13.68%", "13.68%", "13.68%", "13.68%", "13.68%", "13.68%", "13.68%", "13.68%", "13.68%", "13.68%", "164.16%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 60
+    },
+    "hitFrames": [0, 12, 12, 24, 24, 36, 36, 48, 48]
+  },
+  "Lady of the Sea_Main Slot": {
+    "name": "Lady of the Sea_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lady of the Sea_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Lady of the Sea_Liberation DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Liberation DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

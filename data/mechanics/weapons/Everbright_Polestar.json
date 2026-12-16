@@ -1,0 +1,48 @@
+{
+  "Everbright Polestar_Starchaser (DMG Bonus)": {
+    "name": "Starchaser (DMG Bonus)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Starchaser DMG Bonus",
+        "label": "Starchaser",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Everbright Polestar_Starchaser (Shifting)": {
+    "name": "Starchaser (Shifting)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Tune Rupture - Shifting], OnTrackerAdd[Self, Tune Rupture - Shifting Inflicted], OnBuffAdd[Self, Fusion Burst], OnTrackerAdd[Self, Fusion Burst Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Starchaser Liberation Ignore DEF",
+        "label": "Starchaser",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Liberation Ignore DEF",
+        "value": "32%/40%/48%/56%/64%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Starchaser Fusion RES Ignore",
+        "label": "Starchaser",
+        "target": "@Equipper",
+        "duration": 8,
+        "stat": "Liberation Ignore RES",
+        "value": "10%/15%/20%/25%/30%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

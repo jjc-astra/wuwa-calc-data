@@ -1,0 +1,75 @@
+{
+  "Moongazers Sigil_Plenilune Radiance": {
+    "name": "Plenilune Radiance",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plenilune Radiance ATK",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%"
+      }
+    ]
+  },
+  "Moongazers Sigil_Plenilune Radiance (Liberation)": {
+    "name": "Plenilune Radiance (Liberation)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Liberation])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plenilune Radiance Liberation DMG",
+        "label": "Plenilune Radiance",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "Liberation DMG Bonus",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Moongazers Sigil_Plenilune Radiance (Intro)": {
+    "name": "Plenilune Radiance (Intro)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Intro]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plenilune Radiance DEF Ignore",
+        "label": "Plenilune Radiance",
+        "target": "@Equipper",
+        "duration": 7,
+        "stat": "Liberation Ignore DEF",
+        "value": "7.2%/8.4%/9.6%/10.8%/12%",
+        "stacks": 5,
+        "maxStacks": 5
+      }
+    ]
+  },
+  "Moongazers Sigil_Plenilune Radiance (Shield)": {
+    "name": "Plenilune Radiance (Shield)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Shield]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plenilune Radiance DEF Ignore",
+        "label": "Plenilune Radiance",
+        "target": "@Equipper",
+        "duration": 7,
+        "stat": "Liberation Ignore DEF",
+        "value": "7.2%/8.4%/9.6%/10.8%/12%",
+        "stacks": 1,
+        "maxStacks": 5
+      }
+    ]
+  }
+}

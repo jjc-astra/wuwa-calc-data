@@ -2,6 +2,7 @@
   "format": 2,
   "hash": "1e0ccc305be6c8b0",
   "build": "default",
+  "rotationType": "optimized",
   "author": "Astrais",
   "team": [
     {
@@ -78,8 +79,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -151,7 +152,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -242,8 +243,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -315,7 +316,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -387,12 +388,12 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
               "name": "ATK %",
               "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -412,8 +413,8 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -479,7 +480,7 @@
         "percentAtk": 17.2,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 22.5,
+        "critRate": 7.5,
         "critDamage": 0,
         "energyRegen": 78,
         "healingBonus": 26.4,
@@ -504,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 84946.68112798265,
-      "firstLoopDps": 84381.7962466488,
-      "avgLoopDps": 84079.9554764025,
-      "twoMinDps": 81702.025
+      "openerDps": 83791.87096774194,
+      "firstLoopDps": 83983.71313672922,
+      "avgLoopDps": 83683.6375779163,
+      "twoMinDps": 79756.15
     },
     "contribution": {
       "opener": {
@@ -518,11 +519,11 @@
           },
           {
             "label": "Sanhua",
-            "dmg": 116477
+            "dmg": 107482
           },
           {
             "label": "Shorekeeper",
-            "dmg": 13804
+            "dmg": 12939
           },
           {
             "label": "TuneBreak",
@@ -547,56 +548,56 @@
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 5767
+              "dmg": 5297
             },
             {
               "castType": "Skill",
-              "dmg": 17009
+              "dmg": 15654
             },
             {
               "castType": "Liberation",
-              "dmg": 37705
+              "dmg": 34701
             },
             {
               "castType": "Heavy",
-              "dmg": 46901
+              "dmg": 43412
             },
             {
               "castType": "Echo",
-              "dmg": 9095
+              "dmg": 8418
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 7139
+              "dmg": 6748
             },
             {
               "castType": "Skill",
-              "dmg": 1240
+              "dmg": 1155
             },
             {
               "castType": "Heavy",
-              "dmg": 1596
+              "dmg": 1460
             },
             {
               "castType": "Echo",
-              "dmg": 3829
+              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 6,
+          "Shorekeeper": 6.2,
           "Sanhua": 3.4,
           "Suoming": 13.65
         },
-        "duration": 23.05
+        "duration": 23.25
       },
       "firstLoop": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1898530
+            "dmg": 1889807
           },
           {
             "label": "Sanhua",
@@ -604,7 +605,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 34046
+            "dmg": 32870
           },
           {
             "label": "TuneBreak",
@@ -615,7 +616,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 1751217
+              "dmg": 1742494
             },
             {
               "castType": "Liberation",
@@ -655,19 +656,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5228
+              "dmg": 4777
             },
             {
               "castType": "Skill",
-              "dmg": 1735
+              "dmg": 1465
             },
             {
               "castType": "Heavy",
-              "dmg": 1095
+              "dmg": 930
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             }
           ]
         },
@@ -682,7 +683,7 @@
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1898530
+            "dmg": 1889807
           },
           {
             "label": "Sanhua",
@@ -690,7 +691,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 34014
+            "dmg": 32846.666666666664
           },
           {
             "label": "TuneBreak",
@@ -701,7 +702,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 1751217
+              "dmg": 1742494
             },
             {
               "castType": "Liberation",
@@ -741,19 +742,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5196
+              "dmg": 4753.666666666667
             },
             {
               "castType": "Skill",
-              "dmg": 1735
+              "dmg": 1465
             },
             {
               "castType": "Heavy",
-              "dmg": 1095
+              "dmg": 930
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             }
           ]
         },
@@ -768,26 +769,26 @@
         "team": [
           {
             "label": "Suoming",
-            "dmg": 8812362
+            "dmg": 8656070
           },
           {
             "label": "Sanhua",
-            "dmg": 528597
+            "dmg": 519602
           },
           {
             "label": "Shorekeeper",
-            "dmg": 149844
+            "dmg": 144314
           },
           {
             "label": "TuneBreak",
-            "dmg": 313440
+            "dmg": 250752
           }
         ],
         "units": {
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 8075797
+              "dmg": 7919505
             },
             {
               "castType": "Liberation",
@@ -801,23 +802,23 @@
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 5767
+              "dmg": 5297
             },
             {
               "castType": "Skill",
-              "dmg": 73101
+              "dmg": 71746
             },
             {
               "castType": "Liberation",
-              "dmg": 176509
+              "dmg": 173505
             },
             {
               "castType": "Heavy",
-              "dmg": 206089
+              "dmg": 202600
             },
             {
               "castType": "Echo",
-              "dmg": 42767
+              "dmg": 42090
             },
             {
               "castType": "Basic",
@@ -827,19 +828,19 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 27907
+              "dmg": 25751
             },
             {
               "castType": "Skill",
-              "dmg": 8180
+              "dmg": 7015
             },
             {
               "castType": "Heavy",
-              "dmg": 5976
+              "dmg": 5180
             },
             {
               "castType": "Echo",
-              "dmg": 21441
+              "dmg": 20028
             },
             {
               "castType": "Liberation",
@@ -848,9 +849,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 22.533333333333335,
+          "Shorekeeper": 22.733333333333334,
           "Sanhua": 17.8,
-          "Suoming": 79.66666666666667
+          "Suoming": 79.46666666666667
         },
         "duration": 120
       }

@@ -1,0 +1,32 @@
+{
+  "Law of Harmony_3-pc Effect": {
+    "name": "3-pc Effect",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Echo], OnTrackerAdd[Self, Echo Skill Cast])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Law of Harmony 3-pc",
+        "label": "Law of Harmony",
+        "duration": 4,
+        "stat": "Heavy DMG Bonus",
+        "value": "30%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Law of Harmony 3-pc Echo DMG",
+        "label": "Law of Harmony",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "4%",
+        "maxStacks": 4,
+        "maxStacksPerSource": 1,
+        "source": "@EventSource",
+        "applyTo": ["Echo"]
+      }
+    ]
+  }
+}

@@ -491,6 +491,11 @@
         "action": "add",
         "value": 4,
         "max": 4
+      },
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": 5
       }
     ],
     "hitMults": ["183.31%", "183.31%"],
@@ -537,6 +542,11 @@
         "action": "add",
         "value": 6,
         "max": 6
+      },
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": 5
       }
     ],
     "hitMults": ["251.70%"],
@@ -563,8 +573,8 @@
       "forte1": 100
     },
     "hitResources": {
-      "energy": [3.34, 3.34],
-      "tune": [0.27, 0.27]
+      "energy": [3.34, 3.34, 3.34],
+      "tune": [0.27, 0.27, 0.27]
     },
     "effects": [
       {
@@ -577,7 +587,7 @@
         "action": "remove"
       }
     ],
-    "hitMults": ["56.33%", "56.33%"],
+    "hitMults": ["56.33%", "56.33%", "56.33%"],
     "stanceChanges": [
       {
         "stance": "Grounded",

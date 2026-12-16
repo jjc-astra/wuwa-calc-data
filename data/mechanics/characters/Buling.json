@@ -1,0 +1,926 @@
+{
+  "Buling_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Electro", "Basic"],
+    "hitResources": {
+      "energy": [0.53, 0.53],
+      "concerto": [1.67, 1.67],
+      "tune": [0.1668, 0.1668]
+    },
+    "cancelTimings": [
+      {
+        "time": 8,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["20.73%", "20.73%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 28,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 20
+    }
+  },
+  "Buling_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Buling(Basic Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Electro", "Basic"],
+    "hitResources": {
+      "energy": [0.85, 0.85],
+      "concerto": [2.7, 2.7],
+      "tune": [0.2692, 0.2692]
+    },
+    "cancelTimings": [
+      {
+        "time": 2,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["33.45%", "33.45%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 15
+    }
+  },
+  "Buling_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Buling(Basic Attack 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Electro", "Basic"],
+    "hitResources": {
+      "energy": [0.6, 0.6],
+      "concerto": [1.9, 1.9],
+      "tune": [0.1892, 0.1892]
+    },
+    "cancelTimings": [
+      {
+        "time": 1,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["23.51%", "23.51%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 31,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 1,
+      "end": 10
+    }
+  },
+  "Buling_Basic Attack 4": {
+    "name": "Basic Attack 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Buling(Basic Attack 3), @Self.PrevAction == @Buling(In Shadow Thunder Stirs)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Electro", "Basic"],
+    "hitResources": {
+      "energy": [2.36],
+      "concerto": [7.54],
+      "tune": [0.7536]
+    },
+    "cancelTimings": [
+      {
+        "time": 23
+      }
+    ],
+    "hitMults": ["93.64%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 23,
+      "end": 23
+    }
+  },
+  "Buling_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Electro", "Basic"],
+    "hitResources": {
+      "energy": [1.24],
+      "concerto": [4.96],
+      "tune": [0.496]
+    },
+    "cancelTimings": [
+      {
+        "time": 39
+      }
+    ],
+    "hitMults": ["73.96%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 41,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 46,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 39,
+      "end": 39
+    },
+    "stanceResult": "Grounded"
+  },
+  "Buling_Trigram: Mountain": {
+    "name": "Trigram: Mountain",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Buling(Basic Attack 2)]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Trigrams",
+        "action": "set",
+        "value": "((@Self.Tracker(Buling_Trigrams) * 10 + 1) - Math.floor(((@Self.Tracker(Buling_Trigrams) * 10 + 1)) / 10000) * 10000)"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_Trigram: Thunder": {
+    "name": "Trigram: Thunder",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Buling(Basic Attack 4)], AfterHit(1)[@Buling(Mid-air Attack)], OnCast[Self, @Buling(In Shadow Thunder Stirs)])",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Trigrams",
+        "action": "set",
+        "value": "((@Self.Tracker(Buling_Trigrams) * 10 + 2) - Math.floor(((@Self.Tracker(Buling_Trigrams) * 10 + 2)) / 10000) * 10000)"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_Heavy Attack: Mountain Over Thunder": {
+    "name": "Heavy Attack: Mountain Over Thunder",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 12)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Electro", "Heavy"],
+    "castResources": {
+      "concerto": 15
+    },
+    "hitResources": {
+      "energy": [3],
+      "tune": [0.8]
+    },
+    "cancelTimings": [
+      {
+        "time": 40,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Trigrams",
+        "action": "set",
+        "value": "Math.floor(@Self.Tracker(Buling_Trigrams) / 100)"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -2
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Minor Yang",
+        "label": "Minor Yang",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["178.93%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 46,
+      "end": 46
+    }
+  },
+  "Buling_Heavy Attack: Thunder Over Mountain": {
+    "name": "Heavy Attack: Thunder Over Mountain",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 21)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Electro", "Heavy"],
+    "castResources": {
+      "concerto": 15
+    },
+    "hitResources": {
+      "energy": [3],
+      "tune": [0.8]
+    },
+    "cancelTimings": [
+      {
+        "time": 40,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Trigrams",
+        "action": "set",
+        "value": "Math.floor(@Self.Tracker(Buling_Trigrams) / 100)"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -2
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Minor Yang",
+        "label": "Minor Yang",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["89.47%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 46,
+      "end": 46
+    }
+  },
+  "Buling_Heavy Attack: Twin Mountains": {
+    "name": "Heavy Attack: Twin Mountains",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 11)",
+    "castTypes": ["Heavy"],
+    "castResources": {
+      "concerto": 15
+    },
+    "cancelTimings": [
+      {
+        "time": 40
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Trigrams",
+        "action": "set",
+        "value": "Math.floor(@Self.Tracker(Buling_Trigrams) / 100)"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -2
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Minor Yin",
+        "label": "Minor Yin",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime"
+  },
+  "Buling_Heavy Attack: Twin Thunders": {
+    "name": "Heavy Attack: Twin Thunders",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 22)",
+    "castTypes": ["Heavy"],
+    "castResources": {
+      "concerto": 15
+    },
+    "cancelTimings": [
+      {
+        "time": 40
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Trigrams",
+        "action": "set",
+        "value": "Math.floor(@Self.Tracker(Buling_Trigrams) / 100)"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -2
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Minor Yin",
+        "label": "Minor Yin",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Twin Thunders",
+        "target": "@Self",
+        "duration": 8,
+        "maxStacks": 1
+      }
+    ],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime"
+  },
+  "Buling_Twin Thunders (Healing)": {
+    "name": "Twin Thunders (Healing)",
+    "category": "Basic Attack",
+    "isPassive": true,
+    "triggerRule": "OnTick(1) IF (@Self.HasBuff(@Buling(Twin Thunders)))",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_In Shadow Thunder Stirs": {
+    "name": "In Shadow Thunder Stirs",
+    "category": "Resonance Skill",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Electro", "Skill"],
+    "castResources": {
+      "concerto": 23
+    },
+    "hitResources": {
+      "energy": [7.5, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75],
+      "tune": [0.3916, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 11
+      }
+    ],
+    "hitMults": ["58.40%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 47,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 53,
+    "cooldown": 15,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 9,
+      "end": 276
+    },
+    "hitFrames": [60, 84, 108, 132, 156, 180, 204, 228, 252]
+  },
+  "Buling_Flashing Thunder Spell": {
+    "name": "Flashing Thunder Spell",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (!(@Self.HasBuff(@Buling(Minor Yang)) && @Self.HasBuff(@Buling(Minor Yin))))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Electro", "Liberation"],
+    "castResources": {
+      "energy": -100,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [3.6]
+    },
+    "cancelTimings": [
+      {
+        "time": 231
+      }
+    ],
+    "hitMults": ["357.86%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "priorityTimeline": [
+      {
+        "time": 238,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 244,
+    "cooldown": 24,
+    "freezeTime": 231,
+    "swapTiming": 231,
+    "motionStop": 187,
+    "damageTimeframe": {
+      "start": 187,
+      "end": 187
+    },
+    "shareCooldownWith": "Flashing Thunder Spell: Harmony"
+  },
+  "Buling_Flashing Thunder Spell: Harmony": {
+    "name": "Flashing Thunder Spell: Harmony",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Buling(Minor Yang)) && @Self.HasBuff(@Buling(Minor Yin)))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Electro", "Liberation"],
+    "castResources": {
+      "energy": -100,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [7.2]
+    },
+    "cancelTimings": [
+      {
+        "time": 231
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Buling_Minor Yang",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Buling_Minor Yin",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Five Thunders Spell Array",
+        "label": "Five Thunders Spell Array",
+        "target": "@Self",
+        "duration": 24,
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Buling_Thunder Spell",
+        "action": "set",
+        "value": 0
+      }
+    ],
+    "hitMults": ["536.79%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 238,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 244,
+    "cooldown": 24,
+    "freezeTime": 231,
+    "swapTiming": 231,
+    "motionStop": 187,
+    "damageTimeframe": {
+      "start": 187,
+      "end": 187
+    },
+    "shareCooldownWith": "Flashing Thunder Spell"
+  },
+  "Buling_Five Thunders Spell Array": {
+    "name": "Five Thunders Spell Array",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Buling(Flashing Thunder Spell: Harmony)]",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Electro", "Liberation"],
+    "hitMults": ["19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%"],
+    "damageTimeframe": {
+      "start": 271,
+      "end": 1591
+    }
+  },
+  "Buling_Five Thunders Spell Array (Electro Flare)": {
+    "name": "Five Thunders Spell Array (Electro Flare)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Buling(Five Thunders Spell Array)], AfterHit(2)[@Buling(Five Thunders Spell Array)], AfterHit(3)[@Buling(Five Thunders Spell Array)], AfterHit(4)[@Buling(Five Thunders Spell Array)], AfterHit(5)[@Buling(Five Thunders Spell Array)], AfterHit(6)[@Buling(Five Thunders Spell Array)], AfterHit(7)[@Buling(Five Thunders Spell Array)], AfterHit(8)[@Buling(Five Thunders Spell Array)], AfterHit(9)[@Buling(Five Thunders Spell Array)], AfterHit(10)[@Buling(Five Thunders Spell Array)], AfterHit(11)[@Buling(Five Thunders Spell Array)], AfterHit(12)[@Buling(Five Thunders Spell Array)])",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_Thunder Spell (Next)": {
+    "name": "Thunder Spell (Next)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Intro] IF (@Self.HasBuff(@Buling(Five Thunders Spell Array)))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Buling_Thunder Spell",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_Thunder Spell": {
+    "name": "Thunder Spell",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Buling(Five Thunders Spell Array)) && @Self.Tracker(Buling_Thunder Spell) >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Buling_Thunder Spell",
+        "label": "Thunder Spell",
+        "target": "@Active",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Skill DMG Bonus",
+        "value": "(@Self.Tracker(Buling_Thunder Spell) >= 2 ? (@Self.Sequence >= 6 ? 50 : 25) : 10)%"
+      }
+    ]
+  },
+  "Buling_Intro: Summon and Smite": {
+    "name": "Intro: Summon and Smite",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 7,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Electro", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "tune": [0.8792]
+    },
+    "cancelTimings": [
+      {
+        "time": 7,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["131.10%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 70,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 80,
+    "swapTiming": 59,
+    "motionStop": 60,
+    "damageTimeframe": {
+      "start": 61,
+      "end": 61
+    }
+  },
+  "Buling_Earthly Immortal is Here!": {
+    "name": "Earthly Immortal is Here!",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Buling(Intro: Summon and Smite)]",
+    "cooldown": 10,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_Outro: Exorcism Spell": {
+    "name": "Outro: Exorcism Spell",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Exorcism Spell",
+        "label": "Exorcism Spell",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Amp",
+        "value": "15%",
+        "maxStacks": 1,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Buling_Exorcism Healing",
+        "target": "@Self",
+        "duration": 16,
+        "maxStacks": 1
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Buling_Exorcism Spell (Healing)": {
+    "name": "Exorcism Spell (Healing)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnTick(1) IF (@Self.HasBuff(@Buling(Exorcism Healing)))",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Buling_Sequence 1: Exorcist Gadgets, Lend Me Your Power": {
+    "name": "Sequence 1: Exorcist Gadgets, Lend Me Your Power",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Buling_S1 Crit Rate",
+        "label": "Exorcist Gadgets, Lend Me Your Power",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "20%",
+        "applyTo": ["@Buling(Flashing Thunder Spell: Harmony)", "@Buling(Five Thunders Spell Array)"]
+      }
+    ]
+  },
+  "Buling_Sequence 2: Talisman Burns, Spirits Turn": {
+    "name": "Sequence 2: Talisman Burns, Spirits Turn",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Buling_Minor Yang], OnBuffAdd[Buling_Minor Yin]) IF (@Self.Sequence >= 2 && (@Self.HasBuff(@Buling(Minor Yang)) && @Self.HasBuff(@Buling(Minor Yin))))",
+    "cooldown": 24,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": 25
+      }
+    ]
+  },
+  "Buling_Sequence 4: Wanderer of Solaris, Blessed by Fortune": {
+    "name": "Sequence 4: Wanderer of Solaris, Blessed by Fortune",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Buling_S4 Healing Bonus",
+        "label": "Wanderer of Solaris, Blessed by Fortune",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Healing Bonus",
+        "value": "20%"
+      }
+    ]
+  },
+  "Buling_Sequence 5: Forum Ban? New Account!": {
+    "name": "Sequence 5: Forum Ban? New Account!",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Buling(Flashing Thunder Spell: Harmony)] IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Electro Flare",
+        "target": "@Enemy"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  }
+}

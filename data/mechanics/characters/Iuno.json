@@ -1,0 +1,1187 @@
+{
+  "Iuno_Moon Ring 1": {
+    "name": "Moon Ring 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.23],
+      "concerto": [1.23],
+      "tune": [0.392]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["87.68%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 29,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Iuno_Moon Ring 2": {
+    "name": "Moon Ring 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 1), @Self.PrevAction == @Iuno(Enhanced Moon Ring 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.65, 0.65, 0.67],
+      "concerto": [0.65, 0.65, 0.67],
+      "tune": [0.206, 0.206, 0.2122]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["46.06%", "46.06%", "47.46%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 51,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 25,
+      "end": 42
+    },
+    "hitFrames": [32]
+  },
+  "Iuno_Moon Ring 3": {
+    "name": "Moon Ring 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 2), @Self.PrevAction == @Iuno(Enhanced Moon Ring 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.23, 1.23, 1.27],
+      "concerto": [1.23, 1.23, 1.27],
+      "tune": [0.3934, 0.3934, 0.4053]
+    },
+    "cancelTimings": [
+      {
+        "time": 67
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Closing Refrain Window",
+        "label": "Closing Refrain Window",
+        "target": "@Self",
+        "duration": 5
+      }
+    ],
+    "hitMults": ["87.98%", "87.98%", "90.65%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 100,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 29,
+      "end": 67
+    },
+    "hitFrames": [56]
+  },
+  "Iuno_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.75, 0.75],
+      "concerto": [1.5, 1.5],
+      "tune": [0.24, 0.24]
+    },
+    "cancelTimings": [
+      {
+        "time": 37
+      }
+    ],
+    "hitMults": ["53.68%", "53.68%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 47,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 62,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 29,
+      "end": 37
+    },
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 47
+      }
+    ]
+  },
+  "Iuno_Enhanced Moon Ring 1": {
+    "name": "Enhanced Moon Ring 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.23],
+      "concerto": [1.23],
+      "tune": [0.392],
+      "forte1": [5]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      }
+    ],
+    "hitMults": ["87.68%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 29,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Iuno_Enhanced Moon Ring 2": {
+    "name": "Enhanced Moon Ring 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 1), @Self.PrevAction == @Iuno(Enhanced Moon Ring 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.65, 0.65, 0.67],
+      "concerto": [0.65, 0.65, 0.67],
+      "tune": [0.206, 0.206, 0.2122],
+      "forte1": [3, 3, 4]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["46.06%", "46.06%", "47.46%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 51,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 25,
+      "end": 42
+    },
+    "hitFrames": [32]
+  },
+  "Iuno_Enhanced Moon Ring 3": {
+    "name": "Enhanced Moon Ring 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 2), @Self.PrevAction == @Iuno(Enhanced Moon Ring 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.23, 1.23, 1.27],
+      "concerto": [1.23, 1.23, 1.27],
+      "tune": [0.3934, 0.3934, 0.4053],
+      "forte1": [7, 7, 6]
+    },
+    "cancelTimings": [
+      {
+        "time": 67
+      }
+    ],
+    "hitMults": ["87.98%", "87.98%", "90.65%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 100,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 29,
+      "end": 67
+    },
+    "hitFrames": [56]
+  },
+  "Iuno_Enhanced Mid-air Attack": {
+    "name": "Enhanced Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.75, 0.75],
+      "concerto": [1.5, 1.5],
+      "tune": [0.24, 0.24],
+      "forte1": [5, 5]
+    },
+    "cancelTimings": [
+      {
+        "time": 37
+      }
+    ],
+    "hitMults": ["53.68%", "53.68%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 47,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 62,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 29,
+      "end": 37
+    },
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 47
+      }
+    ]
+  },
+  "Iuno_Moonbow 1": {
+    "name": "Moonbow 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience >= 10) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitResources": {
+      "energy": [2.33],
+      "concerto": [2.65],
+      "tune": [0.424]
+    },
+    "cancelTimings": [
+      {
+        "time": 15
+      }
+    ],
+    "hitMults": ["126.45%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 34,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 15,
+      "end": 15
+    }
+  },
+  "Iuno_Moonbow 2": {
+    "name": "Moonbow 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience >= 15) && ANY(@Self.PrevAction == @Iuno(Moonbow 1), @Self.PrevAction == @Iuno(Enhanced Moonbow 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitResources": {
+      "energy": [1.09, 1.09, 1.09],
+      "concerto": [1.17, 1.17, 1.17],
+      "tune": [0.1867, 0.1867, 0.1867]
+    },
+    "cancelTimings": [
+      {
+        "time": 24
+      }
+    ],
+    "hitMults": ["55.67%", "55.67%", "55.67%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 24
+    }
+  },
+  "Iuno_Moonbow 3": {
+    "name": "Moonbow 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience >= 25) && ANY(@Self.PrevAction == @Iuno(Moonbow 2), @Self.PrevAction == @Iuno(Enhanced Moonbow 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitResources": {
+      "energy": [3, 3],
+      "concerto": [3.5, 3.5],
+      "tune": [0.56, 0.56]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "hitMults": ["167.01%", "167.01%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 92,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 53
+    }
+  },
+  "Iuno_Enhanced Moonbow 1": {
+    "name": "Enhanced Moonbow 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience >= 10 && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "concerto": 4,
+      "forte1": -10
+    },
+    "hitResources": {
+      "energy": [2.33],
+      "concerto": [2.65],
+      "tune": [0.424]
+    },
+    "cancelTimings": [
+      {
+        "time": 15
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["205.97%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 34,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 15,
+      "end": 15
+    }
+  },
+  "Iuno_Enhanced Moonbow 2": {
+    "name": "Enhanced Moonbow 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience >= 15 && ANY(@Self.PrevAction == @Iuno(Moonbow 1), @Self.PrevAction == @Iuno(Enhanced Moonbow 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "concerto": 6,
+      "forte1": -15
+    },
+    "hitResources": {
+      "energy": [1.09, 1.09, 1.09],
+      "concerto": [1.17, 1.17, 1.17],
+      "tune": [0.1867, 0.1867, 0.1867]
+    },
+    "cancelTimings": [
+      {
+        "time": 24
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["95.43%", "95.43%", "95.43%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 24
+    }
+  },
+  "Iuno_Enhanced Moonbow 3": {
+    "name": "Enhanced Moonbow 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience >= 25 && ANY(@Self.PrevAction == @Iuno(Moonbow 2), @Self.PrevAction == @Iuno(Enhanced Moonbow 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": -25
+    },
+    "hitResources": {
+      "energy": [3, 3],
+      "concerto": [3.5, 3.5],
+      "tune": [0.56, 0.56]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["266.41%", "266.41%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 92,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 53
+    }
+  },
+  "Iuno_Heavy Attack: Flux - Moonbow": {
+    "name": "Heavy Attack: Flux - Moonbow",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitResources": {
+      "energy": [3.5],
+      "concerto": [7],
+      "tune": [1.12]
+    },
+    "cancelTimings": [
+      {
+        "time": 70
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_New Moon",
+        "label": "New Moon",
+        "target": "@Self",
+        "duration": 15
+      }
+    ],
+    "hitMults": ["250.51%"],
+    "input": "Jump",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 86,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 70,
+      "end": 70
+    }
+  },
+  "Iuno_Heavy Attack: Flux - Moonring": {
+    "name": "Heavy Attack: Flux - Moonring",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitResources": {
+      "energy": [1.11, 1.11, 1.11, 1.11],
+      "concerto": [2.22, 2.22, 2.22, 2.22],
+      "tune": [0.354, 0.354, 0.354, 0.354]
+    },
+    "cancelTimings": [
+      {
+        "time": 97
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Iuno_New Moon",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["79.18%", "79.18%", "79.18%", "79.18%"],
+    "input": "Jump",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 114,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 66,
+      "end": 97
+    },
+    "hitFrames": [82, 90]
+  },
+  "Iuno_Heavy Attack: Absolute Fullness": {
+    "name": "Heavy Attack: Absolute Fullness",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.Concerto >= 100)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitResources": {
+      "energy": [5],
+      "tune": [0.24]
+    },
+    "cancelTimings": [
+      {
+        "time": 66
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Iuno_Lunar Cycle",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Iuno_New Moon",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Iuno_Full Moon Domain",
+        "label": "Full Moon Domain",
+        "target": "@Self",
+        "duration": 30
+      }
+    ],
+    "hitMults": ["159.05%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.SkillPriority + 4",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 89,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 66,
+      "end": 66
+    }
+  },
+  "Iuno_Full Moon Domain (Healing)": {
+    "name": "Full Moon Domain (Healing)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTick(3) IF (@Self.HasBuff(@Iuno(Full Moon Domain)))",
+    "castTypes": ["Heal"],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Iuno_Pulse of Origins": {
+    "name": "Pulse of Origins",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(Closing Refrain Window)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 6
+    },
+    "hitResources": {
+      "energy": [0.33, 0.33, 0.33, 0.33, 0.33, 0.33, 0.33, 2.27],
+      "tune": [0.0578, 0.0578, 0.0578, 0.0578, 0.0578, 0.0578, 0.0578, 0.404]
+    },
+    "cancelTimings": [
+      {
+        "time": 58
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Closing Refrain Window",
+        "label": "Closing Refrain Window",
+        "target": "@Self",
+        "duration": 5
+      }
+    ],
+    "hitMults": ["18.65%", "18.65%", "18.65%", "18.65%", "18.65%", "18.65%", "18.65%", "130.52%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 69,
+    "cooldown": 6,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 28,
+      "end": 58
+    },
+    "hitFrames": [32, 35, 39, 42, 46, 50]
+  },
+  "Iuno_Closing Refrain": {
+    "name": "Closing Refrain",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(Closing Refrain Window)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 8,
+      "forte1": 25
+    },
+    "hitResources": {
+      "energy": [2.69, 2.69, 2.77],
+      "tune": [0.4356, 0.4356, 0.4488]
+    },
+    "cancelTimings": [
+      {
+        "time": 82
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Iuno_Closing Refrain Window",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Iuno_Lunar Cycle",
+        "label": "Lunar Cycle",
+        "target": "@Self",
+        "duration": 15
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Iuno_New Moon",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["140.73%", "140.73%", "145.00%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 109,
+    "cooldown": 8,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 82
+    },
+    "hitFrames": [74],
+    "shareCooldownWith": "Unfinished Refrain"
+  },
+  "Iuno_Unfinished Refrain": {
+    "name": "Unfinished Refrain",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "castResources": {
+      "concerto": 8,
+      "forte1": 25
+    },
+    "hitResources": {
+      "energy": [2.69, 2.69, 2.77],
+      "tune": [0.4356, 0.4356, 0.4488]
+    },
+    "cancelTimings": [
+      {
+        "time": 82
+      }
+    ],
+    "hitMults": ["140.73%", "140.73%", "145.00%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 109,
+    "cooldown": 8,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 82
+    },
+    "hitFrames": [74],
+    "shareCooldownWith": "Closing Refrain"
+  },
+  "Iuno_Arc Beyond the Edge": {
+    "name": "Arc Beyond the Edge",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience >= 25))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "concerto": 8
+    },
+    "hitResources": {
+      "energy": [4.68, 4.68],
+      "tune": [0.536, 0.536]
+    },
+    "cancelTimings": [
+      {
+        "time": 50,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["219.79%", "219.79%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 85,
+    "cooldown": 10,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 50,
+      "end": 78
+    },
+    "maxCharges": 2,
+    "shareCooldownWith": "Enhanced Arc Beyond the Edge"
+  },
+  "Iuno_Enhanced Arc Beyond the Edge": {
+    "name": "Enhanced Arc Beyond the Edge",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience >= 25)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "concerto": 18,
+      "forte1": -25
+    },
+    "hitResources": {
+      "energy": [4.68, 4.68],
+      "tune": [0.536, 0.536]
+    },
+    "cancelTimings": [
+      {
+        "time": 50,
+        "hits": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["319.19%", "319.19%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 85,
+    "cooldown": 10,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 50,
+      "end": 78
+    },
+    "maxCharges": 2,
+    "shareCooldownWith": "Arc Beyond the Edge"
+  },
+  "Iuno_Beneath Lunar Tides": {
+    "name": "Beneath Lunar Tides",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte1": 60
+    },
+    "hitResources": {
+      "tune": [9.6]
+    },
+    "cancelTimings": [
+      {
+        "time": 240
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Lunar Cycle",
+        "label": "Lunar Cycle",
+        "target": "@Self",
+        "duration": 15
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Iuno_New Moon",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["1093.46%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "priorityTimeline": [
+      {
+        "time": 240,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 250,
+    "cooldown": 25,
+    "freezeTime": 240,
+    "swapTiming": 240,
+    "motionStop": 240,
+    "damageTimeframe": {
+      "start": 196,
+      "end": 196
+    }
+  },
+  "Iuno_Intro: Illuminated Manifestation": {
+    "name": "Intro: Illuminated Manifestation",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 36,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 40
+    },
+    "hitResources": {
+      "energy": [1, 1, 1, 1, 1, 1, 1, 3],
+      "tune": [0.104, 0.104, 0.104, 0.104, 0.104, 0.104, 0.104, 0.312]
+    },
+    "cancelTimings": [
+      {
+        "time": 76
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Closing Refrain Window",
+        "label": "Closing Refrain Window",
+        "target": "@Self",
+        "duration": 5
+      }
+    ],
+    "hitMults": ["15.91%", "15.91%", "15.91%", "15.91%", "15.91%", "15.91%", "15.91%", "47.72%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 81,
+    "swapTiming": 84,
+    "motionStop": 32,
+    "damageTimeframe": {
+      "start": 48,
+      "end": 76
+    },
+    "hitFrames": [52, 55, 59, 62, 66, 70]
+  },
+  "Iuno_Outro: From Gloom to Gleam": {
+    "name": "Outro: From Gloom to Gleam",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Aero", "Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_From Gloom to Gleam",
+        "label": "From Gloom to Gleam",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Heavy DMG Amp",
+        "value": "50%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      }
+    ],
+    "hitMults": ["100.00%"],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0,
+    "damageTimeframe": {
+      "start": 1,
+      "end": 1
+    }
+  },
+  "Iuno_Waxing Ascent": {
+    "name": "Waxing Ascent",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Basic], OnCast[Self, Heavy], OnCast[Self, Skill], OnCast[Self, Liberation], OnCast[Self, Intro])",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Shield",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Iuno_Derivation": {
+    "name": "Derivation",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Liberation])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Blessing of the Wan Light",
+        "label": "Blessing of the Wan Light",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "DMG Amp",
+        "value": "4%",
+        "stacks": 5,
+        "maxStacks": 10,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Iuno_Blessing of the Wan Light": {
+    "name": "Blessing of the Wan Light",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Shield] IF (@Team.HasBuff(@Iuno(Full Moon Domain)))",
+    "actsForUnit": true,
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Blessing of the Wan Light",
+        "label": "Blessing of the Wan Light",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "DMG Amp",
+        "value": "4%",
+        "stacks": 1,
+        "maxStacks": 10,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Iuno_Sequence 1: Wax or Wane, All Gild the Bough": {
+    "name": "Sequence 1: Wax or Wane, All Gild the Bough",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 1 && @Self.HasBuff(@Iuno(Lunar Cycle)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_S1 ATK",
+        "label": "Wax or Wane, All Gild the Bough",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "40%"
+      }
+    ]
+  },
+  "Iuno_Sequence 1: Wax or Wane, All Gild the Bough (Energy)": {
+    "name": "Sequence 1: Wax or Wane, All Gild the Bough (Energy)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTick(1) IF (@Self.Sequence >= 1 && @Self.HasBuff(@Iuno(Full Moon Domain)))",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": 1
+      }
+    ]
+  },
+  "Iuno_Sequence 2: Day or Night, Let This Be Eternal": {
+    "name": "Sequence 2: Day or Night, Let This Be Eternal",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Iuno S2",
+        "action": "set",
+        "value": 1
+      }
+    ]
+  },
+  "Iuno_Sequence 2: Day or Night, Let This Be Eternal (DMG Amp)": {
+    "name": "Sequence 2: Day or Night, Let This Be Eternal (DMG Amp)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Tracker(Iuno S2) > 0 && @Self.BuffStacks(@Iuno(Blessing of the Wan Light)) >= 10)",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_S2 DMG Amp",
+        "label": "Day or Night, Let This Be Eternal",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "40%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Iuno_Sequence 3: I Drink Deep of Their Forgetting": {
+    "name": "Sequence 3: I Drink Deep of Their Forgetting",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 3 && @Self.HasBuff(@Iuno(Lunar Cycle)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_S3 DMG Amp",
+        "label": "I Drink Deep of Their Forgetting",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "65%",
+        "applyTo": ["@Iuno(Moonbow 1)", "@Iuno(Moonbow 2)", "@Iuno(Moonbow 3)", "@Iuno(Enhanced Moonbow 1)", "@Iuno(Enhanced Moonbow 2)", "@Iuno(Enhanced Moonbow 3)", "@Iuno(Arc Beyond the Edge)", "@Iuno(Enhanced Arc Beyond the Edge)"]
+      }
+    ]
+  },
+  "Iuno_Sequence 4: Rainy Season Dwell in My Eyes": {
+    "name": "Sequence 4: Rainy Season Dwell in My Eyes",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Iuno(Heavy Attack: Absolute Fullness)] IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Shield",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Iuno_Sequence 5: A Thousand Futile Glimpses": {
+    "name": "Sequence 5: A Thousand Futile Glimpses",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_S5 Liberation DMG",
+        "label": "A Thousand Futile Glimpses",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Liberation DMG Bonus",
+        "value": "20%"
+      }
+    ]
+  },
+  "Iuno_Sequence 6: I Am the Constant in the Chaos": {
+    "name": "Sequence 6: I Am the Constant in the Chaos",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_S6 Absolute Fullness Mult",
+        "label": "I Am the Constant in the Chaos",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Additive Mult",
+        "value": "1600%",
+        "applyTo": ["@Iuno(Heavy Attack: Absolute Fullness)"]
+      }
+    ]
+  },
+  "Iuno_Sequence 6: I Am the Constant in the Chaos (Lunar Cycle)": {
+    "name": "Sequence 6: I Am the Constant in the Chaos (Lunar Cycle)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Iuno(Heavy Attack: Absolute Fullness)] IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Iuno_Lunar Cycle",
+        "label": "Lunar Cycle",
+        "target": "@Self",
+        "duration": 15
+      },
+      {
+        "type": "buff",
+        "name": "Iuno_New Moon",
+        "label": "New Moon",
+        "target": "@Self",
+        "duration": 15
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 100
+      },
+      {
+        "type": "cooldown",
+        "name": "Arc Beyond the Edge",
+        "target": "@Self",
+        "value": 0
+      },
+      {
+        "type": "cooldown",
+        "name": "Enhanced Arc Beyond the Edge",
+        "target": "@Self",
+        "value": 0
+      }
+    ]
+  }
+}

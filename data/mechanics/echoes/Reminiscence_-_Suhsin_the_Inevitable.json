@@ -41,7 +41,7 @@
     "name": "Reminiscence - Suhsin the Inevitable_Main Slot (Unison)",
     "category": "Echo Passive",
     "isPassive": true,
-    "triggerRule": "ANY(OnBuffAdd[Self, Unison], OnTrackerAdd[Self, Unison Response], OnBuffAdd[Self, Electro Flare])",
+    "triggerRule": "ANY(OnBuffAdd[Self, Unison], OnTrackerAdd[Self, Unison Response], OnBuffAdd[Self, Electro Flare], OnTrackerAdd[Self, Electro Flare Inflicted])",
     "effects": [
       {
         "type": "buff",

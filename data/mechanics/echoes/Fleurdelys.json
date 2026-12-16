@@ -1,0 +1,58 @@
+{
+  "Fleurdelys_Attack": {
+    "name": "Fleurdelys",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitResources": {
+      "energy": [0.38, 0.38, 0.38, 0.38, 0.38, 0.38, 0.38, 0.38, 1.9]
+    },
+    "hitMults": ["27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "27.36%", "136.80%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 24,
+      "end": 108
+    },
+    "hitFrames": [33, 42, 51, 60, 69, 78, 87]
+  },
+  "Fleurdelys_Main Slot": {
+    "name": "Fleurdelys_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fleurdelys_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Fleurdelys_Main Slot (Owner)": {
+    "name": "Fleurdelys_Main Slot (Owner)",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Name == 'Cartethyia' || @Self.Name == 'Rover (Aero)')",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Fleurdelys (Owner)_Aero DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "Thousand-Puppet Pavilion_Attack": {
+    "name": "Thousand-Puppet Pavilion",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [1.52]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thousand-Puppet Pavilion_Blades",
+        "label": "Blade of Thousand Memories",
+        "target": "@Self",
+        "duration": 15,
+        "stacks": 4,
+        "maxStacks": 4
+      }
+    ],
+    "hitMults": ["109.44%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 47,
+      "end": 47
+    }
+  },
+  "Thousand-Puppet Pavilion_Main Slot": {
+    "name": "Thousand-Puppet Pavilion_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thousand-Puppet Pavilion_Havoc DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Thousand-Puppet Pavilion_Heavy DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Thousand-Puppet Pavilion_Blade of Thousand Memories": {
+    "name": "Blade of Thousand Memories",
+    "category": "Echo Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Havoc Bane Inflicted] IF (@Self.HasBuff(Thousand-Puppet Pavilion_Blades))",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [0.57]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Thousand-Puppet Pavilion_Blades",
+        "target": "@Self",
+        "value": 1
+      }
+    ],
+    "hitMults": ["41.04%"],
+    "scalar": "ATK",
+    "cooldown": 1,
+    "damageTimeframe": {
+      "start": 24,
+      "end": 24
+    }
+  }
+}

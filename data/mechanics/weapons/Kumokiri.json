@@ -1,0 +1,104 @@
+{
+  "Kumokiri_Thread of Fate (ATK)": {
+    "name": "Thread of Fate (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thread of Fate ATK %",
+        "label": "Thread of Fate",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Kumokiri_Thread of Fate (Rank)": {
+    "name": "Thread of Fate (Rank)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Thread of Fate Rank",
+        "action": "set",
+        "value": "1/2/3/4/5"
+      }
+    ]
+  },
+  "Kumokiri_Thread of Fate (Liberation DMG)": {
+    "name": "Thread of Fate (Liberation DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnTrackerAdd[Self, Spectro Frazzle Inflicted], OnTrackerAdd[Self, Aero Erosion Inflicted], OnTrackerAdd[Self, Electro Flare Inflicted], OnTrackerAdd[Self, Fusion Burst Inflicted], OnTrackerAdd[Self, Glacio Chafe Inflicted], OnTrackerAdd[Self, Havoc Bane Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thread of Fate Liberation DMG Bonus",
+        "label": "Thread of Fate",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "Liberation DMG Bonus",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Kumokiri_Thread of Fate (Team)": {
+    "name": "Thread of Fate (Team)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Team.HasBuff(Thread of Fate Max Stacks))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thread of Fate Team DMG",
+        "label": "Thread of Fate",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "DMG Bonus",
+        "value": "(18 + 6 * @Self.Tracker(Thread of Fate Rank))%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Kumokiri_Thread of Fate (Third Stack)": {
+    "name": "Thread of Fate (Third Stack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Thread of Fate Liberation DMG Bonus] IF (@Self.BuffStacks(Thread of Fate Liberation DMG Bonus) >= 3 && !@Move.CastTypes.includes('Intro'))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thread of Fate Team DMG",
+        "label": "Thread of Fate",
+        "target": "@Equipper",
+        "duration": 15,
+        "stat": "DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Kumokiri_Thread of Fate (Max Stacks)": {
+    "name": "Thread of Fate (Max Stacks)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.BuffStacks(Thread of Fate Liberation DMG Bonus) >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Thread of Fate Max Stacks",
+        "label": "Max Stacks",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
+  }
+}

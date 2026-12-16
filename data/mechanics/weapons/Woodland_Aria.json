@@ -1,0 +1,56 @@
+{
+  "Woodland Aria_Lingering Summer Tune (ATK)": {
+    "name": "Lingering Summer Tune (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lingering Summer Tune ATK %",
+        "label": "Lingering Summer Tune",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Woodland Aria_Lingering Summer Tune (Aero DMG)": {
+    "name": "Lingering Summer Tune (Aero DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Aero Erosion], OnTrackerAdd[Self, Aero Erosion Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lingering Summer Tune Aero DMG Bonus",
+        "label": "Lingering Summer Tune",
+        "target": "@Equipper",
+        "duration": 10,
+        "stat": "Aero DMG Bonus",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Woodland Aria_Lingering Summer Tune (Aero RES)": {
+    "name": "Lingering Summer Tune (Aero RES)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(Aero Erosion))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lingering Summer Tune Aero Reduce RES",
+        "label": "Lingering Summer Tune",
+        "target": "@Enemy",
+        "duration": 20,
+        "stat": "Aero Reduce RES",
+        "value": "10%/11.5%/13%/14.5%/16%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

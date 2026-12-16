@@ -1,0 +1,1120 @@
+{
+  "Jingran_Drink Soul 1": {
+    "name": "Drink Soul 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.75],
+      "concerto": [1.5],
+      "tune": [0.24]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "hitMults": ["44.74%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    }
+  },
+  "Jingran_Drink Soul 2": {
+    "name": "Drink Soul 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && ANY(@Self.PrevAction == @Jingran(Drink Soul 1), @Self.PrevAction == @Jingran(Mid-air Attack), @Self.PrevAction == @Jingran(Intro: Question the Tombs), @Self.PrevAction == @Jingran(Heavy Attack: Soul Raid), @Self.PrevAction == @Jingran(Heavy Attack: Stardome Meander), @Self.PrevAction == @Jingran(Netherworld Traverse), @Self.PrevAction == @Jingran(Afterlife's Guide), @Self.PrevAction == @System(Tune Break), @Self.PrevAction == @System(Dodge)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.63, 0.63],
+      "concerto": [1.25, 1.25],
+      "tune": [0.2, 0.2]
+    },
+    "cancelTimings": [
+      {
+        "time": 22
+      }
+    ],
+    "hitMults": ["37.28%", "37.28%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 33,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 22
+    }
+  },
+  "Jingran_Drink Soul 3": {
+    "name": "Drink Soul 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Drink Soul 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": 50
+    },
+    "hitResources": {
+      "energy": [0.46, 0.46, 0.46, 0.46],
+      "concerto": [0.92, 0.92, 0.92, 0.92],
+      "tune": [0.1466, 0.1466, 0.1466, 0.1466]
+    },
+    "cancelTimings": [
+      {
+        "time": 36
+      }
+    ],
+    "hitMults": ["27.33%", "27.33%", "27.33%", "27.33%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 46,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 36
+    }
+  },
+  "Jingran_Drink Soul 4": {
+    "name": "Drink Soul 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Drink Soul 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": 50
+    },
+    "hitResources": {
+      "energy": [0.78, 0.78, 0.52, 0.52],
+      "concerto": [1.55, 1.55, 1.03, 1.03],
+      "tune": [0.2465, 0.2465, 0.1644, 0.1644]
+    },
+    "cancelTimings": [
+      {
+        "time": 55
+      }
+    ],
+    "hitMults": ["45.95%", "45.95%", "30.63%", "30.63%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 81,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 55
+    },
+    "hitFrames": [24, 51]
+  },
+  "Jingran_Devil's Bane 1": {
+    "name": "Devil's Bane 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.67],
+      "concerto": [1.34],
+      "tune": [0.2136]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["39.82%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    }
+  },
+  "Jingran_Devil's Bane 2": {
+    "name": "Devil's Bane 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && ANY(@Self.PrevAction == @Jingran(Devil's Bane 1), @Self.PrevAction == @Jingran(Mid-air Attack), @Self.PrevAction == @Jingran(Intro: Question the Tombs), @Self.PrevAction == @Jingran(Heavy Attack: Soul Raid), @Self.PrevAction == @Jingran(Heavy Attack: Stardome Meander), @Self.PrevAction == @Jingran(Netherworld Traverse), @Self.PrevAction == @Jingran(Afterlife's Guide), @Self.PrevAction == @System(Tune Break), @Self.PrevAction == @System(Dodge)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.01, 0.67],
+      "concerto": [2.01, 1.34],
+      "tune": [0.3202, 0.2135]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "hitMults": ["59.68%", "39.79%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 43,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 30
+    }
+  },
+  "Jingran_Devil's Bane 3": {
+    "name": "Devil's Bane 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Devil's Bane 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": 50
+    },
+    "hitResources": {
+      "energy": [0.81, 0.81, 1.07],
+      "concerto": [1.61, 1.61, 2.14],
+      "tune": [0.2561, 0.2561, 0.3415]
+    },
+    "cancelTimings": [
+      {
+        "time": 43
+      }
+    ],
+    "hitMults": ["47.73%", "47.73%", "63.64%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 43
+    },
+    "hitFrames": [18]
+  },
+  "Jingran_Devil's Bane 4": {
+    "name": "Devil's Bane 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Devil's Bane 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": 50
+    },
+    "hitResources": {
+      "energy": [1.46, 0.21, 0.21, 0.21],
+      "concerto": [2.92, 0.42, 0.42, 0.42],
+      "tune": [0.4665, 0.0667, 0.0667, 0.0667]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "hitMults": ["86.95%", "12.43%", "12.43%", "12.43%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 52,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 30
+    }
+  },
+  "Jingran_Mid-air Attack": {
+    "name": "Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Cleanse of Impurity)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.55],
+      "concerto": [3.1],
+      "tune": [0.496]
+    },
+    "cancelTimings": [
+      {
+        "time": 38
+      }
+    ],
+    "hitMults": ["92.45%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 38,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 48,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 38,
+      "end": 38
+    },
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 38
+      }
+    ]
+  },
+  "Jingran_Encroaching Yin": {
+    "name": "Encroaching Yin",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitResources": {
+      "energy": [0.7, 0.35, 0.35, 0.35],
+      "concerto": [1.4, 0.7, 0.7, 0.7],
+      "tune": [0.224, 0.112, 0.112, 0.112]
+    },
+    "cancelTimings": [
+      {
+        "time": 47
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Cleanse of Impurity",
+        "label": "Cleanse of Impurity",
+        "target": "@Self",
+        "duration": 4,
+        "removeOnSwap": true
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Earth Charm",
+        "label": "Earth Charm",
+        "target": "@Self",
+        "duration": 15
+      }
+    ],
+    "hitMults": ["65.61%", "32.81%", "32.81%", "32.81%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 48,
+    "cooldown": 15,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 47
+    },
+    "hitFrames": [24, 37],
+    "stanceResult": "Midair"
+  },
+  "Jingran_Scorching Yang": {
+    "name": "Scorching Yang",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitResources": {
+      "energy": [0.7, 0.35, 0.35, 0.35],
+      "concerto": [1.4, 0.7, 0.7, 0.7],
+      "tune": [0.224, 0.112, 0.112, 0.112]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Cleanse of Impurity",
+        "label": "Cleanse of Impurity",
+        "target": "@Self",
+        "duration": 4,
+        "removeOnSwap": true
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Earth Charm",
+        "label": "Earth Charm",
+        "target": "@Self",
+        "duration": 15
+      }
+    ],
+    "hitMults": ["65.61%", "32.81%", "32.81%", "32.81%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 47,
+    "cooldown": 15,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 47
+    },
+    "hitFrames": [24, 37],
+    "stanceResult": "Midair"
+  },
+  "Jingran_Netherworld Traverse": {
+    "name": "Netherworld Traverse",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Cleanse of Impurity)) && @Self.HasBuff(@Jingran(Yin Vessel)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": 100
+    },
+    "hitResources": {
+      "energy": [0.67, 0.34, 0.34, 0.5, 0.5, 0.5, 0.5],
+      "concerto": [1, 0.5, 0.5, 0.75, 0.75, 0.75, 0.75],
+      "tune": [0.2133, 0.1067, 0.1067, 0.16, 0.16, 0.16, 0.16]
+    },
+    "cancelTimings": [
+      {
+        "time": 64,
+        "hits": 7
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Cleanse of Impurity",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["51.69%", "25.85%", "25.85%", "38.77%", "38.77%", "38.77%", "38.77%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 74,
+        "priority": "@Default.BasicPriority - 2"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 80,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 88
+    },
+    "hitFrames": [24, 32, 64, 72, 80],
+    "stanceResult": "Grounded"
+  },
+  "Jingran_Afterlife's Guide": {
+    "name": "Afterlife's Guide",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Cleanse of Impurity)) && !@Self.HasBuff(@Jingran(Yin Vessel)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": 100
+    },
+    "hitResources": {
+      "energy": [0.86, 0.86, 1.71],
+      "concerto": [1.25, 1.25, 2.5],
+      "tune": [0.2734, 0.2734, 0.5468]
+    },
+    "cancelTimings": [
+      {
+        "time": 71
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Cleanse of Impurity",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["65.87%", "65.87%", "131.74%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 79,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 71
+    },
+    "hitFrames": [30],
+    "stanceResult": "Grounded"
+  },
+  "Jingran_Heavy Attack: Soul Raid": {
+    "name": "Heavy Attack: Soul Raid",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Qi >= 300)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": -300
+    },
+    "hitResources": {
+      "energy": [0.6, 0.6, 0.77, 0.77, 0.77, 5.02],
+      "concerto": [0.91, 0.91, 1.17, 1.17, 1.17, 7.67],
+      "tune": [0.071, 0.071, 0.0913, 0.0913, 0.0913, 0.5981]
+    },
+    "cancelTimings": [
+      {
+        "time": 77
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Yin Vessel",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Cleanse of Impurity",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["((16.40 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 1.48 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((16.40 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 1.48 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((21.09 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 1.9 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((21.09 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 1.9 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((21.09 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 1.9 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((138.22 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 12.44 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.SkillPriority + 3",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 81,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 77
+    },
+    "hitFrames": [24, 48, 61, 69],
+    "stanceResult": "Grounded"
+  },
+  "Jingran_Heavy Attack: Stardome Meander": {
+    "name": "Heavy Attack: Stardome Meander",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Qi >= 300)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": -300
+    },
+    "hitResources": {
+      "energy": [0.85, 0.85, 1.7, 5.1],
+      "concerto": [1.3, 1.3, 2.6, 7.8],
+      "tune": [0.104, 0.104, 0.208, 0.624]
+    },
+    "cancelTimings": [
+      {
+        "time": 80
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Yin Vessel",
+        "label": "Yin Vessel",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Cleanse of Impurity",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["((24.04 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 2.17 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((24.04 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 2.17 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((48.08 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 4.33 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%", "((144.22 + (@Self.HasBuff(@Jingran(Fire of Life)) ? 12.98 * Math.min(Math.max(@Self.Stat(hp) / 1000 - 25, 0), 25) : 0)) * (@Self.Sequence >= 2 ? 1.46 : 1))%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.SkillPriority + 3",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 90,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 80
+    },
+    "hitFrames": [38, 67],
+    "stanceResult": "Grounded"
+  },
+  "Jingran_Fire of Life": {
+    "name": "Fire of Life",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Jingran(Heavy Attack: Soul Raid)], OnCast[Self, @Jingran(Heavy Attack: Stardome Meander)]) IF (@Self.HasBuff(@Jingran(Yinghuo)) && @Self.FireofLife > 0)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Fire of Life",
+        "label": "Fire of Life",
+        "target": "@Self",
+        "duration": 3
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -25
+      }
+    ]
+  },
+  "Jingran_Fire of Life (Spent)": {
+    "name": "Fire of Life (Spent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Jingran(Heavy Attack: Soul Raid)], AfterHit(all)[@Jingran(Heavy Attack: Stardome Meander)])",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Fire of Life",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Jingran_Wayfarer's Mark": {
+    "name": "Wayfarer's Mark",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Jingran(Heavy Attack: Soul Raid)], OnCast[Self, @Jingran(Heavy Attack: Stardome Meander)]) IF (@Self.HasBuff(@Jingran(Wayfarer's Mark)))",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 200
+      },
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Jingran_Wayfarer's Mark",
+        "target": "@Self",
+        "value": 1
+      }
+    ]
+  },
+  "Jingran_Nether to Light": {
+    "name": "Nether to Light",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Nether to Light",
+        "label": "Nether to Light",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "Math.min(@Self.Stat(hp) * 0.0015, 75)%"
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Yang Changes, Yin Unites",
+        "label": "Yang Changes, Yin Unites",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK",
+        "value": "(@Self.HasBuff(@Jingran(Yin-Yang Everflow)) ? Math.min(@Self.Stat(hp) * 0.05, 2500) : Math.min(@Self.Stat(hp) * 0.036, 1800))"
+      }
+    ]
+  },
+  "Jingran_Hark the Dust": {
+    "name": "Hark the Dust",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Jingran(Intro: Question the Tombs)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Earth Charm",
+        "label": "Earth Charm",
+        "target": "@Self",
+        "duration": 15
+      }
+    ]
+  },
+  "Jingran_Earth Charm": {
+    "name": "Earth Charm",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Self.HasBuff(@Jingran(Earth Charm)) && @Active.Name == @Self.Name)",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Shield",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Jingran_Ghost Shroud": {
+    "name": "Ghost Shroud",
+    "category": "Intro",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Shield]",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": 1
+      }
+    ]
+  },
+  "Jingran_Trace the Vestige": {
+    "name": "Trace the Vestige",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Shield] IF (@Active.Name != @Self.Name)",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": 2
+      }
+    ]
+  },
+  "Jingran_Fixation": {
+    "name": "Fixation",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Shield] IF (@Active.Name != @Self.Name && @Self.HasBuff(@Jingran(Fixation)))",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": 15
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Fixation",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Jingran_Trace the Vestige (Start)": {
+    "name": "Trace the Vestige (Start)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": 25
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Fixation",
+        "label": "Fixation",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
+  },
+  "Jingran_Burial of Thousand Souls": {
+    "name": "Burial of Thousand Souls",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20,
+      "forte1": 200,
+      "forte2": 100
+    },
+    "hitResources": {
+      "tune": [2.1, 2.1, 2.1, 2.1, 2.1, 2.1, 2.1, 2.1]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Wayfarer's Mark",
+        "label": "Wayfarer's Mark",
+        "target": "@Self",
+        "duration": 15,
+        "stacks": 3,
+        "maxStacks": 3
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Yinghuo",
+        "label": "Yinghuo",
+        "target": "@Self",
+        "duration": 15
+      }
+    ],
+    "hitMults": ["93.15%", "93.15%", "93.15%", "93.15%", "93.15%", "93.15%", "93.15%", "93.15%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 280,
+    "cooldown": 25,
+    "freezeTime": 280,
+    "swapTiming": 280,
+    "motionStop": 280,
+    "damageTimeframe": {
+      "start": 184,
+      "end": 300
+    },
+    "hitFrames": [196, 208, 262, 270, 280, 290]
+  },
+  "Jingran_Yinghuo (End)": {
+    "name": "Yinghuo (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Jingran_Yinghuo]",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -100
+      }
+    ]
+  },
+  "Jingran_Chimei Wangliang (Trigger)": {
+    "name": "Chimei Wangliang (Trigger)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Jingran(Heavy Attack: Soul Raid)], AfterHit(1)[@Jingran(Heavy Attack: Stardome Meander)]) IF (@Self.HasBuff(@Jingran(Yinghuo)))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Jingran_Chimei Wangliang Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Jingran_Chimei Wangliang": {
+    "name": "Chimei Wangliang",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Jingran_Chimei Wangliang Trigger]",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitMults": ["83.51%"],
+    "damageTimeframe": {
+      "start": 54,
+      "end": 54
+    }
+  },
+  "Jingran_Intro: Question the Tombs": {
+    "name": "Intro: Question the Tombs",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte1": 100
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.8]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Jingran_Fortune in Disguise",
+        "action": "set",
+        "value": "Math.min(@Self.GhostShroud, 50)"
+      },
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": -50
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Fortune in Disguise",
+        "label": "Fortune in Disguise",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "Fusion DMG Bonus",
+        "value": "(Math.min(@Self.Stat(hp) * 0.00005, 2.5) * @Self.Tracker(Jingran_Fortune in Disguise))%",
+        "removeOnSwap": true
+      }
+    ],
+    "hitMults": ["198.81%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 60,
+        "priority": "@Default.BasicPriority - 2"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": 60,
+    "motionStop": 58,
+    "damageTimeframe": {
+      "start": 46,
+      "end": 46
+    }
+  },
+  "Jingran_Outro: Rising Fortune and Ebbing Evil": {
+    "name": "Outro: Rising Fortune and Ebbing Evil",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Fusion", "Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Fixation",
+        "label": "Fixation",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["795.00%"],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0,
+    "damageTimeframe": {
+      "start": 1,
+      "end": 1
+    }
+  },
+  "Jingran_Sequence 1: Yin and Yang in Harmony, the Ultimate Law of Being": {
+    "name": "Sequence 1: Yin and Yang in Harmony, the Ultimate Law of Being",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_S1 Skill Mult",
+        "label": "Yin and Yang in Harmony, the Ultimate Law of Being",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "80%",
+        "applyTo": ["@Jingran(Encroaching Yin)", "@Jingran(Netherworld Traverse)", "@Jingran(Scorching Yang)", "@Jingran(Afterlife's Guide)"]
+      }
+    ]
+  },
+  "Jingran_Sequence 2: A Solitary Lantern, Across Lands Shade-Trodden": {
+    "name": "Sequence 2: A Solitary Lantern, Across Lands Shade-Trodden",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 300
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Netherworld's Boon",
+        "label": "Netherworld's Boon",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
+  },
+  "Jingran_Sequence 2: A Solitary Lantern, Across Lands Shade-Trodden (Netherworld's Boon)": {
+    "name": "Sequence 2: A Solitary Lantern, Across Lands Shade-Trodden (Netherworld's Boon)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Jingran(Heavy Attack: Soul Raid)], OnCast[Self, @Jingran(Heavy Attack: Stardome Meander)]) IF (@Self.Sequence >= 2 && @Self.HasBuff(@Jingran(Netherworld's Boon)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Jingran_Netherworld's Boon",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": "@Self.MaxEnergy * 0.25"
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_Netherworld's Boon DMG Amp",
+        "label": "Netherworld's Boon",
+        "target": "@Self",
+        "duration": 4,
+        "stat": "DMG Amp",
+        "value": "180%",
+        "applyTo": ["@Jingran(Heavy Attack: Soul Raid)", "@Jingran(Heavy Attack: Stardome Meander)"]
+      }
+    ]
+  },
+  "Jingran_Sequence 3: World's Course Shifts, Each to Their Rightful Paths": {
+    "name": "Sequence 3: World's Course Shifts, Each to Their Rightful Paths",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Jingran(Heavy Attack: Soul Raid)], OnCast[Self, @Jingran(Heavy Attack: Stardome Meander)]) IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": 5
+      }
+    ]
+  },
+  "Jingran_Sequence 3: World's Course Shifts, Each to Their Rightful Paths (Yin-Yang Everflow)": {
+    "name": "Sequence 3: World's Course Shifts, Each to Their Rightful Paths (Yin-Yang Everflow)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Jingran(Burial of Thousand Souls)] IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Yin-Yang Everflow",
+        "label": "Yin-Yang Everflow",
+        "target": "@Self",
+        "duration": 15
+      }
+    ]
+  },
+  "Jingran_Sequence 4: Where Reality Meets Illusion, Where Living Meet Dead": {
+    "name": "Sequence 4: Where Reality Meets Illusion, Where Living Meet Dead",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Shield] IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_S4 DMG Bonus",
+        "label": "Where Reality Meets Illusion, Where Living Meet Dead",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Jingran_Sequence 6: As Favors and Feuds Fade, New Stories Await": {
+    "name": "Sequence 6: As Favors and Feuds Fade, New Stories Await",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_S6 Heavy DMG Taken",
+        "label": "As Favors and Feuds Fade, New Stories Await",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Taken",
+        "value": "40%"
+      },
+      {
+        "type": "buff",
+        "name": "Jingran_S6 Chimei Mult",
+        "label": "As Favors and Feuds Fade, New Stories Await",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "80%",
+        "applyTo": ["@Jingran(Chimei Wangliang)", "@Jingran(Chimei Wangliang (Parade of Thousand Souls))"]
+      }
+    ]
+  },
+  "Jingran_Sequence 6: As Favors and Feuds Fade, New Stories Await (Parade of Thousand Souls)": {
+    "name": "Sequence 6: As Favors and Feuds Fade, New Stories Await (Parade of Thousand Souls)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Jingran(Burial of Thousand Souls)] IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jingran_Parade of Thousand Souls",
+        "label": "Parade of Thousand Souls",
+        "target": "@Self",
+        "duration": 15,
+        "stacks": 8,
+        "maxStacks": 8
+      }
+    ]
+  },
+  "Jingran_Chimei Wangliang (Parade of Thousand Souls) (Trigger)": {
+    "name": "Chimei Wangliang (Parade of Thousand Souls) (Trigger)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Self.HasBuff(@Jingran(Parade of Thousand Souls)) && @Active.Name == @Self.Name)",
+    "cooldown": 1,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Jingran_Chimei Wangliang (Parade of Thousand Souls) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Jingran_Chimei Wangliang (Parade of Thousand Souls)": {
+    "name": "Chimei Wangliang (Parade of Thousand Souls)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Jingran_Chimei Wangliang (Parade of Thousand Souls) Trigger]",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitMults": ["83.51%"],
+    "damageTimeframe": {
+      "start": 54,
+      "end": 54
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Jingran_Parade of Thousand Souls",
+        "target": "@Self",
+        "value": 1
+      }
+    ]
+  }
+}

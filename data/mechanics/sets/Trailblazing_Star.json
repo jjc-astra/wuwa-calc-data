@@ -1,0 +1,43 @@
+{
+  "Trailblazing Star_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Trailblazing Star 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Fusion DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Trailblazing Star_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Fusion Burst], OnTrackerAdd[Self, Fusion Burst Inflicted], OnBuffAdd[Self, Tune Rupture - Shifting], OnTrackerAdd[Self, Tune Rupture - Shifting Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Trailblazing Star 5-pc",
+        "label": "Trailblazing Star",
+        "duration": 8,
+        "stat": "CR Rate",
+        "value": "20%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Trailblazing Star 5-pc Fusion DMG",
+        "label": "Trailblazing Star",
+        "duration": 8,
+        "stat": "Fusion DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

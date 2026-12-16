@@ -1,0 +1,55 @@
+{
+  "Voidwing Moth_Attack": {
+    "name": "Voidwing Moth",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [5.62]
+    },
+    "cancelTimings": [
+      {
+        "time": 20,
+        "hits": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Voidwing Moth_Window",
+        "label": "Voidwing Moth",
+        "target": "@Self",
+        "duration": 15,
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["405.00%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 85,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 39,
+      "end": 39
+    }
+  },
+  "Voidwing Moth_Main Slot": {
+    "name": "Voidwing Moth_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.HasBuff(Voidwing Moth_Window))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Voidwing Moth_ATK %",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "ATK %",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

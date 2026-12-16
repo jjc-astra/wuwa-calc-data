@@ -2,6 +2,7 @@
   "format": 2,
   "hash": "fb0a4b34e2166f83",
   "build": "default",
+  "rotationType": "optimized",
   "author": "Astrais",
   "team": [
     {
@@ -20,66 +21,66 @@
           "mainStat": "CR Rate",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
               "name": "ER %",
               "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -242,8 +243,8 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -315,7 +316,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -387,12 +388,12 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
               "name": "ATK %",
               "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -412,8 +413,8 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -479,7 +480,7 @@
         "percentAtk": 17.2,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 22.5,
+        "critRate": 7.5,
         "critDamage": 0,
         "energyRegen": 78,
         "healingBonus": 26.4,
@@ -504,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 29243.413729128017,
-      "firstLoopDps": 36199.69914977109,
-      "avgLoopDps": 36199.69914977109,
-      "twoMinDps": 34847.725
+      "openerDps": 29369.35064935065,
+      "firstLoopDps": 36325.232177894046,
+      "avgLoopDps": 36325.232177894046,
+      "twoMinDps": 34982.64166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 671478
+            "dmg": 675507
           },
           {
             "label": "Sanhua",
@@ -522,18 +523,18 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 13602
+            "dmg": 12967
           }
         ],
         "units": {
           "Lumi": [
             {
               "castType": "Intro",
-              "dmg": 14284
+              "dmg": 20715
             },
             {
               "castType": "Basic",
-              "dmg": 564050
+              "dmg": 561648
             },
             {
               "castType": "Liberation",
@@ -565,19 +566,19 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6998
+              "dmg": 6801
             },
             {
               "castType": "Skill",
-              "dmg": 1240
+              "dmg": 1155
             },
             {
               "castType": "Heavy",
-              "dmg": 1535
+              "dmg": 1435
             },
             {
               "castType": "Echo",
-              "dmg": 3829
+              "dmg": 3576
             }
           ]
         },
@@ -592,7 +593,7 @@
         "team": [
           {
             "label": "Lumi",
-            "dmg": 722172
+            "dmg": 726620
           },
           {
             "label": "Sanhua",
@@ -600,7 +601,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 34599
+            "dmg": 33350
           },
           {
             "label": "TuneBreak",
@@ -611,7 +612,7 @@
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 591152
+              "dmg": 588750
             },
             {
               "castType": "Echo",
@@ -619,7 +620,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 15236
+              "dmg": 22086
             },
             {
               "castType": "Liberation",
@@ -655,19 +656,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5211
+              "dmg": 4772
             },
             {
               "castType": "Skill",
-              "dmg": 2305
+              "dmg": 1950
             },
             {
               "castType": "Heavy",
-              "dmg": 1095
+              "dmg": 930
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             }
           ]
         },
@@ -682,7 +683,7 @@
         "team": [
           {
             "label": "Lumi",
-            "dmg": 722172
+            "dmg": 726620
           },
           {
             "label": "Sanhua",
@@ -690,7 +691,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 34599
+            "dmg": 33350
           },
           {
             "label": "TuneBreak",
@@ -701,7 +702,7 @@
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 591152
+              "dmg": 588750
             },
             {
               "castType": "Echo",
@@ -709,7 +710,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 15236
+              "dmg": 22086
             },
             {
               "castType": "Liberation",
@@ -745,19 +746,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5211
+              "dmg": 4772
             },
             {
               "castType": "Skill",
-              "dmg": 2305
+              "dmg": 1950
             },
             {
               "castType": "Heavy",
-              "dmg": 1095
+              "dmg": 930
             },
             {
               "castType": "Echo",
-              "dmg": 4403
+              "dmg": 4113
             }
           ]
         },
@@ -772,7 +773,7 @@
         "team": [
           {
             "label": "Lumi",
-            "dmg": 3263827
+            "dmg": 3285648
           },
           {
             "label": "Sanhua",
@@ -780,7 +781,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 151998
+            "dmg": 146367
           },
           {
             "label": "TuneBreak",
@@ -791,11 +792,11 @@
           "Lumi": [
             {
               "castType": "Intro",
-              "dmg": 75228
+              "dmg": 109059
             },
             {
               "castType": "Basic",
-              "dmg": 2632319
+              "dmg": 2620309
             },
             {
               "castType": "Liberation",
@@ -831,19 +832,19 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 27842
+              "dmg": 25889
             },
             {
               "castType": "Skill",
-              "dmg": 10460
+              "dmg": 8955
             },
             {
               "castType": "Heavy",
-              "dmg": 5915
+              "dmg": 5155
             },
             {
               "castType": "Echo",
-              "dmg": 21441
+              "dmg": 20028
             },
             {
               "castType": "Liberation",

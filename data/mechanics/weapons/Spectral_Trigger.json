@@ -1,0 +1,66 @@
+{
+  "Spectral Trigger_Sunken Dream (ATK)": {
+    "name": "Sunken Dream (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sunken Dream ATK %",
+        "label": "Sunken Dream",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Spectral Trigger_Sunken Dream (Skill)": {
+    "name": "Sunken Dream (Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sunken Dream Spectro DMG Bonus",
+        "label": "Sunken Dream",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "Spectro DMG Bonus",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 2
+      }
+    ]
+  },
+  "Spectral Trigger_Sunken Dream (Hack)": {
+    "name": "Sunken Dream (Hack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Hack - Shifting], OnTrackerAdd[Self, Hack - Shifting Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Sunken Dream Heavy DMG Amp",
+        "label": "Sunken Dream",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "Heavy DMG Amp",
+        "value": "30%/37.5%/45%/52.5%/60%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Sunken Dream Heavy Ignore DEF",
+        "label": "Sunken Dream",
+        "target": "@Equipper",
+        "duration": 14,
+        "stat": "Heavy Ignore DEF",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

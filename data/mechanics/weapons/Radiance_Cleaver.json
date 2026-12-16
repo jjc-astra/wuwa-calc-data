@@ -1,9 +1,38 @@
 {
-  "Radiance Cleaver_Edge Breaker": {
-    "name": "Radiance Cleaver - Edge Breaker",
+  "Radiance Cleaver_Edge Breaker (ATK)": {
+    "name": "Edge Breaker (ATK)",
+    "category": "Weapon Passive",
     "isPassive": true,
+    "triggerRule": "ALWAYS",
     "effects": [
-      { "type": "buff", "target": "@Equipper", "name": "Edge Breaker ATK", "stat": "ATK %", "value": "12%/15%/18%/21%/24%", "duration": "@Default.PermanentDuration", "maxStacks": 1 }
+      {
+        "type": "buff",
+        "name": "Edge Breaker ATK %",
+        "label": "Edge Breaker",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Radiance Cleaver_Edge Breaker (Tune Strain)": {
+    "name": "Edge Breaker (Tune Strain)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(Tune Strain - Interfered))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Edge Breaker Liberation DMG Bonus",
+        "label": "Edge Breaker",
+        "target": "@Equipper",
+        "duration": 3,
+        "stat": "Liberation DMG Bonus",
+        "value": "24%/27%/30%/33%/36%",
+        "maxStacks": 1
+      }
     ]
   }
 }

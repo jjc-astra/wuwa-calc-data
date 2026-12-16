@@ -1,0 +1,51 @@
+{
+  "Rite of Gilded Revelation_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rite of Gilded Revelation 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Rite of Gilded Revelation_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rite of Gilded Revelation 5-pc",
+        "label": "Rite of Gilded Revelation",
+        "duration": 5,
+        "stat": "Spectro DMG Bonus",
+        "value": "10%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Rite of Gilded Revelation_5-pc Effect (Liberation)": {
+    "name": "5-pc Effect (Liberation)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation] IF (@Self.BuffStacks(Rite of Gilded Revelation 5-pc) >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Rite of Gilded Revelation 5-pc Basic DMG",
+        "label": "Rite of Gilded Revelation",
+        "duration": 5,
+        "stat": "Basic DMG Bonus",
+        "value": "40%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

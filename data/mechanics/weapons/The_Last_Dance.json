@@ -1,0 +1,38 @@
+{
+  "The Last Dance_Silent Eulogy (ATK)": {
+    "name": "Silent Eulogy (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Silent Eulogy ATK %",
+        "label": "Silent Eulogy",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "The Last Dance_Silent Eulogy (Skill DMG)": {
+    "name": "Silent Eulogy (Skill DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Intro], OnCast[Self, Liberation])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Silent Eulogy Skill DMG Bonus",
+        "label": "Silent Eulogy",
+        "target": "@Equipper",
+        "duration": 5,
+        "stat": "Skill DMG Bonus",
+        "value": "48%/60%/72%/84%/96%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

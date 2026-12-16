@@ -919,7 +919,8 @@
         "duration": 8,
         "stat": "Electro DMG Amp",
         "value": "20%",
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       }
     ],
     "priority": "@Default.OutroPriority",
@@ -939,7 +940,8 @@
         "duration": 8,
         "stat": "Electro DMG Amp",
         "value": "20%",
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       },
       {
         "type": "buffAction",
@@ -1042,7 +1044,8 @@
         "duration": 8,
         "stat": "Electro DMG Bonus",
         "value": "30%",
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       }
     ]
   },
@@ -1060,7 +1063,8 @@
         "duration": 8,
         "stat": "Electro DMG Bonus",
         "value": "30%",
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       }
     ]
   },
@@ -1125,7 +1129,7 @@
         "label": "Seal Master",
         "target": "@Self",
         "duration": 12,
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "(@Self.Sequence >= 6 ? 300 : 100)%",
         "removeOnSwap": true
       }
@@ -1160,7 +1164,7 @@
         "label": "Breaking Thunder, Slaying Evil",
         "target": "@Self",
         "duration": "@Default.PermanentDuration",
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "40%"
       }
     ]
@@ -1177,9 +1181,10 @@
         "label": "Breaking Thunder, Slaying Evil",
         "target": "@Next",
         "duration": 30,
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "10%",
-        "removeOnSwap": true
+        "removeOnSwap": true,
+        "startsOnIntro": true
       }
     ]
   },

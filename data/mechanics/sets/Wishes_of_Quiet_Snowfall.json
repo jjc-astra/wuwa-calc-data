@@ -1,0 +1,136 @@
+{
+  "Wishes of Quiet Snowfall_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Wishes of Quiet Snowfall 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Wishes of Quiet Snowfall_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Wishes of Quiet Snowfall 5-pc",
+        "label": "Wishes of Quiet Snowfall",
+        "duration": 15,
+        "stat": "Glacio DMG Bonus",
+        "value": "10%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Wishes of Quiet Snowfall_5-pc Effect (Snowfall)": {
+    "name": "5-pc Effect (Snowfall)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted])",
+    "cooldown": 25,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Wishes of Quiet Snowfall 5-pc Snowfall",
+        "label": "Wishes of Quiet Snowfall",
+        "target": "@Self",
+        "duration": 15,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Wishes of Quiet Snowfall_5-pc Effect (Liberation)": {
+    "name": "5-pc Effect (Liberation)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Liberation] IF (@Self.HasBuff(Wishes of Quiet Snowfall 5-pc Snowfall))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Wishes of Quiet Snowfall 5-pc Snowfall",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Wishes of Quiet Snowfall 5-pc Crit Rate",
+        "label": "Wishes of Quiet Snowfall",
+        "duration": 6,
+        "stat": "CR Rate",
+        "value": "25%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Wishes of Quiet Snowfall_5-pc Effect (Extend)": {
+    "name": "5-pc Effect (Extend)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Liberation] IF (@Self.HasBuff(Wishes of Quiet Snowfall 5-pc Crit Rate) && @Self.Tracker(Wishes of Quiet Snowfall Extends) < 6)",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "extend",
+        "name": "Wishes of Quiet Snowfall 5-pc Crit Rate",
+        "target": "@Self",
+        "value": 4
+      },
+      {
+        "type": "tracker",
+        "name": "Wishes of Quiet Snowfall Extends",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Wishes of Quiet Snowfall_5-pc Effect (Extend Reset)": {
+    "name": "5-pc Effect (Extend Reset)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Wishes of Quiet Snowfall 5-pc Snowfall]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Wishes of Quiet Snowfall Extends",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Wishes of Quiet Snowfall_5-pc Effect (Outro)": {
+    "name": "5-pc Effect (Outro)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(Wishes of Quiet Snowfall 5-pc Snowfall))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Wishes of Quiet Snowfall 5-pc Snowfall",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Wishes of Quiet Snowfall 5-pc Outro",
+        "label": "Wishes of Quiet Snowfall",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "Glacio DMG Bonus",
+        "value": "25%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

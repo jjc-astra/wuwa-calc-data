@@ -1,0 +1,56 @@
+{
+  "Stringmaster_Electric Amplification (DMG Bonus)": {
+    "name": "Electric Amplification (DMG Bonus)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Electric Amplification DMG Bonus",
+        "label": "Electric Amplification",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Stringmaster_Electric Amplification (Skill)": {
+    "name": "Electric Amplification (Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Skill]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Electric Amplification ATK %",
+        "label": "Electric Amplification",
+        "target": "@Equipper",
+        "duration": 5,
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 2
+      }
+    ]
+  },
+  "Stringmaster_Electric Amplification (Off Field)": {
+    "name": "Electric Amplification (Off Field)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Electric Amplification Off-Field ATK",
+        "label": "Electric Amplification",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

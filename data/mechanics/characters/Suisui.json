@@ -1,0 +1,1237 @@
+{
+  "Suisui_Zephyr 1": {
+    "name": "Zephyr 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [1],
+      "concerto": [3.18],
+      "tune": [0.3176],
+      "forte1": [24]
+    },
+    "cancelTimings": [
+      {
+        "time": 2,
+        "hits": 1
+      }
+    ],
+    "hitMults": ["63.15%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 24,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 8
+    }
+  },
+  "Suisui_Zephyr 2": {
+    "name": "Zephyr 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Zephyr 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.96, 0.96],
+      "concerto": [3.07, 3.07],
+      "tune": [0.3068, 0.3068],
+      "forte1": [23, 23]
+    },
+    "cancelTimings": [
+      {
+        "time": 27,
+        "hits": 2
+      }
+    ],
+    "hitMults": ["61.00%", "61.00%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 46,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 30
+    }
+  },
+  "Suisui_Zephyr 3": {
+    "name": "Zephyr 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Zephyr 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.66, 0.66, 0.88],
+      "concerto": [2.11, 2.11, 2.81],
+      "tune": [0.2103, 0.2103, 0.2804],
+      "forte1": [16, 16, 21]
+    },
+    "cancelTimings": [
+      {
+        "time": 35,
+        "hits": 3
+      }
+    ],
+    "hitMults": ["41.80%", "41.80%", "55.74%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 51,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 22,
+      "end": 41
+    },
+    "hitFrames": [29]
+  },
+  "Suisui_Zephyr 4": {
+    "name": "Zephyr 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Zephyr 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.25, 0.25, 0.25, 0.25, 0.25, 1.25],
+      "concerto": [0.8, 0.8, 0.8, 0.8, 0.8, 4],
+      "tune": [0.08, 0.08, 0.08, 0.08, 0.08, 0.4],
+      "forte1": [6, 6, 6, 6, 6, 30]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 6
+      }
+    ],
+    "hitMults": ["15.91%", "15.91%", "15.91%", "15.91%", "15.91%", "79.53%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority - 2",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 2,
+      "end": 41
+    },
+    "hitFrames": [8, 14, 20, 26]
+  },
+  "Suisui_Zephyr Mid-air Attack": {
+    "name": "Zephyr Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [1.86],
+      "concerto": [7.61],
+      "tune": [0.5928]
+    },
+    "cancelTimings": [
+      {
+        "time": 37
+      }
+    ],
+    "hitMults": ["70.72%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 37,
+      "end": 37
+    },
+    "stanceResult": "Grounded"
+  },
+  "Suisui_Skill - Zephyr Stance": {
+    "name": "Skill - Zephyr Stance",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.CloudBreath < 120)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [0.38, 0.38, 0.38, 0.38, 0.38, 0.38],
+      "concerto": [1.2, 1.2, 1.2, 1.2, 1.2, 1.2],
+      "tune": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12],
+      "forte1": [40, 0, 0, 0, 0, 0]
+    },
+    "hitMults": ["23.86%", "23.86%", "23.86%", "23.86%", "23.86%", "23.86%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "cooldown": 6,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 25,
+      "end": 55
+    },
+    "shareCooldownWith": "Skill - Drizzle Stance",
+    "stanceResult": "Grounded"
+  },
+  "Suisui_Drizzle 1": {
+    "name": "Drizzle 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.31, 0.31, 0.31, 0.31],
+      "concerto": [0.99, 0.99, 0.99, 0.99],
+      "tune": [0.0984, 0.0984, 0.0984, 0.0984],
+      "forte2": [21, 21, 21, 21]
+    },
+    "cancelTimings": [
+      {
+        "time": 28,
+        "hits": 4
+      }
+    ],
+    "hitMults": ["19.57%", "19.57%", "19.57%", "19.57%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 31,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 34
+    },
+    "hitFrames": [24, 31]
+  },
+  "Suisui_Drizzle 2": {
+    "name": "Drizzle 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.5, 0.5, 0.25, 0.25, 0.25, 0.25, 0.5],
+      "concerto": [1.6, 1.6, 0.8, 0.8, 0.8, 0.8, 1.6],
+      "tune": [0.16, 0.16, 0.08, 0.08, 0.08, 0.08, 0.16],
+      "forte2": [34, 34, 17, 17, 17, 17, 34]
+    },
+    "cancelTimings": [
+      {
+        "time": 36,
+        "hits": 7
+      }
+    ],
+    "hitMults": ["31.81%", "31.81%", "15.91%", "15.91%", "15.91%", "15.91%", "31.81%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 23,
+      "end": 51
+    },
+    "hitFrames": [32, 36, 40, 43, 47]
+  },
+  "Suisui_Drizzle 3": {
+    "name": "Drizzle 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22],
+      "concerto": [0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7],
+      "tune": [0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692, 0.0692],
+      "forte2": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+    },
+    "cancelTimings": [
+      {
+        "time": 56,
+        "hits": 12
+      }
+    ],
+    "hitMults": ["13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%", "13.76%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 66,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 11,
+      "end": 61
+    },
+    "hitFrames": [16, 20, 25, 29, 34, 38, 43, 47, 52, 56]
+  },
+  "Suisui_Drizzle 4": {
+    "name": "Drizzle 4",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [2.5],
+      "concerto": [8],
+      "tune": [0.8],
+      "forte2": [170]
+    },
+    "cancelTimings": [
+      {
+        "time": 48
+      }
+    ],
+    "hitMults": ["159.05%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 48,
+      "end": 48
+    }
+  },
+  "Suisui_Swallow's Cut": {
+    "name": "Swallow's Cut",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [2.82],
+      "concerto": [9.03],
+      "tune": [0.9024]
+    },
+    "cancelTimings": [
+      {
+        "time": 33
+      }
+    ],
+    "hitMults": ["107.65%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 58,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 33,
+      "end": 33
+    },
+    "stanceResult": "Grounded"
+  },
+  "Suisui_Drizzle Heavy Attack": {
+    "name": "Drizzle Heavy Attack",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Heavy"],
+    "hitResources": {
+      "energy": [0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 1.88],
+      "concerto": [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 6],
+      "tune": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.6],
+      "forte2": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 128]
+    },
+    "cancelTimings": [
+      {
+        "time": 82
+      }
+    ],
+    "hitMults": ["11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "119.29%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 97,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 82
+    },
+    "hitFrames": [17, 20, 23, 26, 29, 32, 35, 38, 41]
+  },
+  "Suisui_Illuminating Dew": {
+    "name": "Illuminating Dew",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle Heavy Attack))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [2.75],
+      "concerto": [8.8],
+      "tune": [0.88]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "hitMults": ["104.98%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 30
+    }
+  },
+  "Suisui_Skill - Drizzle Stance": {
+    "name": "Skill - Drizzle Stance",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 1.13],
+      "concerto": [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 3.6],
+      "tune": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.36],
+      "forte2": [100, 0, 0, 0, 0, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 26,
+        "hits": 7
+      }
+    ],
+    "hitMults": ["11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "71.58%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 54,
+    "cooldown": 6,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 57
+    },
+    "hitFrames": [30, 35, 40, 45, 50],
+    "shareCooldownWith": "Skill - Zephyr Stance",
+    "stanceResult": "Grounded"
+  },
+  "Suisui_Drizzle 4 (Glacio Chafe)": {
+    "name": "Drizzle 4 (Glacio Chafe)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Suisui(Drizzle 4)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Suisui_Awakening Spring": {
+    "name": "Awakening Spring",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && !(@Self.Cooldown(Sky Over Water) <= 0))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "castResources": {
+      "forte1": -120
+    },
+    "hitResources": {
+      "energy": [5],
+      "concerto": [9.6],
+      "tune": [0.96]
+    },
+    "cancelTimings": [
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Drizzle Stance",
+        "label": "Drizzle Stance",
+        "target": "@Self",
+        "duration": 15,
+        "removeOnSwap": true
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -600
+      }
+    ],
+    "hitMults": ["28.63%"],
+    "scalar": "HP",
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 3",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 78,
+    "cooldown": 15,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 60,
+      "end": 60
+    },
+    "stanceResult": "Midair",
+    "shareCooldownWith": "Awakening Spring (Sky Over Water)"
+  },
+  "Suisui_Intro: Tinkling Jade": {
+    "name": "Intro: Tinkling Jade",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !(@Self.Cooldown(Sky Over Water) <= 0))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [10],
+      "concerto": [9.6],
+      "tune": [0.96]
+    },
+    "cancelTimings": [
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -120
+      },
+      {
+        "type": "buff",
+        "name": "Suisui_Drizzle Stance",
+        "label": "Drizzle Stance",
+        "target": "@Self",
+        "duration": 15,
+        "removeOnSwap": true
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -600
+      }
+    ],
+    "hitMults": ["28.63%"],
+    "scalar": "HP",
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 78,
+    "swapTiming": 60,
+    "motionStop": 58,
+    "damageTimeframe": {
+      "start": 60,
+      "end": 60
+    },
+    "stanceResult": "Midair"
+  },
+  "Suisui_Awakening Spring (Sky Over Water)": {
+    "name": "Awakening Spring (Sky Over Water)",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Cooldown(Sky Over Water) <= 0)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "castResources": {
+      "forte1": -120
+    },
+    "hitResources": {
+      "energy": [18],
+      "concerto": [27.6],
+      "tune": [8.16]
+    },
+    "cancelTimings": [
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Drizzle Stance",
+        "label": "Drizzle Stance",
+        "target": "@Self",
+        "duration": 15,
+        "removeOnSwap": true
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -600
+      },
+      {
+        "type": "cooldown",
+        "name": "Sky Over Water",
+        "target": "@Self",
+        "value": 25
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["28.63%"],
+    "scalar": "HP",
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 3",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 78,
+    "cooldown": 15,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 60,
+      "end": 60
+    },
+    "stanceResult": "Midair",
+    "shareCooldownWith": "Awakening Spring"
+  },
+  "Suisui_Intro: Tinkling Jade (Sky Over Water)": {
+    "name": "Intro: Tinkling Jade (Sky Over Water)",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.Cooldown(Sky Over Water) <= 0)",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [23],
+      "concerto": [27.6],
+      "tune": [8.16]
+    },
+    "cancelTimings": [
+      {
+        "time": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -120
+      },
+      {
+        "type": "buff",
+        "name": "Suisui_Drizzle Stance",
+        "label": "Drizzle Stance",
+        "target": "@Self",
+        "duration": 15,
+        "removeOnSwap": true
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -600
+      },
+      {
+        "type": "cooldown",
+        "name": "Sky Over Water",
+        "target": "@Self",
+        "value": 25
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ],
+    "hitMults": ["28.63%"],
+    "scalar": "HP",
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 78,
+    "swapTiming": 60,
+    "motionStop": 58,
+    "damageTimeframe": {
+      "start": 60,
+      "end": 60
+    },
+    "stanceResult": "Midair"
+  },
+  "Suisui_Tinkling Jade (Glacio Chafe)": {
+    "name": "Tinkling Jade (Glacio Chafe)",
+    "category": "Intro",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Suisui(Awakening Spring)], AfterHit(1)[@Suisui(Awakening Spring (Sky Over Water))], AfterHit(1)[@Suisui(Intro: Tinkling Jade)], AfterHit(1)[@Suisui(Intro: Tinkling Jade (Sky Over Water))])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Suisui_Sky Over Water": {
+    "name": "Sky Over Water",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Sky Over Water Crit Rate",
+        "label": "Sky Over Water",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "80%",
+        "applyTo": ["@Suisui(Awakening Spring (Sky Over Water))", "@Suisui(Intro: Tinkling Jade (Sky Over Water))"]
+      },
+      {
+        "type": "buff",
+        "name": "Suisui_Sky Over Water Glacio DMG",
+        "label": "Sky Over Water",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio DMG Bonus",
+        "value": "240%",
+        "applyTo": ["@Suisui(Awakening Spring (Sky Over Water))", "@Suisui(Intro: Tinkling Jade (Sky Over Water))"]
+      }
+    ]
+  },
+  "Suisui_Song of Thoroughfare": {
+    "name": "Song of Thoroughfare",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "castResources": {
+      "energy": -175,
+      "concerto": 20
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Ceaseless Landscape",
+        "label": "Ceaseless Landscape",
+        "target": "@Self",
+        "duration": 30
+      }
+    ],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 264,
+    "cooldown": 25,
+    "freezeTime": 264,
+    "swapTiming": 264,
+    "motionStop": 264
+  },
+  "Suisui_Ceaseless Landscape Max Stacks": {
+    "name": "Ceaseless Landscape Max Stacks",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted]) IF (@Team.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Ceaseless Landscape Max Stacks",
+        "label": "Ceaseless Landscape Max Stacks",
+        "target": "@Enemy",
+        "duration": 15,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Suisui_Ceaseless Landscape Max Stacks (Start)": {
+    "name": "Ceaseless Landscape Max Stacks (Start)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Suisui_Ceaseless Landscape Max Stacks]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Negative Status Stacks",
+        "action": "add",
+        "value": 3
+      }
+    ]
+  },
+  "Suisui_Ceaseless Landscape Max Stacks (End)": {
+    "name": "Ceaseless Landscape Max Stacks (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Suisui_Ceaseless Landscape Max Stacks]",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Negative Status Stacks",
+        "action": "add",
+        "value": -3
+      }
+    ]
+  },
+  "Suisui_Ceaseless Landscape (Havoc Bane)": {
+    "name": "Ceaseless Landscape (Havoc Bane)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Havoc Bane Consumed] IF (@Team.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Ceaseless Landscape DEF Ignore",
+        "label": "Ceaseless Landscape",
+        "target": "@Self",
+        "duration": 30,
+        "stat": "Havoc Ignore DEF",
+        "value": "6%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Suisui_Ceaseless Landscape RES Ignore",
+        "label": "Ceaseless Landscape",
+        "target": "@Self",
+        "duration": 30,
+        "stat": "Havoc Ignore RES",
+        "value": "12%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Suisui_Outro: Rippling Waters": {
+    "name": "Outro: Rippling Waters",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Rippling Waters",
+        "label": "Rippling Waters",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Amp",
+        "value": "25%",
+        "maxStacks": 1,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Suisui_Reflecting Shadows",
+        "label": "Reflecting Shadows",
+        "target": "@Team",
+        "duration": 6.2,
+        "maxStacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Suisui_Floral Epistle Spent",
+        "action": "set",
+        "value": "@Self.FloralEpistle"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -600
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Suisui_Drizzle Stance",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Suisui_Roaming Transcendent": {
+    "name": "Roaming Transcendent",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Roaming Transcendent",
+        "label": "Roaming Transcendent",
+        "target": "@Self",
+        "duration": 30
+      },
+      {
+        "type": "tracker",
+        "name": "Suisui_Undulating Mist ATK",
+        "action": "set",
+        "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 200, 0) / 1.2, 50)"
+      }
+    ]
+  },
+  "Suisui_Roaming Transcendent (DMG Bonus)": {
+    "name": "Roaming Transcendent (DMG Bonus)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(@Suisui(Ceaseless Landscape)) && @Self.FloralEpistle >= 400)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Roaming Transcendent DMG Bonus",
+        "label": "Roaming Transcendent",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "(@Team.HasBuff(@Suisui(Reflecting Shadows)) ? Math.min(Math.max(@Self.Stat(energyRegen) - 200, 0) * 0.2, 12) : 0)%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Suisui_Plume Step (Start)": {
+    "name": "Plume Step (Start)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Plume Step",
+        "target": "@Self",
+        "value": 6
+      },
+      {
+        "type": "tracker",
+        "name": "Suisui_Steps",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Suisui_Plume Step (Cue)": {
+    "name": "Plume Step (Cue)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnTick(0.1) IF (@Self.HasBuff(@Suisui(Roaming Transcendent)) && @Self.HasBuff(@Suisui(Ceaseless Landscape)) && @Active.Name != @Self.Name && @Self.Tracker(Suisui_Steps) < Math.floor(@Self.Tracker(Suisui_Floral Epistle Spent) / 200) && @Self.Cooldown(Plume Step) <= 0 && !@Self.HasBuff(Suisui_Plume Step Cue))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Plume Step Cue",
+        "target": "@Self",
+        "duration": 1,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Suisui_Plume Step": {
+    "name": "Plume Step",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Suisui_Plume Step Cue]",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Plume Step",
+        "target": "@Self",
+        "value": 6
+      },
+      {
+        "type": "tracker",
+        "name": "Suisui_Steps",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Suisui_Reflecting Shadows",
+        "label": "Reflecting Shadows",
+        "target": "@Team",
+        "duration": 6.2,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Heal",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Suisui_Plume Step 1": {
+    "name": "Plume Step 1",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Suisui_Steps] IF (@Self.Tracker(Suisui_Steps) == 1 && @Self.Tracker(Suisui_Floral Epistle Spent) >= 600)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Plume Step 1",
+        "label": "Plume Step 1",
+        "target": "@Self",
+        "duration": 24
+      }
+    ]
+  },
+  "Suisui_Undulating Mist": {
+    "name": "Undulating Mist",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Outro] IF (@Self.HasBuff(@Suisui(Plume Step 1)) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Undulating Mist",
+        "label": "Undulating Mist",
+        "target": "@Next",
+        "duration": 14,
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Suisui_Plume Step 1",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Suisui_Undulating Mist (ATK)": {
+    "name": "Undulating Mist (ATK)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Consumed], OnTrackerAdd[Aero Erosion Consumed], OnTrackerAdd[Electro Flare Consumed], OnTrackerAdd[Fusion Burst Consumed], OnTrackerAdd[Glacio Chafe Consumed], OnTrackerAdd[Havoc Bane Consumed], OnTrackerAdd[Electro Rage Consumed]) IF (@Self.HasBuff(@Suisui(Undulating Mist)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Undulating Mist ATK",
+        "label": "Undulating Mist",
+        "target": "@Self",
+        "duration": 6,
+        "stat": "ATK %",
+        "value": "(@Self.Tracker(Suisui_Undulating Mist ATK))%",
+        "maxStacks": 1,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Suisui_Sequence 1: Mountains Washed Into Paintings (Start)": {
+    "name": "Sequence 1: Mountains Washed Into Paintings (Start)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Suisui S1",
+        "action": "set",
+        "value": 1
+      }
+    ]
+  },
+  "Suisui_Sequence 2: Clouds Pour Like Molten Gold (Start)": {
+    "name": "Sequence 2: Clouds Pour Like Molten Gold (Start)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Suisui S2",
+        "action": "set",
+        "value": 1
+      }
+    ]
+  },
+  "Suisui_Sequence 1: Mountains Washed Into Paintings": {
+    "name": "Sequence 1: Mountains Washed Into Paintings",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Self.Tracker(Suisui S1) > 0 && @Self.HasBuff(@Suisui(Undulating Mist)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Undulating Mist ATK",
+        "label": "Undulating Mist",
+        "target": "@Self",
+        "duration": 6,
+        "stat": "ATK %",
+        "value": "(@Self.Tracker(Suisui_Undulating Mist ATK))%",
+        "maxStacks": 1,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Suisui_Sequence 2: Clouds Pour Like Molten Gold": {
+    "name": "Sequence 2: Clouds Pour Like Molten Gold",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe], OnTrackerAdd[Havoc Bane Consumed]) IF (@Self.Tracker(Suisui S2) > 0 && @Team.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_S2 Crit DMG",
+        "label": "Clouds Pour Like Molten Gold",
+        "target": "@Self",
+        "duration": 30,
+        "stat": "CR DMG",
+        "value": "50%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Suisui_Sequence 3: Sparse Curtains Invite Evening Glow": {
+    "name": "Sequence 3: Sparse Curtains Invite Evening Glow",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Suisui(Skill - Drizzle Stance)] IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Kingfisher",
+        "label": "Kingfisher",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Suisui_Sequence 3: Sparse Curtains Invite Evening Glow (Drizzle 4)": {
+    "name": "Sequence 3: Sparse Curtains Invite Evening Glow (Drizzle 4)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Suisui(Drizzle 4)] IF (@Self.Sequence >= 3 && @Self.HasBuff(@Suisui(Kingfisher)))",
+    "cooldown": 25,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 20
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": 350
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Suisui_Kingfisher",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Suisui_Sequence 1: Mountains Washed Into Paintings (Reflecting Shadows)": {
+    "name": "Sequence 1: Mountains Washed Into Paintings (Reflecting Shadows)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Suisui_Steps] IF (@Self.Sequence >= 1 && @Self.Tracker(Suisui_Steps) == 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_Reflecting Shadows",
+        "label": "Reflecting Shadows",
+        "target": "@Team",
+        "duration": 12.05,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Suisui_Sequence 5: I Long To Ride The Eastern Wind": {
+    "name": "Sequence 5: I Long To Ride The Eastern Wind",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_S5 Drizzle Mult",
+        "label": "I Long To Ride The Eastern Wind",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "100%",
+        "applyTo": ["@Suisui(Drizzle 1)", "@Suisui(Drizzle 2)", "@Suisui(Drizzle 3)", "@Suisui(Drizzle 4)", "@Suisui(Drizzle Heavy Attack)"]
+      }
+    ]
+  },
+  "Suisui_Sequence 6: Staying True To This Splendid Realm": {
+    "name": "Sequence 6: Staying True To This Splendid Realm",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suisui_S6 Crit DMG",
+        "label": "Staying True To This Splendid Realm",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "500%",
+        "applyTo": ["@Suisui(Awakening Spring)", "@Suisui(Awakening Spring (Sky Over Water))", "@Suisui(Intro: Tinkling Jade)", "@Suisui(Intro: Tinkling Jade (Sky Over Water))"]
+      }
+    ]
+  }
+}

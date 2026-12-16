@@ -1,0 +1,61 @@
+{
+  "Song of Feathered Trace_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Song of Feathered Trace 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "10%"
+      }
+    ]
+  },
+  "Song of Feathered Trace_5-pc Effect (Xuanling's Feather)": {
+    "name": "5-pc Effect (Xuanling's Feather)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Havoc Bane Inflicted]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Song of Feathered Trace 5-pc",
+        "label": "Song of Feathered Trace",
+        "duration": 15,
+        "stat": "CR Rate",
+        "value": "20%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Song of Feathered Trace 5-pc Heavy DMG",
+        "label": "Song of Feathered Trace",
+        "duration": 15,
+        "stat": "Heavy DMG Bonus",
+        "value": "35%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Song of Feathered Trace_5-pc Effect (Chongming's Feather)": {
+    "name": "5-pc Effect (Chongming's Feather)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Song of Feathered Trace 5-pc ATK",
+        "label": "Song of Feathered Trace",
+        "target": "@Team",
+        "duration": 10,
+        "stat": "ATK %",
+        "value": "Math.min(@Self.Stat(energyRegen) * 0.1, 25)%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

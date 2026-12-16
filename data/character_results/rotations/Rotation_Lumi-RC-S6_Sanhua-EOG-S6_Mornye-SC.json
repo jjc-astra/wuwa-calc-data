@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "8ee486cd355bb2b7",
+  "hash": "84cd612973f524b6",
   "rotation": [
     {
       "unit": "Mornye",
@@ -50,6 +50,11 @@
     {
       "unit": "Mornye",
       "action": "Mornye_Critical Protocol",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Mornye",
+      "action": "Reactor Husk_Attack",
       "timing": "Auto"
     },
     {
@@ -236,6 +241,11 @@
     {
       "unit": "Mornye",
       "action": "Mornye_Critical Protocol",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Mornye",
+      "action": "Reactor Husk_Attack",
       "timing": "Auto"
     },
     {
@@ -900,5 +910,6 @@
     "res": 20,
     "hp": 3000000
   },
+  "rotationType": "optimized",
   "author": "Astrais"
 }

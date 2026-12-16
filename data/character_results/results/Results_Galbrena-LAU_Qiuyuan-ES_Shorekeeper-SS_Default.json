@@ -1,0 +1,836 @@
+{
+  "format": 2,
+  "hash": "27dde17c3bbe6ad9",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "Arti",
+  "team": [
+    {
+      "index": 0,
+      "character": "Galbrena",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lux and Umbra",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flamewings Shadow",
+      "subSet": "Molten Rift",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Corrosaurus",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Qiuyuan",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Emerald Sentence",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 60,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 44,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 62711.87620889748,
+      "firstLoopDps": 72216.01620526671,
+      "avgLoopDps": 71754.29591609015,
+      "twoMinDps": 67262.25833333333
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 1415270
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 193188
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12644
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Heavy",
+              "dmg": 385990
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7338
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1021276
+            },
+            {
+              "castType": "Basic",
+              "dmg": 666
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 123942
+            },
+            {
+              "castType": "Echo",
+              "dmg": 69246
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6198
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1470
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1215
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3761
+            }
+          ]
+        },
+        "fieldTime": {
+          "Galbrena": 14.566666666666666,
+          "Shorekeeper": 5.3,
+          "Qiuyuan": 5.983333333333333
+        },
+        "duration": 25.85
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 1468714
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 203931
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 44524
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Outro",
+              "dmg": 55546
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7338
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 383888
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1021276
+            },
+            {
+              "castType": "Basic",
+              "dmg": 666
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 131376
+            },
+            {
+              "castType": "Echo",
+              "dmg": 72555
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 32232
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3782
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 875
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6190
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1445
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.65,
+          "Qiuyuan": 5.983333333333333,
+          "Galbrena": 14.05
+        },
+        "duration": 24.683333333333334
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 1472465.3333333333
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 203931
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 44524
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Outro",
+              "dmg": 59297.333333333336
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7338
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 383888
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1021276
+            },
+            {
+              "castType": "Basic",
+              "dmg": 666
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 131376
+            },
+            {
+              "castType": "Echo",
+              "dmg": 72555
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 32232
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3782
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 875
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6190
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1445
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.861111111111112,
+          "Qiuyuan": 5.983333333333333,
+          "Galbrena": 14.049999999999999
+        },
+        "duration": 24.894444444444446
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 6610367
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 1008912
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 190740
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 261452
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Heavy",
+              "dmg": 1784496
+            },
+            {
+              "castType": "Intro",
+              "dmg": 36690
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4547452
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2664
+            },
+            {
+              "castType": "Outro",
+              "dmg": 239065
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 649446
+            },
+            {
+              "castType": "Echo",
+              "dmg": 359466
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 21326
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6995
+            },
+            {
+              "castType": "Echo",
+              "dmg": 28521
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 128928
+            }
+          ]
+        },
+        "fieldTime": {
+          "Galbrena": 65.23333333333333,
+          "Shorekeeper": 24.85,
+          "Qiuyuan": 29.916666666666668
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

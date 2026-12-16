@@ -308,7 +308,7 @@
     "name": "Flare Star Butterfly",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "OnBuffExpire[Shorekeeper_Collapsed Core]",
+    "triggerRule": "ANY(OnBuffExpire[Shorekeeper_Collapsed Core], OnTrackerAdd[Shorekeeper_Core Overflow])",
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
       "energy": [0.59],
@@ -527,7 +527,7 @@
         "label": "Supernal Stellarealm",
         "target": "@Team",
         "duration": "@Default.PermanentDuration",
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "Math.min(@Self.Stat(energyRegen) * 0.1, 25)%"
       }
     ]
@@ -551,7 +551,7 @@
         "label": "Inner Stellarealm",
         "target": "@Team",
         "duration": "@Default.PermanentDuration",
-        "stat": "Crit Rate",
+        "stat": "CR Rate",
         "value": "Math.min(@Self.Stat(energyRegen) * 0.05, 12.5)%"
       }
     ]
@@ -594,7 +594,8 @@
       "start": 83,
       "end": 92
     },
-    "hitFrames": [85, 87, 90]
+    "hitFrames": [85, 87, 90],
+    "outroBuffStart": 40
   },
   "Shorekeeper_Intro: Discernment": {
     "name": "Intro: Discernment",
@@ -642,7 +643,8 @@
       "start": 143,
       "end": 167
     },
-    "swapTiming": 140
+    "swapTiming": 140,
+    "outroBuffStart": 6
   },
   "Shorekeeper_Discernment (Guaranteed Crit)": {
     "name": "Discernment (Guaranteed Crit)",
@@ -656,7 +658,7 @@
         "label": "Discernment",
         "target": "@Self",
         "duration": "@Default.PermanentDuration",
-        "stat": "Crit Rate",
+        "stat": "CR Rate",
         "value": "100%",
         "applyTo": ["@Shorekeeper(Intro: Discernment)"]
       }
@@ -735,7 +737,8 @@
         "target": "@Team",
         "duration": 30,
         "stat": "DMG Amp",
-        "value": "15%"
+        "value": "15%",
+        "startsOnIntro": true
       }
     ],
     "priority": "@Default.OutroPriority",
@@ -792,9 +795,23 @@
         "name": "Shorekeeper_S6 Crit DMG",
         "label": "To the New World",
         "duration": "@Default.PermanentDuration",
-        "stat": "Crit DMG",
+        "stat": "CR DMG",
         "value": "500%",
         "applyTo": ["@Shorekeeper(Intro: Discernment)"]
+      }
+    ]
+  },
+  "Shorekeeper_Collapsed Core (Overflow)": {
+    "name": "Collapsed Core (Overflow)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Shorekeeper(Basic Attack 1)], AfterHit(1)[@Shorekeeper(Basic Attack 2)], AfterHit(2)[@Shorekeeper(Basic Attack 2)], AfterHit(1)[@Shorekeeper(Basic Attack 3)], AfterHit(1)[@Shorekeeper(Basic Attack 4)], AfterHit(1)[@Shorekeeper(Mid-air Attack)]) IF (@Self.BuffStacks(@Shorekeeper(Collapsed Core)) >= 5)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Shorekeeper_Core Overflow",
+        "action": "add",
+        "value": 1
       }
     ]
   }

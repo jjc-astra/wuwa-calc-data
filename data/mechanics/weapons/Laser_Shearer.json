@@ -1,0 +1,38 @@
+{
+  "Laser Shearer_Signal Catcher (ATK)": {
+    "name": "Signal Catcher (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Signal Catcher ATK %",
+        "label": "Signal Catcher",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Laser Shearer_Signal Catcher (Tune Strain)": {
+    "name": "Signal Catcher (Tune Strain)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(Tune Strain - Interfered))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Signal Catcher Skill DMG Bonus",
+        "label": "Signal Catcher",
+        "target": "@Equipper",
+        "duration": 3,
+        "stat": "Skill DMG Bonus",
+        "value": "24%/27%/30%/33%/36%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

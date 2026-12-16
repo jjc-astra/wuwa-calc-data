@@ -1,0 +1,67 @@
+{
+  "Frostburn_Self No More (ATK)": {
+    "name": "Self No More (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Self No More ATK %",
+        "label": "Self No More",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Frostburn_Self No More (Glacio Chafe)": {
+    "name": "Self No More (Glacio Chafe)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Self No More Glacio DMG Amp",
+        "label": "Self No More",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Glacio DMG Amp",
+        "value": "28%/35%/42%/49%/56%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Self No More Liberation Ignore DEF",
+        "label": "Self No More",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Liberation Ignore DEF",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Frostburn_Self No More (Glacio Chafe DMG)": {
+    "name": "Self No More (Glacio Chafe DMG)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted]) IF (@Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Self No More Glacio Chafe DMG Amp",
+        "label": "Self No More",
+        "target": "@Enemy",
+        "duration": 6,
+        "stat": "Glacio Chafe DMG Amp",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1,
+        "applyTo": ["Glacio Chafe"]
+      }
+    ]
+  }
+}

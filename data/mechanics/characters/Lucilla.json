@@ -1,0 +1,1092 @@
+{
+  "Lucilla_Snapshot 1": {
+    "name": "Snapshot 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [1.07],
+      "concerto": [1.71],
+      "tune": [0.3408]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["59.29%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 30,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    }
+  },
+  "Lucilla_Snapshot 2": {
+    "name": "Snapshot 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Snapshot 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.49, 0.73],
+      "concerto": [0.78, 1.16],
+      "tune": [0.1546, 0.2319]
+    },
+    "cancelTimings": [
+      {
+        "time": 24
+      }
+    ],
+    "hitMults": ["26.89%", "40.34%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 32,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 24
+    }
+  },
+  "Lucilla_Snapshot 3: Commendable": {
+    "name": "Snapshot 3: Commendable",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Snapshot 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [4.23],
+      "concerto": [6.77],
+      "tune": [1.3524],
+      "forte1": [50],
+      "forte2": [1]
+    },
+    "cancelTimings": [
+      {
+        "time": 50
+      }
+    ],
+    "hitMults": ["235.27%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 106,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 50,
+      "end": 50
+    }
+  },
+  "Lucilla_Snapshot 3: Unremarkable": {
+    "name": "Snapshot 3: Unremarkable",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Snapshot 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [3.59],
+      "concerto": [5.74],
+      "tune": [1.1464],
+      "forte1": [25],
+      "forte2": [0.5]
+    },
+    "cancelTimings": [
+      {
+        "time": 30
+      }
+    ],
+    "hitMults": ["159.55%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 86,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 30,
+      "end": 30
+    }
+  },
+  "Lucilla_Spotlight": {
+    "name": "Spotlight",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42, 4.19, 4.19, 13.94, 5.58],
+      "concerto": [0.69, 0.69, 0.69, 1.02, 1.02, 23.4, 1.36],
+      "tune": [0.1334, 0.1334, 0.1334, 0.1381, 0.1381, 0.4602, 0.1841],
+      "forte1": [0, 0, 0, 0, 0, 50, 0],
+      "forte2": [0, 0, 0, 0, 0, 1, 0]
+    },
+    "hitMults": ["13.26%", "13.26%", "13.26%", "82.35%", "82.35%", "274.48%", "109.80%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 107,
+    "cooldown": 16,
+    "swapTiming": 101,
+    "damageTimeframe": {
+      "start": 16,
+      "end": 143
+    },
+    "hitFrames": [22, 28, 57, 70, 101],
+    "shareCooldownWith": "Compensate"
+  },
+  "Lucilla_Compensate": {
+    "name": "Compensate",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42, 9.31],
+      "concerto": [0.69, 0.69, 0.69, 3.08],
+      "tune": [0.1334, 0.1334, 0.1334, 0.4176],
+      "forte1": [0, 0, 0, 25],
+      "forte2": [0, 0, 0, 0.5]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "hitMults": ["13.26%", "13.26%", "13.26%", "249.07%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 60,
+    "cooldown": 16,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 53
+    },
+    "hitFrames": [22, 28],
+    "shareCooldownWith": "Spotlight"
+  },
+  "Lucilla_Slow Motion (Glacio Chafe)": {
+    "name": "Slow Motion (Glacio Chafe)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(3)[@Lucilla(Spotlight)] IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Slow Motion",
+        "label": "Slow Motion",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Glacio Reduce RES",
+        "value": "8%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lucilla_Slow Motion (Echo)": {
+    "name": "Slow Motion (Echo)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(3)[@Lucilla(Spotlight)] IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Slow Motion Echo DMG",
+        "label": "Slow Motion",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "25%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Lucilla_Clear As Day": {
+    "name": "Clear As Day",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Trace >= 150 && @Self.Mode != 2)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "castResources": {
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [3.84]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Reminiscence",
+        "label": "Reminiscence",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buff",
+        "name": "Lucilla_Clear As Day Basic DMG",
+        "label": "Clear As Day",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "Basic DMG Bonus",
+        "value": "30%"
+      }
+    ],
+    "hitMults": ["142.74%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 266,
+    "cooldown": 25,
+    "freezeTime": 263,
+    "freezeStart": 3,
+    "swapTiming": 266,
+    "motionStop": 266,
+    "damageTimeframe": {
+      "start": 204,
+      "end": 204
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lucilla_Clear As Day (Echo)": {
+    "name": "Clear As Day (Echo)",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Trace >= 150 && @Self.Mode == 2)",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "castResources": {
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [3.84]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Reminiscence",
+        "label": "Reminiscence",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buff",
+        "name": "Lucilla_Clear As Day Echo DMG",
+        "label": "Clear As Day",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "DMG Bonus",
+        "value": "30%",
+        "applyTo": ["Echo"]
+      }
+    ],
+    "hitMults": ["142.74%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 266,
+    "cooldown": 25,
+    "freezeTime": 263,
+    "freezeStart": 3,
+    "swapTiming": 266,
+    "motionStop": 266,
+    "damageTimeframe": {
+      "start": 204,
+      "end": 204
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lucilla_Tracing Forms 1": {
+    "name": "Tracing Forms 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.43, 0.65],
+      "concerto": [0.83, 1.24],
+      "tune": [0.137, 0.2055]
+    },
+    "cancelTimings": [
+      {
+        "time": 19
+      }
+    ],
+    "hitMults": ["30.64%", "45.95%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 27,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 19
+    }
+  },
+  "Lucilla_Tracing Forms 2": {
+    "name": "Tracing Forms 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Tracing Forms 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.84, 1.26],
+      "concerto": [1.61, 2.41],
+      "tune": [0.2672, 0.4008]
+    },
+    "cancelTimings": [
+      {
+        "time": 31
+      }
+    ],
+    "hitMults": ["59.77%", "89.65%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 54,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 31
+    }
+  },
+  "Lucilla_Tracing Forms 3 (3 Photos)": {
+    "name": "Tracing Forms 3 (3 Photos)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 2), @Self.PrevAction == @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 3)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.73, 0.73, 0.73, 0.73, 0.73, 0.73, 0.73, 0.73],
+      "concerto": [1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4],
+      "tune": [0.233, 0.233, 0.233, 0.233, 0.233, 0.233, 0.233, 0.233],
+      "forte1": [-50, 0, -50, 0, 0, -50, 0, 0],
+      "forte2": [-1, 0, -1, 0, 0, -1, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 118
+      }
+    ],
+    "hitMults": ["52.12%", "52.12%", "52.12%", "52.12%", "52.12%", "52.12%", "52.12%", "52.12%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 142,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 118
+    }
+  },
+  "Lucilla_Tracing Forms 3 (2 Photos)": {
+    "name": "Tracing Forms 3 (2 Photos)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 2), @Self.PrevAction == @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 2)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.73, 0.73, 0.73, 0.73, 0.73],
+      "concerto": [1.4, 1.4, 1.4, 1.4, 1.4],
+      "tune": [0.233, 0.233, 0.233, 0.233, 0.233],
+      "forte1": [-50, 0, -50, 0, 0],
+      "forte2": [-1, 0, -1, 0, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 82
+      }
+    ],
+    "hitMults": ["52.12%", "52.12%", "52.12%", "52.12%", "52.12%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 106,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 82
+    }
+  },
+  "Lucilla_Tracing Forms 3 (1 Photo)": {
+    "name": "Tracing Forms 3 (1 Photo)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 2), @Self.PrevAction == @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 1)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.73, 0.73],
+      "concerto": [1.4, 1.4],
+      "tune": [0.233, 0.233],
+      "forte1": [-50, 0],
+      "forte2": [-1, 0]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "hitMults": ["52.12%", "52.12%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 46
+    }
+  },
+  "Lucilla_Letting It Go": {
+    "name": "Letting It Go",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Mode != 2 && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 3 (1 Photo)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (2 Photos)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (3 Photos))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [0.34, 0.34, 0.34, 2.34],
+      "concerto": [0.79, 0.79, 0.79, 25.51],
+      "tune": [0.3652, 0.3652, 0.3652, 2.5558]
+    },
+    "cancelTimings": [
+      {
+        "time": 54
+      }
+    ],
+    "hitMults": ["84.81%", "84.81%", "84.81%", "593.64%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      }
+    ],
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 77,
+    "swapTiming": 90,
+    "damageTimeframe": {
+      "start": 0,
+      "end": 54
+    },
+    "hitFrames": [12, 24]
+  },
+  "Lucilla_Letting It Go (Echo)": {
+    "name": "Letting It Go (Echo)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Mode == 2 && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 3 (1 Photo)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (2 Photos)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (3 Photos))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "hitResources": {
+      "energy": [0.34, 0.34, 0.34, 2.34],
+      "concerto": [0.79, 0.79, 0.79, 25.51],
+      "tune": [0.3652, 0.3652, 0.3652, 2.5558]
+    },
+    "cancelTimings": [
+      {
+        "time": 54
+      }
+    ],
+    "hitMults": ["84.81%", "84.81%", "84.81%", "593.64%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      }
+    ],
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 77,
+    "swapTiming": 90,
+    "damageTimeframe": {
+      "start": 0,
+      "end": 54
+    },
+    "hitFrames": [12, 24]
+  },
+  "Lucilla_Reminiscence (End)": {
+    "name": "Reminiscence (End)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Lucilla(Letting It Go)], AfterHit(all)[@Lucilla(Letting It Go (Echo))])",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucilla_Reminiscence",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -150
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -3
+      }
+    ]
+  },
+  "Lucilla_Oblivion (Glacio Chafe) (Trigger)": {
+    "name": "Oblivion (Glacio Chafe) (Trigger)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lucilla_Oblivion (Glacio Chafe) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucilla_Oblivion (Glacio Chafe)": {
+    "name": "Oblivion (Glacio Chafe)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Lucilla_Oblivion (Glacio Chafe) Trigger]",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitMults": ["285.48%"],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucilla_Oblivion (Echo) (Trigger)": {
+    "name": "Oblivion (Echo) (Trigger)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lucilla_Oblivion (Echo) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucilla_Oblivion (Echo)": {
+    "name": "Oblivion (Echo)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Lucilla_Oblivion (Echo) Trigger]",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Glacio", "Echo"],
+    "hitMults": ["285.48%"]
+  },
+  "Lucilla_Oblivion 1 (Echo Skill)": {
+    "name": "Oblivion 1 (Echo Skill)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Oblivion 1"
+      }
+    ]
+  },
+  "Lucilla_Oblivion 2 (Echo Skill)": {
+    "name": "Oblivion 2 (Echo Skill)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Oblivion 2"
+      }
+    ]
+  },
+  "Lucilla_Oblivion 3 (Echo Skill)": {
+    "name": "Oblivion 3 (Echo Skill)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))] IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Echo Skill Cast",
+        "action": "add",
+        "value": 1,
+        "source": "Oblivion 3"
+      }
+    ]
+  },
+  "Lucilla_Film Roll": {
+    "name": "Film Roll",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))]) IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Film Roll",
+        "label": "Film Roll",
+        "target": "@Self",
+        "duration": 30,
+        "stacks": 4,
+        "maxStacks": 10
+      }
+    ]
+  },
+  "Lucilla_Film Roll (Photos)": {
+    "name": "Film Roll (Photos)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Film Roll",
+        "label": "Film Roll",
+        "target": "@Self",
+        "duration": 30,
+        "stacks": 2,
+        "maxStacks": 10
+      }
+    ]
+  },
+  "Lucilla_Zoom": {
+    "name": "Zoom",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Zoom",
+        "label": "Zoom",
+        "target": "@Active",
+        "duration": 30,
+        "stat": "CR DMG",
+        "value": "10%",
+        "maxStacks": 4,
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Lucilla_Film Roll (Glacio Chafe)": {
+    "name": "Film Roll (Glacio Chafe)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Glacio Chafe Inflicted] IF (@Self.HasBuff(@Lucilla(Film Roll)) && @Active.Name != @Self.Name && @Self.Tracker(Lucilla_Film Rolling) < 1)",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lucilla_Film Rolling",
+        "action": "set",
+        "value": 1
+      },
+      {
+        "type": "buffAction",
+        "action": "consume",
+        "name": "Lucilla_Film Roll",
+        "target": "@Self",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 2
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Lucilla_Film Rolling",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Lucilla_Glacio Chafe": {
+    "name": "Glacio Chafe",
+    "category": "Intro",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Intro: Clip It)], AfterHit(1)[@Lucilla(Intro: Clip It: Hard Cut)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucilla_Glacio Chafe (Spotlight)": {
+    "name": "Glacio Chafe (Spotlight)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(6)[@Lucilla(Spotlight)] IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Inflicted",
+        "action": "add",
+        "value": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Glacio Chafe Stack",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucilla_Intro: Clip It": {
+    "name": "Intro: Clip It",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Lucilla(Reminiscence)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [11.75],
+      "concerto": [4.13],
+      "tune": [0.56],
+      "forte1": [100],
+      "forte2": [2]
+    },
+    "cancelTimings": [
+      {
+        "time": 38
+      }
+    ],
+    "hitMults": ["97.42%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 42,
+        "priority": "@Default.SkillPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 81,
+    "swapTiming": 82,
+    "motionStop": 79,
+    "damageTimeframe": {
+      "start": 38,
+      "end": 38
+    }
+  },
+  "Lucilla_Intro: Clip It: Hard Cut": {
+    "name": "Intro: Clip It: Hard Cut",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 5,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Lucilla(Reminiscence)))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [12.09],
+      "concerto": [4.93],
+      "tune": [0.668]
+    },
+    "cancelTimings": [
+      {
+        "time": 27
+      }
+    ],
+    "hitMults": ["149.41%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 52,
+    "swapTiming": 52,
+    "motionStop": 51,
+    "damageTimeframe": {
+      "start": 27,
+      "end": 27
+    }
+  },
+  "Lucilla_Outro: Montage": {
+    "name": "Outro: Montage",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Lucilla_Montage (Glacio Chafe)": {
+    "name": "Montage (Glacio Chafe)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Montage",
+        "label": "Montage",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Glacio Chafe DMG Amp",
+        "value": "60%",
+        "maxStacks": 1,
+        "applyTo": ["Glacio Chafe"],
+        "startsOnIntro": true
+      }
+    ]
+  },
+  "Lucilla_Montage (Echo)": {
+    "name": "Montage (Echo)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Montage Echo DMG",
+        "label": "Montage",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "DMG Amp",
+        "value": "50%",
+        "removeOnSwap": true,
+        "applyTo": ["Echo"],
+        "startsOnIntro": true
+      }
+    ]
+  },
+  "Lucilla_Sequence 1: Distant Noon": {
+    "name": "Sequence 1: Distant Noon",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lucilla(Spotlight)] IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_S1 Crit Rate",
+        "label": "Distant Noon",
+        "duration": 10,
+        "stat": "CR Rate",
+        "value": "20%"
+      }
+    ]
+  },
+  "Lucilla_Sequence 2: Slumbering Moonlight (Glacio Chafe)": {
+    "name": "Sequence 2: Slumbering Moonlight (Glacio Chafe)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))]) IF (@Self.Sequence >= 2 && @Self.Mode != 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_S2 Glacio Chafe DMG",
+        "label": "Slumbering Moonlight",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Glacio Chafe DMG Amp",
+        "value": "80%",
+        "maxStacks": 1,
+        "applyTo": ["Glacio Chafe"]
+      }
+    ]
+  },
+  "Lucilla_Sequence 2: Slumbering Moonlight (Echo)": {
+    "name": "Sequence 2: Slumbering Moonlight (Echo)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))]) IF (@Self.Sequence >= 2 && @Self.Mode == 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_S2 Echo DMG",
+        "label": "Slumbering Moonlight",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "DMG Bonus",
+        "value": "40%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Lucilla_Sequence 3: Days Fade Unheard": {
+    "name": "Sequence 3: Days Fade Unheard",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_S3 Letting It Go Mult",
+        "label": "Days Fade Unheard",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "100%",
+        "applyTo": ["@Lucilla(Letting It Go)", "@Lucilla(Letting It Go (Echo))"]
+      }
+    ]
+  },
+  "Lucilla_Sequence 4: The Past Fades Into Silence": {
+    "name": "Sequence 4: The Past Fades Into Silence",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_S4 ATK",
+        "label": "The Past Fades Into Silence",
+        "target": "@Self",
+        "duration": 6,
+        "stat": "ATK %",
+        "value": "10%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Lucilla_Sequence 5: Time is Like a Stream": {
+    "name": "Sequence 5: Time is Like a Stream",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_S5 Oblivion Mult",
+        "label": "Time is Like a Stream",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "50%",
+        "applyTo": ["@Lucilla(Oblivion (Glacio Chafe))", "@Lucilla(Oblivion (Echo))"]
+      }
+    ]
+  },
+  "Lucilla_Sequence 6: Gazing In the Mist of Time": {
+    "name": "Sequence 6: Gazing In the Mist of Time",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucilla_Remembrance",
+        "label": "Remembrance",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "200%",
+        "maxStacks": 3,
+        "applyTo": ["@Lucilla(Letting It Go)", "@Lucilla(Letting It Go (Echo))"]
+      }
+    ]
+  },
+  "Lucilla_Sequence 6: Gazing In the Mist of Time (End)": {
+    "name": "Sequence 6: Gazing In the Mist of Time (End)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Lucilla(Letting It Go)], AfterHit(all)[@Lucilla(Letting It Go (Echo))]) IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucilla_Remembrance",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  }
+}

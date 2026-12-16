@@ -1,0 +1,44 @@
+{
+  "Gusts of Welkin_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Gusts of Welkin 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Gusts of Welkin_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Aero Erosion], OnTrackerAdd[Self, Aero Erosion Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Gusts of Welkin 5-pc",
+        "label": "Gusts of Welkin",
+        "target": "@Team",
+        "duration": 20,
+        "stat": "Aero DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Gusts of Welkin 5-pc Self",
+        "label": "Gusts of Welkin",
+        "duration": 20,
+        "stat": "Aero DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

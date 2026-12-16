@@ -1,0 +1,35 @@
+{
+  "Freezing Frost_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Freezing Frost 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Glacio DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Freezing Frost_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, Basic], OnCast[Self, Heavy])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Freezing Frost 5-pc",
+        "label": "Freezing Frost",
+        "duration": 15,
+        "stat": "Glacio DMG Bonus",
+        "value": "10%",
+        "maxStacks": 3,
+        "stackBehavior": "separate"
+      }
+    ]
+  }
+}

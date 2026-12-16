@@ -3,7 +3,7 @@
     "name": "1-pc Effect",
     "category": "1-pc Set Effect",
     "isPassive": true,
-    "triggerRule": "OnTrackerAdd[Self, Hack - Shifting Inflicted]",
+    "triggerRule": "OnTrackerAdd[Hack - Shifting Inflicted]",
     "effects": [
       {
         "type": "buff",

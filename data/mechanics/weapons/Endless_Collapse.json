@@ -1,0 +1,27 @@
+{
+  "Endless Collapse_Intergalactic Gaze": {
+    "name": "Intergalactic Gaze",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "energy",
+        "target": "@Equipper",
+        "value": "6/7/8/9/10"
+      },
+      {
+        "type": "buff",
+        "name": "Intergalactic Gaze ATK %",
+        "label": "Intergalactic Gaze",
+        "target": "@Equipper",
+        "duration": 16,
+        "stat": "ATK %",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

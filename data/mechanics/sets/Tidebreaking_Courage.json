@@ -1,0 +1,51 @@
+{
+  "Tidebreaking Courage_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Tidebreaking Courage 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ER %",
+        "value": "10%"
+      }
+    ]
+  },
+  "Tidebreaking Courage_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Tidebreaking Courage 5-pc",
+        "label": "Tidebreaking Courage",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Tidebreaking Courage_5-pc Effect (Energy Regen)": {
+    "name": "5-pc Effect (Energy Regen)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Tidebreaking Courage 5-pc DMG Bonus",
+        "label": "Tidebreaking Courage",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "(@Self.Stat(energyRegen) >= 250 ? 30 : 0)%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

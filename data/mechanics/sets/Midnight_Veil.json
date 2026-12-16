@@ -1,0 +1,38 @@
+{
+  "Midnight Veil_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Midnight Veil 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Midnight Veil_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro]",
+    "dmgTypes": ["Havoc", "Outro"],
+    "hitMults": ["480.00%"],
+    "scalar": "ATK",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Midnight Veil 5-pc",
+        "label": "Midnight Veil",
+        "target": "@Next",
+        "duration": 15,
+        "stat": "Havoc DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

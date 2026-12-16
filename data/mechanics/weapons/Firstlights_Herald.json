@@ -1,0 +1,142 @@
+{
+  "Firstlights Herald_Spring Wreath (HP)": {
+    "name": "Spring Wreath (HP)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath HP %",
+        "label": "Spring Wreath",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "HP %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Concerto)": {
+    "name": "Spring Wreath (Concerto)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Liberation]",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "target": "@Equipper",
+        "value": "8/10/12/14/16"
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Snow Taint)": {
+    "name": "Spring Wreath (Snow Taint)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath Snow Taint",
+        "label": "Snow Taint",
+        "target": "@Equipper",
+        "duration": 6.2
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Ripples)": {
+    "name": "Spring Wreath (Ripples)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Heal]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath Ripples",
+        "label": "Ripples",
+        "target": "@Equipper",
+        "duration": 6.2
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Ready (Healing))": {
+    "name": "Spring Wreath (Ready (Healing))",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Self, Heal] IF (@Self.HasBuff(Spring Wreath Snow Taint) && @Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath Wreath Ready",
+        "label": "Wreath Ready",
+        "target": "@Equipper",
+        "duration": 60
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Ready (Glacio Chafe))": {
+    "name": "Spring Wreath (Ready (Glacio Chafe))",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Glacio Chafe], OnTrackerAdd[Self, Glacio Chafe Inflicted]) IF (@Self.HasBuff(Spring Wreath Ripples) && @Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath Wreath Ready",
+        "label": "Wreath Ready",
+        "target": "@Equipper",
+        "duration": 60
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Outro)": {
+    "name": "Spring Wreath (Outro)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.HasBuff(Spring Wreath Wreath Ready))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath Snow Taint",
+        "label": "Snow Taint",
+        "target": "@Equipper",
+        "duration": 6.2
+      },
+      {
+        "type": "buff",
+        "name": "Spring Wreath Ripples",
+        "label": "Ripples",
+        "target": "@Equipper",
+        "duration": 6.2
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Spring Wreath Wreath Ready",
+        "target": "@Equipper",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Firstlights Herald_Spring Wreath (Team ATK)": {
+    "name": "Spring Wreath (Team ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Spring Wreath Snow Taint) && @Self.HasBuff(Spring Wreath Ripples))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Spring Wreath Team ATK",
+        "label": "Spring Wreath",
+        "target": "@Team",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

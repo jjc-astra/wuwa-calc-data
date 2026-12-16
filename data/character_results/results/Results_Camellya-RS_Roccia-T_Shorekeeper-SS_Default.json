@@ -1,0 +1,872 @@
+{
+  "format": 2,
+  "hash": "55d73a32708d8ca9",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "アント・クラッシャー",
+  "team": [
+    {
+      "index": 0,
+      "character": "Camellya",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Red Spring",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Sun-sinking Eclipse",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Crownless",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Roccia",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Tragicomedy",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 44,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 47081.150442477876,
+      "firstLoopDps": 51817.28041639557,
+      "avgLoopDps": 51817.28041639558,
+      "twoMinDps": 48060.88333333333
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 976522
+          },
+          {
+            "label": "Roccia",
+            "dmg": 189697
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12466
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Intro",
+              "dmg": 17899
+            },
+            {
+              "castType": "Basic",
+              "dmg": 846443
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 112180
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 7520
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9272
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 130337
+            },
+            {
+              "castType": "Skill",
+              "dmg": 25304
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17264
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6020
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1470
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1215
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3761
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.133333333333334,
+          "Roccia": 6.25,
+          "Camellya": 14.983333333333333
+        },
+        "duration": 26.366666666666667
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 1033603
+          },
+          {
+            "label": "Roccia",
+            "dmg": 191037
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 40058
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Outro",
+              "dmg": 48447
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18542
+            },
+            {
+              "castType": "Basic",
+              "dmg": 850548
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 116066
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 8120
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10012
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 130337
+            },
+            {
+              "castType": "Skill",
+              "dmg": 25304
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17264
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 27915
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5297
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1570
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4326
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 950
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.383333333333334,
+          "Roccia": 6.25,
+          "Camellya": 14.983333333333333
+        },
+        "duration": 25.616666666666667
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 1033603
+          },
+          {
+            "label": "Roccia",
+            "dmg": 191037
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 40058
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Outro",
+              "dmg": 48447
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18542
+            },
+            {
+              "castType": "Basic",
+              "dmg": 850548
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 116066
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 8120
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10012
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 130337
+            },
+            {
+              "castType": "Skill",
+              "dmg": 25304
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17264
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 27915
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5297
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1570
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4326
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 950
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.383333333333334,
+          "Roccia": 6.25,
+          "Camellya": 14.983333333333334
+        },
+        "duration": 25.616666666666664
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 4390011
+          },
+          {
+            "label": "Roccia",
+            "dmg": 953845
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 172698
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Intro",
+              "dmg": 92067
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3527712
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 576444
+            },
+            {
+              "castType": "Outro",
+              "dmg": 193788
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 40000
+            },
+            {
+              "castType": "Basic",
+              "dmg": 49320
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 651685
+            },
+            {
+              "castType": "Skill",
+              "dmg": 126520
+            },
+            {
+              "castType": "Echo",
+              "dmg": 86320
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 27208
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5270
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7495
+            },
+            {
+              "castType": "Echo",
+              "dmg": 21065
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 111660
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 22.666666666666668,
+          "Roccia": 31.25,
+          "Camellya": 66.08333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

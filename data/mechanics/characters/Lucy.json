@@ -1,0 +1,1294 @@
+{
+  "Lucy_Locked Thread 1": {
+    "name": "Locked Thread 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.19, 0.76],
+      "concerto": [0.62, 2.45],
+      "tune": [0.0752, 0.3008],
+      "forte1": [1.6, 6.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 19
+      }
+    ],
+    "hitMults": ["12.15%", "48.59%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 31,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 19
+    }
+  },
+  "Lucy_Locked Thread 1 (Hold)": {
+    "name": "Locked Thread 1 (Hold)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.76],
+      "concerto": [0.62, 0.62, 0.62, 0.62, 0.62, 0.62, 2.45],
+      "tune": [0.0752, 0.0752, 0.0752, 0.0752, 0.0752, 0.0752, 0.3008],
+      "forte1": [1.6, 1.6, 1.6, 1.6, 1.6, 1.6, 6.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 66
+      }
+    ],
+    "hitMults": ["12.15%", "12.15%", "12.15%", "12.15%", "12.15%", "12.15%", "48.59%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 80,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 63
+    },
+    "hitFrames": [20, 28, 36, 44, 52]
+  },
+  "Lucy_Locked Thread 2": {
+    "name": "Locked Thread 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && ANY(@Self.PrevAction == @Lucy(Locked Thread 1), @Self.PrevAction == @Lucy(Locked Thread 1 (Hold)), @Self.PrevAction == @Lucy(Intro: Outdated Hallucination)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.32, 0.32, 0.32],
+      "concerto": [1.05, 1.01, 1.01],
+      "tune": [0.1279, 0.1241, 0.1241],
+      "forte1": [4.08, 3.96, 3.96]
+    },
+    "cancelTimings": [
+      {
+        "time": 26
+      }
+    ],
+    "hitMults": ["20.66%", "20.05%", "20.05%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 37,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 26
+    },
+    "hitFrames": [23]
+  },
+  "Lucy_Locked Thread 3": {
+    "name": "Locked Thread 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Locked Thread 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.56, 0.56, 0.75],
+      "concerto": [1.82, 1.82, 2.42],
+      "tune": [0.2232, 0.2232, 0.2976],
+      "forte1": [5.4, 5.4, 7.2]
+    },
+    "cancelTimings": [
+      {
+        "time": 53
+      }
+    ],
+    "hitMults": ["36.06%", "36.06%", "48.08%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 53,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 69,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 53
+    },
+    "hitFrames": [31]
+  },
+  "Lucy_Locked Thread 4": {
+    "name": "Locked Thread 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Locked Thread 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [0.48, 0.24, 0.24, 0.24, 0.6, 0.6],
+      "concerto": [1.56, 0.78, 0.78, 0.78, 1.95, 1.95],
+      "tune": [0.192, 0.096, 0.096, 0.096, 0.24, 0.24],
+      "forte1": [5.2, 2.6, 2.6, 2.6, 6.5, 6.5]
+    },
+    "cancelTimings": [
+      {
+        "time": 63
+      }
+    ],
+    "hitMults": ["31.02%", "15.51%", "15.51%", "15.51%", "38.77%", "38.77%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 63,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 75,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 63
+    },
+    "hitFrames": [12, 18, 24, 40]
+  },
+  "Lucy_Locked Thread Mid-air Attack": {
+    "name": "Locked Thread Mid-air Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1.13, 1.13],
+      "concerto": [2.93, 2.93],
+      "tune": [0.36, 0.36],
+      "forte1": [4, 4]
+    },
+    "cancelTimings": [
+      {
+        "time": 79
+      }
+    ],
+    "hitMults": ["58.16%", "58.16%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 85,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 97,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 74,
+      "end": 79
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lucy_Locked Thread Heavy Attack 1": {
+    "name": "Locked Thread Heavy Attack 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.43, 0.43, 0.57],
+      "concerto": [1.12, 1.12, 1.49],
+      "tune": [0.1368, 0.1368, 0.1824],
+      "forte1": [3, 3, 4]
+    },
+    "cancelTimings": [
+      {
+        "time": 43
+      }
+    ],
+    "hitMults": ["22.10%", "22.10%", "29.47%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 48,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 43
+    },
+    "hitFrames": [30]
+  },
+  "Lucy_Locked Thread Heavy Attack 2": {
+    "name": "Locked Thread Heavy Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Locked Thread Heavy Attack 1))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [1.1, 1.1, 0.37, 0.37, 0.37, 1.1, 1.1],
+      "concerto": [2.86, 2.86, 0.96, 0.96, 0.96, 2.86, 2.86],
+      "tune": [0.352, 0.352, 0.1174, 0.1174, 0.1174, 0.352, 0.352],
+      "forte1": [4, 4, 1.34, 1.34, 1.34, 4, 4]
+    },
+    "cancelTimings": [
+      {
+        "time": 73
+      }
+    ],
+    "hitMults": ["56.86%", "56.86%", "18.96%", "18.96%", "18.96%", "56.86%", "56.86%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 73,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 109,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 73
+    },
+    "hitFrames": [17, 25, 31, 37, 56]
+  },
+  "Lucy_Payload Charge": {
+    "name": "Payload Charge",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && !@Self.HasBuff(@Lucy(Pulse Ready)) && !(@Self.TCP >= 100))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "hitResources": {
+      "energy": [1, 0.5, 2, 0.5, 1],
+      "concerto": [1.6, 0.8, 3.2, 0.8, 1.6],
+      "tune": [0.1008, 0.0504, 0.2016, 0.0504, 0.1008],
+      "forte1": [2.4, 1.2, 4.8, 1.2, 2.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 46
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Pulse Ready",
+        "label": "Pulse Interference",
+        "target": "@Self",
+        "duration": 10,
+        "removeOnSwap": true
+      }
+    ],
+    "hitMults": ["20.05%", "10.03%", "40.09%", "10.03%", "20.05%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 46,
+        "priority": "@Default.BasicPriority"
+      },
+      {
+        "time": 53,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "cooldown": 15,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 46
+    },
+    "hitFrames": [20, 30, 42]
+  },
+  "Lucy_Pulse Interference": {
+    "name": "Pulse Interference",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.HasBuff(@Lucy(Pulse Ready)) && !(@Self.TCP >= 100))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "castResources": {
+      "concerto": 8,
+      "forte1": "(@Self.HasBuff(@Lucy(Involuntary Sharing)) ? 20 : 0)"
+    },
+    "hitResources": {
+      "energy": [0.5, 0.5, 1, 1, 1, 1],
+      "tune": [0.1552, 0.1552, 0.3104, 0.3104, 0.3104, 0.3104],
+      "forte1": [1.2, 1.2, 2.4, 2.4, 2.4, 2.4]
+    },
+    "cancelTimings": [
+      {
+        "time": 128
+      }
+    ],
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Pulse Ready",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Involuntary Sharing",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_Digital Handshake",
+        "label": "Digital Handshake",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["30.86%", "30.86%", "61.72%", "61.72%", "61.72%", "61.72%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 156,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 2,
+      "end": 128
+    },
+    "hitFrames": [12, 114, 121, 128]
+  },
+  "Lucy_Digital Handshake": {
+    "name": "Digital Handshake",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnTick(1) IF (@Self.HasBuff(@Lucy(Digital Handshake)) && !@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Active.Name == @Self.Name && !(@Self.TCP >= 100))",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 1
+      }
+    ]
+  },
+  "Lucy_Deadlock": {
+    "name": "Deadlock",
+    "category": "Forte Circuit",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "concerto": 8,
+      "forte1": -100
+    },
+    "hitResources": {
+      "energy": [2, 8]
+    },
+    "hitMults": ["51.70%", "206.77%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.LibPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 72,
+    "cooldown": 14,
+    "freezeTime": 60,
+    "swapTiming": 60,
+    "motionStop": 36,
+    "damageTimeframe": {
+      "start": 35,
+      "end": 64
+    }
+  },
+  "Lucy_Algorithm Compaction": {
+    "name": "Algorithm Compaction",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lucy(Deadlock)] IF (!@Self.HasBuff(@Lucy(Algorithm Compaction)))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Digital Handshake",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_Algorithm Compaction",
+        "label": "Algorithm Compaction",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_SQL",
+        "label": "SQL",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_Algorithm Compaction Spectro DMG",
+        "label": "Algorithm Compaction",
+        "target": "@Self",
+        "duration": 8,
+        "stat": "Spectro DMG Bonus",
+        "value": "65%"
+      }
+    ]
+  },
+  "Lucy_Thread Shredding 1": {
+    "name": "Thread Shredding 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.28, 0.28, 0.28, 0.28],
+      "concerto": [1.12, 1.12, 1.12, 1.12],
+      "tune": [0.112, 0.112, 0.112, 0.112],
+      "forte2": [4.05, 4.05, 4.05, 4.05]
+    },
+    "cancelTimings": [
+      {
+        "time": 23
+      }
+    ],
+    "hitMults": ["19.49%", "19.49%", "19.49%", "19.49%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 34,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 23
+    },
+    "hitFrames": [19, 21]
+  },
+  "Lucy_Thread Shredding 2": {
+    "name": "Thread Shredding 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && ANY(@Self.PrevAction == @Lucy(Thread Shredding 1), @Self.PrevAction == @Lucy(Intro: Outdated Hallucination), @Self.PrevAction == @Lucy(Deadlock)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.32, 0.32, 0.32, 0.32, 0.32],
+      "concerto": [1.28, 1.28, 1.28, 1.28, 1.28],
+      "tune": [0.128, 0.128, 0.128, 0.128, 0.128],
+      "forte2": [5.91, 5.91, 5.91, 5.91, 5.91]
+    },
+    "cancelTimings": [
+      {
+        "time": 41
+      }
+    ],
+    "hitMults": ["22.27%", "22.27%", "22.27%", "22.27%", "22.27%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 55,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 24,
+      "end": 41
+    },
+    "hitFrames": [28, 32, 37]
+  },
+  "Lucy_Thread Shredding 3": {
+    "name": "Thread Shredding 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Thread Shredding 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.41, 0.41, 0.41, 0.41, 0.41],
+      "concerto": [1.62, 1.62, 1.62, 1.62, 1.62],
+      "tune": [0.1616, 0.1616, 0.1616, 0.1616, 0.1616],
+      "forte2": [7.46, 7.46, 7.46, 7.46, 7.46]
+    },
+    "cancelTimings": [
+      {
+        "time": 49
+      }
+    ],
+    "hitMults": ["28.12%", "28.12%", "28.12%", "28.12%", "28.12%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 49
+    },
+    "hitFrames": [6, 33, 45]
+  },
+  "Lucy_Thread Shredding 4": {
+    "name": "Thread Shredding 4",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Thread Shredding 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.36, 0.36, 0.36, 0.36, 0.36],
+      "concerto": [1.44, 1.44, 1.44, 1.44, 1.44],
+      "tune": [0.144, 0.144, 0.144, 0.144, 0.144],
+      "forte2": [6.65, 6.65, 6.65, 6.65, 6.65]
+    },
+    "cancelTimings": [
+      {
+        "time": 26
+      }
+    ],
+    "hitMults": ["25.06%", "25.06%", "25.06%", "25.06%", "25.06%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 47,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 3,
+      "end": 26
+    },
+    "hitFrames": [6, 9, 13]
+  },
+  "Lucy_Algorithm Compaction Mid-air Attack": {
+    "name": "Algorithm Compaction Mid-air Attack",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitResources": {
+      "energy": [1.13, 1.13],
+      "concerto": [2.93, 2.93],
+      "tune": [0.36, 0.36],
+      "forte1": [16.61, 16.61]
+    },
+    "cancelTimings": [
+      {
+        "time": 43
+      }
+    ],
+    "hitMults": ["62.63%", "62.63%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 1"
+      },
+      {
+        "time": 43,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 34,
+      "end": 43
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lucy_Heavy Attack: Single Threading": {
+    "name": "Heavy Attack: Single Threading",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.RootAccess < 100)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitResources": {
+      "energy": [0.34, 0.34, 0.34, 0.34, 0.34],
+      "concerto": [1.35, 1.35, 1.35, 1.35, 1.35],
+      "tune": [0.1344, 0.1344, 0.1344, 0.1344, 0.1344],
+      "forte2": [6.2, 6.2, 6.2, 6.2, 6.2]
+    },
+    "cancelTimings": [
+      {
+        "time": 38
+      }
+    ],
+    "hitMults": ["23.39%", "23.39%", "23.39%", "23.39%", "23.39%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 8,
+      "end": 38
+    },
+    "hitFrames": [13, 19, 24]
+  },
+  "Lucy_Heavy Attack: Dual Threading": {
+    "name": "Heavy Attack: Dual Threading",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "concerto": 8,
+      "forte2": -100
+    },
+    "hitResources": {
+      "energy": [0.6, 0.6, 0.6, 0.6, 0.6],
+      "tune": [0.1344, 0.1344, 0.1344, 0.1344, 0.1344]
+    },
+    "cancelTimings": [
+      {
+        "time": 48
+      }
+    ],
+    "hitMults": ["33.41%", "33.41%", "33.41%", "33.41%", "33.41%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 48
+    },
+    "hitFrames": [15, 21, 26]
+  },
+  "Lucy_Heavy Attack: Multi-threading": {
+    "name": "Heavy Attack: Multi-threading",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Heavy Attack: Dual Threading) && !@Self.HasBuff(@Lucy(SQL)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "concerto": 8
+    },
+    "hitResources": {
+      "energy": [0.75, 0.75, 0.75, 0.75],
+      "tune": [0.252, 0.252, 0.252, 0.252]
+    },
+    "cancelTimings": [
+      {
+        "time": 55
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Old Net",
+        "label": "Old Net",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["59.65%", "59.65%", "59.65%", "59.65%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 61,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 38,
+      "end": 55
+    },
+    "hitFrames": [43, 49]
+  },
+  "Lucy_Heavy Attack: Multi-threading (SQL)": {
+    "name": "Heavy Attack: Multi-threading (SQL)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Algorithm Compaction)) && @Self.PrevAction == @Lucy(Heavy Attack: Dual Threading) && @Self.HasBuff(@Lucy(SQL)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "concerto": 8
+    },
+    "hitResources": {
+      "energy": [2.5, 2.5, 2.5, 2.5],
+      "tune": [1.692, 1.692, 1.692, 1.692]
+    },
+    "cancelTimings": [
+      {
+        "time": 55
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Old Net",
+        "label": "Old Net",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%", "(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%", "(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%", "(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.HeavyPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 61,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 38,
+      "end": 55
+    },
+    "hitFrames": [43, 49]
+  },
+  "Lucy_SQL (Spent)": {
+    "name": "SQL (Spent)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Lucy(Heavy Attack: Multi-threading (SQL))]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_SQL",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lucy_Hack - Shifting (Payload Charge)": {
+    "name": "Hack - Shifting (Payload Charge)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucy(Payload Charge)], AfterHit(2)[@Lucy(Payload Charge)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hack - Shifting",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Hack - Shifting Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucy_Hack - Shifting (Deadlock)": {
+    "name": "Hack - Shifting (Deadlock)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucy(Deadlock)], AfterHit(2)[@Lucy(Deadlock)])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hack - Shifting",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Hack - Shifting Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucy_Hack - Shifting (Multi-threading)": {
+    "name": "Hack - Shifting (Multi-threading)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Lucy(Heavy Attack: Multi-threading)], AfterHit(2)[@Lucy(Heavy Attack: Multi-threading)], AfterHit(3)[@Lucy(Heavy Attack: Multi-threading)], AfterHit(4)[@Lucy(Heavy Attack: Multi-threading)], AfterHit(1)[@Lucy(Heavy Attack: Multi-threading (SQL))], AfterHit(2)[@Lucy(Heavy Attack: Multi-threading (SQL))], AfterHit(3)[@Lucy(Heavy Attack: Multi-threading (SQL))], AfterHit(4)[@Lucy(Heavy Attack: Multi-threading (SQL))])",
+    "cooldown": 3,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hack - Shifting",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Hack - Shifting Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lucy_Netrunner": {
+    "name": "Netrunner",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucy(Old Net)))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [4.32]
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -100
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Algorithm Compaction",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Old Net",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Digital Handshake",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["894.65%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "priorityTimeline": [
+      {
+        "time": 246,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 262,
+    "cooldown": 25,
+    "freezeTime": 202,
+    "swapTiming": 202,
+    "motionStop": 202,
+    "damageTimeframe": {
+      "start": 251,
+      "end": 251
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lucy_Old Net Deep Dive": {
+    "name": "Old Net Deep Dive",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Lucy(Old Net)))",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [8.64]
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -100
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Algorithm Compaction",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Old Net",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lucy_Digital Handshake",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["1789.29%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "priorityTimeline": [
+      {
+        "time": 246,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 262,
+    "cooldown": 25,
+    "freezeTime": 262,
+    "swapTiming": 262,
+    "motionStop": 262,
+    "damageTimeframe": {
+      "start": 251,
+      "end": 251
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lucy_Spoofing Program: Cyberware Malfunction": {
+    "name": "Spoofing Program: Cyberware Malfunction",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucy(Netrunner)], OnCast[Self, @Lucy(Old Net Deep Dive)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Cyberware Malfunction",
+        "label": "Cyberware Malfunction",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "DMG Taken",
+        "value": "5%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lucy_Spoofing Program: Breach Protocol": {
+    "name": "Spoofing Program: Breach Protocol",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucy(Netrunner)], OnCast[Self, @Lucy(Old Net Deep Dive)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Breach Protocol",
+        "label": "Breach Protocol",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Reduce DEF",
+        "value": "5%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lucy_Spoofing Program: Ping": {
+    "name": "Spoofing Program: Ping",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucy(Netrunner)], OnCast[Self, @Lucy(Old Net Deep Dive)])",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitMults": ["79.53%"]
+  },
+  "Lucy_Spoofing Program: Synapse Burnout": {
+    "name": "Spoofing Program: Synapse Burnout",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucy(Netrunner)], OnCast[Self, @Lucy(Old Net Deep Dive)])",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitMults": ["79.53%"]
+  },
+  "Lucy_Spoofing Program: Cripple Movement": {
+    "name": "Spoofing Program: Cripple Movement",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lucy(Netrunner)], OnCast[Self, @Lucy(Old Net Deep Dive)])",
+    "castTypes": ["TuneHack"],
+    "dmgTypes": ["TuneHack"],
+    "hitMults": ["911.83%"]
+  },
+  "Lucy_Hack Response - Data Crash": {
+    "name": "Hack Response - Data Crash",
+    "category": "Tune Break",
+    "isPassive": true,
+    "triggerRule": "OnBuffAdd[Hack - Interfered]",
+    "cooldown": 8,
+    "castTypes": ["TuneHack"],
+    "dmgTypes": ["TuneHack"],
+    "hitMults": ["1094.19%", "68.39%", "68.39%", "68.39%", "68.39%"]
+  },
+  "Lucy_Intro: Outdated Hallucination": {
+    "name": "Intro: Outdated Hallucination",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [5, 5],
+      "tune": [0.428, 0.428]
+    },
+    "cancelTimings": [
+      {
+        "time": 39
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Involuntary Sharing",
+        "label": "Involuntary Sharing",
+        "target": "@Self",
+        "duration": 25
+      }
+    ],
+    "hitMults": ["69.14%", "69.14%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 45,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 57,
+    "swapTiming": 54,
+    "motionStop": 32,
+    "damageTimeframe": {
+      "start": 34,
+      "end": 39
+    }
+  },
+  "Lucy_Outro: Countermeasure Program": {
+    "name": "Outro: Countermeasure Program",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Countermeasure Program Basic DMG",
+        "label": "Countermeasure Program",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Basic DMG Amp",
+        "value": "25%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_Countermeasure Program",
+        "label": "Countermeasure Program",
+        "target": "@TeamOthers",
+        "duration": 25,
+        "maxStacks": 1,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Lucy_Countermeasure Program": {
+    "name": "Countermeasure Program",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Hack - Shifting Inflicted] IF (@Self.HasBuff(@Lucy(Countermeasure Program)) && @Active.Name == @Self.Name)",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Countermeasure Program DMG Amp",
+        "label": "Countermeasure Program",
+        "target": "@Self",
+        "duration": 25,
+        "stat": "DMG Amp",
+        "value": "20%",
+        "maxStacks": 1,
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Lucy_Sequence 1: The Moon, a Ticket, and a Dream": {
+    "name": "Sequence 1: The Moon, a Ticket, and a Dream",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lucy(Intro: Outdated Hallucination)] IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_S1 ATK",
+        "label": "The Moon, a Ticket, and a Dream",
+        "target": "@Self",
+        "duration": 14,
+        "stat": "ATK %",
+        "value": "20%"
+      }
+    ]
+  },
+  "Lucy_Sequence 2: Pulse Interference": {
+    "name": "Sequence 2: Pulse Interference",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lucy(Pulse Interference)] IF (@Self.Sequence >= 2)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
+    "hitMults": ["450.00%"],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_Cyberware Malfunction",
+        "label": "Cyberware Malfunction",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "DMG Taken",
+        "value": "5%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_Breach Protocol",
+        "label": "Breach Protocol",
+        "target": "@Enemy",
+        "duration": 30,
+        "stat": "Reduce DEF",
+        "value": "5%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lucy_Sequence 3: Cyberpunk": {
+    "name": "Sequence 3: Cyberpunk",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_S3 Override Mult",
+        "label": "Cyberpunk",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "50%",
+        "applyTo": ["@Lucy(Netrunner)", "@Lucy(Old Net Deep Dive)"]
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_S3 Override Crit DMG",
+        "label": "Cyberpunk",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "100%",
+        "applyTo": ["@Lucy(Netrunner)", "@Lucy(Old Net Deep Dive)"]
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_S3 Hack Mult",
+        "label": "Cyberpunk",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "65%",
+        "applyTo": ["@Lucy(Spoofing Program: Cripple Movement)", "@Lucy(Hack Response - Data Crash)"]
+      }
+    ]
+  },
+  "Lucy_Sequence 4: No Living Legends in Night City": {
+    "name": "Sequence 4: No Living Legends in Night City",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Hack - Shifting Inflicted] IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_S4 DMG Bonus",
+        "label": "No Living Legends in Night City",
+        "target": "@Team",
+        "duration": 20,
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lucy_Sequence 6: I Really Want to Stay At Your House": {
+    "name": "Sequence 6: I Really Want to Stay At Your House",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 6 && (@Enemy.HasBuff(Hack - Shifting) || @Enemy.HasBuff(Hack - Interfered)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lucy_S6 Heavy DMG Taken",
+        "label": "I Really Want to Stay At Your House",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Heavy DMG Taken",
+        "value": "40%"
+      },
+      {
+        "type": "buff",
+        "name": "Lucy_S6 Hack DMG Taken",
+        "label": "I Really Want to Stay At Your House",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Taken",
+        "value": "60%",
+        "applyTo": ["TuneHack"]
+      }
+    ]
+  }
+}

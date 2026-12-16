@@ -1,0 +1,888 @@
+{
+  "format": 2,
+  "hash": "4aff28a7007544be",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "アント・クラッシャー",
+  "team": [
+    {
+      "index": 0,
+      "character": "Changli",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Blazing Brilliance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Molten Rift",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Inferno Rider",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Brant",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Unflickering Valor",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Tidebreaking Courage",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Dragon of Dirge",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 91.60000000000001,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Lupa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Wildfire Mark",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flaming Clawprint",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 54681.55813953488,
+      "firstLoopDps": 58906.44430459408,
+      "avgLoopDps": 58870.22026431718,
+      "twoMinDps": 56388.575
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Changli",
+            "dmg": 744847
+          },
+          {
+            "label": "Brant",
+            "dmg": 572384
+          },
+          {
+            "label": "Lupa",
+            "dmg": 187619
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Changli": [
+            {
+              "castType": "Skill",
+              "dmg": 504647
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 174361
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23335
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9832
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 10029
+            },
+            {
+              "castType": "Basic",
+              "dmg": 22643
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Intro",
+              "dmg": 20826
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38748
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 55903
+            },
+            {
+              "castType": "Basic",
+              "dmg": 456907
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Echo",
+              "dmg": 13630
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31814
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 114127
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11513
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 16535
+            }
+          ]
+        },
+        "fieldTime": {
+          "Changli": 13.266666666666667,
+          "Lupa": 7.35,
+          "Brant": 8.05
+        },
+        "duration": 28.666666666666668
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Changli",
+            "dmg": 624424
+          },
+          {
+            "label": "Brant",
+            "dmg": 533636
+          },
+          {
+            "label": "Lupa",
+            "dmg": 339291
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Changli": [
+            {
+              "castType": "Echo",
+              "dmg": 26330
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9832
+            },
+            {
+              "castType": "Skill",
+              "dmg": 438593
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 10029
+            },
+            {
+              "castType": "Basic",
+              "dmg": 22643
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 116997
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Intro",
+              "dmg": 20826
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 55903
+            },
+            {
+              "castType": "Basic",
+              "dmg": 456907
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Echo",
+              "dmg": 18454
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 252471
+            },
+            {
+              "castType": "Skill",
+              "dmg": 32714
+            },
+            {
+              "castType": "Basic",
+              "dmg": 15592
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 20060
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 7.716666666666667,
+          "Brant": 7.55,
+          "Changli": 11.216666666666667
+        },
+        "duration": 26.483333333333334
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Changli",
+            "dmg": 623464.6666666666
+          },
+          {
+            "label": "Brant",
+            "dmg": 533636
+          },
+          {
+            "label": "Lupa",
+            "dmg": 339291
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Changli": [
+            {
+              "castType": "Echo",
+              "dmg": 26330
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9832
+            },
+            {
+              "castType": "Skill",
+              "dmg": 437633.6666666667
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 10029
+            },
+            {
+              "castType": "Basic",
+              "dmg": 22643
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 116997
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Intro",
+              "dmg": 20826
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 55903
+            },
+            {
+              "castType": "Basic",
+              "dmg": 456907
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Echo",
+              "dmg": 18454
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 252471
+            },
+            {
+              "castType": "Skill",
+              "dmg": 32714
+            },
+            {
+              "castType": "Basic",
+              "dmg": 15592
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 20060
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 7.716666666666666,
+          "Brant": 7.55,
+          "Changli": 11.216666666666667
+        },
+        "duration": 26.483333333333334
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Changli",
+            "dmg": 2641571
+          },
+          {
+            "label": "Brant",
+            "dmg": 2329523
+          },
+          {
+            "label": "Lupa",
+            "dmg": 1544783
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Changli": [
+            {
+              "castType": "Skill",
+              "dmg": 1817548
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 525352
+            },
+            {
+              "castType": "Echo",
+              "dmg": 128655
+            },
+            {
+              "castType": "Intro",
+              "dmg": 39328
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 40116
+            },
+            {
+              "castType": "Basic",
+              "dmg": 90572
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Intro",
+              "dmg": 104130
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38748
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 279515
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1907130
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Echo",
+              "dmg": 87446
+            },
+            {
+              "castType": "Skill",
+              "dmg": 162670
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1124011
+            },
+            {
+              "castType": "Basic",
+              "dmg": 73881
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 96775
+            }
+          ]
+        },
+        "fieldTime": {
+          "Changli": 46.916666666666664,
+          "Lupa": 38.21666666666667,
+          "Brant": 34.86666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

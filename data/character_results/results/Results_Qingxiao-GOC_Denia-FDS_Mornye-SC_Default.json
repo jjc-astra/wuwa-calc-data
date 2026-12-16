@@ -1,0 +1,934 @@
+{
+  "format": 2,
+  "hash": "59264de6a3b27381",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "アント・クラッシャー",
+  "team": [
+    {
+      "index": 0,
+      "character": "Qingxiao",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Glint of Clouds",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Heart of Evils Purge",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Calamity Effigy",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 30,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Denia",
+      "sequence": 0,
+      "mode": "mode2",
+      "weapon": "Forged Dwarf Star",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Reel of Spliced Memories",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Voidwing Moth",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Mornye",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Starfield Calibrator",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Halo of Starry Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reactor Husk",
+      "echoes": [
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 0,
+        "flatDef": 0,
+        "percentDef": 132.3,
+        "critRate": 15,
+        "critDamage": 75,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 76551.58490566038,
+      "firstLoopDps": 107648.30339321357,
+      "avgLoopDps": 107236.908727515,
+      "twoMinDps": 91358.15833333334
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 1428678
+          },
+          {
+            "label": "Denia",
+            "dmg": 351404
+          },
+          {
+            "label": "Mornye",
+            "dmg": 54203
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 194332
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Intro",
+              "dmg": 18747
+            },
+            {
+              "castType": "Basic",
+              "dmg": 351561
+            },
+            {
+              "castType": "Skill",
+              "dmg": 23134
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 480801
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 554435
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Intro",
+              "dmg": 5018
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6720
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8771
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 308718
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22177
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 3762
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3024
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 42629
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1272
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3516
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 7.366666666666666,
+          "Denia": 5.983333333333333,
+          "Qingxiao": 13.15
+        },
+        "duration": 26.5
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 2072796
+          },
+          {
+            "label": "Denia",
+            "dmg": 399818
+          },
+          {
+            "label": "Mornye",
+            "dmg": 111138
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 112838
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Outro",
+              "dmg": 126560
+            },
+            {
+              "castType": "Echo",
+              "dmg": 61589
+            },
+            {
+              "castType": "Intro",
+              "dmg": 22738
+            },
+            {
+              "castType": "Basic",
+              "dmg": 487049
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31230
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 702523
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 641107
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Liberation",
+              "dmg": 353413
+            },
+            {
+              "castType": "Intro",
+              "dmg": 8843
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10819
+            },
+            {
+              "castType": "Skill",
+              "dmg": 9627
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17116
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 3421
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 90327
+            },
+            {
+              "castType": "Basic",
+              "dmg": 4424
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2684
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4360
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5922
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.866666666666666,
+          "Denia": 5.983333333333333,
+          "Qingxiao": 13.2
+        },
+        "duration": 25.05
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 2069117.3333333333
+          },
+          {
+            "label": "Denia",
+            "dmg": 402141.3333333333
+          },
+          {
+            "label": "Mornye",
+            "dmg": 98613.33333333333
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 112838
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Outro",
+              "dmg": 120168.66666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 58479
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23868.666666666668
+            },
+            {
+              "castType": "Basic",
+              "dmg": 491741
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31230
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 702523
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 641107
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Liberation",
+              "dmg": 357627.6666666667
+            },
+            {
+              "castType": "Intro",
+              "dmg": 8015
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9806.333333333334
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8725.666666666666
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17966.666666666668
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 3591
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 79702.33333333333
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3896
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2364
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3842
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5218
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.833333333333333,
+          "Denia": 5.983333333333333,
+          "Qingxiao": 13.200000000000001
+        },
+        "duration": 25.016666666666666
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 7945122
+          },
+          {
+            "label": "Denia",
+            "dmg": 1929779
+          },
+          {
+            "label": "Mornye",
+            "dmg": 442394
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 645684
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Intro",
+              "dmg": 114787
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1928175
+            },
+            {
+              "castType": "Skill",
+              "dmg": 126194
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 2588370
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 2477756
+            },
+            {
+              "castType": "Outro",
+              "dmg": 477479
+            },
+            {
+              "castType": "Echo",
+              "dmg": 232361
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Intro",
+              "dmg": 36664
+            },
+            {
+              "castType": "Basic",
+              "dmg": 45439
+            },
+            {
+              "castType": "Skill",
+              "dmg": 43223
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1709984
+            },
+            {
+              "castType": "Echo",
+              "dmg": 94469
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 19082
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18133
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 356126
+            },
+            {
+              "castType": "Skill",
+              "dmg": 10568
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24036
+            },
+            {
+              "castType": "Intro",
+              "dmg": 14449
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 30.683333333333334,
+          "Denia": 29.916666666666668,
+          "Qingxiao": 59.4
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break."
+      ]
+    }
+  }
+}

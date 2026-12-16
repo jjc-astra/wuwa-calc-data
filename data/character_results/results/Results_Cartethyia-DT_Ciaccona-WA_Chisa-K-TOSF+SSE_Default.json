@@ -1,0 +1,938 @@
+{
+  "format": 2,
+  "hash": "37808e21ae43e266",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "アント・クラッシャー",
+  "team": [
+    {
+      "index": 0,
+      "character": "Cartethyia",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Defiers Thorn",
+      "rank": 1,
+      "layout": "4 4 1 1 1",
+      "mainSet": "Windward Pilgrimage",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fleurdelys",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6840,
+        "percentHP": 85.6,
+        "flatAtk": 340,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Ciaccona",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Woodland Aria",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Gusts of Welkin",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fleurdelys",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 30,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Chisa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Kumokiri",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Thread of Severed Fate",
+      "subSet": "Sun-sinking Eclipse",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Threnodian - Leviathan",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 30,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 66989.62962962964,
+      "firstLoopDps": 76969.45686900959,
+      "avgLoopDps": 77187.14376996805,
+      "twoMinDps": 72390.86666666667
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 1184679
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 224113
+          },
+          {
+            "label": "Chisa",
+            "dmg": 279197
+          },
+          {
+            "label": "System",
+            "dmg": 120731
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Intro",
+              "dmg": 20861
+            },
+            {
+              "castType": "Basic",
+              "dmg": 611748
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17421
+            },
+            {
+              "castType": "Skill",
+              "dmg": 104780
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 169379
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 260490
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Intro",
+              "dmg": 6177
+            },
+            {
+              "castType": "Basic",
+              "dmg": 53584
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11164
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24723
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 48575
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 79890
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Basic",
+              "dmg": 10375
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7739
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 233408
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27675
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 8.05,
+          "Ciaccona": 5.066666666666666,
+          "Cartethyia": 13.883333333333333
+        },
+        "duration": 27
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 1267223
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 276749
+          },
+          {
+            "label": "Chisa",
+            "dmg": 248274
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 73098
+          },
+          {
+            "label": "System",
+            "dmg": 142276
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Liberation",
+              "dmg": 364686
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23406
+            },
+            {
+              "castType": "Basic",
+              "dmg": 611748
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17421
+            },
+            {
+              "castType": "Skill",
+              "dmg": 104780
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 145182
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Liberation",
+              "dmg": 98450
+            },
+            {
+              "castType": "Intro",
+              "dmg": 14029
+            },
+            {
+              "castType": "Basic",
+              "dmg": 64232
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13244
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29160
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 57634
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 5282
+            },
+            {
+              "castType": "Skill",
+              "dmg": 9709
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8362
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 193981
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30940
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 7.133333333333334,
+          "Ciaccona": 5.066666666666666,
+          "Cartethyia": 13.883333333333333
+        },
+        "duration": 26.083333333333332
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 1267223
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 276749
+          },
+          {
+            "label": "Chisa",
+            "dmg": 248274
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 73098
+          },
+          {
+            "label": "System",
+            "dmg": 147954
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Liberation",
+              "dmg": 364686
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23406
+            },
+            {
+              "castType": "Basic",
+              "dmg": 611748
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17421
+            },
+            {
+              "castType": "Skill",
+              "dmg": 104780
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 145182
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Liberation",
+              "dmg": 98450
+            },
+            {
+              "castType": "Intro",
+              "dmg": 14029
+            },
+            {
+              "castType": "Basic",
+              "dmg": 64232
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13244
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29160
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 57634
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 5282
+            },
+            {
+              "castType": "Skill",
+              "dmg": 9709
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8362
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 193981
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30940
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 7.133333333333333,
+          "Ciaccona": 5.066666666666666,
+          "Cartethyia": 13.883333333333333
+        },
+        "duration": 26.083333333333332
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 5181723
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 1327898
+          },
+          {
+            "label": "Chisa",
+            "dmg": 1272293
+          },
+          {
+            "label": "System",
+            "dmg": 612598
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 292392
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Intro",
+              "dmg": 114485
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2514765
+            },
+            {
+              "castType": "Echo",
+              "dmg": 69684
+            },
+            {
+              "castType": "Skill",
+              "dmg": 419120
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 604925
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1458744
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Intro",
+              "dmg": 62293
+            },
+            {
+              "castType": "Basic",
+              "dmg": 310512
+            },
+            {
+              "castType": "Skill",
+              "dmg": 64140
+            },
+            {
+              "castType": "Echo",
+              "dmg": 141363
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 279111
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 470479
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Basic",
+              "dmg": 43823
+            },
+            {
+              "castType": "Skill",
+              "dmg": 46575
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1009332
+            },
+            {
+              "castType": "Echo",
+              "dmg": 151435
+            },
+            {
+              "castType": "Intro",
+              "dmg": 21128
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 36.583333333333336,
+          "Ciaccona": 25.333333333333332,
+          "Cartethyia": 58.083333333333336
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Rending Lunge: Combo requirement not met for Rending Lunge."
+      ]
+    }
+  }
+}

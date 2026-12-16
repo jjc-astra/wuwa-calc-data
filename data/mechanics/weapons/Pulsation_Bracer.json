@@ -1,0 +1,39 @@
+{
+  "Pulsation Bracer_Barrier Breacher (ATK)": {
+    "name": "Barrier Breacher (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Barrier Breacher ATK %",
+        "label": "Barrier Breacher",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Pulsation Bracer_Barrier Breacher (Tune Strain)": {
+    "name": "Barrier Breacher (Tune Strain)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.HasBuff(Tune Strain - Interfered))",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Barrier Breacher Basic DMG Bonus",
+        "label": "Barrier Breacher",
+        "target": "@Equipper",
+        "duration": 3,
+        "stat": "Basic DMG Bonus",
+        "value": "6%/6.75%/7.5%/8.25%/9%",
+        "maxStacks": 4
+      }
+    ]
+  }
+}

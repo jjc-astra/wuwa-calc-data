@@ -1,0 +1,75 @@
+{
+  "Lux and Umbra_To Fire She Returns (ATK)": {
+    "name": "To Fire She Returns (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "To Fire She Returns ATK %",
+        "label": "To Fire She Returns",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lux and Umbra_To Fire She Returns (Echo Skill)": {
+    "name": "To Fire She Returns (Echo Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Echo]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "To Fire She Returns Heavy DMG Amp",
+        "label": "To Fire She Returns",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Heavy DMG Amp",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lux and Umbra_To Fire She Returns (Heavy Attack)": {
+    "name": "To Fire She Returns (Heavy Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Heavy]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "To Fire She Returns Echo DMG Amp",
+        "label": "To Fire She Returns",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "DMG Amp",
+        "value": "24%/30%/36%/42%/48%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  },
+  "Lux and Umbra_To Fire She Returns (Both)": {
+    "name": "To Fire She Returns (Both)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(To Fire She Returns Heavy DMG Amp) && @Self.HasBuff(To Fire She Returns Echo DMG Amp))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "To Fire She Returns Ignore DEF",
+        "label": "To Fire She Returns",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Ignore DEF",
+        "value": "8%/10%/12%/14%/16%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

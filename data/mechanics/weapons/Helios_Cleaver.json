@@ -1,0 +1,110 @@
+{
+  "Helios Cleaver_Plasma Recoiler (Skill)": {
+    "name": "Plasma Recoiler (Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill]",
+    "cooldown": 12,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plasma Recoiler Recoil",
+        "label": "Recoil",
+        "target": "@Equipper",
+        "duration": 14
+      },
+      {
+        "type": "tracker",
+        "name": "Plasma Recoiler Clock",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Helios Cleaver_Plasma Recoiler (Clock)": {
+    "name": "Plasma Recoiler (Clock)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnTick(0.1) IF (@Self.HasBuff(Plasma Recoiler Recoil))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Plasma Recoiler Clock",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Helios Cleaver_Plasma Recoiler (Stack 1)": {
+    "name": "Plasma Recoiler (Stack 1)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Plasma Recoiler Recoil) && @Self.Tracker(Plasma Recoiler Clock) >= 20)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plasma Recoiler ATK 1",
+        "label": "Plasma Recoiler",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "3%/3.75%/4.5%/5.25%/6%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Helios Cleaver_Plasma Recoiler (Stack 2)": {
+    "name": "Plasma Recoiler (Stack 2)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Plasma Recoiler Recoil) && @Self.Tracker(Plasma Recoiler Clock) >= 40)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plasma Recoiler ATK 2",
+        "label": "Plasma Recoiler",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "3%/3.75%/4.5%/5.25%/6%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Helios Cleaver_Plasma Recoiler (Stack 3)": {
+    "name": "Plasma Recoiler (Stack 3)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Plasma Recoiler Recoil) && @Self.Tracker(Plasma Recoiler Clock) >= 60)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plasma Recoiler ATK 3",
+        "label": "Plasma Recoiler",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "3%/3.75%/4.5%/5.25%/6%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Helios Cleaver_Plasma Recoiler (Stack 4)": {
+    "name": "Plasma Recoiler (Stack 4)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Plasma Recoiler Recoil) && @Self.Tracker(Plasma Recoiler Clock) >= 80)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Plasma Recoiler ATK 4",
+        "label": "Plasma Recoiler",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "3%/3.75%/4.5%/5.25%/6%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

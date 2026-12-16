@@ -1,0 +1,1342 @@
+{
+  "Qingxiao_Stringblade 1": {
+    "name": "Stringblade 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.55, 0.55],
+      "concerto": [1.09, 1.09],
+      "tune": [0.1732, 0.1732],
+      "forte1": [4.87, 4.87]
+    },
+    "cancelTimings": [
+      {
+        "time": 22
+      }
+    ],
+    "hitMults": ["30.13%", "30.13%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 29,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 15,
+      "end": 22
+    }
+  },
+  "Qingxiao_Stringblade 2": {
+    "name": "Stringblade 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.PrevAction == @Qingxiao(Stringblade 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.67, 0.67],
+      "concerto": [1.34, 1.34],
+      "tune": [0.2132, 0.2132],
+      "forte2": [3.56, 3.56]
+    },
+    "cancelTimings": [
+      {
+        "time": 28
+      }
+    ],
+    "hitMults": ["37.09%", "37.09%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 37,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 28
+    }
+  },
+  "Qingxiao_Stringblade 3": {
+    "name": "Stringblade 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && ANY(@Self.PrevAction == @Qingxiao(Stringblade 2), @Self.PrevAction == @Qingxiao(Mid-air Stringblade 3), @Self.PrevAction == @Qingxiao(Plunging Attack), @Self.PrevAction == @System(Tune Break)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.44, 0.44, 0.44, 0.44],
+      "concerto": [0.88, 0.88, 0.88, 0.88],
+      "tune": [0.14, 0.14, 0.14, 0.14],
+      "forte2": [2.34, 2.34, 2.34, 2.34]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["24.36%", "24.36%", "24.36%", "24.36%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 48,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 20
+    },
+    "hitFrames": [12, 18]
+  },
+  "Qingxiao_Stringblade 4": {
+    "name": "Stringblade 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && ANY(@Self.PrevAction == @Qingxiao(Stringblade 3), @Self.PrevAction == @Qingxiao(Judgement)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.56, 0.1, 0.1, 0.1, 0.1],
+      "concerto": [3.12, 0.2, 0.2, 0.2, 0.2],
+      "tune": [0.4986, 0.0312, 0.0312, 0.0312, 0.0312],
+      "forte1": [14.02, 0.88, 0.88, 0.88, 0.88]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["86.73%", "5.43%", "5.43%", "5.43%", "5.43%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 52,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 17,
+      "end": 42
+    },
+    "hitFrames": [32, 36, 39]
+  },
+  "Qingxiao_Mid-air Stringblade 1": {
+    "name": "Mid-air Stringblade 1",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.13, 0.13, 0.13, 0.13, 0.13, 0.98],
+      "concerto": [0.26, 0.26, 0.26, 0.26, 0.26, 1.95],
+      "tune": [0.0416, 0.0416, 0.0416, 0.0416, 0.0416, 0.312],
+      "forte2": [0.7, 0.7, 0.7, 0.7, 0.7, 5.21]
+    },
+    "cancelTimings": [
+      {
+        "time": 15,
+        "hits": 6
+      }
+    ],
+    "hitMults": ["7.24%", "7.24%", "7.24%", "7.24%", "7.24%", "54.28%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 42,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 30
+    },
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Mid-air Stringblade 2": {
+    "name": "Mid-air Stringblade 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.PrevAction == @Qingxiao(Mid-air Stringblade 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.81, 0.41, 0.41],
+      "concerto": [1.62, 0.81, 0.81],
+      "tune": [0.258, 0.129, 0.129],
+      "forte2": [4.31, 2.16, 2.16]
+    },
+    "cancelTimings": [
+      {
+        "time": 23
+      }
+    ],
+    "hitMults": ["44.89%", "22.45%", "22.45%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 45,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 23
+    },
+    "hitFrames": [18],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Mid-air Stringblade 3": {
+    "name": "Mid-air Stringblade 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.PrevAction == @Qingxiao(Mid-air Stringblade 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.2, 0.2, 0.2, 0.2, 0.2, 1.5],
+      "concerto": [0.4, 0.4, 0.4, 0.4, 0.4, 3],
+      "tune": [0.064, 0.064, 0.064, 0.064, 0.064, 0.48],
+      "forte2": [1.07, 1.07, 1.07, 1.07, 1.07, 8.02]
+    },
+    "cancelTimings": [
+      {
+        "time": 70
+      }
+    ],
+    "hitMults": ["11.14%", "11.14%", "11.14%", "11.14%", "11.14%", "83.51%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 86,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 70
+    },
+    "hitFrames": [24, 30, 36, 42],
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 68
+      }
+    ]
+  },
+  "Qingxiao_Plunging Attack": {
+    "name": "Plunging Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [1.55],
+      "concerto": [3.1],
+      "tune": [0.496]
+    },
+    "cancelTimings": [
+      {
+        "time": 39
+      }
+    ],
+    "hitMults": ["86.29%"],
+    "input": "Jump",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 39,
+      "end": 39
+    },
+    "stanceResult": "Grounded"
+  },
+  "Qingxiao_Judgement": {
+    "name": "Judgement",
+    "category": "Resonance Skill",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "hitResources": {
+      "energy": [0.38, 0.38, 1.75],
+      "concerto": [0.75, 0.75, 3.5],
+      "tune": [0.12, 0.12, 0.56],
+      "forte1": [0, 0, 45]
+    },
+    "cancelTimings": [
+      {
+        "time": 80
+      }
+    ],
+    "hitMults": ["20.88%", "20.88%", "97.42%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 81,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 4,
+      "end": 72
+    },
+    "hitFrames": [13]
+  },
+  "Qingxiao_Resonant Chime": {
+    "name": "Resonant Chime",
+    "category": "Intro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Qingxiao(Judgement)] IF (@Self.HasBuff(@Qingxiao(Resonant Chime)))",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 30
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Resonant Chime",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Qingxiao_Ascendant": {
+    "name": "Ascendant",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && ANY(@Self.PrevAction == @Qingxiao(Stringblade 2), @Self.PrevAction == @Qingxiao(Stringblade 3)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "hitResources": {
+      "energy": [0.6, 0.51, 0.6],
+      "concerto": [1.19, 1.02, 1.19],
+      "tune": [0.1904, 0.1632, 0.1904],
+      "forte2": [3.18, 2.73, 3.18]
+    },
+    "cancelTimings": [
+      {
+        "time": 16,
+        "hits": 3
+      }
+    ],
+    "hitMults": ["33.13%", "28.40%", "33.13%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 49,
+        "priority": "@Default.BasicPriority - 2"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 25
+    },
+    "hitFrames": [16],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Heavy Attack: Stringblade": {
+    "name": "Heavy Attack: Stringblade",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
+    "castResources": {
+      "forte1": -100,
+      "forte2": -100
+    },
+    "hitResources": {
+      "energy": [0.18, 0.18, 0.27, 0.18, 0.27, 0.27, 0.27, 0.27, 0.27, 3.15],
+      "concerto": [0.35, 0.35, 0.53, 0.35, 0.53, 0.53, 0.53, 0.53, 0.53, 6.3],
+      "tune": [0.056, 0.056, 0.084, 0.056, 0.084, 0.084, 0.084, 0.084, 0.084, 1.008]
+    },
+    "cancelTimings": [
+      {
+        "time": 109
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Ephemeral Transcendence",
+        "label": "Ephemeral Transcendence",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      },
+      {
+        "type": "resource",
+        "name": "forte3",
+        "value": -100
+      }
+    ],
+    "hitMults": ["14.62%", "14.62%", "21.92%", "14.62%", "21.92%", "21.92%", "21.92%", "21.92%", "21.92%", "263.03%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 137,
+    "swapTiming": 126,
+    "damageTimeframe": {
+      "start": 26,
+      "end": 109
+    },
+    "hitFrames": [35, 43, 44, 52, 54, 61, 63, 72],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 1": {
+    "name": "Ephemeral Transcendence 1",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.81, 0.41, 0.41],
+      "concerto": [1.62, 0.81, 0.81],
+      "tune": [0.258, 0.129, 0.129],
+      "forte3": [10.22, 5.11, 5.11]
+    },
+    "cancelTimings": [
+      {
+        "time": 19
+      }
+    ],
+    "hitMults": ["89.77%", "44.89%", "44.89%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 40,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 19
+    },
+    "hitFrames": [16],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 2": {
+    "name": "Ephemeral Transcendence 2",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42, 0.42, 0.42],
+      "concerto": [0.83, 0.83, 0.83, 0.83, 0.83],
+      "tune": [0.1328, 0.1328, 0.1328, 0.1328, 0.1328],
+      "forte3": [5.27, 5.27, 5.27, 5.27, 5.27]
+    },
+    "cancelTimings": [
+      {
+        "time": 29
+      }
+    ],
+    "hitMults": ["46.21%", "46.21%", "46.21%", "46.21%", "46.21%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 58,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 29
+    },
+    "hitFrames": [17, 20, 26],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 3": {
+    "name": "Ephemeral Transcendence 3",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.38, 0.57, 0.38, 0.57, 0.38],
+      "concerto": [0.75, 1.13, 0.75, 1.13, 0.75],
+      "tune": [0.12, 0.18, 0.12, 0.18, 0.12],
+      "forte3": [4.76, 7.14, 4.76, 7.14, 4.76]
+    },
+    "cancelTimings": [
+      {
+        "time": 50
+      }
+    ],
+    "hitMults": ["41.76%", "62.63%", "41.76%", "62.63%", "41.76%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 57,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 50
+    },
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 4": {
+    "name": "Ephemeral Transcendence 4",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.33, 0.33, 0.33, 0.33, 1.95],
+      "concerto": [0.65, 0.65, 0.65, 0.65, 3.9],
+      "tune": [0.104, 0.104, 0.104, 0.104, 0.624],
+      "forte3": [4.12, 4.12, 4.12, 4.12, 24.72]
+    },
+    "cancelTimings": [
+      {
+        "time": 61
+      }
+    ],
+    "hitMults": ["36.19%", "36.19%", "36.19%", "36.19%", "217.11%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 87,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 61
+    },
+    "hitFrames": [23, 32, 43],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 1 (Heart Sword Intent Full)": {
+    "name": "Ephemeral Transcendence 1 (Heart Sword Intent Full)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && @Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.81, 0.41, 0.41],
+      "concerto": [1.62, 0.81, 0.81],
+      "tune": [0.258, 0.129, 0.129]
+    },
+    "cancelTimings": [
+      {
+        "time": 19
+      }
+    ],
+    "hitMults": ["44.89%", "22.45%", "22.45%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 40,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 19
+    },
+    "hitFrames": [16],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 2 (Heart Sword Intent Full)": {
+    "name": "Ephemeral Transcendence 2 (Heart Sword Intent Full)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.42, 0.42, 0.42, 0.42, 0.42],
+      "concerto": [0.83, 0.83, 0.83, 0.83, 0.83],
+      "tune": [0.1328, 0.1328, 0.1328, 0.1328, 0.1328]
+    },
+    "cancelTimings": [
+      {
+        "time": 29
+      }
+    ],
+    "hitMults": ["23.11%", "23.11%", "23.11%", "23.11%", "23.11%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 58,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 29
+    },
+    "hitFrames": [17, 20, 26],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 3 (Heart Sword Intent Full)": {
+    "name": "Ephemeral Transcendence 3 (Heart Sword Intent Full)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.38, 0.57, 0.38, 0.57, 0.38],
+      "concerto": [0.75, 1.13, 0.75, 1.13, 0.75],
+      "tune": [0.12, 0.18, 0.12, 0.18, 0.12]
+    },
+    "cancelTimings": [
+      {
+        "time": 50
+      }
+    ],
+    "hitMults": ["20.88%", "31.32%", "20.88%", "31.32%", "20.88%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 57,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 50
+    },
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Ephemeral Transcendence 4 (Heart Sword Intent Full)": {
+    "name": "Ephemeral Transcendence 4 (Heart Sword Intent Full)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitResources": {
+      "energy": [0.33, 0.33, 0.33, 0.33, 1.95],
+      "concerto": [0.65, 0.65, 0.65, 0.65, 3.9],
+      "tune": [0.104, 0.104, 0.104, 0.104, 0.624]
+    },
+    "cancelTimings": [
+      {
+        "time": 61
+      }
+    ],
+    "hitMults": ["18.10%", "18.10%", "18.10%", "18.10%", "108.56%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 87,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 61
+    },
+    "hitFrames": [23, 32, 43],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Heaven's Reckoning": {
+    "name": "Heaven's Reckoning",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && !@Self.HasBuff(@Qingxiao(Heaven's Reckoning Enhancement)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
+    "castResources": {
+      "concerto": 25,
+      "forte3": -100
+    },
+    "hitResources": {
+      "energy": [0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 14.72],
+      "tune": [0.032, 0.032, 0.032, 0.032, 0.032, 0.032, 0.032, 0.032, 0.032, 0.512]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Ephemeral Transcendence",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Heaven's Clarity",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(27.84 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%", "(445.34 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 1))%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 180,
+    "freezeTime": 180,
+    "swapTiming": 180,
+    "motionStop": 180,
+    "damageTimeframe": {
+      "start": 32,
+      "end": 119
+    },
+    "hitFrames": [44, 47, 58, 60, 72, 83, 90, 102],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Heaven's Reckoning (Heaven's Clarity)": {
+    "name": "Heaven's Reckoning (Heaven's Clarity)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HasBuff(@Qingxiao(Heaven's Reckoning Enhancement)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
+    "castResources": {
+      "concerto": 25,
+      "forte3": -100
+    },
+    "hitResources": {
+      "energy": [0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 0.92, 14.72],
+      "tune": [0.64, 0.64, 0.64, 0.64, 0.64, 0.64, 0.64, 0.64, 0.64, 10.24]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Ephemeral Transcendence",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Heaven's Clarity",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(55.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%", "(890.67 * (1 + (@Self.Sequence >= 3 ? 0.03 * @Self.BuffStacks(@Qingxiao(World in Chorus)) : 0) / 2))%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.SkillPriority + 2",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 180,
+    "freezeTime": 180,
+    "swapTiming": 180,
+    "motionStop": 180,
+    "damageTimeframe": {
+      "start": 32,
+      "end": 119
+    },
+    "hitFrames": [44, 47, 58, 60, 72, 83, 90, 102],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Heaven's Reckoning (End)": {
+    "name": "Heaven's Reckoning (End)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(all)[@Qingxiao(Heaven's Reckoning)], AfterHit(all)[@Qingxiao(Heaven's Reckoning (Heaven's Clarity))])",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Heaven's Reckoning Enhancement",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_World in Chorus",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Qingxiao_Heaven's Clarity": {
+    "name": "Heaven's Clarity",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Heaven's Clarity",
+        "label": "Heaven's Clarity",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
+  },
+  "Qingxiao_Heaven's Clarity (Forte)": {
+    "name": "Heaven's Clarity (Forte)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(@Qingxiao(Heaven's Clarity)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Heaven's Clarity Rate",
+        "label": "Heaven's Clarity",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Forte Buildup Rate",
+        "value": "100%",
+        "applyTo": ["@Qingxiao(Stringblade 1)", "@Qingxiao(Stringblade 2)", "@Qingxiao(Stringblade 3)", "@Qingxiao(Stringblade 4)", "@Qingxiao(Mid-air Stringblade 1)", "@Qingxiao(Mid-air Stringblade 2)", "@Qingxiao(Mid-air Stringblade 3)", "@Qingxiao(Ascendant)"]
+      }
+    ]
+  },
+  "Qingxiao_Heaven's Clarity (Enhancement)": {
+    "name": "Heaven's Clarity (Enhancement)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Qingxiao(Heavy Attack: Stringblade)] IF (@Self.HasBuff(@Qingxiao(Heaven's Clarity)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Heaven's Reckoning Enhancement",
+        "label": "Heaven's Reckoning Enhancement",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "removeOnSwap": true
+      }
+    ]
+  },
+  "Qingxiao_Mindlock": {
+    "name": "Mindlock",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock DMG Amp",
+        "label": "Mindlock",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "(2 * @Enemy.BuffStacks(@Qingxiao(Mindlock)) + 5 * Math.min(@Enemy.BuffStacks(@Qingxiao(Mindlock)), 7))%",
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Ephemeral Transcendence 1)", "@Qingxiao(Ephemeral Transcendence 2)", "@Qingxiao(Ephemeral Transcendence 3)", "@Qingxiao(Ephemeral Transcendence 4)", "@Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 4 (Heart Sword Intent Full))", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Heaven's Reckoning (Heaven's Clarity))", "@Qingxiao(Billows Beneath Heaven)"]
+      }
+    ]
+  },
+  "Qingxiao_To Know, To Banish": {
+    "name": "To Know, To Banish",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_To Know, To Banish",
+        "label": "To Know, To Banish",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "(2 * @Enemy.BuffStacks(@Qingxiao(Mindlock)) + 5 * Math.min(@Enemy.BuffStacks(@Qingxiao(Mindlock)), 7))%",
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Ephemeral Transcendence 1)", "@Qingxiao(Ephemeral Transcendence 2)", "@Qingxiao(Ephemeral Transcendence 3)", "@Qingxiao(Ephemeral Transcendence 4)", "@Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 4 (Heart Sword Intent Full))", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Heaven's Reckoning (Heaven's Clarity))", "@Qingxiao(Billows Beneath Heaven)"]
+      }
+    ]
+  },
+  "Qingxiao_Mindlock (Heaven's Clarity, 3)": {
+    "name": "Mindlock (Heaven's Clarity, 3)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Qingxiao(Heavy Attack: Stringblade)] IF (@Self.HasBuff(@Qingxiao(Heaven's Clarity)) && @Self.Sequence < 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock",
+        "label": "Mindlock",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 3,
+        "maxStacks": "(@Self.Sequence >= 2 ? 25 : 15)"
+      }
+    ]
+  },
+  "Qingxiao_Mindlock (Heaven's Clarity, 6)": {
+    "name": "Mindlock (Heaven's Clarity, 6)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Qingxiao(Heavy Attack: Stringblade)] IF (@Self.HasBuff(@Qingxiao(Heaven's Clarity)) && @Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock",
+        "label": "Mindlock",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 6,
+        "maxStacks": "(@Self.Sequence >= 2 ? 25 : 15)"
+      }
+    ]
+  },
+  "Qingxiao_Mindlock (Tune Strain - Interfered)": {
+    "name": "Mindlock (Tune Strain - Interfered)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnHit[TuneBreak] IF (@Enemy.HasBuff(Tune Strain - Shifting))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock",
+        "label": "Mindlock",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 2,
+        "maxStacks": "(@Self.Sequence >= 2 ? 25 : 15)"
+      }
+    ]
+  },
+  "Qingxiao_Gathered Mind": {
+    "name": "Gathered Mind",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit IF (@Self.Tracker(Qingxiao_Gathered Mind) < 1)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Qingxiao_Gathered Mind",
+        "action": "set",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock",
+        "label": "Mindlock",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 1,
+        "maxStacks": "(@Self.Sequence >= 2 ? 25 : 15)"
+      }
+    ]
+  },
+  "Qingxiao_Gathered Mind (Tune Break, 1)": {
+    "name": "Gathered Mind (Tune Break, 1)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnHit[TuneBreak] IF (@Enemy.HasBuff(Tune Strain - Shifting) && @Self.Tracker(Qingxiao_Gathered Mind Strain) < 1 && @Self.Sequence < 3)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Qingxiao_Gathered Mind Strain",
+        "action": "set",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Tune Strain - Interfered",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock",
+        "label": "Mindlock",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 2,
+        "maxStacks": "(@Self.Sequence >= 2 ? 25 : 15)"
+      }
+    ]
+  },
+  "Qingxiao_Gathered Mind (Tune Break, 2)": {
+    "name": "Gathered Mind (Tune Break, 2)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnHit[TuneBreak] IF (@Enemy.HasBuff(Tune Strain - Shifting) && @Self.Tracker(Qingxiao_Gathered Mind Strain) < 1 && @Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Qingxiao_Gathered Mind Strain",
+        "action": "set",
+        "value": 1
+      },
+      {
+        "type": "buff",
+        "name": "Tune Strain - Interfered",
+        "target": "@Enemy",
+        "stacks": 2
+      },
+      {
+        "type": "buff",
+        "name": "Qingxiao_Mindlock",
+        "label": "Mindlock",
+        "target": "@Enemy",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 4,
+        "maxStacks": "(@Self.Sequence >= 2 ? 25 : 15)"
+      }
+    ]
+  },
+  "Qingxiao_Draw and Sunder": {
+    "name": "Draw and Sunder",
+    "category": "Tune Break",
+    "isPassive": true,
+    "triggerRule": "OnStart",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Tune Strain Units",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Qingxiao_Draw and Sunder (Tune Strain Response)": {
+    "name": "Draw and Sunder (Tune Strain Response)",
+    "category": "Tune Break",
+    "isPassive": true,
+    "triggerRule": "IF (@Enemy.HasBuff(Tune Strain - Interfered))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Draw and Sunder",
+        "label": "Draw and Sunder",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Taken",
+        "value": "((@Self.Sequence >= 6 ? 0.144 : 0.12) * @Self.Stat(tuneBreakBoost) * @Enemy.BuffStacks(Tune Strain - Interfered))%"
+      }
+    ]
+  },
+  "Qingxiao_Draw and Sunder (Shifting)": {
+    "name": "Draw and Sunder (Shifting)",
+    "category": "Tune Break",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[Self] IF (!@Move.CastTypes.includes('Echo') && !@Move.CastTypes.includes('TuneBreak'))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Tune Strain - Shifting",
+        "target": "@Enemy",
+        "stacks": 1
+      },
+      {
+        "type": "tracker",
+        "name": "Tune Strain - Shifting Inflicted",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Qingxiao_Billows Beneath Heaven": {
+    "name": "Billows Beneath Heaven",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.64]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Heaven's Clarity",
+        "label": "Heaven's Clarity",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["33.41%", "33.41%", "33.41%", "33.41%", "33.41%", "33.41%", "33.41%", "33.41%", "33.41%", "33.41%", "1336.01%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 300,
+    "cooldown": 25,
+    "freezeTime": 300,
+    "swapTiming": 300,
+    "motionStop": 300,
+    "damageTimeframe": {
+      "start": 140,
+      "end": 238
+    },
+    "hitFrames": [146, 152, 158, 164, 170, 176, 182, 188, 194],
+    "stanceResult": "Grounded"
+  },
+  "Qingxiao_Intro: Tonality Shift": {
+    "name": "Intro: Tonality Shift",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 28,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
+    "castResources": {
+      "concerto": 10,
+      "forte2": 30
+    },
+    "hitResources": {
+      "energy": [3, 3.5, 3.5],
+      "tune": [0.2288, 0.2669, 0.2669]
+    },
+    "cancelTimings": [
+      {
+        "time": 52
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Resonant Chime",
+        "label": "Resonant Chime",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
+    "hitMults": ["39.79%", "46.42%", "46.42%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 64,
+    "swapTiming": 57,
+    "motionStop": 31,
+    "damageTimeframe": {
+      "start": 35,
+      "end": 52
+    },
+    "hitFrames": [43],
+    "stanceResult": "Midair"
+  },
+  "Qingxiao_Outro: Lingering Song": {
+    "name": "Outro: Lingering Song",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Aero", "Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "hitMults": ["800.00%"],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0,
+    "damageTimeframe": {
+      "start": 1,
+      "end": 1
+    }
+  },
+  "Qingxiao_Sequence 1: Like Clouds That Meet and Drift Apart": {
+    "name": "Sequence 1: Like Clouds That Meet and Drift Apart",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_S1 Crit Rate",
+        "label": "Like Clouds That Meet and Drift Apart",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "16%"
+      }
+    ]
+  },
+  "Qingxiao_Sequence 1: Like Clouds That Meet and Drift Apart (Exorcising Seal)": {
+    "name": "Sequence 1: Like Clouds That Meet and Drift Apart (Exorcising Seal)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Exorcising Seal",
+        "label": "Exorcising Seal",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 25,
+        "maxStacks": 25
+      }
+    ]
+  },
+  "Qingxiao_Juque Perdition (Trigger)": {
+    "name": "Juque Perdition (Trigger)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Qingxiao(Stringblade 1)], AfterHit(1)[@Qingxiao(Stringblade 2)], AfterHit(1)[@Qingxiao(Stringblade 3)], AfterHit(1)[@Qingxiao(Stringblade 4)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 1)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 2)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 3)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 1)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 2)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 3)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 4)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 4 (Heart Sword Intent Full))]) IF (@Self.Sequence >= 1 && @Self.HasBuff(@Qingxiao(Exorcising Seal)))",
+    "cooldown": 1,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Qingxiao_Juque Perdition Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Qingxiao_Juque Perdition": {
+    "name": "Juque Perdition",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Qingxiao_Juque Perdition Trigger]",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
+    "hitMults": ["400.00%"],
+    "damageTimeframe": {
+      "start": 36,
+      "end": 36
+    },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Qingxiao_Seals",
+        "action": "set",
+        "value": "@Self.BuffStacks(@Qingxiao(Exorcising Seal))"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Qingxiao_Exorcising Seal",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Qingxiao_Juque Perdition DMG Taken",
+        "label": "Juque Perdition",
+        "duration": 2,
+        "stat": "DMG Taken",
+        "value": "(4 * @Self.Tracker(Qingxiao_Seals))%",
+        "applyTo": ["@Qingxiao(Juque Perdition)"]
+      }
+    ]
+  },
+  "Qingxiao_Sequence 2: Like Petals That Fall Without a Sound": {
+    "name": "Sequence 2: Like Petals That Fall Without a Sound",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_S2 Heavy Mult",
+        "label": "Like Petals That Fall Without a Sound",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "40%",
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)"]
+      }
+    ]
+  },
+  "Qingxiao_Sequence 3: Dreams Fade, Sword Abides": {
+    "name": "Sequence 3: Dreams Fade, Sword Abides",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_S3 Crit DMG",
+        "label": "Dreams Fade, Sword Abides",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "100%",
+        "applyTo": ["@Qingxiao(Billows Beneath Heaven)"]
+      }
+    ]
+  },
+  "Qingxiao_Sequence 3: Dreams Fade, Sword Abides (World in Chorus)": {
+    "name": "Sequence 3: Dreams Fade, Sword Abides (World in Chorus)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Qingxiao(Heavy Attack: Stringblade)] IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_World in Chorus",
+        "label": "World in Chorus",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 25,
+        "maxStacks": "@Enemy.BuffStacks(@Qingxiao(Mindlock))"
+      }
+    ]
+  },
+  "Qingxiao_Sequence 4: Wherever the Road Leads, Side by Side": {
+    "name": "Sequence 4: Wherever the Road Leads, Side by Side",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Tune Strain - Shifting Inflicted] IF (@Self.Tracker(Qingxiao S4) > 0)",
+    "actsForUnit": true,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_S4 ATK",
+        "label": "Wherever the Road Leads, Side by Side",
+        "target": "@Self",
+        "duration": 8,
+        "stat": "ATK %",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Qingxiao_Sequence 4: Wherever the Road Leads, Side by Side (Start)": {
+    "name": "Sequence 4: Wherever the Road Leads, Side by Side (Start)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnStart IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Qingxiao S4",
+        "action": "set",
+        "value": 1
+      }
+    ]
+  },
+  "Qingxiao_Sequence 5: Cold Steel That Longs to Warm the Snow": {
+    "name": "Sequence 5: Cold Steel That Longs to Warm the Snow",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_S5 Judgement Mult",
+        "label": "Cold Steel That Longs to Warm the Snow",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "100%",
+        "applyTo": ["@Qingxiao(Judgement)"]
+      }
+    ]
+  },
+  "Qingxiao_Sequence 6: Cleanse This Tarnished Age, Till All Runs Clear": {
+    "name": "Sequence 6: Cleanse This Tarnished Age, Till All Runs Clear",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_S6 DMG Taken",
+        "label": "Cleanse This Tarnished Age, Till All Runs Clear",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Taken",
+        "value": "40%",
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Heaven's Reckoning (Heaven's Clarity))", "@Qingxiao(Billows Beneath Heaven)", "@Qingxiao(Juque Perdition)"]
+      },
+      {
+        "type": "buff",
+        "name": "Qingxiao_S6 Juque DMG Amp",
+        "label": "Mindlock",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Amp",
+        "value": "(2 * @Enemy.BuffStacks(@Qingxiao(Mindlock)) + 5 * Math.min(@Enemy.BuffStacks(@Qingxiao(Mindlock)), 7))%",
+        "applyTo": ["@Qingxiao(Juque Perdition)"]
+      },
+      {
+        "type": "buff",
+        "name": "Qingxiao_S6 Juque Aero DMG",
+        "label": "To Know, To Banish",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Aero DMG Bonus",
+        "value": "(2 * @Enemy.BuffStacks(@Qingxiao(Mindlock)) + 5 * Math.min(@Enemy.BuffStacks(@Qingxiao(Mindlock)), 7))%",
+        "applyTo": ["@Qingxiao(Juque Perdition)"]
+      }
+    ]
+  },
+  "Qingxiao_Sequence 6: Cleanse This Tarnished Age, Till All Runs Clear (Exorcising Seal)": {
+    "name": "Sequence 6: Cleanse This Tarnished Age, Till All Runs Clear (Exorcising Seal)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Qingxiao(Heavy Attack: Stringblade)] IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Qingxiao_Exorcising Seal",
+        "label": "Exorcising Seal",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stacks": 25,
+        "maxStacks": "@Enemy.BuffStacks(@Qingxiao(Mindlock))"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Dream of the Lost_3-pc Effect": {
+    "name": "3-pc Effect",
+    "category": "3-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Energy < 1)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Dream of the Lost 3-pc",
+        "label": "Dream of the Lost",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR Rate",
+        "value": "20%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Dream of the Lost 3-pc Echo DMG",
+        "label": "Dream of the Lost",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "35%",
+        "applyTo": ["Echo"],
+        "maxStacks": 1
+      }
+    ]
+  }
+}

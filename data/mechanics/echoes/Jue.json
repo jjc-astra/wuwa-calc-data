@@ -1,0 +1,59 @@
+{
+  "Jue_Attack": {
+    "name": "Jue",
+    "category": "Echo Skill",
+    "simultaneous": true,
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Echo"],
+    "hitResources": {
+      "energy": [0.76, 0.3, 0.3, 0.3, 0.3, 0.3, 0.76, 0.76]
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Jue_Skill DMG Bonus",
+        "target": "@Self",
+        "duration": 15,
+        "stat": "Skill DMG Bonus",
+        "value": "16%",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["48.64%", "19.45%", "19.45%", "19.45%", "19.45%", "19.45%", "48.64%", "48.64%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 60,
+    "cooldown": 20,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 19,
+      "end": 183
+    },
+    "hitFrames": [71, 82, 92, 104, 115, 157]
+  },
+  "Jue_Blessing of Time (Trigger)": {
+    "name": "Blessing of Time (Trigger)",
+    "category": "Echo Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit IF (@Self.HasBuff(Jue_Skill DMG Bonus) && @Move.Name != 'Blessing of Time')",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Blessing of Time",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Jue_Blessing of Time": {
+    "name": "Blessing of Time",
+    "category": "Echo Skill",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Blessing of Time]",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Spectro", "Skill"],
+    "hitMults": ["16%"]
+  }
+}

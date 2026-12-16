@@ -1,0 +1,78 @@
+{
+  "Rime-Draped Sprouts_Panorama (ATK)": {
+    "name": "Panorama (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Panorama ATK %",
+        "label": "Panorama",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Rime-Draped Sprouts_Panorama (Skill)": {
+    "name": "Panorama (Skill)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Skill] IF (@Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Panorama Basic DMG Bonus",
+        "label": "Panorama",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Basic DMG Bonus",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 3
+      }
+    ]
+  },
+  "Rime-Draped Sprouts_Panorama (Outro)": {
+    "name": "Panorama (Outro)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Outro] IF (@Self.BuffStacks(Panorama Basic DMG Bonus) >= 3)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Panorama Basic DMG Bonus",
+        "target": "@Equipper",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Panorama Panorama Bloom",
+        "label": "Panorama Bloom",
+        "target": "@Equipper",
+        "duration": 27
+      }
+    ]
+  },
+  "Rime-Draped Sprouts_Panorama (Off Field)": {
+    "name": "Panorama (Off Field)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.HasBuff(Panorama Panorama Bloom) && @Active.Name != @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Panorama Off-Field Basic DMG",
+        "label": "Panorama",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Basic DMG Bonus",
+        "value": "52%/65%/78%/91%/104%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

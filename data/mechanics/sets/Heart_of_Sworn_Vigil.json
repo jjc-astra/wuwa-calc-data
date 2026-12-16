@@ -18,7 +18,7 @@
     "name": "5-pc Effect",
     "category": "5-pc Set Effect",
     "isPassive": true,
-    "triggerRule": "ANY(OnBuffAdd[Self, Unison], OnTrackerAdd[Self, Unison Response], OnBuffAdd[Self, Electro Flare])",
+    "triggerRule": "ANY(OnBuffAdd[Self, Unison], OnTrackerAdd[Self, Unison Response], OnBuffAdd[Self, Electro Flare], OnTrackerAdd[Self, Electro Flare Inflicted])",
     "effects": [
       {
         "type": "buff",

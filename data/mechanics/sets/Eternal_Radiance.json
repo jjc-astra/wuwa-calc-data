@@ -1,0 +1,51 @@
+{
+  "Eternal Radiance_2-pc Effect": {
+    "name": "2-pc Effect",
+    "category": "2-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Eternal Radiance 2-pc",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Spectro DMG Bonus",
+        "value": "10%"
+      }
+    ]
+  },
+  "Eternal Radiance_5-pc Effect": {
+    "name": "5-pc Effect",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Spectro Frazzle], OnTrackerAdd[Self, Spectro Frazzle Inflicted], OnBuffAdd[Self, Heliacal Ember], OnTrackerAdd[Self, Heliacal Ember Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Eternal Radiance 5-pc",
+        "label": "Eternal Radiance",
+        "duration": 15,
+        "stat": "CR Rate",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Eternal Radiance_5-pc Effect (10 Stacks)": {
+    "name": "5-pc Effect (10 Stacks)",
+    "category": "5-pc Set Effect",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self] IF (@Enemy.BuffStacks(Spectro Frazzle) + @Enemy.BuffStacks(Heliacal Ember) >= 10)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Eternal Radiance 5-pc Spectro DMG",
+        "label": "Eternal Radiance",
+        "duration": 15,
+        "stat": "Spectro DMG Bonus",
+        "value": "15%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}

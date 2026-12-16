@@ -1,0 +1,56 @@
+{
+  "NM Hecate_Attack": {
+    "name": "NM Hecate",
+    "category": "Echo Skill",
+    "castTypes": ["Echo"],
+    "dmgTypes": ["Havoc", "Echo"],
+    "hitResources": {
+      "energy": [1.05, 1.05, 1.05]
+    },
+    "cancelTimings": [
+      {
+        "time": 21,
+        "hits": 3
+      }
+    ],
+    "hitMults": ["152.38%", "152.38%", "152.38%"],
+    "scalar": "ATK",
+    "input": "Echo",
+    "priority": "@Default.EchoPriority",
+    "actionDuration": 50,
+    "cooldown": 25,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 7,
+      "end": 40
+    },
+    "hitFrames": [35]
+  },
+  "NM Hecate_Main Slot": {
+    "name": "NM Hecate_Main Slot",
+    "category": "Echo Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "NM Hecate_Havoc DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Havoc DMG Bonus",
+        "value": "12%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "NM Hecate_Echo DMG Bonus",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "20%",
+        "maxStacks": 1,
+        "applyTo": ["Echo"]
+      }
+    ]
+  }
+}

@@ -78,7 +78,7 @@
         "type": "buff",
         "name": "Fusion Burst",
         "duration": 15,
-        "maxStacks": 10,
+        "maxStacks": "10 + @Self.Tracker(Negative Status Stacks)",
         "stackBehavior": "resettable",
         "expireBehavior": "clear",
         "label": "Fusion Burst"
@@ -87,7 +87,7 @@
         "type": "buff",
         "name": "Glacio Chafe",
         "duration": 15,
-        "maxStacks": 10,
+        "maxStacks": "10 + @Self.Tracker(Negative Status Stacks)",
         "stackBehavior": "resettable",
         "expireBehavior": "clear",
         "label": "Glacio Chafe"
@@ -95,8 +95,8 @@
       {
         "type": "buff",
         "name": "Havoc Bane",
-        "duration": 15,
-        "maxStacks": 3,
+        "duration": 25,
+        "maxStacks": "3 + @Self.Tracker(Havoc Bane Stacks)",
         "stackBehavior": "resettable",
         "expireBehavior": "clear",
         "stat": "Reduce DEF",
@@ -107,7 +107,7 @@
         "type": "buff",
         "name": "Aero Erosion",
         "duration": 15,
-        "maxStacks": 10,
+        "maxStacks": "3 + @Self.Tracker(Negative Status Stacks) + @Self.Tracker(Aero Erosion Stacks)",
         "stackBehavior": "resettable",
         "expireBehavior": "clear",
         "label": "Aero Erosion"
@@ -116,7 +116,7 @@
         "type": "buff",
         "name": "Spectro Frazzle",
         "duration": 1.5,
-        "maxStacks": 10,
+        "maxStacks": "10 + @Self.Tracker(Negative Status Stacks)",
         "stackBehavior": "resettable",
         "expireBehavior": "drop_one",
         "label": "Spectro Frazzle"
@@ -124,17 +124,17 @@
       {
         "type": "buff",
         "name": "Electro Flare",
-        "duration": 5,
-        "maxStacks": 10,
+        "duration": "@Default.PermanentDuration",
+        "maxStacks": "10 + @Self.Tracker(Negative Status Stacks)",
         "stackBehavior": "resettable",
-        "expireBehavior": "drop_half",
+        "expireBehavior": "clear",
         "label": "Electro Flare"
       },
       {
         "type": "buff",
         "name": "Electro Rage",
         "duration": 5,
-        "maxStacks": 10,
+        "maxStacks": "10 + @Self.Tracker(Negative Status Stacks)",
         "stackBehavior": "resettable",
         "expireBehavior": "clear",
         "label": "Electro Rage"
@@ -144,7 +144,7 @@
   "System_GlacioChafe_Damage": {
     "name": "Glacio Chafe Damage",
     "isPassive": true,
-    "triggerRule": "OnBuffAdd[Glacio Chafe]",
+    "triggerRule": "OnTrackerAdd[Glacio Chafe Inflicted] IF (@Self.Tracker(Glacio Bite) < 1)",
     "dmgTypes": ["Glacio Chafe"],
     "hitMults": ["100%"]
   },
@@ -153,7 +153,12 @@
     "isPassive": true,
     "triggerRule": "OnBuffAdd[Fusion Burst] IF (@Enemy.BuffStacks(Fusion Burst) >= @Enemy.BuffMaxStacks(Fusion Burst))",
     "dmgTypes": ["Fusion Burst"],
-    "hitMults": ["100%"],
+    "hitMults": ["100%"]
+  },
+  "System_FusionBurst_Clear": {
+    "name": "Fusion Burst Clear",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@System(Fusion Burst Explosion)]",
     "effects": [
       {
         "type": "buffAction",
@@ -174,7 +179,7 @@
   "System_ElectroFlare_Damage": {
     "name": "Electro Flare Tick",
     "isPassive": true,
-    "triggerRule": "OnBuffExpire[Electro Flare]",
+    "triggerRule": "OnTrackerAdd[Electro Flare Interval] IF (@Self.Tracker(Electro Flare Interval) >= 5)",
     "dmgTypes": ["Electro Flare"],
     "hitMults": ["100%"],
     "effects": [
@@ -184,6 +189,12 @@
         "name": "Electro Rage",
         "target": "@Enemy",
         "value": "ALL"
+      },
+      {
+        "type": "tracker",
+        "name": "Electro Flare Interval",
+        "action": "set",
+        "value": 0
       }
     ]
   },
@@ -322,6 +333,92 @@
         "value": "3%",
         "maxStacks": "2 + @Self.Tracker(Unison Boon Bonus Stacks)",
         "maxStacksPerSource": 1
+      }
+    ]
+  },
+  "System_Unison Boon (Tune Break)": {
+    "name": "Unison Boon (Tune Break)",
+    "provider": "System",
+    "isPassive": true,
+    "actsForUnit": true,
+    "triggerRule": "OnCast[TuneBreak] IF (@Self.HasBuff(Unison Boon))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Unison Boon (Tune Break)",
+        "label": "Unison Boon",
+        "target": "@Enemy",
+        "duration": 1,
+        "stat": "DMG Taken",
+        "value": "(3 * @Self.BuffStacks(Unison Boon))%",
+        "applyTo": ["TuneBreak"],
+        "maxStacks": 1
+      }
+    ]
+  },
+  "System_GlacioChafe_Freeze": {
+    "name": "Glacio Chafe Freeze",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Glacio Chafe] IF (@Self.Tracker(Glacio Bite) < 1 && @Enemy.BuffStacks(Glacio Chafe) >= 10 + @Self.Tracker(Negative Status Stacks))",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Glacio Chafe",
+        "target": "@Enemy",
+        "value": "ALL"
+      }
+    ]
+  },
+  "System_ElectroFlare_Interval": {
+    "name": "Electro Flare Interval",
+    "isPassive": true,
+    "triggerRule": "OnTick(0.5) IF (@Enemy.HasBuff(Electro Flare))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Electro Flare Interval",
+        "action": "add",
+        "value": 0.5
+      }
+    ]
+  },
+  "System_ElectroFlare_Decay": {
+    "name": "Electro Flare Decay",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@System(Electro Flare Tick)] IF (@Self.Tracker(Electro Flare Kept) < 1)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Electro Flare",
+        "target": "@Enemy",
+        "value": "HALF"
+      }
+    ]
+  },
+  "System_ElectroFlare_Reset": {
+    "name": "Electro Flare Reset",
+    "isPassive": true,
+    "triggerRule": "OnBuffRemove[Electro Flare] IF (!@Enemy.HasBuff(Electro Flare))",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Electro Flare Interval",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "System_ElectroRage": {
+    "name": "Electro Rage",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Electro Flare Stack] IF (@Enemy.HasBuff(Electro Flare) && @Enemy.BuffStacks(Electro Flare) >= @Enemy.BuffMaxStacks(Electro Flare))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Electro Rage",
+        "target": "@Enemy"
       }
     ]
   }

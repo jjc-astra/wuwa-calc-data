@@ -1,0 +1,1244 @@
+{
+  "Lupa_Flaming Star 1": {
+    "name": "Flaming Star 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.34, 0.34, 0.67],
+      "concerto": [0.67, 0.67, 1.34],
+      "tune": [0.1066, 0.1066, 0.2132],
+      "forte1": ["(1.67 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(1.67 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(3.34 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 34
+      }
+    ],
+    "hitMults": ["22.52%", "22.52%", "45.04%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 42,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 34
+    },
+    "hitFrames": [23]
+  },
+  "Lupa_Flaming Star 2": {
+    "name": "Flaming Star 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Lupa(Flaming Star 1), @Self.PrevAction == @Lupa(Starfall), @Self.PrevAction == @Lupa(Shewolf's Hunt), @Self.PrevAction == @Lupa(Feral Fang)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.34],
+      "concerto": [2.67],
+      "tune": [0.4264],
+      "forte1": ["(6.67 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 10
+      }
+    ],
+    "hitMults": ["90.08%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 32,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 10
+    }
+  },
+  "Lupa_Flaming Star 3": {
+    "name": "Flaming Star 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lupa(Flaming Star 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.17, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2],
+      "concerto": [2.34, 0.39, 0.39, 0.39, 0.39, 0.39, 0.39],
+      "tune": [0.3732, 0.0622, 0.0622, 0.0622, 0.0622, 0.0622, 0.0622],
+      "forte1": ["(5.84 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.98 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.98 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.98 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.98 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.98 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.98 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 51
+      }
+    ],
+    "hitMults": ["78.84%", "13.14%", "13.14%", "13.14%", "13.14%", "13.14%", "13.14%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 51
+    },
+    "hitFrames": [24, 30, 35, 41, 46]
+  },
+  "Lupa_Flaming Star 4": {
+    "name": "Flaming Star 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lupa(Flaming Star 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.1, 1.1, 0.73, 0.73],
+      "concerto": [2.19, 2.19, 1.46, 1.46],
+      "tune": [0.3497, 0.3497, 0.2331, 0.2331],
+      "forte1": ["(5.47 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(5.47 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(3.65 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(3.65 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 73
+      }
+    ],
+    "hitMults": ["73.87%", "73.87%", "49.25%", "49.25%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 89,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 73
+    },
+    "hitFrames": [47, 66]
+  },
+  "Lupa_Flaming Star Mid-air Attack 1": {
+    "name": "Flaming Star Mid-air Attack 1",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.14],
+      "concerto": [2.27],
+      "tune": [0.3632],
+      "forte1": ["(5.68 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["76.73%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 30,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    }
+  },
+  "Lupa_Flaming Star Mid-air Attack 2": {
+    "name": "Flaming Star Mid-air Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lupa(Flaming Star Mid-air Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.15, 0.29, 0.29, 0.29, 0.29],
+      "concerto": [2.29, 0.58, 0.58, 0.58, 0.58],
+      "tune": [0.3656, 0.0914, 0.0914, 0.0914, 0.0914],
+      "forte1": ["(5.72 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(1.43 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(1.43 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(1.43 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(1.43 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 23,
+        "hits": 5
+      }
+    ],
+    "hitMults": ["77.23%", "19.31%", "19.31%", "19.31%", "19.31%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 56,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 36
+    },
+    "hitFrames": [23, 27, 32]
+  },
+  "Lupa_Flaming Star Mid-air Attack 3": {
+    "name": "Flaming Star Mid-air Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Lupa(Flaming Star Mid-air Attack 2), @Self.PrevAction == @Lupa(Intro: Try Focusing, Eh?)) && !(@Self.Wolflame >= 50))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.43, 0.43],
+      "concerto": [0.85, 0.85],
+      "tune": [0.1348, 0.1348],
+      "forte1": ["(2.11 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(2.11 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 50
+      }
+    ],
+    "hitMults": ["28.48%", "28.48%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 2"
+      },
+      {
+        "time": 50,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 71,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 19,
+      "end": 50
+    },
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 50
+      }
+    ]
+  },
+  "Lupa_Flaming Star Mid-air Attack 1 (Follow-up)": {
+    "name": "Flaming Star Mid-air Attack 1 (Follow-up)",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lupa(Flaming Star 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.14],
+      "concerto": [2.27],
+      "tune": [0.3632],
+      "forte1": ["(5.68 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 14
+      }
+    ],
+    "hitMults": ["76.73%"],
+    "input": "Jump",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 30,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 14,
+      "end": 14
+    },
+    "stanceResult": "Midair"
+  },
+  "Lupa_Plunging Attack": {
+    "name": "Plunging Attack",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.39, 0.78, 0.39],
+      "concerto": [0.78, 1.55, 0.78],
+      "tune": [0.124, 0.248, 0.124],
+      "forte1": ["(1.94 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(3.88 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(1.94 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 55
+      }
+    ],
+    "hitMults": ["26.20%", "52.39%", "26.20%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Midair",
+    "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 2"
+      },
+      {
+        "time": 55,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 69,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 55
+    },
+    "hitFrames": [40],
+    "stanceResult": "Grounded"
+  },
+  "Lupa_Starfall": {
+    "name": "Starfall",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Lupa(Plunging Attack))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.19, 0.19, 0.19, 0.19, 1.75],
+      "concerto": [0.38, 0.38, 0.38, 0.38, 3.5],
+      "tune": [0.0599, 0.0599, 0.0599, 0.0599, 0.5589],
+      "forte1": ["(0.94 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.94 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.94 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(0.94 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(8.74 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 42
+      }
+    ],
+    "hitMults": ["12.65%", "12.65%", "12.65%", "12.65%", "118.06%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 73,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 6,
+      "end": 42
+    },
+    "hitFrames": [13, 20, 28]
+  },
+  "Lupa_Heavy Attack": {
+    "name": "Heavy Attack",
+    "category": "Basic Attack",
+    "triggerRule": "IF (!(@Self.Wolflame >= 50))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "hitResources": {
+      "energy": [0.84, 0.84],
+      "concerto": [1.67, 1.67],
+      "tune": [0.2668, 0.2668],
+      "forte1": ["(4.17 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))", "(4.17 * (@Self.HasBuff(@Lupa(Burning Matchpoint)) ? 6 : 1))"]
+    },
+    "cancelTimings": [
+      {
+        "time": 28
+      }
+    ],
+    "hitMults": ["56.36%", "56.36%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 51,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 28
+    }
+  },
+  "Lupa_Mid-air Attack: Firestrike": {
+    "name": "Mid-air Attack: Firestrike",
+    "category": "Basic Attack",
+    "triggerRule": "IF (ANY(@Self.PrevAction == @Lupa(Flaming Star Mid-air Attack 2), @Self.PrevAction == @Lupa(Intro: Try Focusing, Eh?)) && @Self.Wolflame >= 50)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": -50,
+      "forte2": 1
+    },
+    "hitResources": {
+      "energy": [0.43, 0.43],
+      "concerto": [5, 5],
+      "tune": [0.1348, 0.1348]
+    },
+    "cancelTimings": [
+      {
+        "time": 50
+      }
+    ],
+    "hitMults": ["28.48%", "28.48%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 2"
+      },
+      {
+        "time": 50,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboOrder": 2,
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 71,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 32,
+      "end": 50
+    },
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 50
+      }
+    ]
+  },
+  "Lupa_Heavy Attack: Wolf's Gnawing": {
+    "name": "Heavy Attack: Wolf's Gnawing",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Wolflame >= 50 && @Self.Wolfaith < 1)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": -50,
+      "forte2": 1
+    },
+    "hitResources": {
+      "energy": [0.83, 0.83],
+      "concerto": [5, 5],
+      "tune": [0.2656, 0.2656]
+    },
+    "cancelTimings": [
+      {
+        "time": 40
+      }
+    ],
+    "hitMults": ["56.11%", "56.11%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 26,
+      "end": 40
+    }
+  },
+  "Lupa_Heavy Attack: Wolf's Claw": {
+    "name": "Heavy Attack: Wolf's Claw",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.Wolflame >= 50 && @Self.Wolfaith >= 1)",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
+    "castResources": {
+      "forte1": -50,
+      "forte2": 1
+    },
+    "hitResources": {
+      "energy": [1.07, 0.27, 0.27, 0.27, 0.27, 1.43],
+      "concerto": [3, 0.75, 0.75, 0.75, 0.75, 4],
+      "tune": [0.3415, 0.0854, 0.0854, 0.0854, 0.0854, 0.4554]
+    },
+    "cancelTimings": [
+      {
+        "time": 75
+      }
+    ],
+    "hitMults": ["72.15%", "18.04%", "18.04%", "18.04%", "18.04%", "96.19%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 96,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 24,
+      "end": 75
+    },
+    "hitFrames": [41, 46, 50, 54]
+  },
+  "Lupa_Wolfaith": {
+    "name": "Wolfaith",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lupa(Mid-air Attack: Firestrike)], OnCast[Self, @Lupa(Heavy Attack: Wolf's Gnawing)], OnCast[Self, @Lupa(Heavy Attack: Wolf's Claw)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_Wolfaith",
+        "label": "Wolfaith",
+        "target": "@Self",
+        "duration": 10,
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Lupa_Wolfaith (Expired)": {
+    "name": "Wolfaith (Expired)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Lupa_Wolfaith]",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": "(50 * @Self.Wolfaith)"
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -2
+      }
+    ]
+  },
+  "Lupa_Shewolf's Hunt": {
+    "name": "Shewolf's Hunt",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.Wolfaith < 2 && !@Self.HasBuff(@Lupa(Burning Matchpoint)) && !@Self.HasBuff(@Lupa(Foebreaker)) && !@Self.HasBuff(@Lupa(Feral Fang)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitResources": {
+      "energy": [2.09],
+      "concerto": [4.17],
+      "tune": [0.6664],
+      "forte1": [15]
+    },
+    "cancelTimings": [
+      {
+        "time": 28
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_Mark",
+        "label": "Mark",
+        "target": "@Self",
+        "duration": 8,
+        "removeOnSwap": true
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Feral Fang",
+        "label": "Feral Fang",
+        "target": "@Self",
+        "duration": 5,
+        "removeOnSwap": true
+      }
+    ],
+    "hitMults": ["140.77%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 38,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 56,
+    "cooldown": 12,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 28,
+      "end": 28
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lupa_Feral Fang": {
+    "name": "Feral Fang",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.Wolfaith < 2 && !@Self.HasBuff(@Lupa(Burning Matchpoint)) && !@Self.HasBuff(@Lupa(Foebreaker)) && @Self.HasBuff(@Lupa(Feral Fang)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitResources": {
+      "energy": [13.67],
+      "tune": [0.5328],
+      "forte1": [15]
+    },
+    "cancelTimings": [
+      {
+        "time": 44
+      }
+    ],
+    "hitMults": ["(313.61 * (@Self.HasBuff(@Lupa(Mark)) ? 1.5 : 1))%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 57,
+        "priority": "@Default.BasicPriority - 2"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 63,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 44,
+      "end": 44
+    },
+    "stanceResult": "Grounded"
+  },
+  "Lupa_Feral Fang (Used)": {
+    "name": "Feral Fang (Used)",
+    "category": "Resonance Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Lupa(Feral Fang)]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Feral Fang",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Mark",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lupa_Foebreaker": {
+    "name": "Foebreaker",
+    "category": "Resonance Liberation",
+    "triggerRule": "IF (@Self.HasBuff(@Lupa(Foebreaker)))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "castResources": {
+      "forte1": -100
+    },
+    "hitResources": {
+      "concerto": [20],
+      "tune": [0.6448]
+    },
+    "cancelTimings": [
+      {
+        "time": 48
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_Burning Matchpoint",
+        "label": "Burning Matchpoint",
+        "target": "@Self",
+        "duration": 12
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Foebreaker",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
+    "hitMults": ["304.46%"],
+    "input": "Skill",
+    "altInputs": ["Basic"],
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 54,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 58,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 48,
+      "end": 48
+    },
+    "stanceResult": "Midair"
+  },
+  "Lupa_Dance With the Wolf": {
+    "name": "Dance With the Wolf",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.Wolfaith >= 2 && !@Self.HasBuff(@Lupa(Burning Matchpoint)) && @Self.Sequence < 6)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "hitResources": {
+      "energy": [3, 2.25, 2.25, 2.25, 2.25, 18],
+      "concerto": [1.5, 1.13, 1.13, 1.13, 1.13, 9],
+      "tune": [0.1602, 0.1201, 0.1201, 0.1201, 0.1201, 0.961]
+    },
+    "cancelTimings": [
+      {
+        "time": 102
+      }
+    ],
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -100
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -2
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Wolfaith",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Set the Arena Ablaze",
+        "label": "Set the Arena Ablaze",
+        "target": "@Self",
+        "duration": 8
+      }
+    ],
+    "hitMults": ["56.02%", "42.02%", "42.02%", "42.02%", "42.02%", "336.11%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 4"
+      },
+      {
+        "time": 102,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 141,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 151,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 54,
+      "end": 102
+    },
+    "hitFrames": [67, 73, 78, 84],
+    "stanceResult": "Grounded"
+  },
+  "Lupa_Dance With the Wolf: Climax": {
+    "name": "Dance With the Wolf: Climax",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.Wolfaith >= 2 && (@Self.HasBuff(@Lupa(Burning Matchpoint)) || @Self.Sequence >= 6))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "hitResources": {
+      "energy": [3, 2.25, 2.25, 2.25, 2.25, 18],
+      "concerto": [3, 2.25, 2.25, 2.25, 2.25, 18],
+      "tune": [0.5442, 0.4081, 0.4081, 0.4081, 0.4081, 3.265]
+    },
+    "cancelTimings": [
+      {
+        "time": 102
+      }
+    ],
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -100
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -2
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Wolfaith",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Set the Arena Ablaze",
+        "label": "Set the Arena Ablaze",
+        "target": "@Self",
+        "duration": 8
+      }
+    ],
+    "hitMults": ["75.63%", "56.72%", "56.72%", "56.72%", "56.72%", "453.75%"],
+    "input": "Skill",
+    "priority": "@Default.SkillPriority + 2",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 4"
+      },
+      {
+        "time": 102,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 141,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 151,
+    "swapTiming": 12,
+    "damageTimeframe": {
+      "start": 54,
+      "end": 102
+    },
+    "hitFrames": [67, 73, 78, 84],
+    "stanceResult": "Grounded"
+  },
+  "Lupa_Burning Matchpoint (End)": {
+    "name": "Burning Matchpoint (End)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit(all)[@Lupa(Dance With the Wolf: Climax)]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Burning Matchpoint",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lupa_Set the Arena Ablaze": {
+    "name": "Set the Arena Ablaze",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Liberation] IF (@Self.HasBuff(@Lupa(Set the Arena Ablaze)) && @Active.Name != @Self.Name)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "hitMults": ["42.35%", "169.40%"],
+    "damageTimeframe": {
+      "start": 57,
+      "end": 70
+    },
+    "hitResources": {
+      "tune": [0.192, 0.768]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Set the Arena Ablaze",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lupa_Wildfire Banner": {
+    "name": "Wildfire Banner",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lupa(Feral Fang)], OnCast[Self, @Lupa(Heavy Attack: Wolf's Gnawing)], OnCast[Self, @Lupa(Heavy Attack: Wolf's Claw)], OnCast[Self, @Lupa(Mid-air Attack: Firestrike)], OnCast[Self, @Lupa(Fire-Kissed Glory)], OnCast[Self, @Lupa(Dance With the Wolf)], OnCast[Self, @Lupa(Dance With the Wolf: Climax)])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_Wildfire Banner",
+        "label": "Wildfire Banner",
+        "target": "@Self",
+        "duration": 8,
+        "stat": "ATK %",
+        "value": "12%"
+      }
+    ]
+  },
+  "Lupa_Fire-Kissed Glory": {
+    "name": "Fire-Kissed Glory",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [4.8]
+    },
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 100
+      },
+      {
+        "type": "resource",
+        "name": "forte2",
+        "value": -2
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Wolfaith",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Foebreaker",
+        "label": "Foebreaker",
+        "target": "@Self",
+        "duration": 5
+      },
+      {
+        "type": "tracker",
+        "name": "Pack Hunt Intros",
+        "action": "set",
+        "value": 0
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Pack Hunt",
+        "label": "Pack Hunt",
+        "target": "@Team",
+        "duration": 35,
+        "stat": "ATK %",
+        "value": "(6 + 6 * @Self.Tracker(Pack Hunt Intros))%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Pack Hunt Fusion DMG",
+        "label": "Pack Hunt",
+        "target": "@Team",
+        "duration": 35,
+        "stat": "Fusion DMG Bonus",
+        "value": "(@Team.ElementCount(Fusion) >= 3 || @Self.Sequence >= 3 ? 20 : 10)%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Glory",
+        "label": "Glory",
+        "target": "@Team",
+        "duration": 35,
+        "stat": "Fusion Ignore RES",
+        "value": "(@Self.Sequence >= 3 ? 15 : Math.min(3 * @Team.ElementCount(Fusion), 9) + (@Team.ElementCount(Fusion) >= 3 ? 6 : 0))%",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["820.44%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "priorityTimeline": [
+      {
+        "time": 200,
+        "priority": "@Default.SkillPriority"
+      },
+      {
+        "time": 210,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 220,
+    "cooldown": 20,
+    "freezeTime": 220,
+    "swapTiming": 220,
+    "motionStop": 220,
+    "damageTimeframe": {
+      "start": 168,
+      "end": 168
+    }
+  },
+  "Lupa_Pack Hunt (Intro)": {
+    "name": "Pack Hunt (Intro)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnCast[Intro] IF (@Self.HasBuff(@Lupa(Pack Hunt)) && @Self.Tracker(Pack Hunt Intros) < 2)",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Pack Hunt Intros",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Lupa_Intro: Try Focusing, Eh?": {
+    "name": "Intro: Try Focusing, Eh?",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 10,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !(@Self.HasBuff(@Lupa(Pack Hunt)) && @Self.Tracker(Pack Hunt Intros) >= 2))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [1.5, 2.13, 2.13, 2.13, 2.13],
+      "tune": [0.1409, 0.1996, 0.1996, 0.1996, 0.1996]
+    },
+    "cancelTimings": [
+      {
+        "time": 34,
+        "hits": 5
+      }
+    ],
+    "hitMults": ["29.76%", "42.16%", "42.16%", "42.16%", "42.16%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 60,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 70,
+    "swapTiming": 60,
+    "motionStop": 60,
+    "damageTimeframe": {
+      "start": 24,
+      "end": 47
+    },
+    "hitFrames": [34, 38, 43],
+    "stanceResult": "Midair"
+  },
+  "Lupa_Intro: Nowhere to Run!": {
+    "name": "Intro: Nowhere to Run!",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 6,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Lupa(Pack Hunt)) && @Self.Tracker(Pack Hunt Intros) >= 2)",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [8, 0.5, 0.5, 0.5, 0.5],
+      "tune": [1.28, 0.08, 0.08, 0.08, 0.08]
+    },
+    "hitMults": ["793.57%", "49.60%", "49.60%", "49.60%", "49.60%"],
+    "priority": "@Default.IntroPriority",
+    "priorityTimeline": [
+      {
+        "time": 140,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 150,
+    "freezeTime": 84,
+    "freezeStart": 6,
+    "swapTiming": 90,
+    "motionStop": 150,
+    "damageTimeframe": {
+      "start": 114,
+      "end": 129
+    },
+    "hitFrames": [116, 120, 124]
+  },
+  "Lupa_Wild Hunt (End)": {
+    "name": "Wild Hunt (End)",
+    "category": "Intro",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lupa(Intro: Nowhere to Run!)] IF (@Self.Sequence < 6)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Pack Hunt",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Pack Hunt Fusion DMG",
+        "target": "@Team",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lupa_Glory",
+        "target": "@Team",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Lupa_Outro: Stand by Me, Warrior": {
+    "name": "Outro: Stand by Me, Warrior",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_Stand by Me, Warrior Fusion DMG",
+        "label": "Stand by Me, Warrior",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Fusion DMG Amp",
+        "value": "20%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_Stand by Me, Warrior Basic DMG",
+        "label": "Stand by Me, Warrior",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Basic DMG Amp",
+        "value": "25%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Lupa_Sequence 1: Behold the Nameless One": {
+    "name": "Sequence 1: Behold the Nameless One",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Lupa(Fire-Kissed Glory)] IF (@Self.Sequence >= 1)",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "concerto",
+        "value": 10
+      },
+      {
+        "type": "buff",
+        "name": "Lupa_S1 Crit Rate",
+        "label": "Behold the Nameless One",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "CR Rate",
+        "value": "20%"
+      }
+    ]
+  },
+  "Lupa_Sequence 2: Every Ground, Her Hunting Field": {
+    "name": "Sequence 2: Every Ground, Her Hunting Field",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lupa(Fire-Kissed Glory)], OnCast[Self, @Lupa(Heavy Attack: Wolf's Gnawing)], OnCast[Self, @Lupa(Heavy Attack: Wolf's Claw)], OnCast[Self, @Lupa(Mid-air Attack: Firestrike)]) IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_S2 Fusion DMG",
+        "label": "Every Ground, Her Hunting Field",
+        "target": "@Team",
+        "duration": 30,
+        "stat": "Fusion DMG Bonus",
+        "value": "20%",
+        "maxStacks": 2
+      }
+    ]
+  },
+  "Lupa_Sequence 3: Wolflame Howls in Her Wake": {
+    "name": "Sequence 3: Wolflame Howls in Her Wake",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 3)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_S3 Nowhere to Run Mult",
+        "label": "Wolflame Howls in Her Wake",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "100%",
+        "applyTo": ["@Lupa(Intro: Nowhere to Run!)"]
+      }
+    ]
+  },
+  "Lupa_Sequence 4: High and Aflame Is Her Banner": {
+    "name": "Sequence 4: High and Aflame Is Her Banner",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 4)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_S4 Climax Mult",
+        "label": "High and Aflame Is Her Banner",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Multiplicative Mult",
+        "value": "125%",
+        "applyTo": ["@Lupa(Dance With the Wolf: Climax)"]
+      }
+    ]
+  },
+  "Lupa_Sequence 5: Embrace the Thunderous Triumph": {
+    "name": "Sequence 5: Embrace the Thunderous Triumph",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lupa(Intro: Try Focusing, Eh?)], OnCast[Self, @Lupa(Intro: Nowhere to Run!)]) IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_S5 Liberation DMG",
+        "label": "Embrace the Thunderous Triumph",
+        "target": "@Self",
+        "duration": 10,
+        "stat": "Liberation DMG Bonus",
+        "value": "15%"
+      }
+    ]
+  },
+  "Lupa_Sequence 6: To the Brightest Flaming Star": {
+    "name": "Sequence 6: To the Brightest Flaming Star",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lupa_S6 DEF Ignore",
+        "label": "To the Brightest Flaming Star",
+        "duration": "@Default.PermanentDuration",
+        "stat": "Ignore DEF",
+        "value": "30%",
+        "applyTo": ["@Lupa(Dance With the Wolf: Climax)", "@Lupa(Fire-Kissed Glory)", "@Lupa(Intro: Nowhere to Run!)"]
+      }
+    ]
+  },
+  "Lupa_Sequence 6: To the Brightest Flaming Star (Wolflame)": {
+    "name": "Sequence 6: To the Brightest Flaming Star (Wolflame)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "AfterHit(1)[@Lupa(Feral Fang)] IF (@Self.Sequence >= 6)",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 100
+      }
+    ]
+  }
+}

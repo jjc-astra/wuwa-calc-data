@@ -1,0 +1,66 @@
+{
+  "Daybreakers Spine_Suturing Dayline (ATK)": {
+    "name": "Suturing Dayline (ATK)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ALWAYS",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suturing Dayline ATK %",
+        "label": "Suturing Dayline",
+        "target": "@Equipper",
+        "duration": "@Default.PermanentDuration",
+        "stat": "ATK %",
+        "value": "12%/15%/18%/21%/24%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Daybreakers Spine_Suturing Dayline (Basic Attack)": {
+    "name": "Suturing Dayline (Basic Attack)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suturing Dayline Spectro DMG Bonus",
+        "label": "Suturing Dayline",
+        "target": "@Equipper",
+        "duration": 4,
+        "stat": "Spectro DMG Bonus",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      }
+    ]
+  },
+  "Daybreakers Spine_Suturing Dayline (Shifting)": {
+    "name": "Suturing Dayline (Shifting)",
+    "category": "Weapon Passive",
+    "isPassive": true,
+    "triggerRule": "ANY(OnBuffAdd[Self, Tune Strain - Shifting], OnTrackerAdd[Self, Tune Strain - Shifting Inflicted])",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Suturing Dayline Basic DMG Amp",
+        "label": "Suturing Dayline",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Basic DMG Amp",
+        "value": "20%/25%/30%/35%/40%",
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Suturing Dayline Basic Ignore DEF",
+        "label": "Suturing Dayline",
+        "target": "@Equipper",
+        "duration": 6,
+        "stat": "Basic Ignore DEF",
+        "value": "10%/12.5%/15%/17.5%/20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}
