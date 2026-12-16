@@ -1,0 +1,881 @@
+{
+  "format": 2,
+  "hash": "834b1f54d29163e6",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Carlotta",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "The Last Dance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Frosty Resolve",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Sentry Construct",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Zhezhi",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Rime-Draped Sprouts",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Lampylumen Myriad",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 52922.94383473208,
+      "firstLoopDps": 55515.07957559682,
+      "avgLoopDps": 55749.46317657497,
+      "twoMinDps": 52767.183333333334
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 1071189
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 213537
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12523
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 69045
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Skill",
+              "dmg": 1039439
+            },
+            {
+              "castType": "Intro",
+              "dmg": 22572
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9178
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Intro",
+              "dmg": 12186
+            },
+            {
+              "castType": "Basic",
+              "dmg": 160620
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13920
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 11921
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14890
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6392
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Carlotta": 13.5,
+          "Shorekeeper": 5.333333333333333,
+          "Zhezhi": 6.983333333333333
+        },
+        "duration": 25.816666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 1103647
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 258638
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 32994
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Outro",
+              "dmg": 49846
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24510
+            },
+            {
+              "castType": "Intro",
+              "dmg": 20564
+            },
+            {
+              "castType": "Skill",
+              "dmg": 999549
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9178
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Basic",
+              "dmg": 203278
+            },
+            {
+              "castType": "Intro",
+              "dmg": 13029
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14886
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 12555
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14890
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5161
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1330
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 805
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.483333333333333,
+          "Zhezhi": 6.983333333333333,
+          "Carlotta": 12.666666666666666
+        },
+        "duration": 25.133333333333333
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 1104582.3333333333
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 258638
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 32994
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Outro",
+              "dmg": 49846
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24510
+            },
+            {
+              "castType": "Intro",
+              "dmg": 21499.333333333332
+            },
+            {
+              "castType": "Skill",
+              "dmg": 999549
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9178
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Basic",
+              "dmg": 203278
+            },
+            {
+              "castType": "Intro",
+              "dmg": 13029
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14886
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 12555
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14890
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5161
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1330
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 805
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.394444444444445,
+          "Zhezhi": 6.983333333333333,
+          "Carlotta": 12.666666666666666
+        },
+        "duration": 25.044444444444448
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 4906231
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 1212287
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 144499
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 69045
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Skill",
+              "dmg": 4453880
+            },
+            {
+              "castType": "Intro",
+              "dmg": 109037
+            },
+            {
+              "castType": "Basic",
+              "dmg": 45890
+            },
+            {
+              "castType": "Outro",
+              "dmg": 199384
+            },
+            {
+              "castType": "Echo",
+              "dmg": 98040
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Intro",
+              "dmg": 64302
+            },
+            {
+              "castType": "Basic",
+              "dmg": 937930
+            },
+            {
+              "castType": "Skill",
+              "dmg": 73464
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 62141
+            },
+            {
+              "castType": "Echo",
+              "dmg": 74450
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 27036
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4620
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6475
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 86340
+            }
+          ]
+        },
+        "fieldTime": {
+          "Carlotta": 58.21666666666667,
+          "Shorekeeper": 26.866666666666667,
+          "Zhezhi": 34.916666666666664
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.641,
+      "peak": 1.611,
+      "reactionLoss": 0.008
+    }
+  }
+}

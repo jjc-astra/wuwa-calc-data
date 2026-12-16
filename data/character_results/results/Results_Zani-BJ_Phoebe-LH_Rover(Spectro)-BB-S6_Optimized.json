@@ -1,0 +1,922 @@
+{
+  "format": 2,
+  "hash": "6d08952790a27c69",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "アント・クラッシャー",
+  "team": [
+    {
+      "index": 0,
+      "character": "Zani",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Blazing Justice",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Eternal Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Capitaneus",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Phoebe",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Luminous Hymn",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Rover (Spectro)",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Blazing Brilliance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 41288.0407523511,
+      "firstLoopDps": 60089.26330150068,
+      "avgLoopDps": 69328.34160873882,
+      "twoMinDps": 62409.458333333336
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Zani",
+            "dmg": 779549
+          },
+          {
+            "label": "Phoebe",
+            "dmg": 98510
+          }
+        ],
+        "units": {
+          "Zani": [
+            {
+              "castType": "Spectro Frazzle",
+              "dmg": 24987
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12650
+            },
+            {
+              "castType": "Skill",
+              "dmg": 60285
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8310
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23269
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 20800
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 629248
+            }
+          ],
+          "Phoebe": [
+            {
+              "castType": "Skill",
+              "dmg": 10552
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 13535
+            },
+            {
+              "castType": "Basic",
+              "dmg": 31590
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 16716
+            },
+            {
+              "castType": "Outro",
+              "dmg": 20032
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6085
+            }
+          ],
+          "Rover (Spectro)": []
+        },
+        "fieldTime": {
+          "Phoebe": 7.883333333333334,
+          "Zani": 13.383333333333333
+        },
+        "duration": 21.266666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Zani",
+            "dmg": 1172936
+          },
+          {
+            "label": "Phoebe",
+            "dmg": 157156
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 72726
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Zani": [
+            {
+              "castType": "Other",
+              "dmg": 75033
+            },
+            {
+              "castType": "Spectro Frazzle",
+              "dmg": 94596
+            },
+            {
+              "castType": "Basic",
+              "dmg": 14410
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 778999
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 107695
+            },
+            {
+              "castType": "Skill",
+              "dmg": 59328
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15509
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27366
+            }
+          ],
+          "Phoebe": [
+            {
+              "castType": "Skill",
+              "dmg": 17595
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 22566
+            },
+            {
+              "castType": "Basic",
+              "dmg": 52659
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 27876
+            },
+            {
+              "castType": "Outro",
+              "dmg": 29696
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6764
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Echo",
+              "dmg": 5764
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6209
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 41721
+            },
+            {
+              "castType": "Skill",
+              "dmg": 19032
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 1.4,
+          "Zani": 15.1,
+          "Phoebe": 7.933333333333334
+        },
+        "duration": 24.433333333333334
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Zani",
+            "dmg": 1444398.5
+          },
+          {
+            "label": "Phoebe",
+            "dmg": 157156
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 78423.5
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Zani": [
+            {
+              "castType": "Other",
+              "dmg": 106091
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1015309
+            },
+            {
+              "castType": "Spectro Frazzle",
+              "dmg": 94596
+            },
+            {
+              "castType": "Intro",
+              "dmg": 22785
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 110230
+            },
+            {
+              "castType": "Skill",
+              "dmg": 59455
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8566.5
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27366
+            }
+          ],
+          "Phoebe": [
+            {
+              "castType": "Skill",
+              "dmg": 17595
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 22566
+            },
+            {
+              "castType": "Basic",
+              "dmg": 52659
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 27876
+            },
+            {
+              "castType": "Outro",
+              "dmg": 29696
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6764
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Echo",
+              "dmg": 5764
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6645
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 44647
+            },
+            {
+              "castType": "Skill",
+              "dmg": 21367.5
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 1.4000000000000001,
+          "Zani": 15.733333333333334,
+          "Phoebe": 8.041666666666666
+        },
+        "duration": 25.175
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Zani",
+            "dmg": 6191301
+          },
+          {
+            "label": "Phoebe",
+            "dmg": 727134
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 309248
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 261452
+          }
+        ],
+        "units": {
+          "Zani": [
+            {
+              "castType": "Spectro Frazzle",
+              "dmg": 403371
+            },
+            {
+              "castType": "Intro",
+              "dmg": 103790
+            },
+            {
+              "castType": "Skill",
+              "dmg": 298105
+            },
+            {
+              "castType": "Basic",
+              "dmg": 48673
+            },
+            {
+              "castType": "Echo",
+              "dmg": 132733
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 461720
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4349603
+            },
+            {
+              "castType": "Other",
+              "dmg": 393306
+            }
+          ],
+          "Phoebe": [
+            {
+              "castType": "Skill",
+              "dmg": 80932
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 103799
+            },
+            {
+              "castType": "Basic",
+              "dmg": 242226
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 128220
+            },
+            {
+              "castType": "Outro",
+              "dmg": 138816
+            },
+            {
+              "castType": "Echo",
+              "dmg": 33141
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Echo",
+              "dmg": 23056
+            },
+            {
+              "castType": "Intro",
+              "dmg": 26144
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 175662
+            },
+            {
+              "castType": "Skill",
+              "dmg": 84386
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phoebe": 39.833333333333336,
+          "Zani": 74.56666666666666,
+          "Rover (Spectro)": 5.6
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break.",
+        "Basic Attack 1: Combo requirement not met for Basic Attack 1."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.889,
+      "peak": 1.766,
+      "reactionLoss": 0.022
+    }
+  }
+}

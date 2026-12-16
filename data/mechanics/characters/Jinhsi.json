@@ -20,7 +20,7 @@
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 28,
     "actionDuration": 28,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -49,7 +49,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 37,
     "actionDuration": 45,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -79,7 +79,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 44,
     "actionDuration": 47,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -109,7 +109,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 32,
     "actionDuration": 74,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -143,7 +143,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 0,
     "actionDuration": 95,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -174,7 +174,7 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 28,
     "actionDuration": 106,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -203,7 +203,7 @@
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 24,
     "actionDuration": 64,
     "cooldown": 3,
     "swapTiming": "@Default.SwapTime",
@@ -274,7 +274,7 @@
     "hitMults": ["9.87%", "9.87%", "9.87%", "9.87%", "29.59%", "29.59%", "29.59%", "29.59%", "39.45%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 29,
     "actionDuration": 84,
     "cooldown": 12,
     "swapTiming": "@Default.SwapTime",
@@ -312,7 +312,7 @@
     "hitMults": ["88.62%"],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 27,
     "actionDuration": 26,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -348,7 +348,7 @@
     "hitMults": ["77.97%", "25.99%", "25.99%"],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 35,
     "actionDuration": 41,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -384,7 +384,7 @@
     "hitMults": ["99.44%", "66.30%"],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 46,
     "actionDuration": 54,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -420,7 +420,7 @@
     "hitMults": ["18.67%", "18.67%", "18.67%", "18.67%", "18.67%", "18.67%", "74.67%"],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 62,
     "actionDuration": 87,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -473,7 +473,7 @@
     "hitMults": ["100.76%", "75.57%", "75.57%", "251.90%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 2",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 0,
     "actionDuration": 87,
     "cooldown": 10,
     "swapTiming": "@Default.SwapTime",
@@ -514,7 +514,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 33,
     "actionDuration": 78,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -571,7 +571,7 @@
     "hitMults": ["19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "(347.92 + 44.54 * @Self.Tracker(Jinhsi_Incandescence Spent))%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 3",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 30,
     "actionDuration": 174,
     "freezeTime": 132,
     "swapTiming": 132,
@@ -848,7 +848,7 @@
         "priority": "@Default.BasicPriority - 2"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 0,
     "actionDuration": 231,
     "cooldown": 24,
     "freezeTime": 231,
@@ -881,7 +881,7 @@
     ],
     "hitMults": ["159.05%"],
     "priority": "@Default.IntroPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 30,
     "actionDuration": 60,
     "swapTiming": 78,
     "motionStop": 37,

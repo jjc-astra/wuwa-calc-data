@@ -1,0 +1,880 @@
+{
+  "format": 2,
+  "hash": "42e3af49fbe72980",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Camellya",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Red Spring",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Sun-sinking Eclipse",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Crownless",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Sanhua",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Emerald of Genesis",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 46542.06498194946,
+      "firstLoopDps": 48312.16,
+      "avgLoopDps": 48312.16,
+      "twoMinDps": 46626.175
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 900211
+          },
+          {
+            "label": "Sanhua",
+            "dmg": 98426
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 13021
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Intro",
+              "dmg": 30204
+            },
+            {
+              "castType": "Basic",
+              "dmg": 737320
+            },
+            {
+              "castType": "Echo",
+              "dmg": 25542
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 107145
+            }
+          ],
+          "Sanhua": [
+            {
+              "castType": "Skill",
+              "dmg": 26096
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 27211
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 36701
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8418
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6672
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1498
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1275
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.883333333333334,
+          "Sanhua": 1.8833333333333333,
+          "Camellya": 16.316666666666666
+        },
+        "duration": 23.083333333333332
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 997342
+          },
+          {
+            "label": "Sanhua",
+            "dmg": 111948
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 35826
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Outro",
+              "dmg": 58901
+            },
+            {
+              "castType": "Basic",
+              "dmg": 773647
+            },
+            {
+              "castType": "Intro",
+              "dmg": 32107
+            },
+            {
+              "castType": "Echo",
+              "dmg": 25542
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 107145
+            }
+          ],
+          "Sanhua": [
+            {
+              "castType": "Skill",
+              "dmg": 28755
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 33790
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 40985
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8418
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5658
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 885
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 6.8,
+          "Sanhua": 1.2166666666666666,
+          "Camellya": 16.983333333333334
+        },
+        "duration": 25
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 997342
+          },
+          {
+            "label": "Sanhua",
+            "dmg": 111948
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 35826
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Outro",
+              "dmg": 58901
+            },
+            {
+              "castType": "Basic",
+              "dmg": 773647
+            },
+            {
+              "castType": "Intro",
+              "dmg": 32107
+            },
+            {
+              "castType": "Echo",
+              "dmg": 25542
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 107145
+            }
+          ],
+          "Sanhua": [
+            {
+              "castType": "Skill",
+              "dmg": 28755
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 33790
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 40985
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8418
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5658
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 885
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 6.8,
+          "Sanhua": 1.2166666666666666,
+          "Camellya": 16.983333333333334
+        },
+        "duration": 25
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Camellya",
+            "dmg": 4641846
+          },
+          {
+            "label": "Sanhua",
+            "dmg": 546218
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 156325
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Camellya": [
+            {
+              "castType": "Intro",
+              "dmg": 158632
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3584175
+            },
+            {
+              "castType": "Echo",
+              "dmg": 127710
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 535725
+            },
+            {
+              "castType": "Outro",
+              "dmg": 235604
+            }
+          ],
+          "Sanhua": [
+            {
+              "castType": "Skill",
+              "dmg": 141116
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 162371
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 200641
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42090
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 29304
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5038
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15615
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 86340
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 32.083333333333336,
+          "Sanhua": 6.75,
+          "Camellya": 81.16666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Intro: Enlightenment: Combo requirement not met for Intro: Enlightenment.",
+        "Resonance Skill: Stance mismatch: Requires Grounded, but character is Midair."
+      ]
+    },
+    "difficulty": {
+      "stars": 2.156,
+      "peak": 2.721,
+      "reactionLoss": 0.003
+    }
+  }
+}

@@ -1,0 +1,907 @@
+{
+  "format": 2,
+  "hash": "dac7d50ccdd73e52",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "Arti",
+  "team": [
+    {
+      "index": 0,
+      "character": "Suoming",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Unspoken Rue",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Heart of Sworn Vigil",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reminiscence - Suhsin the Inevitable",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 430,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lynae",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Spectrum Blaster",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Pact of Neonlight Leap",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Hyvatia",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Mornye",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Starfield Calibrator",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Halo of Starry Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reactor Husk",
+      "echoes": [
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 0,
+        "flatDef": 0,
+        "percentDef": 132.3,
+        "critRate": 15,
+        "critDamage": 75,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 22812.26277372263,
+      "firstLoopDps": 95841.48908857511,
+      "avgLoopDps": 90167.28662420381,
+      "twoMinDps": 82773.39166666666
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Lynae",
+            "dmg": 257145
+          },
+          {
+            "label": "Mornye",
+            "dmg": 55383
+          }
+        ],
+        "units": {
+          "Suoming": [],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 11618
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15015
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 50340
+            },
+            {
+              "castType": "Basic",
+              "dmg": 163631
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16541
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 3943
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3158
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 42845
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1272
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4165
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 7.316666666666666,
+          "Lynae": 6.383333333333334
+        },
+        "duration": 13.7
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Suoming",
+            "dmg": 1638428
+          },
+          {
+            "label": "Lynae",
+            "dmg": 543088
+          },
+          {
+            "label": "Mornye",
+            "dmg": 125373
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 181795
+          }
+        ],
+        "units": {
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 1441448
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 131750
+            },
+            {
+              "castType": "Skill",
+              "dmg": 23990
+            },
+            {
+              "castType": "Echo",
+              "dmg": 41240
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Outro",
+              "dmg": 6990
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 221062
+            },
+            {
+              "castType": "Intro",
+              "dmg": 14580
+            },
+            {
+              "castType": "Skill",
+              "dmg": 18072
+            },
+            {
+              "castType": "Echo",
+              "dmg": 21070
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 67390
+            },
+            {
+              "castType": "Basic",
+              "dmg": 193924
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "TuneRupture",
+              "dmg": 35052
+            },
+            {
+              "castType": "Intro",
+              "dmg": 2781
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 73411
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3590
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2180
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3545
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4814
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suoming": 14.05,
+          "Mornye": 5.533333333333333,
+          "Lynae": 6.383333333333334
+        },
+        "duration": 25.966666666666665
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Suoming",
+            "dmg": 1087653.6666666667
+          },
+          {
+            "label": "Lynae",
+            "dmg": 311885
+          },
+          {
+            "label": "Mornye",
+            "dmg": 83526.88888888889
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 89852.66666666667
+          }
+        ],
+        "units": {
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 948114.3333333334
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 93421
+            },
+            {
+              "castType": "Skill",
+              "dmg": 16961.333333333332
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29157
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Outro",
+              "dmg": 4436.666666666667
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 110531
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9720
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12048
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 41376.666666666664
+            },
+            {
+              "castType": "Basic",
+              "dmg": 120836
+            },
+            {
+              "castType": "Echo",
+              "dmg": 12936.666666666666
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "TuneRupture",
+              "dmg": 17526
+            },
+            {
+              "castType": "Intro",
+              "dmg": 2030
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 53927.77777777778
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2587.777777777778
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1617.3333333333333
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 2628.6666666666665
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3209.3333333333335
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suoming": 9.5,
+          "Mornye": 3.688888888888889,
+          "Lynae": 4.2555555555555555
+        },
+        "duration": 17.444444444444443
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Suoming",
+            "dmg": 6705465
+          },
+          {
+            "label": "Lynae",
+            "dmg": 2128455
+          },
+          {
+            "label": "Mornye",
+            "dmg": 559771
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 539116
+          }
+        ],
+        "units": {
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 5736479
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 692276
+            },
+            {
+              "castType": "Skill",
+              "dmg": 101768
+            },
+            {
+              "castType": "Echo",
+              "dmg": 174942
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 69938
+            },
+            {
+              "castType": "Skill",
+              "dmg": 87303
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 298600
+            },
+            {
+              "castType": "Basic",
+              "dmg": 888647
+            },
+            {
+              "castType": "Echo",
+              "dmg": 94161
+            },
+            {
+              "castType": "Outro",
+              "dmg": 26620
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 663186
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 19619
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18930
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 369489
+            },
+            {
+              "castType": "Skill",
+              "dmg": 10976
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23421
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 105156
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12180
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 29.45,
+          "Lynae": 31.916666666666668,
+          "Suoming": 58.63333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.278,
+      "peak": 1.313,
+      "reactionLoss": 0.024
+    }
+  }
+}

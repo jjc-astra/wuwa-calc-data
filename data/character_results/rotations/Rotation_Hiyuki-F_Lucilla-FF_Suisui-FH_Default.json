@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "ba2d35eac49366e7",
+  "hash": "fa7b2d848dba85f8",
   "rotation": [
     {
       "unit": "Suisui",
@@ -15,7 +15,7 @@
     {
       "unit": "Suisui",
       "action": "Suisui_Zephyr 3",
-      "timing": "Full"
+      "timing": "Auto"
     },
     {
       "unit": "Suisui",
@@ -149,27 +149,7 @@
     },
     {
       "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Jump",
+      "action": "Hiyuki_Frostblight: Jade Cleave",
       "timing": "Auto"
     },
     {
@@ -224,12 +204,22 @@
     },
     {
       "unit": "Hiyuki",
-      "action": "System_Jump",
+      "action": "System_Dodge",
       "timing": "Auto"
     },
     {
       "unit": "Hiyuki",
-      "action": "Hiyuki_Frostblight: Petalfall",
+      "action": "Hiyuki_Foreclaimed Self 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Hiyuki",
+      "action": "Hiyuki_Foreclaimed Self 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Hiyuki",
+      "action": "Hiyuki_Foreclaimed Self 3",
       "timing": "Auto"
     },
     {
@@ -240,16 +230,6 @@
     {
       "unit": "Hiyuki",
       "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
       "timing": "Auto"
     },
     {
@@ -259,263 +239,7 @@
     },
     {
       "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaiming: Blade Liberation (2 Snowforged Blades)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Skill - Present Self",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Outro: Snowlight Blessing",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Intro: Tinkling Jade (Sky Over Water)",
-      "timing": "Auto",
-      "loopSplit": true
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Skill - Drizzle Stance",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 4",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Song of Thoroughfare",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Forbidden Bastion_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Outro: Rippling Waters",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Intro: Clip It",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Spotlight",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Clear As Day",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Glommoth_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 3 (3 Photos)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Letting It Go",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Outro: Montage",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Intro: Frostedge (Present Self)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Present Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Heavy Attack: Frost Splinter",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaiming: Inward Vision",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Threnodian - Voidborne Construct_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Jump",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Frostblight: Petalfall",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Iai Stance",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Tune Break",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Jump",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Frostblight: Petalfall",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Iai Stance",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Heavy Attack: Bitterfrost",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaiming: Blade Liberation (1 Snowforged Blade)",
+      "action": "Hiyuki_Foreclaiming: Blade Liberation",
       "timing": "Auto"
     },
     {
@@ -661,27 +385,7 @@
     },
     {
       "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Jump",
+      "action": "Hiyuki_Frostblight: Jade Cleave",
       "timing": "Auto"
     },
     {
@@ -736,186 +440,6 @@
     },
     {
       "unit": "Hiyuki",
-      "action": "System_Jump",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Frostblight: Petalfall",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Iai Stance",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Heavy Attack: Bitterfrost",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaiming: Blade Liberation",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Skill - Present Self",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Outro: Snowlight Blessing",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Intro: Tinkling Jade (Sky Over Water)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Skill - Drizzle Stance",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Drizzle 4",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Song of Thoroughfare",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Forbidden Bastion_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Suisui",
-      "action": "Suisui_Outro: Rippling Waters",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Intro: Clip It",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Spotlight",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Clear As Day",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Glommoth_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 3 (3 Photos)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Letting It Go",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Outro: Montage",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Intro: Frostedge (Present Self)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Present Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Heavy Attack: Frost Splinter",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaiming: Inward Vision",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Threnodian - Voidborne Construct_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
       "action": "System_Dodge",
       "timing": "Auto"
     },
@@ -936,87 +460,12 @@
     },
     {
       "unit": "Hiyuki",
-      "action": "System_Jump",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Frostblight: Petalfall",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
       "action": "Hiyuki_Iai Stance",
       "timing": "Auto"
     },
     {
       "unit": "Hiyuki",
       "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Tune Break",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Foreclaimed Self 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Jump",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Frostblight: Petalfall",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Iai Stance",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "Hiyuki_Basic Attack: Iai",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hiyuki",
-      "action": "System_Dodge",
       "timing": "Auto"
     },
     {
@@ -1072,11 +521,11 @@
               "value": 7.5
             },
             {
-              "name": "Lib DMG",
+              "name": "ATK %",
               "value": 8.6
             },
             {
-              "name": "ATK %",
+              "name": "Lib DMG",
               "value": 8.6
             },
             {
@@ -1097,11 +546,11 @@
               "value": 7.5
             },
             {
-              "name": "Lib DMG",
+              "name": "ATK %",
               "value": 8.6
             },
             {
-              "name": "ATK %",
+              "name": "Lib DMG",
               "value": 8.6
             },
             {
@@ -1122,12 +571,12 @@
               "value": 7.5
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "HP %",
+              "value": 8.6
             },
             {
-              "name": "Basic DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -1147,16 +596,16 @@
               "value": 7.5
             },
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "HP",
-              "value": 430
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Heavy DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -1172,34 +621,34 @@
               "value": 7.5
             },
             {
-              "name": "DEF %",
-              "value": 10.9
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "DEF",
-              "value": 50
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Skill DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             }
           ]
         }
       ],
       "echoStats": {
-        "flatHP": 4990,
+        "flatHP": 4560,
         "percentHP": 8.6,
         "flatAtk": 430,
         "percentAtk": 53.2,
-        "flatDef": 50,
-        "percentDef": 10.9,
+        "flatDef": 0,
+        "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
-        "skillDmgBonus": 8.6,
-        "basicDmgBonus": 8.6,
-        "heavyDmgBonus": 8.6,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
         "libDmgBonus": 17.2,
         "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
@@ -1286,12 +735,12 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "HP %",
+              "value": 8.6
             },
             {
-              "name": "Heavy DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -1311,16 +760,16 @@
               "value": 15
             },
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "HP",
-              "value": 430
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Skill DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -1336,35 +785,35 @@
               "value": 15
             },
             {
-              "name": "DEF %",
-              "value": 10.9
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "DEF",
-              "value": 50
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Lib DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             }
           ]
         }
       ],
       "echoStats": {
-        "flatHP": 4990,
+        "flatHP": 4560,
         "percentHP": 8.6,
         "flatAtk": 430,
         "percentAtk": 53.2,
-        "flatDef": 50,
-        "percentDef": 10.9,
+        "flatDef": 0,
+        "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
-        "skillDmgBonus": 8.6,
+        "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
-        "heavyDmgBonus": 8.6,
-        "libDmgBonus": 8.6,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
         "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 60,
@@ -1396,8 +845,29 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
             },
             {
               "name": "CR Rate",
@@ -1410,52 +880,31 @@
             {
               "name": "HP",
               "value": 430
+            },
+            {
+              "name": "ATK",
+              "value": 40
             }
           ]
         },
         {
-          "mainStat": "ER %",
+          "mainStat": "Glacio DMG",
           "substats": [
             {
               "name": "CR DMG",
               "value": 15
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
             },
             {
               "name": "CR Rate",
               "value": 7.5
             },
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "ATK",
+              "value": 40
             },
             {
-              "name": "HP",
-              "value": 430
-            }
-          ]
-        },
-        {
-          "mainStat": "ER %",
-          "substats": [
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
-              "name": "DEF %",
-              "value": 10.9
-            },
-            {
-              "name": "DEF",
-              "value": 50
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -1471,20 +920,20 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "CR Rate",
+              "value": 7.5
             },
             {
-              "name": "ATK %",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "ATK",
-              "value": 40
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Basic DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
@@ -1496,20 +945,20 @@
               "value": 15
             },
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "CR Rate",
+              "value": 7.5
             },
             {
-              "name": "Heavy DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Skill DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             },
             {
-              "name": "Lib DMG",
-              "value": 8.6
+              "name": "N/A",
+              "value": ""
             }
           ]
         }
@@ -1517,21 +966,21 @@
       "echoStats": {
         "flatHP": 5420,
         "percentHP": 62.8,
-        "flatAtk": 390,
+        "flatAtk": 430,
         "percentAtk": 8.6,
-        "flatDef": 50,
-        "percentDef": 10.9,
-        "critRate": 15,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 110.00000000000001,
+        "energyRegen": 0,
         "healingBonus": 0,
-        "skillDmgBonus": 8.6,
-        "basicDmgBonus": 8.6,
-        "heavyDmgBonus": 8.6,
-        "libDmgBonus": 8.6,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
         "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
-        "glacioDmgBonus": 0,
+        "glacioDmgBonus": 60,
         "aeroDmgBonus": 0,
         "electroDmgBonus": 0,
         "havocDmgBonus": 0,
@@ -1551,5 +1000,5 @@
     "hp": 3000000
   },
   "rotationType": "linear",
-  "author": "SleepyHead"
+  "author": "ChemCalcs"
 }

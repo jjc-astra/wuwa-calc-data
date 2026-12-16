@@ -1,9 +1,9 @@
 {
   "format": 2,
-  "hash": "ba2d35eac49366e7",
+  "hash": "fa7b2d848dba85f8",
   "build": "default",
   "rotationType": "linear",
-  "author": "SleepyHead",
+  "author": "ChemCalcs",
   "team": [
     {
       "index": 0,
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 95734.59148446491,
-      "firstLoopDps": 102599.25788497218,
-      "avgLoopDps": 102599.25788497218,
-      "twoMinDps": 94485.95
+      "openerDps": 83833.74701670645,
+      "firstLoopDps": 108669.81398332265,
+      "avgLoopDps": 108669.81398332265,
+      "twoMinDps": 94597.43333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2362407
+            "dmg": 1931051
           },
           {
             "label": "Lucilla",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1395946
+              "dmg": 974285
             },
             {
               "castType": "Basic",
@@ -550,7 +550,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 114946
+              "dmg": 105251
             }
           ],
           "Lucilla": [
@@ -587,17 +587,17 @@
           ]
         },
         "fieldTime": {
-          "Suisui": 7.85,
+          "Suisui": 7.783333333333333,
           "Lucilla": 7.75,
-          "Hiyuki": 13.366666666666667
+          "Hiyuki": 12.4
         },
-        "duration": 28.966666666666665
+        "duration": 27.933333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2273627
+            "dmg": 2331983
           },
           {
             "label": "Lucilla",
@@ -605,7 +605,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 79947
+            "dmg": 80145
           },
           {
             "label": "TuneBreak",
@@ -620,11 +620,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 137980
+              "dmg": 130500
             },
             {
               "castType": "Liberation",
-              "dmg": 1239997
+              "dmg": 1305833
             },
             {
               "castType": "Basic",
@@ -664,7 +664,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 9479
+              "dmg": 9677
             },
             {
               "castType": "Echo",
@@ -675,15 +675,15 @@
         "fieldTime": {
           "Suisui": 5.833333333333333,
           "Lucilla": 7.75,
-          "Hiyuki": 13.366666666666667
+          "Hiyuki": 12.4
         },
-        "duration": 26.95
+        "duration": 25.983333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2273627
+            "dmg": 2331983
           },
           {
             "label": "Lucilla",
@@ -691,7 +691,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 79947
+            "dmg": 80145
           },
           {
             "label": "TuneBreak",
@@ -706,11 +706,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 137980
+              "dmg": 130500
             },
             {
               "castType": "Liberation",
-              "dmg": 1239997
+              "dmg": 1305833
             },
             {
               "castType": "Basic",
@@ -750,7 +750,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 9479
+              "dmg": 9677
             },
             {
               "castType": "Echo",
@@ -761,23 +761,23 @@
         "fieldTime": {
           "Suisui": 5.833333333333333,
           "Lucilla": 7.75,
-          "Hiyuki": 13.366666666666667
+          "Hiyuki": 12.4
         },
-        "duration": 26.95
+        "duration": 25.983333333333334
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 9250080
+            "dmg": 9037191
           },
           {
             "label": "Lucilla",
-            "dmg": 1467750
+            "dmg": 1693225
           },
           {
             "label": "Suisui",
-            "dmg": 369732
+            "dmg": 370524
           },
           {
             "label": "TuneBreak",
@@ -788,11 +788,11 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 3323659
+              "dmg": 3364843
             },
             {
               "castType": "Liberation",
-              "dmg": 5115937
+              "dmg": 4891784
             },
             {
               "castType": "Basic",
@@ -804,7 +804,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 551920
+              "dmg": 522000
             }
           ],
           "Lucilla": [
@@ -822,13 +822,13 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1061343
+              "dmg": 1286818
             }
           ],
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 45470
+              "dmg": 46262
             },
             {
               "castType": "Skill",
@@ -845,9 +845,9 @@
           ]
         },
         "fieldTime": {
-          "Suisui": 31.183333333333334,
-          "Lucilla": 35.35,
-          "Hiyuki": 53.46666666666667
+          "Suisui": 31.116666666666667,
+          "Lucilla": 38.75,
+          "Hiyuki": 50.13333333333333
         },
         "duration": 120
       }
@@ -857,6 +857,11 @@
       "warnings": [
         "Foreclaimed Self 3: Stance mismatch: Requires Grounded, but character is Midair."
       ]
+    },
+    "difficulty": {
+      "stars": 1.62,
+      "peak": 2.072,
+      "reactionLoss": 0.005
     }
   }
 }

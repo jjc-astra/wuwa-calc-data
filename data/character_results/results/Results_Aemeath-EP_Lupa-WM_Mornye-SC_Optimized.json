@@ -1,0 +1,937 @@
+{
+  "format": 2,
+  "hash": "4c2c531271210654",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Aemeath",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Everbright Polestar",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Trailblazing Star",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Sigilum",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lupa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Wildfire Mark",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flaming Clawprint",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Mornye",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Starfield Calibrator",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Halo of Starry Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reactor Husk",
+      "echoes": [
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 0,
+        "flatDef": 0,
+        "percentDef": 132.3,
+        "critRate": 15,
+        "critDamage": 75,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 67933.0985915493,
+      "firstLoopDps": 77990.37328094302,
+      "avgLoopDps": 78920.675944334,
+      "twoMinDps": 72983.99166666667
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 1345405
+          },
+          {
+            "label": "Lupa",
+            "dmg": 290881
+          },
+          {
+            "label": "Mornye",
+            "dmg": 69551
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 177502
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 231178
+            },
+            {
+              "castType": "Intro",
+              "dmg": 21054
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 872865
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42806
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Intro",
+              "dmg": 9379
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 168778
+            },
+            {
+              "castType": "Skill",
+              "dmg": 43798
+            },
+            {
+              "castType": "Basic",
+              "dmg": 17029
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 24454
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27443
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 3943
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3158
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 42845
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1272
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5481
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 12852
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 7.266666666666667,
+          "Lupa": 6.633333333333334,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 26.033333333333335
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 1367186
+          },
+          {
+            "label": "Lupa",
+            "dmg": 410530
+          },
+          {
+            "label": "Mornye",
+            "dmg": 138183
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68956
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 172293
+            },
+            {
+              "castType": "Intro",
+              "dmg": 17560
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 231178
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 903349
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42806
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 278716
+            },
+            {
+              "castType": "Skill",
+              "dmg": 59445
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20753
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 26700
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24916
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 4178
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 100374
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5398
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3276
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5324
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6781
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 12852
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 6.233333333333333,
+          "Lupa": 7.083333333333333,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 25.45
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 1367186
+          },
+          {
+            "label": "Lupa",
+            "dmg": 410530
+          },
+          {
+            "label": "Mornye",
+            "dmg": 138183
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68956
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 172293
+            },
+            {
+              "castType": "Intro",
+              "dmg": 17560
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 231178
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 903349
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42806
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 278716
+            },
+            {
+              "castType": "Skill",
+              "dmg": 59445
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20753
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 26700
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24916
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 4178
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 100374
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5398
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3276
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5324
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6781
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 12852
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.933333333333334,
+          "Lupa": 7.083333333333333,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 25.150000000000002
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 5864283
+          },
+          {
+            "label": "Lupa",
+            "dmg": 1933001
+          },
+          {
+            "label": "Mornye",
+            "dmg": 622283
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 338512
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 787478
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 950416
+            },
+            {
+              "castType": "Intro",
+              "dmg": 91294
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 3821065
+            },
+            {
+              "castType": "Echo",
+              "dmg": 214030
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Intro",
+              "dmg": 9379
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1283642
+            },
+            {
+              "castType": "Skill",
+              "dmg": 281578
+            },
+            {
+              "castType": "Basic",
+              "dmg": 100041
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 131254
+            },
+            {
+              "castType": "Echo",
+              "dmg": 127107
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 25535
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 24454
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 444341
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14376
+            },
+            {
+              "castType": "Echo",
+              "dmg": 32605
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 64260
+            },
+            {
+              "castType": "Intro",
+              "dmg": 16712
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 30.85,
+          "Lupa": 34.96666666666667,
+          "Aemeath": 54.18333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.39,
+      "peak": 1.467,
+      "reactionLoss": 0.004
+    }
+  }
+}

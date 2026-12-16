@@ -1,0 +1,865 @@
+{
+  "format": 2,
+  "hash": "fcc4b6b3c667cc34",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Augusta",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Thunderflare Dominion",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Crown of Valor",
+      "subSet": "Void Thunder",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "The False Sovereign",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Iuno",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Moongazers Sigil",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lady of the Sea",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 60,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 77428.05394990367,
+      "firstLoopDps": 81960.3557312253,
+      "avgLoopDps": 81960.3557312253,
+      "twoMinDps": 76019.11666666667
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 1534234
+          },
+          {
+            "label": "Iuno",
+            "dmg": 399852
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12484
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Intro",
+              "dmg": 14414
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31494
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1369317
+            },
+            {
+              "castType": "Skill",
+              "dmg": 119009
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Echo",
+              "dmg": 17826
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9421
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 367091
+            },
+            {
+              "castType": "Outro",
+              "dmg": 5514
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6353
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.333333333333333,
+          "Iuno": 6.65,
+          "Augusta": 13.966666666666667
+        },
+        "duration": 25.95
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 1572356
+          },
+          {
+            "label": "Iuno",
+            "dmg": 400660
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 37893
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Echo",
+              "dmg": 47606
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15460
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1386375
+            },
+            {
+              "castType": "Skill",
+              "dmg": 122915
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Echo",
+              "dmg": 18354
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9701
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 367091
+            },
+            {
+              "castType": "Outro",
+              "dmg": 5514
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 25152
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5896
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1550
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 940
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4355
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.683333333333334,
+          "Iuno": 6.65,
+          "Augusta": 13.966666666666667
+        },
+        "duration": 25.3
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 1572356
+          },
+          {
+            "label": "Iuno",
+            "dmg": 400660
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 37893
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Echo",
+              "dmg": 47606
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15460
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1386375
+            },
+            {
+              "castType": "Skill",
+              "dmg": 122915
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Echo",
+              "dmg": 18354
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9701
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 367091
+            },
+            {
+              "castType": "Outro",
+              "dmg": 5514
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 25152
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5896
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1550
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 940
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4355
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.683333333333334,
+          "Iuno": 6.6499999999999995,
+          "Augusta": 13.966666666666667
+        },
+        "duration": 25.3
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 6704994
+          },
+          {
+            "label": "Iuno",
+            "dmg": 2002492
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 164056
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Intro",
+              "dmg": 76254
+            },
+            {
+              "castType": "Echo",
+              "dmg": 221918
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5856806
+            },
+            {
+              "castType": "Skill",
+              "dmg": 550016
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Echo",
+              "dmg": 91242
+            },
+            {
+              "castType": "Intro",
+              "dmg": 48225
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1835455
+            },
+            {
+              "castType": "Outro",
+              "dmg": 27570
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 29937
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5160
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7355
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20996
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 100608
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 24.066666666666666,
+          "Iuno": 33.25,
+          "Augusta": 62.68333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 2.215,
+      "peak": 1.909,
+      "reactionLoss": 0.029
+    }
+  }
+}

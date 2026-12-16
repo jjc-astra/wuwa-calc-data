@@ -1,0 +1,917 @@
+{
+  "format": 2,
+  "hash": "c61be0ca80ba0cd2",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Aemeath",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Everbright Polestar",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Trailblazing Star",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Sigilum",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Changli",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Blazing Brilliance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Molten Rift",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Inferno Rider",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Lupa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Wildfire Mark",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flaming Clawprint",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 59086.08453837597,
+      "firstLoopDps": 66108.39160839161,
+      "avgLoopDps": 66108.39160839161,
+      "twoMinDps": 63917.166666666664
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 952977
+          },
+          {
+            "label": "Changli",
+            "dmg": 536922
+          },
+          {
+            "label": "Lupa",
+            "dmg": 211758
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68956
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 91937
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11823
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 227407
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 597106
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24704
+            }
+          ],
+          "Changli": [
+            {
+              "castType": "Skill",
+              "dmg": 344497
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11378
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 9953
+            },
+            {
+              "castType": "Basic",
+              "dmg": 27158
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 116120
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27816
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Skill",
+              "dmg": 48995
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 117718
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11878
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 17054
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16113
+            }
+          ]
+        },
+        "fieldTime": {
+          "Aemeath": 12.716666666666667,
+          "Lupa": 6.65,
+          "Changli": 10.6
+        },
+        "duration": 29.966666666666665
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 955023
+          },
+          {
+            "label": "Changli",
+            "dmg": 590636
+          },
+          {
+            "label": "Lupa",
+            "dmg": 282353
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 93924
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 227407
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11882
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 597106
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24704
+            }
+          ],
+          "Changli": [
+            {
+              "castType": "Skill",
+              "dmg": 382056
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12373
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 10783
+            },
+            {
+              "castType": "Basic",
+              "dmg": 29030
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 125796
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30598
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 197695
+            },
+            {
+              "castType": "Skill",
+              "dmg": 33226
+            },
+            {
+              "castType": "Basic",
+              "dmg": 14742
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18967
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17723
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 5.816666666666666,
+          "Changli": 10.65,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 28.6
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 955023
+          },
+          {
+            "label": "Changli",
+            "dmg": 590636
+          },
+          {
+            "label": "Lupa",
+            "dmg": 282353
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 93924
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 227407
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11882
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 597106
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24704
+            }
+          ],
+          "Changli": [
+            {
+              "castType": "Skill",
+              "dmg": 382056
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12373
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 10783
+            },
+            {
+              "castType": "Basic",
+              "dmg": 29030
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 125796
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30598
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 197695
+            },
+            {
+              "castType": "Skill",
+              "dmg": 33226
+            },
+            {
+              "castType": "Basic",
+              "dmg": 14742
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18967
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17723
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 5.816666666666666,
+          "Changli": 10.65,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 28.599999999999998
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 3823416
+          },
+          {
+            "label": "Changli",
+            "dmg": 2363915
+          },
+          {
+            "label": "Lupa",
+            "dmg": 1225709
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 257020
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 379079
+            },
+            {
+              "castType": "Intro",
+              "dmg": 47469
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 909628
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 2388424
+            },
+            {
+              "castType": "Echo",
+              "dmg": 98816
+            }
+          ],
+          "Changli": [
+            {
+              "castType": "Skill",
+              "dmg": 1545750
+            },
+            {
+              "castType": "Intro",
+              "dmg": 48497
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 42302
+            },
+            {
+              "castType": "Basic",
+              "dmg": 114248
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 493508
+            },
+            {
+              "castType": "Echo",
+              "dmg": 119610
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Skill",
+              "dmg": 168091
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 843535
+            },
+            {
+              "castType": "Basic",
+              "dmg": 70846
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 73955
+            },
+            {
+              "castType": "Echo",
+              "dmg": 69282
+            }
+          ]
+        },
+        "fieldTime": {
+          "Aemeath": 49.11666666666667,
+          "Lupa": 26.666666666666668,
+          "Changli": 44.21666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 2.003,
+      "peak": 1.907,
+      "reactionLoss": 0.016
+    }
+  }
+}

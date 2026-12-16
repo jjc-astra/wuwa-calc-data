@@ -1,0 +1,895 @@
+{
+  "format": 2,
+  "hash": "51be68a0d6b3c421",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Yangyang Xuanling",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Azure Oath",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Thousand-Puppet Pavilion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Mortefi",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Static Mist",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Suisui",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Firstlights Herald",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Forbidden Bastion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 5420,
+        "percentHP": 62.8,
+        "flatAtk": 430,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 119,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 30,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 65828.15697266994,
+      "firstLoopDps": 71200.80321285142,
+      "avgLoopDps": 71309.18558077436,
+      "twoMinDps": 68717.46666666666
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1292681
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 153996
+          },
+          {
+            "label": "Suisui",
+            "dmg": 51105
+          },
+          {
+            "label": "System",
+            "dmg": 3158
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 64673
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Heavy",
+              "dmg": 1216610
+            },
+            {
+              "castType": "Intro",
+              "dmg": 8281
+            },
+            {
+              "castType": "Basic",
+              "dmg": 43917
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23873
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 5659
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40936
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 78594
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20198
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8609
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 8715
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40193
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2197
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 10.25,
+          "Suisui": 8.15,
+          "Mortefi": 5.383333333333334
+        },
+        "duration": 23.783333333333335
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1463442
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 173088
+          },
+          {
+            "label": "Suisui",
+            "dmg": 63759
+          },
+          {
+            "label": "System",
+            "dmg": 7938
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 64673
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 37134
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1323937
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12557
+            },
+            {
+              "castType": "Basic",
+              "dmg": 61031
+            },
+            {
+              "castType": "Echo",
+              "dmg": 28783
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Liberation",
+              "dmg": 93930
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7298
+            },
+            {
+              "castType": "Skill",
+              "dmg": 42232
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20837
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8791
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 51754
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2033
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7403
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2569
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 9.566666666666666,
+          "Mortefi": 5.383333333333334,
+          "Yangyang Xuanling": 9.95
+        },
+        "duration": 24.9
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1468614.3333333333
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 173061.33333333334
+          },
+          {
+            "label": "Suisui",
+            "dmg": 63759
+          },
+          {
+            "label": "System",
+            "dmg": 10245
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 64673
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 37134
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1329109.3333333333
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12557
+            },
+            {
+              "castType": "Basic",
+              "dmg": 61031
+            },
+            {
+              "castType": "Echo",
+              "dmg": 28783
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Liberation",
+              "dmg": 93903.33333333333
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7298
+            },
+            {
+              "castType": "Skill",
+              "dmg": 42232
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20837
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8791
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 51754
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2033
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7403
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2569
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 9.633333333333333,
+          "Mortefi": 5.383333333333333,
+          "Yangyang Xuanling": 9.950000000000001
+        },
+        "duration": 24.96666666666667
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 6820439
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 822305
+          },
+          {
+            "label": "Suisui",
+            "dmg": 306141
+          },
+          {
+            "label": "System",
+            "dmg": 38519
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 258692
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Heavy",
+              "dmg": 6191427
+            },
+            {
+              "castType": "Intro",
+              "dmg": 58509
+            },
+            {
+              "castType": "Basic",
+              "dmg": 288041
+            },
+            {
+              "castType": "Echo",
+              "dmg": 133926
+            },
+            {
+              "castType": "Outro",
+              "dmg": 148536
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 34851
+            },
+            {
+              "castType": "Skill",
+              "dmg": 209864
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 430271
+            },
+            {
+              "castType": "Basic",
+              "dmg": 103546
+            },
+            {
+              "castType": "Echo",
+              "dmg": 43773
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 38327
+            },
+            {
+              "castType": "Skill",
+              "dmg": 48325
+            },
+            {
+              "castType": "Echo",
+              "dmg": 12473
+            },
+            {
+              "castType": "Intro",
+              "dmg": 207016
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 46.36666666666667,
+          "Suisui": 46.71666666666667,
+          "Mortefi": 26.916666666666668
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Intro: Tinkling Jade (Sky Over Water): Combo requirement not met for Intro: Tinkling Jade (Sky Over Water)."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.46,
+      "peak": 1.539,
+      "reactionLoss": 0.012
+    }
+  }
+}

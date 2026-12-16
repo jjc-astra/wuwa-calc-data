@@ -1,0 +1,912 @@
+{
+  "format": 2,
+  "hash": "10645174f9c1ae73",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Yangyang Xuanling",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Azure Oath",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Thousand-Puppet Pavilion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Rebecca",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Skull Thrasher",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 61278.47631241997,
+      "firstLoopDps": 70492.24899598394,
+      "avgLoopDps": 70500.1468624833,
+      "twoMinDps": 61851.74166666667
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1117067
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 401604
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12615
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 63997
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Heavy",
+              "dmg": 1032204
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9908
+            },
+            {
+              "castType": "Basic",
+              "dmg": 49760
+            },
+            {
+              "castType": "Echo",
+              "dmg": 25195
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Basic",
+              "dmg": 223732
+            },
+            {
+              "castType": "Echo",
+              "dmg": 6498
+            },
+            {
+              "castType": "Intro",
+              "dmg": 16532
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14468
+            },
+            {
+              "castType": "Outro",
+              "dmg": 8282
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 132092
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6484
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 10.283333333333333,
+          "Shorekeeper": 4.75,
+          "Rebecca": 11
+        },
+        "duration": 26.033333333333335
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1235347
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 420223
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 35690
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 63997
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 27429
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1109876
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12581
+            },
+            {
+              "castType": "Basic",
+              "dmg": 58072
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27389
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Basic",
+              "dmg": 235512
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10212
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18160
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15889
+            },
+            {
+              "castType": "Outro",
+              "dmg": 8358
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 132092
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 22269
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6483
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1680
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4243
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1015
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.45,
+          "Rebecca": 10.466666666666667,
+          "Yangyang Xuanling": 9.983333333333333
+        },
+        "duration": 24.9
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1240245.6666666667
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 420221
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 35690
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 63997
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 28037
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1114166.6666666667
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12581
+            },
+            {
+              "castType": "Basic",
+              "dmg": 58072
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27389
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Basic",
+              "dmg": 235512
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10212
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18160
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15889
+            },
+            {
+              "castType": "Outro",
+              "dmg": 8356
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 132092
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 22269
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6483
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1680
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4243
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1015
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.516666666666667,
+          "Rebecca": 10.466666666666667,
+          "Yangyang Xuanling": 9.983333333333333
+        },
+        "duration": 24.96666666666667
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 5065816
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 1945030
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 155375
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 255988
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Heavy",
+              "dmg": 4485999
+            },
+            {
+              "castType": "Intro",
+              "dmg": 60232
+            },
+            {
+              "castType": "Basic",
+              "dmg": 282048
+            },
+            {
+              "castType": "Echo",
+              "dmg": 125085
+            },
+            {
+              "castType": "Outro",
+              "dmg": 112452
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Basic",
+              "dmg": 1165780
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47346
+            },
+            {
+              "castType": "Intro",
+              "dmg": 89172
+            },
+            {
+              "castType": "Skill",
+              "dmg": 78024
+            },
+            {
+              "castType": "Outro",
+              "dmg": 36340
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 528368
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 32416
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5460
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7875
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20548
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 89076
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 44.28333333333333,
+          "Shorekeeper": 22.85,
+          "Rebecca": 52.86666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Basic Attack 1: Combo requirement not met for Basic Attack 1.",
+        "Huntress 2: Combo requirement not met for Huntress 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.886,
+      "peak": 2.038,
+      "reactionLoss": 0.01
+    }
+  }
+}

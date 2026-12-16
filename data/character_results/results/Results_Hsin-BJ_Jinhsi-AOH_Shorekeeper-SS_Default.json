@@ -1,9 +1,9 @@
 {
   "format": 2,
-  "hash": "54b79c6ad2379aab",
+  "hash": "43fc302ecf94c73f",
   "build": "default",
   "rotationType": "linear",
-  "author": "アント・クラッシャー",
+  "author": "ChemCalcs",
   "team": [
     {
       "index": 0,
@@ -348,7 +348,7 @@
       "mainEcho": "Fallacy of No Return",
       "echoes": [
         {
-          "mainStat": "CR DMG",
+          "mainStat": "Healing Bonus",
           "substats": [
             {
               "name": "ER %",
@@ -481,9 +481,9 @@
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 7.5,
-        "critDamage": 44,
+        "critDamage": 0,
         "energyRegen": 78,
-        "healingBonus": 0,
+        "healingBonus": 26.4,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 57261.94265652428,
-      "firstLoopDps": 74520.04559270517,
-      "avgLoopDps": 73047.4894641782,
-      "twoMinDps": 65694.325
+      "openerDps": 61447.374100719426,
+      "firstLoopDps": 74147.96319018405,
+      "avgLoopDps": 73941.14110429448,
+      "twoMinDps": 68744.225
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 834875
+            "dmg": 1023953
           },
           {
             "label": "Jinhsi",
-            "dmg": 717221
+            "dmg": 605351
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12466
+            "dmg": 12484
           },
           {
             "label": "TuneBreak",
@@ -533,345 +533,337 @@
         "units": {
           "Hsin": [
             {
-              "castType": "Intro",
-              "dmg": 5640
+              "castType": "Skill",
+              "dmg": 898706
             },
             {
               "castType": "Basic",
-              "dmg": 65704
-            },
-            {
-              "castType": "Skill",
-              "dmg": 714487
-            },
-            {
-              "castType": "Echo",
-              "dmg": 19085
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 14253
+              "dmg": 82507
             },
             {
               "castType": "Outro",
-              "dmg": 15706
+              "dmg": 8082
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 8943
+            },
+            {
+              "castType": "Echo",
+              "dmg": 25715
             }
           ],
           "Jinhsi": [
             {
               "castType": "Intro",
-              "dmg": 33812
+              "dmg": 30141
             },
             {
               "castType": "Skill",
-              "dmg": 548117
-            },
-            {
-              "castType": "Echo",
-              "dmg": 17228
+              "dmg": 468346
             },
             {
               "castType": "Liberation",
-              "dmg": 118064
+              "dmg": 92424
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14440
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6020
+              "dmg": 6353
             },
             {
               "castType": "Heavy",
-              "dmg": 1470
+              "dmg": 1400
             },
             {
               "castType": "Skill",
-              "dmg": 1215
+              "dmg": 1155
             },
             {
               "castType": "Echo",
-              "dmg": 3761
+              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.133333333333334,
-          "Hsin": 11.1,
-          "Jinhsi": 12.25
+          "Shorekeeper": 5.333333333333333,
+          "Jinhsi": 12.266666666666667,
+          "Hsin": 10.2
         },
-        "duration": 28.483333333333334
+        "duration": 27.8
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1017112
+            "dmg": 1059828
           },
           {
             "label": "Jinhsi",
-            "dmg": 515472
+            "dmg": 849350
           },
           {
             "label": "Shorekeeper",
-            "dmg": 39201
+            "dmg": 38726
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 66449
           }
         ],
         "units": {
           "Hsin": [
             {
-              "castType": "Liberation",
-              "dmg": 16177
+              "castType": "Outro",
+              "dmg": 14720
             },
             {
               "castType": "Skill",
-              "dmg": 890643
+              "dmg": 916341
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 20545
             },
             {
               "castType": "Basic",
-              "dmg": 77856
+              "dmg": 82507
             },
             {
               "castType": "Echo",
-              "dmg": 24354
-            },
-            {
-              "castType": "Outro",
-              "dmg": 8082
+              "dmg": 25715
             }
           ],
           "Jinhsi": [
             {
-              "castType": "Skill",
-              "dmg": 363274
-            },
-            {
               "castType": "Intro",
-              "dmg": 16906
+              "dmg": 32442
             },
             {
-              "castType": "Echo",
-              "dmg": 17228
+              "castType": "Skill",
+              "dmg": 691462
             },
             {
               "castType": "Liberation",
-              "dmg": 118064
+              "dmg": 108497
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16949
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
-              "dmg": 27915
+              "dmg": 25338
             },
             {
               "castType": "Basic",
-              "dmg": 4715
+              "dmg": 6055
             },
             {
               "castType": "Skill",
-              "dmg": 1400
+              "dmg": 1560
             },
             {
               "castType": "Echo",
-              "dmg": 4326
+              "dmg": 4828
             },
             {
               "castType": "Heavy",
-              "dmg": 845
+              "dmg": 945
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.383333333333334,
-          "Hsin": 11.05,
-          "Jinhsi": 6.5
+          "Shorekeeper": 4.583333333333333,
+          "Jinhsi": 12.266666666666667,
+          "Hsin": 10.316666666666666
         },
-        "duration": 21.933333333333334
+        "duration": 27.166666666666668
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 525132.5
+            "dmg": 1059325.3333333333
           },
           {
             "label": "Jinhsi",
-            "dmg": 435022
+            "dmg": 844234
           },
           {
             "label": "Shorekeeper",
-            "dmg": 19600.5
+            "dmg": 38726
           },
           {
             "label": "TuneBreak",
-            "dmg": 31344
+            "dmg": 66449
           }
         ],
         "units": {
           "Hsin": [
             {
-              "castType": "Liberation",
-              "dmg": 9888.5
+              "castType": "Outro",
+              "dmg": 14720
             },
             {
               "castType": "Skill",
-              "dmg": 456057
+              "dmg": 916341
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 20042.333333333332
             },
             {
               "castType": "Basic",
-              "dmg": 38928
+              "dmg": 82507
             },
             {
               "castType": "Echo",
-              "dmg": 12177
-            },
-            {
-              "castType": "Outro",
-              "dmg": 8082
+              "dmg": 25715
             }
           ],
           "Jinhsi": [
             {
-              "castType": "Skill",
-              "dmg": 350470
-            },
-            {
               "castType": "Intro",
-              "dmg": 16906
+              "dmg": 32442
             },
             {
-              "castType": "Echo",
-              "dmg": 8614
+              "castType": "Skill",
+              "dmg": 686346
             },
             {
               "castType": "Liberation",
-              "dmg": 59032
+              "dmg": 108497
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16949
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
-              "dmg": 13957.5
+              "dmg": 25338
             },
             {
               "castType": "Basic",
-              "dmg": 2357.5
+              "dmg": 6055
             },
             {
               "castType": "Skill",
-              "dmg": 700
+              "dmg": 1560
             },
             {
               "castType": "Echo",
-              "dmg": 2163
+              "dmg": 4828
             },
             {
               "castType": "Heavy",
-              "dmg": 422.5
+              "dmg": 945
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 2.191666666666667,
-          "Hsin": 5.5249999999999995,
-          "Jinhsi": 6.125
+          "Shorekeeper": 4.583333333333333,
+          "Jinhsi": 12.266666666666666,
+          "Hsin": 10.316666666666666
         },
-        "duration": 13.841666666666667
+        "duration": 27.166666666666668
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 4125773
+            "dmg": 4232664
           },
           {
             "label": "Jinhsi",
-            "dmg": 3333763
+            "dmg": 3583896
           },
           {
             "label": "Shorekeeper",
-            "dmg": 169270
+            "dmg": 166951
           },
           {
             "label": "TuneBreak",
-            "dmg": 254513
+            "dmg": 265796
           }
         ],
         "units": {
           "Hsin": [
             {
-              "castType": "Intro",
-              "dmg": 5640
+              "castType": "Skill",
+              "dmg": 3665364
             },
             {
               "castType": "Basic",
-              "dmg": 330974
-            },
-            {
-              "castType": "Skill",
-              "dmg": 3554190
-            },
-            {
-              "castType": "Echo",
-              "dmg": 92147
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 78624
+              "dmg": 330028
             },
             {
               "castType": "Outro",
-              "dmg": 64198
+              "dmg": 58880
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 75532
+            },
+            {
+              "castType": "Echo",
+              "dmg": 102860
             }
           ],
           "Jinhsi": [
             {
               "castType": "Intro",
-              "dmg": 135248
+              "dmg": 143003
             },
             {
               "castType": "Skill",
-              "dmg": 2657347
-            },
-            {
-              "castType": "Echo",
-              "dmg": 68912
+              "dmg": 2846027
             },
             {
               "castType": "Liberation",
-              "dmg": 472256
+              "dmg": 526412
+            },
+            {
+              "castType": "Echo",
+              "dmg": 68454
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 24880
+              "dmg": 30136
             },
             {
               "castType": "Heavy",
-              "dmg": 4850
+              "dmg": 5180
             },
             {
               "castType": "Skill",
-              "dmg": 6815
+              "dmg": 7395
             },
             {
               "castType": "Echo",
-              "dmg": 21065
+              "dmg": 22888
             },
             {
               "castType": "Liberation",
-              "dmg": 111660
+              "dmg": 101352
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 22.666666666666668,
-          "Hsin": 48.333333333333336,
-          "Jinhsi": 49
+          "Shorekeeper": 23.666666666666668,
+          "Jinhsi": 55.18333333333333,
+          "Hsin": 41.15
         },
         "duration": 120
       }
@@ -879,8 +871,13 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Tune Break: Combo requirement not met for Tune Break."
+        "Pillars Aligned 3: Combo requirement not met for Pillars Aligned 3."
       ]
+    },
+    "difficulty": {
+      "stars": 1.739,
+      "peak": 1.604,
+      "reactionLoss": 0.031
     }
   }
 }

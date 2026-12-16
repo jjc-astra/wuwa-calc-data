@@ -76,6 +76,7 @@ export function generateRankingsIndex() {
       continue;
     }
 
+    const { difficulty } = results.results;
     index.push({
       id,
       rotationFile,
@@ -85,7 +86,8 @@ export function generateRankingsIndex() {
       sequences: results.team.map(slot => Number(slot.sequence) || 0),
       dpsStats: results.results.dpsStats,
       majority: majorityOf(results.results.contribution.twoMin, results.team),
-      tags: tagsOf(results.results.issues)
+      tags: tagsOf(results.results.issues),
+      ...(difficulty && { difficulty: { stars: difficulty.stars, peak: difficulty.peak } })
     });
   }
 

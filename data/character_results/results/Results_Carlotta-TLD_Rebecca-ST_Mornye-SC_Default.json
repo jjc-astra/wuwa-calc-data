@@ -1,0 +1,921 @@
+{
+  "format": 2,
+  "hash": "d5d5fadabbc1f298",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Carlotta",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "The Last Dance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Frosty Resolve",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Sentry Construct",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Rebecca",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Skull Thrasher",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Shadow of Shattered Dreams",
+      "subSet": "",
+      "subSet2a": "Void Thunder",
+      "subSet2b": "Reel of Spliced Memories",
+      "mainEcho": "NM Adam Smasher",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Mornye",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Starfield Calibrator",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Halo of Starry Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reactor Husk",
+      "echoes": [
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 0,
+        "flatDef": 0,
+        "percentDef": 132.3,
+        "critRate": 15,
+        "critDamage": 75,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 53376.297129994375,
+      "firstLoopDps": 63095.860735009664,
+      "avgLoopDps": 63219.31656995487,
+      "twoMinDps": 56437.5
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 881336
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 551789
+          },
+          {
+            "label": "Mornye",
+            "dmg": 52646
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 95057
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Skill",
+              "dmg": 852190
+            },
+            {
+              "castType": "Intro",
+              "dmg": 20305
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8841
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 20021
+            },
+            {
+              "castType": "Basic",
+              "dmg": 340134
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17521
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22352
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            },
+            {
+              "castType": "Outro",
+              "dmg": 11618
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 3762
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3024
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 40589
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1272
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3999
+            }
+          ]
+        },
+        "fieldTime": {
+          "Carlotta": 13.633333333333333,
+          "Mornye": 7.116666666666666,
+          "Rebecca": 8.866666666666667
+        },
+        "duration": 29.616666666666667
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 927650
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 539322
+          },
+          {
+            "label": "Mornye",
+            "dmg": 68999
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 95057
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Outro",
+              "dmg": 59832
+            },
+            {
+              "castType": "Echo",
+              "dmg": 26312
+            },
+            {
+              "castType": "Intro",
+              "dmg": 20305
+            },
+            {
+              "castType": "Skill",
+              "dmg": 812360
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8841
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 21409
+            },
+            {
+              "castType": "Basic",
+              "dmg": 325000
+            },
+            {
+              "castType": "Skill",
+              "dmg": 18730
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22352
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            },
+            {
+              "castType": "Outro",
+              "dmg": 11688
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 2484
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 53835
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3046
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1992
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3241
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4401
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.183333333333334,
+          "Rebecca": 8,
+          "Carlotta": 12.666666666666666
+        },
+        "duration": 25.85
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 930449.3333333334
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 539322
+          },
+          {
+            "label": "Mornye",
+            "dmg": 69391
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 95057
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Outro",
+              "dmg": 59832
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29111.333333333332
+            },
+            {
+              "castType": "Intro",
+              "dmg": 20305
+            },
+            {
+              "castType": "Skill",
+              "dmg": 812360
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8841
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 21409
+            },
+            {
+              "castType": "Basic",
+              "dmg": 325000
+            },
+            {
+              "castType": "Skill",
+              "dmg": 18730
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22352
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            },
+            {
+              "castType": "Outro",
+              "dmg": 11688
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 2523.3333333333335
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 54029
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3204.6666666666665
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1992
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3241
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4401
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.183333333333334,
+          "Rebecca": 8,
+          "Carlotta": 12.666666666666666
+        },
+        "duration": 25.849999999999998
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Carlotta",
+            "dmg": 3763027
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 2298839
+          },
+          {
+            "label": "Mornye",
+            "dmg": 330406
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 380228
+          }
+        ],
+        "units": {
+          "Carlotta": [
+            {
+              "castType": "Skill",
+              "dmg": 3289270
+            },
+            {
+              "castType": "Intro",
+              "dmg": 81220
+            },
+            {
+              "castType": "Basic",
+              "dmg": 35364
+            },
+            {
+              "castType": "Outro",
+              "dmg": 239328
+            },
+            {
+              "castType": "Echo",
+              "dmg": 117845
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 105657
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1385918
+            },
+            {
+              "castType": "Skill",
+              "dmg": 92441
+            },
+            {
+              "castType": "Echo",
+              "dmg": 107569
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 560572
+            },
+            {
+              "castType": "Outro",
+              "dmg": 46682
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 16660
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 15988
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 256802
+            },
+            {
+              "castType": "Skill",
+              "dmg": 9240
+            },
+            {
+              "castType": "Echo",
+              "dmg": 21603
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10113
+            }
+          ]
+        },
+        "fieldTime": {
+          "Carlotta": 51.63333333333333,
+          "Mornye": 27.85,
+          "Rebecca": 40.516666666666666
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.475,
+      "peak": 1.325,
+      "reactionLoss": 0.007
+    }
+  }
+}

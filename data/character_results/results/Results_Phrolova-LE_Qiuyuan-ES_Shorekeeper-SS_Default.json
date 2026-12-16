@@ -1,0 +1,819 @@
+{
+  "format": 2,
+  "hash": "085d39b1a9a8ba86",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Phrolova",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lethean Elegy",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Dream of the Lost",
+      "subSet": "Sun-sinking Eclipse",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Hecate",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Qiuyuan",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Emerald Sentence",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 60,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 50032.03356367226,
+      "firstLoopDps": 64448.00796812749,
+      "avgLoopDps": 65626.29482071713,
+      "twoMinDps": 61504.98333333333
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1396826
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 218225
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 11676
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Basic",
+              "dmg": 98043
+            },
+            {
+              "castType": "Skill",
+              "dmg": 709106
+            },
+            {
+              "castType": "Echo",
+              "dmg": 589677
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 148770
+            },
+            {
+              "castType": "Echo",
+              "dmg": 69455
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Skill",
+              "dmg": 2710
+            },
+            {
+              "castType": "Basic",
+              "dmg": 4515
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 875
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phrolova": 22.1,
+          "Shorekeeper": 4.65,
+          "Qiuyuan": 7.016666666666667
+        },
+        "duration": 33.766666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1293731
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 221721
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 39505
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Echo",
+              "dmg": 619378
+            },
+            {
+              "castType": "Skill",
+              "dmg": 614730
+            },
+            {
+              "castType": "Basic",
+              "dmg": 59623
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 151675
+            },
+            {
+              "castType": "Echo",
+              "dmg": 70046
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 25902
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5317
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1375
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5896
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1015
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.583333333333333,
+          "Qiuyuan": 6.983333333333333,
+          "Phrolova": 13.533333333333333
+        },
+        "duration": 25.1
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1323306
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 221721
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 39505
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Echo",
+              "dmg": 636663
+            },
+            {
+              "castType": "Skill",
+              "dmg": 625937.3333333334
+            },
+            {
+              "castType": "Basic",
+              "dmg": 60705.666666666664
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 151675
+            },
+            {
+              "castType": "Echo",
+              "dmg": 70046
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 25902
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5317
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1375
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5896
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1015
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.583333333333333,
+          "Qiuyuan": 6.972222222222222,
+          "Phrolova": 13.544444444444444
+        },
+        "duration": 25.099999999999998
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 5811212
+          },
+          {
+            "label": "Qiuyuan",
+            "dmg": 1086622
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 169324
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 313440
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Basic",
+              "dmg": 280160
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2586918
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2944134
+            }
+          ],
+          "Qiuyuan": [
+            {
+              "castType": "Heavy",
+              "dmg": 742571
+            },
+            {
+              "castType": "Echo",
+              "dmg": 344051
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Skill",
+              "dmg": 8210
+            },
+            {
+              "castType": "Basic",
+              "dmg": 25411
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27160
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4935
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 103608
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phrolova": 62.733333333333334,
+          "Shorekeeper": 22.983333333333334,
+          "Qiuyuan": 34.28333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Basic Attack 2: Combo requirement not met for Basic Attack 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.799,
+      "peak": 1.799,
+      "reactionLoss": 0.011
+    }
+  }
+}

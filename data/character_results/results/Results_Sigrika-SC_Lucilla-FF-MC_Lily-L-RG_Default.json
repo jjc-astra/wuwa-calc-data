@@ -1,9 +1,9 @@
 {
   "format": 2,
-  "hash": "9b7a684e5280ca59",
+  "hash": "9d5652e9260f7433",
   "build": "default",
   "rotationType": "linear",
-  "author": "✧ ѴZHLΞ ✧",
+  "author": "ChemCalcs",
   "team": [
     {
       "index": 0,
@@ -345,7 +345,7 @@
       "subSet": "",
       "subSet2a": "",
       "subSet2b": "",
-      "mainEcho": "Fallacy of No Return",
+      "mainEcho": "Formrender",
       "echoes": [
         {
           "mainStat": "HP %",
@@ -373,7 +373,7 @@
           ]
         },
         {
-          "mainStat": "ER %",
+          "mainStat": "Spectro DMG",
           "substats": [
             {
               "name": "ER %",
@@ -388,11 +388,11 @@
               "value": 8.6
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "Heavy DMG",
+              "value": 8.6
             },
             {
-              "name": "Heavy DMG",
+              "name": "ATK %",
               "value": 8.6
             }
           ]
@@ -404,27 +404,6 @@
               "name": "ER %",
               "value": 9.2
             },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            }
-          ]
-        },
-        {
-          "mainStat": "HP %",
-          "substats": [
             {
               "name": "CR DMG",
               "value": 15
@@ -440,6 +419,27 @@
             {
               "name": "N/A",
               "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -451,12 +451,12 @@
           "mainStat": "HP %",
           "substats": [
             {
-              "name": "CR DMG",
-              "value": 15
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "N/A",
-              "value": ""
+              "name": "CR DMG",
+              "value": 15
             },
             {
               "name": "N/A",
@@ -480,15 +480,15 @@
         "percentAtk": 8.6,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 22.5,
+        "critRate": 7.5,
         "critDamage": 75,
-        "energyRegen": 91.60000000000001,
+        "energyRegen": 78,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 17.2,
         "libDmgBonus": 0,
-        "spectroDmgBonus": 0,
+        "spectroDmgBonus": 30,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 80004.0959040959,
-      "firstLoopDps": 89031.81818181818,
-      "avgLoopDps": 89873.04470059038,
-      "twoMinDps": 88612.31666666667
+      "openerDps": 92483.38775510204,
+      "firstLoopDps": 95149.9001996008,
+      "avgLoopDps": 95328.94368543818,
+      "twoMinDps": 88809.475
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 2296394
+            "dmg": 1887944
           },
           {
             "label": "Lucilla",
-            "dmg": 272156
+            "dmg": 274868
           },
           {
             "label": "Lily",
-            "dmg": 37881
+            "dmg": 39992
           },
           {
             "label": "System",
@@ -537,79 +537,79 @@
         "units": {
           "Sigrika": [
             {
-              "castType": "Echo",
-              "dmg": 2203235
-            },
-            {
-              "castType": "Skill",
-              "dmg": 15776
+              "castType": "Intro",
+              "dmg": 8818
             },
             {
               "castType": "Basic",
-              "dmg": 66274
+              "dmg": 60844
             },
             {
-              "castType": "Intro",
-              "dmg": 11109
+              "castType": "Echo",
+              "dmg": 1816130
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2152
             }
           ],
           "Lucilla": [
             {
-              "castType": "Skill",
-              "dmg": 18005
+              "castType": "Intro",
+              "dmg": 4042
             },
             {
-              "castType": "Intro",
-              "dmg": 4209
+              "castType": "Skill",
+              "dmg": 31863
             },
             {
               "castType": "Echo",
-              "dmg": 210579
+              "dmg": 201017
             },
             {
               "castType": "Basic",
-              "dmg": 39363
+              "dmg": 37946
             }
           ],
           "Lily": [
             {
               "castType": "Basic",
-              "dmg": 1716
+              "dmg": 1922
             },
             {
               "castType": "Skill",
-              "dmg": 992
+              "dmg": 1110
             },
             {
               "castType": "Heavy",
-              "dmg": 29748
+              "dmg": 34931
             },
             {
               "castType": "Echo",
-              "dmg": 5425
+              "dmg": 2029
             }
           ]
         },
         "fieldTime": {
-          "Sigrika": 18.383333333333333,
-          "Lily": 6.6,
-          "Lucilla": 8.383333333333333
+          "Lily": 6.15,
+          "Lucilla": 7.4,
+          "Sigrika": 10.95
         },
-        "duration": 33.36666666666667
+        "duration": 24.5
       },
       "firstLoop": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 2258108
+            "dmg": 1950533
           },
           {
             "label": "Lucilla",
-            "dmg": 287838
+            "dmg": 284558
           },
           {
             "label": "Lily",
-            "dmg": 67905
+            "dmg": 85375
           },
           {
             "label": "System",
@@ -623,87 +623,87 @@
         "units": {
           "Sigrika": [
             {
-              "castType": "Echo",
-              "dmg": 2134626
+              "castType": "Skill",
+              "dmg": 9633
             },
             {
               "castType": "Outro",
-              "dmg": 44918
+              "dmg": 51951
             },
             {
               "castType": "Intro",
-              "dmg": 11109
+              "dmg": 10771
             },
             {
               "castType": "Basic",
-              "dmg": 56355
+              "dmg": 62048
             },
             {
-              "castType": "Skill",
-              "dmg": 11100
+              "castType": "Echo",
+              "dmg": 1816130
             }
           ],
           "Lucilla": [
             {
-              "castType": "Skill",
-              "dmg": 26133
+              "castType": "Intro",
+              "dmg": 4440
             },
             {
-              "castType": "Intro",
-              "dmg": 4209
+              "castType": "Skill",
+              "dmg": 31863
             },
             {
               "castType": "Echo",
-              "dmg": 218133
+              "dmg": 210309
             },
             {
               "castType": "Basic",
-              "dmg": 39363
+              "dmg": 37946
             }
           ],
           "Lily": [
             {
               "castType": "Intro",
-              "dmg": 28323
+              "dmg": 34776
             },
             {
               "castType": "Basic",
-              "dmg": 2387
+              "dmg": 1023
             },
             {
               "castType": "Skill",
-              "dmg": 1525
+              "dmg": 1706
             },
             {
               "castType": "Heavy",
-              "dmg": 29397
+              "dmg": 43253
             },
             {
               "castType": "Echo",
-              "dmg": 6273
+              "dmg": 4617
             }
           ]
         },
         "fieldTime": {
-          "Lily": 6.466666666666667,
-          "Lucilla": 8.383333333333333,
-          "Sigrika": 15.216666666666667
+          "Lily": 6.65,
+          "Lucilla": 7.4,
+          "Sigrika": 11
         },
-        "duration": 30.066666666666666
+        "duration": 25.05
       },
       "avgLoop": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 2238700
+            "dmg": 1950533
           },
           {
             "label": "Lucilla",
-            "dmg": 288168
+            "dmg": 284558
           },
           {
             "label": "Lily",
-            "dmg": 74079.83333333333
+            "dmg": 85888
           },
           {
             "label": "System",
@@ -717,91 +717,91 @@
         "units": {
           "Sigrika": [
             {
-              "castType": "Echo",
-              "dmg": 2115064
+              "castType": "Skill",
+              "dmg": 9633
             },
             {
               "castType": "Outro",
-              "dmg": 44918
+              "dmg": 51951
             },
             {
               "castType": "Intro",
-              "dmg": 11109
+              "dmg": 10771
             },
             {
               "castType": "Basic",
-              "dmg": 56509
+              "dmg": 62048
             },
             {
-              "castType": "Skill",
-              "dmg": 11100
+              "castType": "Echo",
+              "dmg": 1816130
             }
           ],
           "Lucilla": [
             {
-              "castType": "Skill",
-              "dmg": 26133
+              "castType": "Intro",
+              "dmg": 4440
             },
             {
-              "castType": "Intro",
-              "dmg": 4539
+              "castType": "Skill",
+              "dmg": 31863
             },
             {
               "castType": "Echo",
-              "dmg": 218133
+              "dmg": 210309
             },
             {
               "castType": "Basic",
-              "dmg": 39363
+              "dmg": 37946
             }
           ],
           "Lily": [
             {
               "castType": "Intro",
-              "dmg": 28323
+              "dmg": 34776
             },
             {
               "castType": "Basic",
-              "dmg": 2387
+              "dmg": 1023
             },
             {
               "castType": "Skill",
-              "dmg": 1525
+              "dmg": 1706
             },
             {
               "castType": "Heavy",
-              "dmg": 35041.5
+              "dmg": 43766
             },
             {
               "castType": "Echo",
-              "dmg": 6803.333333333333
+              "dmg": 4617
             }
           ]
         },
         "fieldTime": {
-          "Lily": 6.366666666666667,
-          "Lucilla": 8.383333333333333,
-          "Sigrika": 14.891666666666666
+          "Lily": 6.608333333333333,
+          "Lucilla": 7.3999999999999995,
+          "Sigrika": 11
         },
-        "duration": 29.641666666666666
+        "duration": 25.008333333333336
       },
       "twoMin": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 8987766
+            "dmg": 8607986
           },
           {
             "label": "Lucilla",
-            "dmg": 1136462
+            "dmg": 1413100
           },
           {
             "label": "Lily",
-            "dmg": 257094
+            "dmg": 383544
           },
           {
             "label": "System",
-            "dmg": 1404
+            "dmg": 1755
           },
           {
             "label": "TuneBreak",
@@ -811,71 +811,71 @@
         "units": {
           "Sigrika": [
             {
-              "castType": "Echo",
-              "dmg": 8554389
-            },
-            {
-              "castType": "Skill",
-              "dmg": 42416
+              "castType": "Intro",
+              "dmg": 51902
             },
             {
               "castType": "Basic",
-              "dmg": 211771
+              "dmg": 296598
             },
             {
-              "castType": "Intro",
-              "dmg": 44436
+              "castType": "Echo",
+              "dmg": 8013150
+            },
+            {
+              "castType": "Skill",
+              "dmg": 38532
             },
             {
               "castType": "Outro",
-              "dmg": 134754
+              "dmg": 207804
             }
           ],
           "Lucilla": [
             {
-              "castType": "Skill",
-              "dmg": 96404
+              "castType": "Intro",
+              "dmg": 21802
             },
             {
-              "castType": "Intro",
-              "dmg": 17628
+              "castType": "Skill",
+              "dmg": 159315
             },
             {
               "castType": "Echo",
-              "dmg": 864978
+              "dmg": 1042253
             },
             {
               "castType": "Basic",
-              "dmg": 157452
+              "dmg": 189730
             }
           ],
           "Lily": [
             {
               "castType": "Basic",
-              "dmg": 8877
+              "dmg": 6014
             },
             {
               "castType": "Skill",
-              "dmg": 5567
+              "dmg": 7934
             },
             {
               "castType": "Heavy",
-              "dmg": 131422
+              "dmg": 209995
             },
             {
               "castType": "Echo",
-              "dmg": 26259
+              "dmg": 20497
             },
             {
               "castType": "Intro",
-              "dmg": 84969
+              "dmg": 139104
             }
           ]
         },
         "fieldTime": {
-          "Sigrika": 60.666666666666664,
-          "Lily": 25.8,
-          "Lucilla": 33.53333333333333
+          "Lily": 32.6,
+          "Lucilla": 37,
+          "Sigrika": 50.4
         },
         "duration": 120
       }
@@ -883,6 +883,11 @@
     "issues": {
       "errors": [],
       "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.206,
+      "peak": 1.118,
+      "reactionLoss": 0
     }
   }
 }

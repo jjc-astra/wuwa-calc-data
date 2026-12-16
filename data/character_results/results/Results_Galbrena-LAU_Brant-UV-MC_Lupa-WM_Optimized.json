@@ -1,0 +1,877 @@
+{
+  "format": 2,
+  "hash": "b46f8d52b0684504",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Galbrena",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lux and Umbra",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flamewings Shadow",
+      "subSet": "Molten Rift",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Corrosaurus",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Brant",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Unflickering Valor",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 91.60000000000001,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Lupa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Wildfire Mark",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flaming Clawprint",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 53663.30166270784,
+      "firstLoopDps": 62517.83783783784,
+      "avgLoopDps": 62517.83783783784,
+      "twoMinDps": 59654.65
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 846074
+          },
+          {
+            "label": "Brant",
+            "dmg": 451546
+          },
+          {
+            "label": "Lupa",
+            "dmg": 208530
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Intro",
+              "dmg": 7078
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 318701
+            },
+            {
+              "castType": "Echo",
+              "dmg": 518690
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1605
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Basic",
+              "dmg": 383760
+            },
+            {
+              "castType": "Intro",
+              "dmg": 16195
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 43472
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8119
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Skill",
+              "dmg": 48244
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 115921
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11697
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 16798
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15870
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 6.65,
+          "Brant": 8.9,
+          "Galbrena": 12.516666666666667
+        },
+        "duration": 28.066666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 956524
+          },
+          {
+            "label": "Brant",
+            "dmg": 454555
+          },
+          {
+            "label": "Lupa",
+            "dmg": 258428
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Outro",
+              "dmg": 70623
+            },
+            {
+              "castType": "Echo",
+              "dmg": 558517
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7078
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 318701
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1605
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Basic",
+              "dmg": 386769
+            },
+            {
+              "castType": "Intro",
+              "dmg": 16195
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 43472
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8119
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 176918
+            },
+            {
+              "castType": "Skill",
+              "dmg": 35460
+            },
+            {
+              "castType": "Basic",
+              "dmg": 13197
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 16983
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15870
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 6.333333333333333,
+          "Brant": 8.9,
+          "Galbrena": 12.516666666666667
+        },
+        "duration": 27.75
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 956524
+          },
+          {
+            "label": "Brant",
+            "dmg": 454555
+          },
+          {
+            "label": "Lupa",
+            "dmg": 258428
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Outro",
+              "dmg": 70623
+            },
+            {
+              "castType": "Echo",
+              "dmg": 558517
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7078
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 318701
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1605
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Basic",
+              "dmg": 386769
+            },
+            {
+              "castType": "Intro",
+              "dmg": 16195
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 43472
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8119
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 176918
+            },
+            {
+              "castType": "Skill",
+              "dmg": 35460
+            },
+            {
+              "castType": "Basic",
+              "dmg": 13197
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 16983
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15870
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 6.333333333333333,
+          "Brant": 8.9,
+          "Galbrena": 12.516666666666666
+        },
+        "duration": 27.75
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 3826096
+          },
+          {
+            "label": "Brant",
+            "dmg": 1852318
+          },
+          {
+            "label": "Lupa",
+            "dmg": 1218692
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 261452
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Intro",
+              "dmg": 28312
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1274804
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2234068
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6420
+            },
+            {
+              "castType": "Outro",
+              "dmg": 282492
+            }
+          ],
+          "Brant": [
+            {
+              "castType": "Basic",
+              "dmg": 1581174
+            },
+            {
+              "castType": "Intro",
+              "dmg": 64780
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 173888
+            },
+            {
+              "castType": "Echo",
+              "dmg": 32476
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Skill",
+              "dmg": 177718
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 823593
+            },
+            {
+              "castType": "Basic",
+              "dmg": 64485
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 84730
+            },
+            {
+              "castType": "Echo",
+              "dmg": 68166
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lupa": 31.983333333333334,
+          "Brant": 37.95,
+          "Galbrena": 50.06666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 2.5,
+      "peak": 2.152,
+      "reactionLoss": 0.012
+    }
+  }
+}

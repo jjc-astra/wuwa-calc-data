@@ -1,0 +1,927 @@
+{
+  "format": 2,
+  "hash": "69d03c32abc38a03",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Yangyang Xuanling",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Azure Oath",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Thousand-Puppet Pavilion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lynae",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Spectrum Blaster",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Pact of Neonlight Leap",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Hyvatia",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Chisa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Kumokiri",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 77236.84904416611,
+      "firstLoopDps": 88662.2,
+      "avgLoopDps": 88680.69148936169,
+      "twoMinDps": 78781.425
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1323075
+          },
+          {
+            "label": "Lynae",
+            "dmg": 327814
+          },
+          {
+            "label": "Chisa",
+            "dmg": 199578
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 102338
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Heavy",
+              "dmg": 1201620
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12645
+            },
+            {
+              "castType": "Basic",
+              "dmg": 73937
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34873
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Skill",
+              "dmg": 8995
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10139
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 40000
+            },
+            {
+              "castType": "Basic",
+              "dmg": 131938
+            },
+            {
+              "castType": "Outro",
+              "dmg": 5258
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13724
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 117760
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Basic",
+              "dmg": 12393
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7198
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 176505
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3482
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 10.25,
+          "Chisa": 8.583333333333334,
+          "Lynae": 6.45
+        },
+        "duration": 25.283333333333335
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1454478
+          },
+          {
+            "label": "Lynae",
+            "dmg": 343985
+          },
+          {
+            "label": "Chisa",
+            "dmg": 315754
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 102338
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 36971
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1296052
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12645
+            },
+            {
+              "castType": "Basic",
+              "dmg": 73937
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34873
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Skill",
+              "dmg": 12475
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11830
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 46060
+            },
+            {
+              "castType": "Basic",
+              "dmg": 136878
+            },
+            {
+              "castType": "Outro",
+              "dmg": 5258
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13724
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 117760
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 6269
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12959
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9923
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 281631
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4972
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 8.5,
+          "Lynae": 6.55,
+          "Yangyang Xuanling": 9.95
+        },
+        "duration": 25
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1459505.3333333333
+          },
+          {
+            "label": "Lynae",
+            "dmg": 343694
+          },
+          {
+            "label": "Chisa",
+            "dmg": 317392
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 102338
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 36971
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1301079.3333333333
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12645
+            },
+            {
+              "castType": "Basic",
+              "dmg": 73937
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34873
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Skill",
+              "dmg": 12475
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11830
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 46060
+            },
+            {
+              "castType": "Basic",
+              "dmg": 136878
+            },
+            {
+              "castType": "Outro",
+              "dmg": 5248.666666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13442.333333333334
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 117760
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 6269
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13272.333333333334
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11247.666666666666
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 281631
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4972
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 8.466666666666667,
+          "Lynae": 6.6499999999999995,
+          "Yangyang Xuanling": 9.950000000000001
+        },
+        "duration": 25.066666666666666
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 5989896
+          },
+          {
+            "label": "Lynae",
+            "dmg": 1584558
+          },
+          {
+            "label": "Chisa",
+            "dmg": 1469965
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 409352
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Heavy",
+              "dmg": 5247045
+            },
+            {
+              "castType": "Intro",
+              "dmg": 63225
+            },
+            {
+              "castType": "Basic",
+              "dmg": 369685
+            },
+            {
+              "castType": "Echo",
+              "dmg": 162057
+            },
+            {
+              "castType": "Outro",
+              "dmg": 147884
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Skill",
+              "dmg": 58895
+            },
+            {
+              "castType": "Intro",
+              "dmg": 57459
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 224240
+            },
+            {
+              "castType": "Basic",
+              "dmg": 679450
+            },
+            {
+              "castType": "Outro",
+              "dmg": 26206
+            },
+            {
+              "castType": "Echo",
+              "dmg": 67268
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 471040
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Basic",
+              "dmg": 58046
+            },
+            {
+              "castType": "Skill",
+              "dmg": 60444
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1303029
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23370
+            },
+            {
+              "castType": "Intro",
+              "dmg": 25076
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 44.46666666666667,
+          "Chisa": 42.28333333333333,
+          "Lynae": 33.25
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Moment of Nihility: Chisa has 125.0 out of the required 125 Resonance Energy (Needs 0% ER on top of the current 119% ER)."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.686,
+      "peak": 1.813,
+      "reactionLoss": 0.001
+    }
+  }
+}

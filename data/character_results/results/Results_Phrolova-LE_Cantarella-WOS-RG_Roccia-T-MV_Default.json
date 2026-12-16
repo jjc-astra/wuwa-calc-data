@@ -1,0 +1,888 @@
+{
+  "format": 2,
+  "hash": "27a217ec61897147",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Phrolova",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lethean Elegy",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Dream of the Lost",
+      "subSet": "Sun-sinking Eclipse",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Hecate",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Cantarella",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Whispers of Sirens",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Roccia",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Tragicomedy",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Midnight Veil",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 52453.03060217177,
+      "firstLoopDps": 66699.203187251,
+      "avgLoopDps": 67756.91899070385,
+      "twoMinDps": 62833.816666666666
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1202204
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 289135
+          },
+          {
+            "label": "Roccia",
+            "dmg": 217137
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Basic",
+              "dmg": 82445
+            },
+            {
+              "castType": "Skill",
+              "dmg": 675333
+            },
+            {
+              "castType": "Echo",
+              "dmg": 444426
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Intro",
+              "dmg": 7244
+            },
+            {
+              "castType": "Skill",
+              "dmg": 16649
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13773
+            },
+            {
+              "castType": "Basic",
+              "dmg": 245879
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5590
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 6751
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8324
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 144194
+            },
+            {
+              "castType": "Skill",
+              "dmg": 23024
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16116
+            },
+            {
+              "castType": "Outro",
+              "dmg": 18728
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phrolova": 19.583333333333332,
+          "Roccia": 6.25,
+          "Cantarella": 7.933333333333334
+        },
+        "duration": 33.766666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1079262
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 297980
+          },
+          {
+            "label": "Roccia",
+            "dmg": 231545
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Echo",
+              "dmg": 453354
+            },
+            {
+              "castType": "Skill",
+              "dmg": 580049
+            },
+            {
+              "castType": "Basic",
+              "dmg": 45859
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Basic",
+              "dmg": 252009
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7700
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17694
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14637
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5940
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 7757
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9566
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 152964
+            },
+            {
+              "castType": "Skill",
+              "dmg": 24376
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17055
+            },
+            {
+              "castType": "Outro",
+              "dmg": 19827
+            }
+          ]
+        },
+        "fieldTime": {
+          "Roccia": 6.25,
+          "Cantarella": 7.833333333333333,
+          "Phrolova": 11.016666666666667
+        },
+        "duration": 25.1
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1105810.6666666667
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 297980
+          },
+          {
+            "label": "Roccia",
+            "dmg": 231545
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Echo",
+              "dmg": 466797
+            },
+            {
+              "castType": "Skill",
+              "dmg": 592192.6666666666
+            },
+            {
+              "castType": "Basic",
+              "dmg": 46821
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Basic",
+              "dmg": 252009
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7700
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17694
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14637
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5940
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 7757
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9566
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 152964
+            },
+            {
+              "castType": "Skill",
+              "dmg": 24376
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17055
+            },
+            {
+              "castType": "Outro",
+              "dmg": 19827
+            }
+          ]
+        },
+        "fieldTime": {
+          "Roccia": 6.25,
+          "Cantarella": 7.833333333333333,
+          "Phrolova": 11.016666666666666
+        },
+        "duration": 25.099999999999998
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 4843401
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 1294563
+          },
+          {
+            "label": "Roccia",
+            "dmg": 1143317
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 258777
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Basic",
+              "dmg": 222908
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2451911
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2168582
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Intro",
+              "dmg": 38044
+            },
+            {
+              "castType": "Skill",
+              "dmg": 87425
+            },
+            {
+              "castType": "Echo",
+              "dmg": 72321
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1067423
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 29350
+            }
+          ],
+          "Roccia": [
+            {
+              "castType": "Intro",
+              "dmg": 37779
+            },
+            {
+              "castType": "Basic",
+              "dmg": 46588
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 756050
+            },
+            {
+              "castType": "Skill",
+              "dmg": 120528
+            },
+            {
+              "castType": "Echo",
+              "dmg": 84336
+            },
+            {
+              "castType": "Outro",
+              "dmg": 98036
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phrolova": 52.63333333333333,
+          "Roccia": 31.25,
+          "Cantarella": 36.11666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Delusive Dive: Stance mismatch: Requires Grounded, but character is Midair.",
+        "Basic Attack 2: Combo requirement not met for Basic Attack 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.468,
+      "peak": 1.298,
+      "reactionLoss": 0.006
+    }
+  }
+}

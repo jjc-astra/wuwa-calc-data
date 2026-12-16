@@ -1,0 +1,896 @@
+{
+  "format": 2,
+  "hash": "27640e295b8319a5",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Galbrena",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lux and Umbra",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flamewings Shadow",
+      "subSet": "Molten Rift",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Corrosaurus",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lucilla",
+      "sequence": 0,
+      "mode": "mode2",
+      "weapon": "Freeze Frame",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Lily",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lullaby",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Formrender",
+      "echoes": [
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4990,
+        "percentHP": 95.8,
+        "flatAtk": 430,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 75,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 62602.82804074296,
+      "firstLoopDps": 67419.92818671453,
+      "avgLoopDps": 67197.06618962434,
+      "twoMinDps": 63036.225
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 1367578
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 268166
+          },
+          {
+            "label": "Lily",
+            "dmg": 39944
+          },
+          {
+            "label": "System",
+            "dmg": 351
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Intro",
+              "dmg": 6441
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 243602
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1115619
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1916
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 4042
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31863
+            },
+            {
+              "castType": "Echo",
+              "dmg": 194315
+            },
+            {
+              "castType": "Basic",
+              "dmg": 37946
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Basic",
+              "dmg": 1922
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1110
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 34931
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1981
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lily": 6.15,
+          "Lucilla": 7.4,
+          "Galbrena": 14.266666666666667
+        },
+        "duration": 27.816666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 1454803
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 272251
+          },
+          {
+            "label": "Lily",
+            "dmg": 84877
+          },
+          {
+            "label": "System",
+            "dmg": 351
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Outro",
+              "dmg": 59242
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1143602
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6441
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 243602
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1916
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 4440
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31863
+            },
+            {
+              "castType": "Echo",
+              "dmg": 198002
+            },
+            {
+              "castType": "Basic",
+              "dmg": 37946
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Intro",
+              "dmg": 34776
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1023
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1706
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 43253
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4119
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lily": 6.183333333333334,
+          "Lucilla": 7.4,
+          "Galbrena": 14.266666666666667
+        },
+        "duration": 27.85
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 1454803
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 272251
+          },
+          {
+            "label": "Lily",
+            "dmg": 85390
+          },
+          {
+            "label": "System",
+            "dmg": 351
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Outro",
+              "dmg": 59242
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1143602
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6441
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 243602
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1916
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 4440
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31863
+            },
+            {
+              "castType": "Echo",
+              "dmg": 198002
+            },
+            {
+              "castType": "Basic",
+              "dmg": 37946
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Intro",
+              "dmg": 34776
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1023
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1706
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 43766
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4119
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lily": 6.283333333333334,
+          "Lucilla": 7.3999999999999995,
+          "Galbrena": 14.266666666666666
+        },
+        "duration": 27.95
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Galbrena",
+            "dmg": 5819212
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 1100424
+          },
+          {
+            "label": "Lily",
+            "dmg": 381504
+          },
+          {
+            "label": "System",
+            "dmg": 1755
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 261452
+          }
+        ],
+        "units": {
+          "Galbrena": [
+            {
+              "castType": "Intro",
+              "dmg": 25764
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 974408
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4574408
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7664
+            },
+            {
+              "castType": "Outro",
+              "dmg": 236968
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 21802
+            },
+            {
+              "castType": "Skill",
+              "dmg": 138517
+            },
+            {
+              "castType": "Echo",
+              "dmg": 788321
+            },
+            {
+              "castType": "Basic",
+              "dmg": 151784
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Basic",
+              "dmg": 6014
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7934
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 209995
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18457
+            },
+            {
+              "castType": "Intro",
+              "dmg": 139104
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lily": 31.283333333333335,
+          "Lucilla": 31.65,
+          "Galbrena": 57.06666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Seraphic Execution 4: Combo requirement not met for Seraphic Execution 4.",
+        "Seraphic Execution 5: Combo requirement not met for Seraphic Execution 5."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.981,
+      "peak": 1.91,
+      "reactionLoss": 0.006
+    }
+  }
+}

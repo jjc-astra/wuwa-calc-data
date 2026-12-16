@@ -1,0 +1,896 @@
+{
+  "format": 2,
+  "hash": "2baeca01fd3d8fd7",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Lucy",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Spectral Trigger",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Shadow of Shattered Dreams",
+      "subSet": "",
+      "subSet2a": "Pact of Neonlight Leap",
+      "subSet2b": "Eternal Radiance",
+      "mainEcho": "NM Adam Smasher",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 50.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Mortefi",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Static Mist",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Empyrean Anthem",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Verina",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Variation",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 44.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 59757.40540540541,
+      "firstLoopDps": 42856.777629826895,
+      "avgLoopDps": 46679.360284318085,
+      "twoMinDps": 44516.60833333333
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Lucy",
+            "dmg": 1028038
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 174060
+          },
+          {
+            "label": "Verina",
+            "dmg": 13361
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 74305
+          }
+        ],
+        "units": {
+          "Lucy": [
+            {
+              "castType": "Heavy",
+              "dmg": 788608
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 148211
+            },
+            {
+              "castType": "Intro",
+              "dmg": 8590
+            },
+            {
+              "castType": "Skill",
+              "dmg": 30900
+            },
+            {
+              "castType": "Echo",
+              "dmg": 21193
+            },
+            {
+              "castType": "Basic",
+              "dmg": 30536
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 5700
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40402
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 100371
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20045
+            },
+            {
+              "castType": "Echo",
+              "dmg": 7542
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 4544
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5385
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3432
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lucy": 13.016666666666667,
+          "Verina": 3.183333333333333,
+          "Mortefi": 5.383333333333334
+        },
+        "duration": 21.583333333333332
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Lucy",
+            "dmg": 878551
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 179934
+          },
+          {
+            "label": "Verina",
+            "dmg": 14363
+          }
+        ],
+        "units": {
+          "Lucy": [
+            {
+              "castType": "Intro",
+              "dmg": 8590
+            },
+            {
+              "castType": "Skill",
+              "dmg": 30900
+            },
+            {
+              "castType": "Echo",
+              "dmg": 21193
+            },
+            {
+              "castType": "Basic",
+              "dmg": 30536
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 744986
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 42346
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Liberation",
+              "dmg": 105390
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6555
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40402
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20045
+            },
+            {
+              "castType": "Echo",
+              "dmg": 7542
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Heavy",
+              "dmg": 2128
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5960
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2843
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3432
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 7.8,
+          "Mortefi": 5.383333333333334,
+          "Lucy": 11.85
+        },
+        "duration": 25.033333333333335
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Lucy",
+            "dmg": 920897
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 182706
+          },
+          {
+            "label": "Verina",
+            "dmg": 14363
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 49536.666666666664
+          }
+        ],
+        "units": {
+          "Lucy": [
+            {
+              "castType": "Intro",
+              "dmg": 8590
+            },
+            {
+              "castType": "Skill",
+              "dmg": 30900
+            },
+            {
+              "castType": "Echo",
+              "dmg": 21193
+            },
+            {
+              "castType": "Basic",
+              "dmg": 30536
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 744986
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 84692
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Liberation",
+              "dmg": 108162
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6555
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40402
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20045
+            },
+            {
+              "castType": "Echo",
+              "dmg": 7542
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Heavy",
+              "dmg": 2128
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5960
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2843
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3432
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 7.777777777777778,
+          "Mortefi": 5.383333333333333,
+          "Lucy": 11.85
+        },
+        "duration": 25.01111111111111
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Lucy",
+            "dmg": 4082635
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 891325
+          },
+          {
+            "label": "Verina",
+            "dmg": 70813
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 297220
+          }
+        ],
+        "units": {
+          "Lucy": [
+            {
+              "castType": "Heavy",
+              "dmg": 3160734
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 465806
+            },
+            {
+              "castType": "Intro",
+              "dmg": 42950
+            },
+            {
+              "castType": "Skill",
+              "dmg": 154500
+            },
+            {
+              "castType": "Echo",
+              "dmg": 105965
+            },
+            {
+              "castType": "Basic",
+              "dmg": 152680
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 31920
+            },
+            {
+              "castType": "Skill",
+              "dmg": 202010
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 519460
+            },
+            {
+              "castType": "Basic",
+              "dmg": 100225
+            },
+            {
+              "castType": "Echo",
+              "dmg": 37710
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 15916
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 29225
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17160
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 8512
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lucy": 58.8,
+          "Verina": 34.28333333333333,
+          "Mortefi": 26.916666666666668
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Arboreal Flourish: Verina has 146.1 out of the required 175 Resonance Energy (Needs 44% ER on top of the current 221% ER).",
+        "Locked Thread 2: Combo requirement not met for Locked Thread 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.462,
+      "peak": 1.324,
+      "reactionLoss": 0
+    }
+  }
+}

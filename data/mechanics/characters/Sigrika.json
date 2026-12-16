@@ -20,7 +20,7 @@
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 44,
     "actionDuration": 22,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -49,7 +49,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 74,
     "actionDuration": 41,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -78,7 +78,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 148,
     "actionDuration": 44,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -115,7 +115,7 @@
       }
     ],
     "comboOrder": 3,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 69,
     "actionDuration": 78,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -149,7 +149,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 146,
     "actionDuration": 44,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -179,7 +179,7 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 52,
     "actionDuration": 42,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -233,7 +233,7 @@
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 68,
     "actionDuration": 66,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -262,7 +262,7 @@
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 116,
     "actionDuration": 56,
     "cooldown": 10,
     "swapTiming": "@Default.SwapTime",
@@ -301,7 +301,7 @@
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 106,
     "actionDuration": 56,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -338,7 +338,7 @@
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 54,
     "actionDuration": 54,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -624,7 +624,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 52,
     "actionDuration": 76,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -675,7 +675,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 52,
     "actionDuration": 76,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -726,7 +726,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 52,
     "actionDuration": 76,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -960,7 +960,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 266,
     "actionDuration": 140,
     "cooldown": 25,
     "swapTiming": 140,
@@ -1000,7 +1000,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 14,
     "actionDuration": 228,
     "cooldown": 25,
     "freezeTime": 228,
@@ -1044,7 +1044,7 @@
     ],
     "hitMults": ["163.42%"],
     "priority": "@Default.IntroPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 32,
     "actionDuration": 58,
     "swapTiming": 48,
     "motionStop": 42,

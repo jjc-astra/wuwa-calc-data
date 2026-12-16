@@ -1,0 +1,881 @@
+{
+  "format": 2,
+  "hash": "8c80dec5ca0aec06",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Augusta",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Thunderflare Dominion",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Crown of Valor",
+      "subSet": "Void Thunder",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "The False Sovereign",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Mortefi",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Static Mist",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Empyrean Anthem",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 67442.7143821742,
+      "firstLoopDps": 68323.94422310757,
+      "avgLoopDps": 68509.1744340879,
+      "twoMinDps": 63837.89166666667
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 1374032
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 215432
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12559
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Intro",
+              "dmg": 16424
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34633
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1210309
+            },
+            {
+              "castType": "Skill",
+              "dmg": 112666
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 5682
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40350
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 141188
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20044
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8168
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6428
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.333333333333333,
+          "Mortefi": 5.383333333333334,
+          "Augusta": 13.966666666666667
+        },
+        "duration": 24.683333333333334
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 1398538
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 216284
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 37421
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Echo",
+              "dmg": 50440
+            },
+            {
+              "castType": "Intro",
+              "dmg": 17002
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1216426
+            },
+            {
+              "castType": "Skill",
+              "dmg": 114670
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 6534
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40350
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 141188
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20044
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8168
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 24399
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6102
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1655
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 910
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4355
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.75,
+          "Mortefi": 5.383333333333334,
+          "Augusta": 13.966666666666667
+        },
+        "duration": 25.1
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 1398620
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 216284
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 37421
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Echo",
+              "dmg": 50522
+            },
+            {
+              "castType": "Intro",
+              "dmg": 17002
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1216426
+            },
+            {
+              "castType": "Skill",
+              "dmg": 114670
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 6534
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40350
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 141188
+            },
+            {
+              "castType": "Basic",
+              "dmg": 20044
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8168
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 24399
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6102
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1655
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 910
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4355
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.683333333333334,
+          "Mortefi": 5.383333333333333,
+          "Augusta": 13.966666666666667
+        },
+        "duration": 25.03333333333333
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Augusta",
+            "dmg": 6205090
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 1042462
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 162243
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Augusta": [
+            {
+              "castType": "Intro",
+              "dmg": 84432
+            },
+            {
+              "castType": "Echo",
+              "dmg": 236762
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5365186
+            },
+            {
+              "castType": "Skill",
+              "dmg": 518710
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Intro",
+              "dmg": 31818
+            },
+            {
+              "castType": "Skill",
+              "dmg": 201750
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 667834
+            },
+            {
+              "castType": "Basic",
+              "dmg": 100220
+            },
+            {
+              "castType": "Echo",
+              "dmg": 40840
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 30836
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5040
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7775
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20996
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 97596
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 28.033333333333335,
+          "Mortefi": 26.916666666666668,
+          "Augusta": 65.05
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.851,
+      "peak": 1.736,
+      "reactionLoss": 0.004
+    }
+  }
+}

@@ -1,0 +1,851 @@
+{
+  "format": 2,
+  "hash": "a982fe0a00cd5715",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Phrolova",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lethean Elegy",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Dream of the Lost",
+      "subSet": "Sun-sinking Eclipse",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Hecate",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Cantarella",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Whispers of Sirens",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 32,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 30,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Lily",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Lullaby",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Formrender",
+      "echoes": [
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4990,
+        "percentHP": 95.8,
+        "flatAtk": 430,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 75,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 50882.132280355385,
+      "firstLoopDps": 64655.97609561752,
+      "avgLoopDps": 70214.93359893758,
+      "twoMinDps": 61826.725
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1407665
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 197743
+          },
+          {
+            "label": "Lily",
+            "dmg": 50024
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Basic",
+              "dmg": 97853
+            },
+            {
+              "castType": "Skill",
+              "dmg": 804826
+            },
+            {
+              "castType": "Echo",
+              "dmg": 504986
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Intro",
+              "dmg": 5788
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13486
+            },
+            {
+              "castType": "Basic",
+              "dmg": 173903
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4566
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Intro",
+              "dmg": 1516
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1738
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1110
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 43679
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1981
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phrolova": 20.783333333333335,
+          "Lily": 6.55,
+          "Cantarella": 6.433333333333334
+        },
+        "duration": 33.766666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1331572
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 199935
+          },
+          {
+            "label": "Lily",
+            "dmg": 91358
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Echo",
+              "dmg": 537018
+            },
+            {
+              "castType": "Skill",
+              "dmg": 734689
+            },
+            {
+              "castType": "Basic",
+              "dmg": 59865
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Basic",
+              "dmg": 176095
+            },
+            {
+              "castType": "Intro",
+              "dmg": 5788
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13486
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4566
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Intro",
+              "dmg": 34776
+            },
+            {
+              "castType": "Basic",
+              "dmg": 905
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1509
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 51327
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2841
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lily": 6.45,
+          "Cantarella": 6.833333333333333,
+          "Phrolova": 11.816666666666666
+        },
+        "duration": 25.1
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 1406536.3333333333
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 199935
+          },
+          {
+            "label": "Lily",
+            "dmg": 91898
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 64025.5
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Echo",
+              "dmg": 570408.6666666666
+            },
+            {
+              "castType": "Skill",
+              "dmg": 773126.1666666666
+            },
+            {
+              "castType": "Basic",
+              "dmg": 63001.5
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Basic",
+              "dmg": 176095
+            },
+            {
+              "castType": "Intro",
+              "dmg": 5788
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13486
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4566
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Intro",
+              "dmg": 34776
+            },
+            {
+              "castType": "Basic",
+              "dmg": 905
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1509
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 51867
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2841
+            }
+          ]
+        },
+        "fieldTime": {
+          "Lily": 6.294444444444444,
+          "Cantarella": 6.808333333333334,
+          "Phrolova": 11.997222222222222
+        },
+        "duration": 25.099999999999998
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Phrolova",
+            "dmg": 5873258
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 874906
+          },
+          {
+            "label": "Lily",
+            "dmg": 417616
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 253427
+          }
+        ],
+        "units": {
+          "Phrolova": [
+            {
+              "castType": "Basic",
+              "dmg": 281212
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3055010
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2537036
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Intro",
+              "dmg": 28940
+            },
+            {
+              "castType": "Skill",
+              "dmg": 67430
+            },
+            {
+              "castType": "Basic",
+              "dmg": 755706
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 22830
+            }
+          ],
+          "Lily": [
+            {
+              "castType": "Intro",
+              "dmg": 140620
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5358
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7146
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 251147
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13345
+            }
+          ]
+        },
+        "fieldTime": {
+          "Phrolova": 56.53333333333333,
+          "Lily": 31.866666666666667,
+          "Cantarella": 31.6
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Basic Attack 2: Combo requirement not met for Basic Attack 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.631,
+      "peak": 1.426,
+      "reactionLoss": 0.005
+    }
+  }
+}

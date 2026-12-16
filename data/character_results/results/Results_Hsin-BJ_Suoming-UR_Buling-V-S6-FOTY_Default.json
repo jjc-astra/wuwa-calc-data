@@ -1,0 +1,899 @@
+{
+  "format": 2,
+  "hash": "ba0bdc2ebaa38a21",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Hsin",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Blooming Jadehaven",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Heart of Sworn Vigil",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reminiscence - Suhsin the Inevitable",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Suoming",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Unspoken Rue",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Heart of Sworn Vigil",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Soulfrayer",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Buling",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Variation",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flower of Tinged Yearning",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 101264.21052631579,
+      "firstLoopDps": 103586.35700066357,
+      "avgLoopDps": 103937.4927889949,
+      "twoMinDps": 96606.86666666667
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 1817358
+          },
+          {
+            "label": "Suoming",
+            "dmg": 508635
+          },
+          {
+            "label": "Buling",
+            "dmg": 23281
+          },
+          {
+            "label": "System",
+            "dmg": 19488
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68330
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Skill",
+              "dmg": 1636415
+            },
+            {
+              "castType": "Basic",
+              "dmg": 123326
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 10188
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7994
+            },
+            {
+              "castType": "Echo",
+              "dmg": 39435
+            }
+          ],
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 387731
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23991
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6129
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 90784
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Basic",
+              "dmg": 5000
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1729
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1713
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 14839
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 4.7,
+          "Suoming": 9.166666666666666,
+          "Hsin": 10.2
+        },
+        "duration": 24.066666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 1874645
+          },
+          {
+            "label": "Suoming",
+            "dmg": 586788
+          },
+          {
+            "label": "Buling",
+            "dmg": 39249
+          },
+          {
+            "label": "System",
+            "dmg": 32732
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68330
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Outro",
+              "dmg": 15652
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1670964
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 23856
+            },
+            {
+              "castType": "Basic",
+              "dmg": 124738
+            },
+            {
+              "castType": "Echo",
+              "dmg": 39435
+            }
+          ],
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 431093
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30699
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12369
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 112627
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Intro",
+              "dmg": 3093
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 24136
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6510
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3198
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2312
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 5.25,
+          "Suoming": 9.55,
+          "Hsin": 10.316666666666666
+        },
+        "duration": 25.116666666666667
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 1875421
+          },
+          {
+            "label": "Suoming",
+            "dmg": 586788
+          },
+          {
+            "label": "Buling",
+            "dmg": 39207.666666666664
+          },
+          {
+            "label": "System",
+            "dmg": 32732.666666666668
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68330
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Outro",
+              "dmg": 15652
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1670964
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 24632
+            },
+            {
+              "castType": "Basic",
+              "dmg": 124738
+            },
+            {
+              "castType": "Echo",
+              "dmg": 39435
+            }
+          ],
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 431093
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30699
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12369
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 112627
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Intro",
+              "dmg": 3093
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 24120
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6510
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3172.6666666666665
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2312
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 5.25,
+          "Suoming": 9.472222222222223,
+          "Hsin": 10.316666666666666
+        },
+        "duration": 25.038888888888888
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Hsin",
+            "dmg": 8134483
+          },
+          {
+            "label": "Suoming",
+            "dmg": 2855787
+          },
+          {
+            "label": "Buling",
+            "dmg": 178815
+          },
+          {
+            "label": "System",
+            "dmg": 150419
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 273320
+          }
+        ],
+        "units": {
+          "Hsin": [
+            {
+              "castType": "Skill",
+              "dmg": 7254281
+            },
+            {
+              "castType": "Basic",
+              "dmg": 548873
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 102987
+            },
+            {
+              "castType": "Outro",
+              "dmg": 70602
+            },
+            {
+              "castType": "Echo",
+              "dmg": 157740
+            }
+          ],
+          "Suoming": [
+            {
+              "castType": "Basic",
+              "dmg": 2112103
+            },
+            {
+              "castType": "Echo",
+              "dmg": 146787
+            },
+            {
+              "castType": "Skill",
+              "dmg": 55605
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 541292
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Basic",
+              "dmg": 31040
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14407
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10961
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 110035
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12372
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 25.7,
+          "Suoming": 47.016666666666666,
+          "Hsin": 47.28333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Pillars Aligned 3: Combo requirement not met for Pillars Aligned 3."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.541,
+      "peak": 1.699,
+      "reactionLoss": 0.01
+    }
+  }
+}

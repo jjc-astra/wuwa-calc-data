@@ -1,0 +1,863 @@
+{
+  "format": 2,
+  "hash": "d46a1a63bd1841d4",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Jinhsi",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Ages of Harvest",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Celestial Light",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Jue",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 44.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Zhezhi",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Rime-Draped Sprouts",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Lampylumen Myriad",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 41.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 30,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Verina",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Variation",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 44.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 30445.417256011315,
+      "firstLoopDps": 39832.9018789144,
+      "avgLoopDps": 36815.48444842247,
+      "twoMinDps": 33756.85
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 559586
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 145383
+          },
+          {
+            "label": "Verina",
+            "dmg": 12528
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Intro",
+              "dmg": 24269
+            },
+            {
+              "castType": "Skill",
+              "dmg": 442604
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 80907
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11806
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Intro",
+              "dmg": 9507
+            },
+            {
+              "castType": "Basic",
+              "dmg": 104994
+            },
+            {
+              "castType": "Skill",
+              "dmg": 10860
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 9293
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10729
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 4217
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5126
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3185
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 3.183333333333333,
+          "Jinhsi": 13.4,
+          "Zhezhi": 6.983333333333333
+        },
+        "duration": 23.566666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 680348
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 198287
+          },
+          {
+            "label": "Verina",
+            "dmg": 12675
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Intro",
+              "dmg": 25368
+            },
+            {
+              "castType": "Skill",
+              "dmg": 554598
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 88576
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11806
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Basic",
+              "dmg": 156082
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10134
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11577
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 9765
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10729
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Heavy",
+              "dmg": 1504
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5819
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2167
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3185
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 4.616666666666666,
+          "Jinhsi": 12.4,
+          "Zhezhi": 6.933333333333334
+        },
+        "duration": 23.95
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 676197.6666666666
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 204378.33333333334
+          },
+          {
+            "label": "Verina",
+            "dmg": 12574.666666666666
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 20896
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Intro",
+              "dmg": 25368
+            },
+            {
+              "castType": "Skill",
+              "dmg": 550447.6666666666
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 88576
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11806
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Basic",
+              "dmg": 162173.33333333334
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10134
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11577
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 9765
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10729
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Heavy",
+              "dmg": 1594
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5628.666666666667
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2167
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3185
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 5.227777777777778,
+          "Jinhsi": 12.666666666666666,
+          "Zhezhi": 6.933333333333334
+        },
+        "duration": 24.82777777777778
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 2972646
+          },
+          {
+            "label": "Zhezhi",
+            "dmg": 952754
+          },
+          {
+            "label": "Verina",
+            "dmg": 62734
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Intro",
+              "dmg": 125741
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2352664
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 435211
+            },
+            {
+              "castType": "Echo",
+              "dmg": 59030
+            }
+          ],
+          "Zhezhi": [
+            {
+              "castType": "Intro",
+              "dmg": 50043
+            },
+            {
+              "castType": "Basic",
+              "dmg": 743545
+            },
+            {
+              "castType": "Skill",
+              "dmg": 57168
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 48353
+            },
+            {
+              "castType": "Echo",
+              "dmg": 53645
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 12885
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 27638
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15925
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 6286
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 24,
+          "Jinhsi": 61.28333333333333,
+          "Zhezhi": 34.71666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Arboreal Flourish: Verina has 150.9 out of the required 175 Resonance Energy (Needs 35% ER on top of the current 221% ER)."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.752,
+      "peak": 1.485,
+      "reactionLoss": 0.023
+    }
+  }
+}

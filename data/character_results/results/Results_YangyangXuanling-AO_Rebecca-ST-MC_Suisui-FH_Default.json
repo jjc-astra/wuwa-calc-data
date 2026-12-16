@@ -1,0 +1,832 @@
+{
+  "format": 2,
+  "hash": "f1fc200064d2f5f3",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "Wind",
+  "team": [
+    {
+      "index": 0,
+      "character": "Yangyang Xuanling",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Azure Oath",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Thousand-Puppet Pavilion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Rebecca",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Skull Thrasher",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Bell-Borne",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Suisui",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Firstlights Herald",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Forbidden Bastion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 5420,
+        "percentHP": 62.8,
+        "flatAtk": 430,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 119,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 30,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 17581.620057859207,
+      "firstLoopDps": 175629.32126696833,
+      "avgLoopDps": 90914.02359108781,
+      "twoMinDps": 79817.825
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Rebecca",
+            "dmg": 252340
+          },
+          {
+            "label": "Suisui",
+            "dmg": 49618
+          },
+          {
+            "label": "System",
+            "dmg": 1911
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 17801
+            },
+            {
+              "castType": "Basic",
+              "dmg": 216043
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15574
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2922
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 8549
+            },
+            {
+              "castType": "Skill",
+              "dmg": 38872
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2197
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 7.95,
+          "Rebecca": 9.333333333333334
+        },
+        "duration": 17.283333333333335
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1668490
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 205453
+          },
+          {
+            "label": "System",
+            "dmg": 2764
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 63997
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Intro",
+              "dmg": 9605
+            },
+            {
+              "castType": "Basic",
+              "dmg": 44555
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1583185
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31145
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Outro",
+              "dmg": 9827
+            },
+            {
+              "castType": "Basic",
+              "dmg": 63534
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 132092
+            }
+          ],
+          "Suisui": []
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 11.05
+        },
+        "duration": 11.05
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 861768.1666666666
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 223056
+          },
+          {
+            "label": "Suisui",
+            "dmg": 33402.666666666664
+          },
+          {
+            "label": "System",
+            "dmg": 5785.333333333333
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 32111.166666666668
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Intro",
+              "dmg": 6354.833333333333
+            },
+            {
+              "castType": "Basic",
+              "dmg": 27797.833333333332
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 792815
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15572.5
+            },
+            {
+              "castType": "Outro",
+              "dmg": 19228
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Outro",
+              "dmg": 4955.166666666667
+            },
+            {
+              "castType": "Basic",
+              "dmg": 132016.33333333334
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 66278.5
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9761
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8541.5
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1503.5
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 26554.5
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5141.166666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1707
+            }
+          ]
+        },
+        "fieldTime": {
+          "Yangyang Xuanling": 5.5249999999999995,
+          "Suisui": 2.966666666666667,
+          "Rebecca": 4.2250000000000005
+        },
+        "duration": 12.716666666666667
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 6916544
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 2038565
+          },
+          {
+            "label": "Suisui",
+            "dmg": 316951
+          },
+          {
+            "label": "System",
+            "dmg": 48739
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 257340
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Intro",
+              "dmg": 66653
+            },
+            {
+              "castType": "Basic",
+              "dmg": 227903
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 6343584
+            },
+            {
+              "castType": "Echo",
+              "dmg": 124580
+            },
+            {
+              "castType": "Outro",
+              "dmg": 153824
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 95889
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1272584
+            },
+            {
+              "castType": "Skill",
+              "dmg": 83906
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14950
+            },
+            {
+              "castType": "Outro",
+              "dmg": 40078
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 531158
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 49790
+            },
+            {
+              "castType": "Skill",
+              "dmg": 38872
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15853
+            },
+            {
+              "castType": "Intro",
+              "dmg": 212436
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 31.683333333333334,
+          "Rebecca": 43.13333333333333,
+          "Yangyang Xuanling": 45.18333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.439,
+      "peak": 1.207,
+      "reactionLoss": 0.012
+    }
+  }
+}

@@ -1,0 +1,921 @@
+{
+  "format": 2,
+  "hash": "e2e14041c2da99b4",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Aemeath",
+      "sequence": 0,
+      "mode": "mode2",
+      "weapon": "Everbright Polestar",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Trailblazing Star",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Sigilum",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 113.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Denia",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Forged Dwarf Star",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Flaming Clawprint",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Lupa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Wildfire Mark",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 79032.64033264032,
+      "firstLoopDps": 87339.48586118252,
+      "avgLoopDps": 87487.71208226221,
+      "twoMinDps": 82329.95
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 1329977
+          },
+          {
+            "label": "Denia",
+            "dmg": 237367
+          },
+          {
+            "label": "Lupa",
+            "dmg": 206265
+          },
+          {
+            "label": "System",
+            "dmg": 58170
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68956
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 175864
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18112
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 924263
+            },
+            {
+              "castType": "Echo",
+              "dmg": 36824
+            },
+            {
+              "castType": "Fusion Burst",
+              "dmg": 174914
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Basic",
+              "dmg": 15461
+            },
+            {
+              "castType": "Skill",
+              "dmg": 4983
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 200494
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16429
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Intro",
+              "dmg": 8009
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 117718
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31060
+            },
+            {
+              "castType": "Basic",
+              "dmg": 13148
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18690
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17640
+            }
+          ]
+        },
+        "fieldTime": {
+          "Denia": 4.65,
+          "Lupa": 6.633333333333334,
+          "Aemeath": 12.766666666666667
+        },
+        "duration": 24.05
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 1334992
+          },
+          {
+            "label": "Denia",
+            "dmg": 489654
+          },
+          {
+            "label": "Lupa",
+            "dmg": 297435
+          },
+          {
+            "label": "System",
+            "dmg": 80235
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 166437
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18112
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 924263
+            },
+            {
+              "castType": "Echo",
+              "dmg": 36824
+            },
+            {
+              "castType": "Fusion Burst",
+              "dmg": 189356
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Intro",
+              "dmg": 8568
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11436
+            },
+            {
+              "castType": "Skill",
+              "dmg": 10216
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 435762
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23672
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 197695
+            },
+            {
+              "castType": "Skill",
+              "dmg": 43430
+            },
+            {
+              "castType": "Basic",
+              "dmg": 16141
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 20765
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19404
+            }
+          ]
+        },
+        "fieldTime": {
+          "Denia": 5.65,
+          "Lupa": 8.15,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 25.933333333333334
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 1333487
+          },
+          {
+            "label": "Denia",
+            "dmg": 489654
+          },
+          {
+            "label": "Lupa",
+            "dmg": 297435
+          },
+          {
+            "label": "System",
+            "dmg": 85584
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 163862
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18112
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 924263
+            },
+            {
+              "castType": "Echo",
+              "dmg": 36824
+            },
+            {
+              "castType": "Fusion Burst",
+              "dmg": 190426
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Intro",
+              "dmg": 8568
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11436
+            },
+            {
+              "castType": "Skill",
+              "dmg": 10216
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 435762
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23672
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Liberation",
+              "dmg": 197695
+            },
+            {
+              "castType": "Skill",
+              "dmg": 43430
+            },
+            {
+              "castType": "Basic",
+              "dmg": 16141
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 20765
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19404
+            }
+          ]
+        },
+        "fieldTime": {
+          "Denia": 5.6499999999999995,
+          "Lupa": 8.15,
+          "Aemeath": 12.133333333333333
+        },
+        "duration": 25.933333333333334
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Aemeath",
+            "dmg": 5616179
+          },
+          {
+            "label": "Denia",
+            "dmg": 2168592
+          },
+          {
+            "label": "Lupa",
+            "dmg": 1396005
+          },
+          {
+            "label": "System",
+            "dmg": 379110
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 319708
+          }
+        ],
+        "units": {
+          "Aemeath": [
+            {
+              "castType": "Basic",
+              "dmg": 728890
+            },
+            {
+              "castType": "Intro",
+              "dmg": 90560
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 3903241
+            },
+            {
+              "castType": "Echo",
+              "dmg": 147296
+            },
+            {
+              "castType": "Fusion Burst",
+              "dmg": 746192
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Basic",
+              "dmg": 61205
+            },
+            {
+              "castType": "Skill",
+              "dmg": 45847
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1916151
+            },
+            {
+              "castType": "Echo",
+              "dmg": 111117
+            },
+            {
+              "castType": "Intro",
+              "dmg": 34272
+            }
+          ],
+          "Lupa": [
+            {
+              "castType": "Intro",
+              "dmg": 8009
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 908498
+            },
+            {
+              "castType": "Skill",
+              "dmg": 204780
+            },
+            {
+              "castType": "Basic",
+              "dmg": 77712
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 101750
+            },
+            {
+              "castType": "Echo",
+              "dmg": 95256
+            }
+          ]
+        },
+        "fieldTime": {
+          "Denia": 27.25,
+          "Lupa": 39.233333333333334,
+          "Aemeath": 53.516666666666666
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.909,
+      "peak": 1.731,
+      "reactionLoss": 0.034
+    }
+  }
+}

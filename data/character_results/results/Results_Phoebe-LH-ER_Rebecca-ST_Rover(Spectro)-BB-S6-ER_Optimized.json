@@ -1,0 +1,991 @@
+{
+  "format": 2,
+  "hash": "e45512f0fb36afb6",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Phoebe",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Luminous Hymn",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Eternal Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Mourning Aix",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Rebecca",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Skull Thrasher",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Shadow of Shattered Dreams",
+      "subSet": "",
+      "subSet2a": "Void Thunder",
+      "subSet2b": "Reel of Spliced Memories",
+      "mainEcho": "NM Adam Smasher",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Rover (Spectro)",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Blazing Brilliance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Eternal Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 49208.90745501285,
+      "firstLoopDps": 59161.798045602605,
+      "avgLoopDps": 58602.381262199095,
+      "twoMinDps": 57453.25
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 592975
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 399140
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 187484
+          },
+          {
+            "label": "System",
+            "dmg": 33864
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Intro",
+              "dmg": 9540
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7938
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29503
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 332539
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 103983
+            },
+            {
+              "castType": "Basic",
+              "dmg": 109472
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Skill",
+              "dmg": 23994
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 40625
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11285
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14912
+            },
+            {
+              "castType": "Basic",
+              "dmg": 161041
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7140
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Basic",
+              "dmg": 19285
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18915
+            },
+            {
+              "castType": "Skill",
+              "dmg": 79533
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 61924
+            },
+            {
+              "castType": "Echo",
+              "dmg": 7827
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rebecca": 8.1,
+          "Rover (Spectro)": 6.9,
+          "Phoebe": 10.933333333333334
+        },
+        "duration": 25.933333333333334
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 700495
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 425802
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 234624
+          },
+          {
+            "label": "System",
+            "dmg": 57578
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 95057
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Outro",
+              "dmg": 118984
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10169
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7938
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29503
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 320446
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 103983
+            },
+            {
+              "castType": "Basic",
+              "dmg": 109472
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Heavy",
+              "dmg": 50544
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12125
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14144
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16928
+            },
+            {
+              "castType": "Basic",
+              "dmg": 184449
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7469
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Intro",
+              "dmg": 10168
+            },
+            {
+              "castType": "Skill",
+              "dmg": 94617
+            },
+            {
+              "castType": "Basic",
+              "dmg": 13288
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 34189
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 73423
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8939
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 6.783333333333333,
+          "Rebecca": 7.85,
+          "Phoebe": 10.95
+        },
+        "duration": 25.583333333333332
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 688371
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 425802
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 234389.66666666666
+          },
+          {
+            "label": "System",
+            "dmg": 57578
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 95057
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Outro",
+              "dmg": 118984
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10169
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7938
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29503
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 308322
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 103983
+            },
+            {
+              "castType": "Basic",
+              "dmg": 109472
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Heavy",
+              "dmg": 50544
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12125
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14144
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16928
+            },
+            {
+              "castType": "Basic",
+              "dmg": 184449
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7469
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Intro",
+              "dmg": 9933.666666666666
+            },
+            {
+              "castType": "Skill",
+              "dmg": 94617
+            },
+            {
+              "castType": "Basic",
+              "dmg": 13288
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 34189
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 73423
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8939
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 6.783333333333334,
+          "Rebecca": 7.883333333333333,
+          "Phoebe": 10.950000000000001
+        },
+        "duration": 25.616666666666664
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 2984969
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 2096265
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 1124574
+          },
+          {
+            "label": "System",
+            "dmg": 245666
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 442916
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Intro",
+              "dmg": 50216
+            },
+            {
+              "castType": "Skill",
+              "dmg": 39690
+            },
+            {
+              "castType": "Echo",
+              "dmg": 147515
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1308611
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 519915
+            },
+            {
+              "castType": "Basic",
+              "dmg": 443086
+            },
+            {
+              "castType": "Outro",
+              "dmg": 475936
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Skill",
+              "dmg": 80570
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 242801
+            },
+            {
+              "castType": "Intro",
+              "dmg": 59785
+            },
+            {
+              "castType": "Echo",
+              "dmg": 82624
+            },
+            {
+              "castType": "Basic",
+              "dmg": 898837
+            },
+            {
+              "castType": "Outro",
+              "dmg": 30933
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 700715
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Basic",
+              "dmg": 72437
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 155671
+            },
+            {
+              "castType": "Skill",
+              "dmg": 458001
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 355616
+            },
+            {
+              "castType": "Echo",
+              "dmg": 43583
+            },
+            {
+              "castType": "Intro",
+              "dmg": 39266
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rebecca": 39.65,
+          "Rover (Spectro)": 34.03333333333333,
+          "Phoebe": 46.31666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Chamuel's Star 2: Combo requirement not met for Chamuel's Star 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 2.444,
+      "peak": 1.787,
+      "reactionLoss": 0.058
+    }
+  }
+}

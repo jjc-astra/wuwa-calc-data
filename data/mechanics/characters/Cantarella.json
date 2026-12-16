@@ -20,7 +20,7 @@
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 81,
     "actionDuration": 27,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -49,7 +49,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 146,
     "actionDuration": 45,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -80,7 +80,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 34,
     "actionDuration": 50,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -108,7 +108,7 @@
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 230,
     "actionDuration": 65,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -138,7 +138,7 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 94,
     "actionDuration": 50,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -177,7 +177,7 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority + 1",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 222,
     "actionDuration": 43,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -220,7 +220,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 62,
     "actionDuration": 47,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -261,7 +261,7 @@
       }
     ],
     "comboOrder": 1,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 83,
     "actionDuration": 41,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -301,7 +301,7 @@
       }
     ],
     "comboOrder": 2,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 119,
     "actionDuration": 82,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -342,7 +342,7 @@
         "priority": "@Default.HeavyPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 229,
     "actionDuration": 65,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -410,7 +410,7 @@
         "priority": "@Default.BasicPriority - 1"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 32,
     "actionDuration": 38,
     "cooldown": 6,
     "swapTiming": "@Default.SwapTime",
@@ -449,7 +449,7 @@
     "hitMults": ["196.23%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 71,
     "actionDuration": 28,
     "cooldown": 12,
     "swapTiming": "@Default.SwapTime",
@@ -501,7 +501,7 @@
         "priority": "@Default.SkillPriority + 1"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 92,
     "actionDuration": 80,
     "cooldown": 18,
     "swapTiming": "@Default.SwapTime",
@@ -691,7 +691,7 @@
     "hitMults": ["376.00%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 0,
     "actionDuration": 214,
     "cooldown": 25,
     "freezeTime": 214,
@@ -759,7 +759,7 @@
     ],
     "hitMults": ["42.25%", "42.25%", "42.25%", "42.25%"],
     "priority": "@Default.IntroPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 64,
     "actionDuration": 76,
     "swapTiming": 80,
     "motionStop": 30,
@@ -791,7 +791,7 @@
     ],
     "hitMults": ["16.90%", "16.90%", "16.90%", "118.30%"],
     "priority": "@Default.IntroPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 28,
     "actionDuration": 83,
     "swapTiming": 80,
     "motionStop": 49,

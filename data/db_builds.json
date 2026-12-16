@@ -372,13 +372,25 @@
     }
   },
   "Cantarella": {
-    "Main DPS": {
-      "weapon": "Stringmaster",
+    "Sub DPS": {
+      "weapon": "Whispers of Sirens",
+      "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
-      "mainSet": "Sun-sinking Eclipse",
-      "mainEcho": "Dreamless",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Havoc DMG", "Havoc DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "ER %": 3, "Skill DMG": 2 }
+      "mainSet": "Moonlit Clouds",
+      "mainEcho": "Impermanence Heron",
+      "mainStats": {
+        "cost4": "CR Rate",
+        "cost3": ["Havoc DMG", "Havoc DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "Basic DMG": 2,
+        "ATK %": 2,
+        "ATK": 2,
+        "HP %": 1
+      }
     }
   },
   "Brant": {
@@ -553,11 +565,11 @@
   },
   "Zhezhi": {
     "Sub DPS": {
-      "weapon": "Cosmic Ripples",
+      "weapon": "Rime-Draped Sprouts",
       "r0Weapon": "Cosmic Ripples",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Moonlit Clouds",
-      "mainEcho": "Impermanence Heron",
+      "mainEcho": "NM Lampylumen Myriad",
       "mainStats": {
         "cost4": "CR Rate",
         "cost3": ["Glacio DMG", "Glacio DMG"],
@@ -746,11 +758,21 @@
   "Rover (Aero)": {
     "Main DPS": {
       "weapon": "Emerald of Genesis",
+      "r0Weapon": "Emerald of Genesis",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Sierra Gale",
       "mainEcho": "Feilian Beringal",
-      "mainStats": { "cost4": "CR DMG", "cost3": ["Aero DMG", "Aero DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ATK %": 4, "Skill DMG": 3, "ER %": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Aero DMG", "Aero DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 4,
+        "Skill DMG": 3
+      }
     }
   },
   "Sanhua": {
@@ -787,11 +809,23 @@
   "Mortefi": {
     "Sub DPS": {
       "weapon": "Static Mist",
+      "r0Weapon": "Static Mist",
       "echoLayout": "4 3 3 1 1",
       "mainSet": "Moonlit Clouds",
       "mainEcho": "Impermanence Heron",
-      "mainStats": { "cost4": "CR Rate", "cost3": ["Fusion DMG", "Fusion DMG"], "cost1": ["ATK %", "ATK %"] },
-      "subStats": { "CR Rate": 5, "CR DMG": 5, "ER %": 4, "ATK %": 3, "Heavy DMG": 2 }
+      "mainStats": {
+        "cost4": "CR DMG",
+        "cost3": ["Fusion DMG", "Fusion DMG"],
+        "cost1": ["ATK %", "ATK %"]
+      },
+      "subStats": {
+        "CR Rate": 5,
+        "CR DMG": 5,
+        "ATK %": 2,
+        "ATK": 2,
+        "Lib DMG": 2,
+        "HP %": 1
+      }
     }
   },
   "Chixia": {

@@ -1,0 +1,925 @@
+{
+  "format": 2,
+  "hash": "ac0be7765bdc5cdf",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Jingran",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Thousandfold Deliverance",
+      "rank": 1,
+      "layout": "4 4 1 1 1",
+      "mainSet": "Lamp of Nether Road",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Rustfire Chassis",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6840,
+        "percentHP": 85.6,
+        "flatAtk": 340,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 163,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Rebecca",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Skull Thrasher",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Shadow of Shattered Dreams",
+      "subSet": "",
+      "subSet2a": "Void Thunder",
+      "subSet2b": "Reel of Spliced Memories",
+      "mainEcho": "NM Adam Smasher",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 67505.7897971727,
+      "firstLoopDps": 72596.54901960785,
+      "avgLoopDps": 72596.54901960785,
+      "twoMinDps": 70046.46666666666
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 1209470
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 545793
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12581
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Echo",
+              "dmg": 21301
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23447
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1102297
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10977
+            },
+            {
+              "castType": "Skill",
+              "dmg": 51448
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 19972
+            },
+            {
+              "castType": "Basic",
+              "dmg": 344343
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17481
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22208
+            },
+            {
+              "castType": "Outro",
+              "dmg": 12399
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 129390
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6450
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.333333333333333,
+          "Rebecca": 8.866666666666667,
+          "Jingran": 12.916666666666666
+        },
+        "duration": 27.116666666666667
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 1210167
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 543754
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 34603
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Outro",
+              "dmg": 65898
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20078
+            },
+            {
+              "castType": "Intro",
+              "dmg": 22104
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1043064
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10365
+            },
+            {
+              "castType": "Skill",
+              "dmg": 48658
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 21292
+            },
+            {
+              "castType": "Basic",
+              "dmg": 328921
+            },
+            {
+              "castType": "Skill",
+              "dmg": 18631
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22208
+            },
+            {
+              "castType": "Outro",
+              "dmg": 12559
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6290
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1630
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 985
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.583333333333333,
+          "Rebecca": 8,
+          "Jingran": 12.916666666666666
+        },
+        "duration": 25.5
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 1210167
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 543754
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 34603
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Outro",
+              "dmg": 65898
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20078
+            },
+            {
+              "castType": "Intro",
+              "dmg": 22104
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1043064
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10365
+            },
+            {
+              "castType": "Skill",
+              "dmg": 48658
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 21292
+            },
+            {
+              "castType": "Basic",
+              "dmg": 328921
+            },
+            {
+              "castType": "Skill",
+              "dmg": 18631
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22208
+            },
+            {
+              "castType": "Outro",
+              "dmg": 12559
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 140143
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6290
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1630
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 985
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.583333333333333,
+          "Rebecca": 8,
+          "Jingran": 12.916666666666666
+        },
+        "duration": 25.5
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 5229405
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 2711738
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 150993
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 313440
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Echo",
+              "dmg": 101613
+            },
+            {
+              "castType": "Intro",
+              "dmg": 111863
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4502478
+            },
+            {
+              "castType": "Basic",
+              "dmg": 52437
+            },
+            {
+              "castType": "Skill",
+              "dmg": 197422
+            },
+            {
+              "castType": "Outro",
+              "dmg": 263592
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 105140
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1660027
+            },
+            {
+              "castType": "Skill",
+              "dmg": 92005
+            },
+            {
+              "castType": "Echo",
+              "dmg": 111040
+            },
+            {
+              "castType": "Outro",
+              "dmg": 53564
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 689962
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 31610
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5340
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7675
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 86340
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 23.666666666666668,
+          "Rebecca": 40.86666666666667,
+          "Jingran": 55.46666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.755,
+      "peak": 1.651,
+      "reactionLoss": 0.028
+    }
+  }
+}

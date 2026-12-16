@@ -1,0 +1,935 @@
+{
+  "format": 2,
+  "hash": "f28f8a1ef290544b",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Qingxiao",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Glint of Clouds",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Heart of Evils Purge",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Calamity Effigy",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 30,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lynae",
+      "sequence": 0,
+      "mode": "mode2",
+      "weapon": "Spectrum Blaster",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Pact of Neonlight Leap",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Hyvatia",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 53691.944444444445,
+      "firstLoopDps": 71764.32,
+      "avgLoopDps": 80489.45333333334,
+      "twoMinDps": 67189.35
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 1075701
+          },
+          {
+            "label": "Lynae",
+            "dmg": 264619
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12717
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Liberation",
+              "dmg": 447422
+            },
+            {
+              "castType": "Intro",
+              "dmg": 14817
+            },
+            {
+              "castType": "Basic",
+              "dmg": 254124
+            },
+            {
+              "castType": "Skill",
+              "dmg": 19472
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 339866
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 12677
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 49980
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15919
+            },
+            {
+              "castType": "Basic",
+              "dmg": 162460
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6663
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16920
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6586
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.333333333333333,
+          "Lynae": 6.533333333333333,
+          "Qingxiao": 13.333333333333334
+        },
+        "duration": 25.2
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 1375266
+          },
+          {
+            "label": "Lynae",
+            "dmg": 279633
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 45177
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 94032
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Outro",
+              "dmg": 78789
+            },
+            {
+              "castType": "Echo",
+              "dmg": 39887
+            },
+            {
+              "castType": "Intro",
+              "dmg": 18555
+            },
+            {
+              "castType": "Basic",
+              "dmg": 302348
+            },
+            {
+              "castType": "Skill",
+              "dmg": 19472
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 409397
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 506818
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 14470
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 56330
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17941
+            },
+            {
+              "castType": "Basic",
+              "dmg": 167383
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6589
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16920
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 29553
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7068
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1820
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5631
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1105
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.133333333333334,
+          "Lynae": 6.633333333333334,
+          "Qingxiao": 13.233333333333333
+        },
+        "duration": 25
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 1565496.6666666667
+          },
+          {
+            "label": "Lynae",
+            "dmg": 307530.6666666667
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 45177
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 94032
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Outro",
+              "dmg": 86668
+            },
+            {
+              "castType": "Echo",
+              "dmg": 43875.333333333336
+            },
+            {
+              "castType": "Intro",
+              "dmg": 20411.666666666668
+            },
+            {
+              "castType": "Basic",
+              "dmg": 355405.6666666667
+            },
+            {
+              "castType": "Skill",
+              "dmg": 21420
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 491176
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 546540
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 15920
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 61963.333333333336
+            },
+            {
+              "castType": "Skill",
+              "dmg": 19734.666666666668
+            },
+            {
+              "castType": "Basic",
+              "dmg": 184118.33333333334
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7184.333333333333
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18610
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 29553
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7068
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1820
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5631
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1105
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.133333333333334,
+          "Lynae": 6.733333333333333,
+          "Qingxiao": 13.133333333333333
+        },
+        "duration": 25
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Qingxiao",
+            "dmg": 6070191
+          },
+          {
+            "label": "Lynae",
+            "dmg": 1517010
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 193425
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 282096
+          }
+        ],
+        "units": {
+          "Qingxiao": [
+            {
+              "castType": "Liberation",
+              "dmg": 2087042
+            },
+            {
+              "castType": "Intro",
+              "dmg": 97949
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1407069
+            },
+            {
+              "castType": "Skill",
+              "dmg": 106710
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1839754
+            },
+            {
+              "castType": "Outro",
+              "dmg": 352975
+            },
+            {
+              "castType": "Echo",
+              "dmg": 178692
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 77517
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 302340
+            },
+            {
+              "castType": "Skill",
+              "dmg": 96292
+            },
+            {
+              "castType": "Basic",
+              "dmg": 912323
+            },
+            {
+              "castType": "Outro",
+              "dmg": 35828
+            },
+            {
+              "castType": "Echo",
+              "dmg": 92710
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 34858
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5820
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8435
+            },
+            {
+              "castType": "Echo",
+              "dmg": 26100
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 118212
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 25.866666666666667,
+          "Lynae": 33.666666666666664,
+          "Qingxiao": 60.46666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.328,
+      "peak": 1.432,
+      "reactionLoss": 0.012
+    }
+  }
+}

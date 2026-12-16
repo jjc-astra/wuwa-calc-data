@@ -1,0 +1,941 @@
+{
+  "format": 2,
+  "hash": "002559bcf44256ca",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Cartethyia",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Defiers Thorn",
+      "rank": 1,
+      "layout": "4 4 1 1 1",
+      "mainSet": "Windward Pilgrimage",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fleurdelys",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6840,
+        "percentHP": 85.6,
+        "flatAtk": 340,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Ciaccona",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Woodland Aria",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Gusts of Welkin",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Kelpie",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 30,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Shorekeeper",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Stellar Symphony",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "Healing Bonus",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6280,
+        "percentHP": 88.6,
+        "flatAtk": 350,
+        "percentAtk": 17.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 0,
+        "energyRegen": 78,
+        "healingBonus": 26.4,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 53221.237499999996,
+      "firstLoopDps": 57744.1237113402,
+      "avgLoopDps": 57418.273195876296,
+      "twoMinDps": 55155.825
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 1121423
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 241685
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 12523
+          },
+          {
+            "label": "System",
+            "dmg": 43602
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Echo",
+              "dmg": 20167
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23633
+            },
+            {
+              "castType": "Basic",
+              "dmg": 677580
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 52687
+            },
+            {
+              "castType": "Skill",
+              "dmg": 97022
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 250334
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Intro",
+              "dmg": 8679
+            },
+            {
+              "castType": "Basic",
+              "dmg": 60599
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12620
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 55474
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13696
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 90617
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 6392
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1400
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.333333333333333,
+          "Ciaccona": 6.316666666666666,
+          "Cartethyia": 15.016666666666667
+        },
+        "duration": 26.666666666666668
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 1049899
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 285439
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 32994
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          },
+          {
+            "label": "System",
+            "dmg": 59953
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Echo",
+              "dmg": 20167
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23633
+            },
+            {
+              "castType": "Basic",
+              "dmg": 677580
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 52687
+            },
+            {
+              "castType": "Skill",
+              "dmg": 97022
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 178810
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Liberation",
+              "dmg": 107924
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15246
+            },
+            {
+              "castType": "Basic",
+              "dmg": 70118
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14540
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 63915
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13696
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5161
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1330
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 805
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.583333333333333,
+          "Ciaccona": 6.316666666666666,
+          "Cartethyia": 14.966666666666667
+        },
+        "duration": 25.866666666666667
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 1085513
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 285395.6666666667
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 32994
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 21787.666666666668
+          },
+          {
+            "label": "System",
+            "dmg": 59529
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Echo",
+              "dmg": 20167
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23633
+            },
+            {
+              "castType": "Basic",
+              "dmg": 677580
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 48145
+            },
+            {
+              "castType": "Skill",
+              "dmg": 97022
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 218966
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Liberation",
+              "dmg": 107880.66666666667
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15246
+            },
+            {
+              "castType": "Basic",
+              "dmg": 70118
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14540
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 63915
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13696
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5161
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1330
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 805
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 4.583333333333333,
+          "Ciaccona": 6.316666666666666,
+          "Cartethyia": 14.966666666666667
+        },
+        "duration": 25.866666666666664
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Cartethyia",
+            "dmg": 4779842
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 1379919
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 144499
+          },
+          {
+            "label": "System",
+            "dmg": 249076
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
+          }
+        ],
+        "units": {
+          "Cartethyia": [
+            {
+              "castType": "Echo",
+              "dmg": 100835
+            },
+            {
+              "castType": "Intro",
+              "dmg": 118165
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3008166
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 197122
+            },
+            {
+              "castType": "Skill",
+              "dmg": 388088
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 967466
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Intro",
+              "dmg": 69663
+            },
+            {
+              "castType": "Basic",
+              "dmg": 341071
+            },
+            {
+              "castType": "Skill",
+              "dmg": 70780
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 311134
+            },
+            {
+              "castType": "Echo",
+              "dmg": 68480
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 518791
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Basic",
+              "dmg": 27036
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4620
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6475
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 86340
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 23.666666666666668,
+          "Ciaccona": 31.583333333333332,
+          "Cartethyia": 64.75
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 2.111,
+      "peak": 1.766,
+      "reactionLoss": 0.038
+    }
+  }
+}

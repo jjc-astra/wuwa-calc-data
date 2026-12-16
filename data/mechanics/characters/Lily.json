@@ -21,7 +21,7 @@
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 26,
     "actionDuration": 24,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -51,7 +51,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 76,
     "actionDuration": 44,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -83,7 +83,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 40,
     "actionDuration": 36,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -114,7 +114,7 @@
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 58,
     "actionDuration": 72,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -150,7 +150,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 46,
     "actionDuration": 56,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -202,7 +202,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 60,
     "actionDuration": 40,
     "cooldown": 13,
     "swapTiming": "@Default.SwapTime",
@@ -250,7 +250,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 60,
     "actionDuration": 40,
     "cooldown": 13,
     "swapTiming": "@Default.SwapTime",
@@ -308,7 +308,7 @@
         "priority": "@Default.HeavyPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 15,
     "actionDuration": 312,
     "freezeTime": 56,
     "freezeStart": 1,
@@ -377,7 +377,7 @@
         "priority": "@Default.HeavyPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 15,
     "actionDuration": 264,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
@@ -472,7 +472,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 341,
     "actionDuration": 98,
     "swapTiming": 46,
     "damageTimeframe": {
@@ -504,7 +504,7 @@
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 60,
     "actionDuration": 43,
     "swapTiming": 16,
     "damageTimeframe": {
@@ -606,7 +606,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 3000,
     "actionDuration": 302,
     "cooldown": 25,
     "freezeTime": 302,
@@ -782,7 +782,7 @@
     ],
     "hitMults": ["54.36%", "54.36%", "54.36%", "54.36%"],
     "priority": "@Default.IntroPriority",
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 76,
     "actionDuration": 44,
     "swapTiming": 44,
     "motionStop": 44,
@@ -846,7 +846,7 @@
         "priority": "@Default.BasicPriority"
       }
     ],
-    "comboWindow": "@Default.ComboWindow",
+    "comboWindow": 28,
     "actionDuration": 82,
     "swapTiming": 81,
     "motionStop": 82,

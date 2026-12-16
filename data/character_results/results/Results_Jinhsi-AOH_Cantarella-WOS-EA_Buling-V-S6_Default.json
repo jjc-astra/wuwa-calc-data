@@ -1,0 +1,900 @@
+{
+  "format": 2,
+  "hash": "241bfd369598ea1b",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Jinhsi",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Ages of Harvest",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Celestial Light",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Jue",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 50.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 17.2,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Cantarella",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Whispers of Sirens",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Empyrean Anthem",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 60,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Buling",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Variation",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 60,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 39735.24930747922,
+      "firstLoopDps": 43794.91655969191,
+      "avgLoopDps": 43460.70603337612,
+      "twoMinDps": 41039.125
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 621311
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 232747
+          },
+          {
+            "label": "Buling",
+            "dmg": 23392
+          },
+          {
+            "label": "System",
+            "dmg": 16157
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Intro",
+              "dmg": 24151
+            },
+            {
+              "castType": "Skill",
+              "dmg": 507353
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 78373
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11434
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Intro",
+              "dmg": 6516
+            },
+            {
+              "castType": "Skill",
+              "dmg": 20509
+            },
+            {
+              "castType": "Echo",
+              "dmg": 12426
+            },
+            {
+              "castType": "Basic",
+              "dmg": 188032
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5264
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Basic",
+              "dmg": 5000
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1747
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1713
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 14932
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 4.7,
+          "Jinhsi": 12.083333333333334,
+          "Cantarella": 7.283333333333333
+        },
+        "duration": 24.066666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 762218
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 244641
+          },
+          {
+            "label": "Buling",
+            "dmg": 33013
+          },
+          {
+            "label": "System",
+            "dmg": 34648
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Skill",
+              "dmg": 634444
+            },
+            {
+              "castType": "Intro",
+              "dmg": 25856
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 90284
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11634
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Basic",
+              "dmg": 198786
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7048
+            },
+            {
+              "castType": "Skill",
+              "dmg": 21117
+            },
+            {
+              "castType": "Echo",
+              "dmg": 12426
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5264
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Liberation",
+              "dmg": 20560
+            },
+            {
+              "castType": "Intro",
+              "dmg": 2520
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5300
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2663
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1970
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 5.25,
+          "Jinhsi": 13.083333333333334,
+          "Cantarella": 7.633333333333334
+        },
+        "duration": 25.966666666666665
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 759432.6666666666
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 243837.66666666666
+          },
+          {
+            "label": "Buling",
+            "dmg": 32291.666666666668
+          },
+          {
+            "label": "System",
+            "dmg": 30279.666666666668
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Skill",
+              "dmg": 631658.6666666666
+            },
+            {
+              "castType": "Intro",
+              "dmg": 25856
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 90284
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11634
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Basic",
+              "dmg": 198185.33333333334
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7048
+            },
+            {
+              "castType": "Skill",
+              "dmg": 20914.333333333332
+            },
+            {
+              "castType": "Echo",
+              "dmg": 12426
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5264
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Liberation",
+              "dmg": 19885.333333333332
+            },
+            {
+              "castType": "Intro",
+              "dmg": 2520
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5300
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2616.3333333333335
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1970
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 5.25,
+          "Jinhsi": 13.083333333333334,
+          "Cantarella": 7.633333333333333
+        },
+        "duration": 25.96666666666667
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Jinhsi",
+            "dmg": 3254527
+          },
+          {
+            "label": "Cantarella",
+            "dmg": 1076174
+          },
+          {
+            "label": "Buling",
+            "dmg": 150265
+          },
+          {
+            "label": "System",
+            "dmg": 130289
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 313440
+          }
+        ],
+        "units": {
+          "Jinhsi": [
+            {
+              "castType": "Intro",
+              "dmg": 114647
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2642401
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 439509
+            },
+            {
+              "castType": "Echo",
+              "dmg": 57970
+            }
+          ],
+          "Cantarella": [
+            {
+              "castType": "Intro",
+              "dmg": 34708
+            },
+            {
+              "castType": "Skill",
+              "dmg": 104065
+            },
+            {
+              "castType": "Echo",
+              "dmg": 62130
+            },
+            {
+              "castType": "Basic",
+              "dmg": 848951
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 26320
+            }
+          ],
+          "Buling": [
+            {
+              "castType": "Basic",
+              "dmg": 26200
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12189
+            },
+            {
+              "castType": "Echo",
+              "dmg": 9593
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 92203
+            },
+            {
+              "castType": "Intro",
+              "dmg": 10080
+            }
+          ]
+        },
+        "fieldTime": {
+          "Buling": 25.7,
+          "Jinhsi": 58.666666666666664,
+          "Cantarella": 35.63333333333333
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Outro: Temporal Bender (Unison): Combo requirement not met for Outro: Temporal Bender (Unison).",
+        "Delusive Dive: Stance mismatch: Requires Grounded, but character is Midair."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.726,
+      "peak": 1.687,
+      "reactionLoss": 0.004
+    }
+  }
+}

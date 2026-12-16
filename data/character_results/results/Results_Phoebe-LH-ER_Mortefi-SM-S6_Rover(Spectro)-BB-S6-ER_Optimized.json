@@ -1,0 +1,960 @@
+{
+  "format": 2,
+  "hash": "a9fd22cf4c0d9d2e",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Phoebe",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Luminous Hymn",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Eternal Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "NM Mourning Aix",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Mortefi",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Static Mist",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Moonlit Clouds",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Rover (Spectro)",
+      "sequence": 6,
+      "mode": "None",
+      "weapon": "Blazing Brilliance",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Eternal Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Impermanence Heron",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 39661.95950359242,
+      "firstLoopDps": 46624.26861702128,
+      "avgLoopDps": 46705.044404973356,
+      "twoMinDps": 44608.075
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 631827
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 99938
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 187359
+          },
+          {
+            "label": "System",
+            "dmg": 30229
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Intro",
+              "dmg": 10493
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7275
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27501
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 384981
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 98661
+            },
+            {
+              "castType": "Basic",
+              "dmg": 102916
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Basic",
+              "dmg": 31902
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15683
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 41941
+            },
+            {
+              "castType": "Intro",
+              "dmg": 4686
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5726
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Basic",
+              "dmg": 18813
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 18915
+            },
+            {
+              "castType": "Skill",
+              "dmg": 79533
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 61924
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8174
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 6.083333333333333,
+          "Mortefi": 8.5,
+          "Phoebe": 10.933333333333334
+        },
+        "duration": 25.516666666666666
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 761461
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 108197
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 184029
+          },
+          {
+            "label": "System",
+            "dmg": 52340
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Outro",
+              "dmg": 129239
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11143
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7020
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27501
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 384981
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 98661
+            },
+            {
+              "castType": "Basic",
+              "dmg": 102916
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Liberation",
+              "dmg": 48359
+            },
+            {
+              "castType": "Basic",
+              "dmg": 33244
+            },
+            {
+              "castType": "Skill",
+              "dmg": 16182
+            },
+            {
+              "castType": "Intro",
+              "dmg": 4686
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5726
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Intro",
+              "dmg": 9249
+            },
+            {
+              "castType": "Skill",
+              "dmg": 82092
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11403
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 11187
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 61924
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8174
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 5.483333333333333,
+          "Mortefi": 8.5,
+          "Phoebe": 11.083333333333334
+        },
+        "duration": 25.066666666666666
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 761461
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 108146
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 184029
+          },
+          {
+            "label": "System",
+            "dmg": 52340
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Outro",
+              "dmg": 129239
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11143
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7020
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27501
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 384981
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 98661
+            },
+            {
+              "castType": "Basic",
+              "dmg": 102916
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Liberation",
+              "dmg": 48359
+            },
+            {
+              "castType": "Basic",
+              "dmg": 33193
+            },
+            {
+              "castType": "Skill",
+              "dmg": 16182
+            },
+            {
+              "castType": "Intro",
+              "dmg": 4686
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5726
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Intro",
+              "dmg": 9249
+            },
+            {
+              "castType": "Skill",
+              "dmg": 82092
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11403
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 11187
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 61924
+            },
+            {
+              "castType": "Echo",
+              "dmg": 8174
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 5.483333333333333,
+          "Mortefi": 8.5,
+          "Phoebe": 11.03888888888889
+        },
+        "duration": 25.022222222222222
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Phoebe",
+            "dmg": 3367176
+          },
+          {
+            "label": "Mortefi",
+            "dmg": 518859
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 923475
+          },
+          {
+            "label": "System",
+            "dmg": 230019
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 313440
+          }
+        ],
+        "units": {
+          "Phoebe": [
+            {
+              "castType": "Intro",
+              "dmg": 55065
+            },
+            {
+              "castType": "Skill",
+              "dmg": 35355
+            },
+            {
+              "castType": "Echo",
+              "dmg": 137505
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1683435
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 493305
+            },
+            {
+              "castType": "Basic",
+              "dmg": 445555
+            },
+            {
+              "castType": "Outro",
+              "dmg": 516956
+            }
+          ],
+          "Mortefi": [
+            {
+              "castType": "Basic",
+              "dmg": 164674
+            },
+            {
+              "castType": "Skill",
+              "dmg": 80411
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 221714
+            },
+            {
+              "castType": "Intro",
+              "dmg": 23430
+            },
+            {
+              "castType": "Echo",
+              "dmg": 28630
+            }
+          ],
+          "Rover (Spectro)": [
+            {
+              "castType": "Basic",
+              "dmg": 64425
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 63663
+            },
+            {
+              "castType": "Skill",
+              "dmg": 407901
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 309620
+            },
+            {
+              "castType": "Echo",
+              "dmg": 40870
+            },
+            {
+              "castType": "Intro",
+              "dmg": 36996
+            }
+          ]
+        },
+        "fieldTime": {
+          "Rover (Spectro)": 28.016666666666666,
+          "Mortefi": 42.5,
+          "Phoebe": 49.483333333333334
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Basic Attack 4: Combo requirement not met for Basic Attack 4.",
+        "Chamuel's Star 2: Combo requirement not met for Chamuel's Star 2."
+      ]
+    },
+    "difficulty": {
+      "stars": 2.456,
+      "peak": 1.781,
+      "reactionLoss": 0.037
+    }
+  }
+}

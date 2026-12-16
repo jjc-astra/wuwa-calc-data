@@ -1,0 +1,895 @@
+{
+  "format": 2,
+  "hash": "87aeab275ee1b429",
+  "build": "default",
+  "rotationType": "linear",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Luuk",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Daybreakers Spine",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rite of Gilded Revelation",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Twin Nova - Nebulous Cannon",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 60,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Denia",
+      "sequence": 0,
+      "mode": "mode2",
+      "weapon": "Forged Dwarf Star",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Reel of Spliced Memories",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lioness of Glory",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 75,
+        "energyRegen": 27.599999999999998,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Mornye",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Starfield Calibrator",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Halo of Starry Radiance",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Reactor Husk",
+      "echoes": [
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "DEF %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 0,
+        "flatDef": 0,
+        "percentDef": 132.3,
+        "critRate": 15,
+        "critDamage": 75,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 30,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 73286.85606060606,
+      "firstLoopDps": 83460.12,
+      "avgLoopDps": 87666.13333333333,
+      "twoMinDps": 81031.35
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Luuk",
+            "dmg": 1387999
+          },
+          {
+            "label": "Denia",
+            "dmg": 299993
+          },
+          {
+            "label": "Mornye",
+            "dmg": 52449
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 194332
+          }
+        ],
+        "units": {
+          "Luuk": [
+            {
+              "castType": "Basic",
+              "dmg": 1319876
+            },
+            {
+              "castType": "Skill",
+              "dmg": 45559
+            },
+            {
+              "castType": "Intro",
+              "dmg": 22564
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Intro",
+              "dmg": 5494
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7367
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6886
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 263586
+            },
+            {
+              "castType": "Echo",
+              "dmg": 16660
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 3589
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3098
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 40589
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1320
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3853
+            }
+          ]
+        },
+        "fieldTime": {
+          "Luuk": 14.583333333333334,
+          "Mornye": 7.116666666666666,
+          "Denia": 4.7
+        },
+        "duration": 26.4
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Luuk",
+            "dmg": 1507452
+          },
+          {
+            "label": "Denia",
+            "dmg": 385402
+          },
+          {
+            "label": "Mornye",
+            "dmg": 80811
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 112838
+          }
+        ],
+        "units": {
+          "Luuk": [
+            {
+              "castType": "Outro",
+              "dmg": 71665
+            },
+            {
+              "castType": "Skill",
+              "dmg": 28838
+            },
+            {
+              "castType": "Intro",
+              "dmg": 25177
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1381772
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Liberation",
+              "dmg": 344958
+            },
+            {
+              "castType": "Intro",
+              "dmg": 6928
+            },
+            {
+              "castType": "Basic",
+              "dmg": 8477
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6919
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18120
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 3166
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 64656
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3816
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1896
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3086
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4191
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.183333333333334,
+          "Denia": 5.433333333333334,
+          "Luuk": 14.383333333333333
+        },
+        "duration": 25
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Luuk",
+            "dmg": 1579622.3333333333
+          },
+          {
+            "label": "Denia",
+            "dmg": 413489.6666666667
+          },
+          {
+            "label": "Mornye",
+            "dmg": 85703.33333333333
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 112838
+          }
+        ],
+        "units": {
+          "Luuk": [
+            {
+              "castType": "Outro",
+              "dmg": 69562
+            },
+            {
+              "castType": "Skill",
+              "dmg": 27991.666666666668
+            },
+            {
+              "castType": "Intro",
+              "dmg": 27206.333333333332
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1454862.3333333333
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Liberation",
+              "dmg": 369788
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7486.666666666667
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9159.666666666666
+            },
+            {
+              "castType": "Skill",
+              "dmg": 7476.666666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19578.666666666668
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Intro",
+              "dmg": 2864.3333333333335
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 69316.33333333333
+            },
+            {
+              "castType": "Basic",
+              "dmg": 3609.3333333333335
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2050.6666666666665
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 3334.3333333333335
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4528.333333333333
+            }
+          ]
+        },
+        "fieldTime": {
+          "Mornye": 5.183333333333334,
+          "Denia": 5.433333333333334,
+          "Luuk": 14.383333333333333
+        },
+        "duration": 25
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Luuk",
+            "dmg": 6710034
+          },
+          {
+            "label": "Denia",
+            "dmg": 1967169
+          },
+          {
+            "label": "Mornye",
+            "dmg": 400875
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 645684
+          }
+        ],
+        "units": {
+          "Luuk": [
+            {
+              "castType": "Basic",
+              "dmg": 6138865
+            },
+            {
+              "castType": "Skill",
+              "dmg": 158093
+            },
+            {
+              "castType": "Intro",
+              "dmg": 133418
+            },
+            {
+              "castType": "Outro",
+              "dmg": 279658
+            }
+          ],
+          "Denia": [
+            {
+              "castType": "Intro",
+              "dmg": 35999
+            },
+            {
+              "castType": "Basic",
+              "dmg": 44688
+            },
+            {
+              "castType": "Skill",
+              "dmg": 37350
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1752698
+            },
+            {
+              "castType": "Echo",
+              "dmg": 96434
+            }
+          ],
+          "Mornye": [
+            {
+              "castType": "Basic",
+              "dmg": 18049
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 16684
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 322758
+            },
+            {
+              "castType": "Skill",
+              "dmg": 9676
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22304
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11404
+            }
+          ]
+        },
+        "fieldTime": {
+          "Luuk": 65.71666666666667,
+          "Mornye": 27.85,
+          "Denia": 26.433333333333334
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": [
+        "Golden Reflux: Combo requirement not met for Golden Reflux."
+      ]
+    },
+    "difficulty": {
+      "stars": 1.894,
+      "peak": 1.626,
+      "reactionLoss": 0.003
+    }
+  }
+}

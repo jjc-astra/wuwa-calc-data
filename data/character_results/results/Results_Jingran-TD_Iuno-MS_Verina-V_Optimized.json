@@ -1,0 +1,881 @@
+{
+  "format": 2,
+  "hash": "9c7dd2a687d51ff2",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "ChemCalcs",
+  "team": [
+    {
+      "index": 0,
+      "character": "Jingran",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Thousandfold Deliverance",
+      "rank": 1,
+      "layout": "4 4 1 1 1",
+      "mainSet": "Lamp of Nether Road",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Rustfire Chassis",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6840,
+        "percentHP": 85.6,
+        "flatAtk": 340,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 163,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 17.2,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Iuno",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Moongazers Sigil",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Crown of Valor",
+      "subSet": "Sierra Gale",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Lady of the Sea",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 60,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Verina",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Variation",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Spectro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 44.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 30,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 82878.87640449438,
+      "firstLoopDps": 86058.54043392504,
+      "avgLoopDps": 86058.54043392505,
+      "twoMinDps": 83677.43333333333
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 1476945
+          },
+          {
+            "label": "Iuno",
+            "dmg": 538154
+          },
+          {
+            "label": "Verina",
+            "dmg": 12142
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Echo",
+              "dmg": 20117
+            },
+            {
+              "castType": "Intro",
+              "dmg": 19664
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1368749
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10398
+            },
+            {
+              "castType": "Skill",
+              "dmg": 58017
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Intro",
+              "dmg": 9749
+            },
+            {
+              "castType": "Skill",
+              "dmg": 27088
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19107
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 476209
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6001
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 4217
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 4740
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3185
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 3.183333333333333,
+          "Iuno": 9.116666666666667,
+          "Jingran": 12.916666666666666
+        },
+        "duration": 25.216666666666665
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 1551682
+          },
+          {
+            "label": "Iuno",
+            "dmg": 553738
+          },
+          {
+            "label": "Verina",
+            "dmg": 13476
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Outro",
+              "dmg": 57873
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20117
+            },
+            {
+              "castType": "Intro",
+              "dmg": 19664
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1385613
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10398
+            },
+            {
+              "castType": "Skill",
+              "dmg": 58017
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Intro",
+              "dmg": 19690
+            },
+            {
+              "castType": "Skill",
+              "dmg": 20558
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23525
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 483964
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6001
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 5043
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5248
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3185
+            }
+          ]
+        },
+        "fieldTime": {
+          "Iuno": 9.25,
+          "Verina": 3.183333333333333,
+          "Jingran": 12.916666666666666
+        },
+        "duration": 25.35
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 1551682
+          },
+          {
+            "label": "Iuno",
+            "dmg": 553738
+          },
+          {
+            "label": "Verina",
+            "dmg": 13476
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Outro",
+              "dmg": 57873
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20117
+            },
+            {
+              "castType": "Intro",
+              "dmg": 19664
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1385613
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10398
+            },
+            {
+              "castType": "Skill",
+              "dmg": 58017
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Intro",
+              "dmg": 19690
+            },
+            {
+              "castType": "Skill",
+              "dmg": 20558
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23525
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 483964
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6001
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 5043
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5248
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3185
+            }
+          ]
+        },
+        "fieldTime": {
+          "Iuno": 9.25,
+          "Verina": 3.1833333333333336,
+          "Jingran": 12.916666666666666
+        },
+        "duration": 25.349999999999998
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Jingran",
+            "dmg": 6908700
+          },
+          {
+            "label": "Iuno",
+            "dmg": 2753106
+          },
+          {
+            "label": "Verina",
+            "dmg": 66046
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 313440
+          }
+        ],
+        "units": {
+          "Jingran": [
+            {
+              "castType": "Echo",
+              "dmg": 100585
+            },
+            {
+              "castType": "Intro",
+              "dmg": 98320
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 6194245
+            },
+            {
+              "castType": "Basic",
+              "dmg": 51990
+            },
+            {
+              "castType": "Skill",
+              "dmg": 232068
+            },
+            {
+              "castType": "Outro",
+              "dmg": 231492
+            }
+          ],
+          "Iuno": [
+            {
+              "castType": "Intro",
+              "dmg": 88509
+            },
+            {
+              "castType": "Skill",
+              "dmg": 109320
+            },
+            {
+              "castType": "Echo",
+              "dmg": 113207
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 2412065
+            },
+            {
+              "castType": "Outro",
+              "dmg": 30005
+            }
+          ],
+          "Verina": [
+            {
+              "castType": "Basic",
+              "dmg": 24389
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 25732
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15925
+            }
+          ]
+        },
+        "fieldTime": {
+          "Verina": 15.916666666666666,
+          "Iuno": 46.11666666666667,
+          "Jingran": 57.96666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 1.918,
+      "peak": 1.665,
+      "reactionLoss": 0.036
+    }
+  }
+}

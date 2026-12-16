@@ -1,0 +1,612 @@
+{
+  "Mortefi_Basic Attack 1": {
+    "name": "Basic Attack 1",
+    "category": "Basic Attack",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Move.IsNextInCombo)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.86],
+      "concerto": [2.77],
+      "tune": [0.28],
+      "forte1": [5]
+    },
+    "cancelTimings": [
+      {
+        "time": 12
+      }
+    ],
+    "hitMults": ["48.30%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboWindow": 30,
+    "actionDuration": 21,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 12,
+      "end": 12
+    }
+  },
+  "Mortefi_Basic Attack 2": {
+    "name": "Basic Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Basic Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.73, 0.73],
+      "concerto": [2.34, 2.34],
+      "tune": [0.236, 0.236],
+      "forte1": [5, 5]
+    },
+    "cancelTimings": [
+      {
+        "time": 18
+      }
+    ],
+    "hitMults": ["40.78%", "40.78%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 1,
+    "comboWindow": 33,
+    "actionDuration": 35,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 10,
+      "end": 18
+    }
+  },
+  "Mortefi_Basic Attack 3": {
+    "name": "Basic Attack 3",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Basic Attack 2))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [1.92],
+      "concerto": [6.16],
+      "tune": [0.616],
+      "forte1": [10]
+    },
+    "cancelTimings": [
+      {
+        "time": 24
+      }
+    ],
+    "hitMults": ["107.30%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 2,
+    "comboWindow": 41,
+    "actionDuration": 40,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 24,
+      "end": 24
+    }
+  },
+  "Mortefi_Basic Attack 4": {
+    "name": "Basic Attack 4",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Basic Attack 3))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.37, 0.37, 0.37, 0.37, 2.28],
+      "concerto": [1.2, 1.2, 1.2, 1.2, 7.29],
+      "tune": [0.12, 0.12, 0.12, 0.12, 0.728],
+      "forte1": [2, 2, 2, 2, 17]
+    },
+    "cancelTimings": [
+      {
+        "time": 54
+      }
+    ],
+    "hitMults": ["21.02%", "21.02%", "21.02%", "21.02%", "126.93%"],
+    "input": "Basic",
+    "stanceReq": "Grounded",
+    "priority": "@Default.BasicPriority",
+    "comboOrder": 3,
+    "comboWindow": 0,
+    "actionDuration": 91,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 18,
+      "end": 54
+    },
+    "hitFrames": [24, 30, 36]
+  },
+  "Mortefi_Mid-air Attack 1": {
+    "name": "Mid-air Attack 1",
+    "category": "Basic Attack",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.41],
+      "concerto": [1],
+      "tune": [0.136],
+      "forte1": [2]
+    },
+    "hitMults": ["23.25%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority - 2",
+    "comboWindow": 0,
+    "actionDuration": 11,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 0
+    }
+  },
+  "Mortefi_Mid-air Attack 2": {
+    "name": "Mid-air Attack 2",
+    "category": "Basic Attack",
+    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Mid-air Attack 1))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitResources": {
+      "energy": [0.41],
+      "concerto": [1],
+      "tune": [0.136],
+      "forte1": [2]
+    },
+    "hitMults": ["23.25%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "priority": "@Default.BasicPriority - 2",
+    "comboOrder": 1,
+    "comboWindow": 0,
+    "actionDuration": 11,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 0,
+      "end": 0
+    },
+    "stanceResult": "Grounded"
+  },
+  "Mortefi_Passionate Variation": {
+    "name": "Passionate Variation",
+    "category": "Resonance Skill",
+    "triggerRule": "IF (@Self.Annoyance < 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "castResources": {
+      "concerto": 18
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.72],
+      "forte1": [40]
+    },
+    "cancelTimings": [
+      {
+        "time": 16
+      },
+      {
+        "time": 22,
+        "triggerRule": "OnCast[Self, @Mortefi(Fury Fugue)]"
+      }
+    ],
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mortefi_Passionate Variation",
+        "label": "Passionate Variation",
+        "target": "@Self",
+        "duration": 5,
+        "maxStacks": 1
+      },
+      {
+        "type": "buff",
+        "name": "Mortefi_Harmonic Control",
+        "label": "Harmonic Control",
+        "target": "@Self",
+        "duration": 8,
+        "stat": "DMG Bonus",
+        "value": "25%",
+        "maxStacks": 1,
+        "applyTo": ["@Mortefi(Fury Fugue)"]
+      }
+    ],
+    "hitMults": ["208.76%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 22,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": 0,
+    "actionDuration": 46,
+    "cooldown": 14,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 16,
+      "end": 16
+    }
+  },
+  "Mortefi_Fury Fugue": {
+    "name": "Fury Fugue",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.Annoyance >= 100)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
+    "castResources": {
+      "concerto": 18,
+      "forte1": -100
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.8]
+    },
+    "cancelTimings": [
+      {
+        "time": 20
+      }
+    ],
+    "hitMults": ["326.05%"],
+    "input": "Skill",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 41,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "comboWindow": 0,
+    "actionDuration": 67,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 20,
+      "end": 20
+    }
+  },
+  "Mortefi_Annoyance (Passionate Variation)": {
+    "name": "Annoyance (Passionate Variation)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Basic] IF (@Self.HasBuff(@Mortefi(Passionate Variation)))",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": 7
+      }
+    ]
+  },
+  "Mortefi_Violent Finale": {
+    "name": "Violent Finale",
+    "category": "Resonance Liberation",
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Liberation"],
+    "castResources": {
+      "energy": -125,
+      "concerto": 20
+    },
+    "hitResources": {
+      "tune": [9.6]
+    },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Mortefi_Rhythmic Vibrato",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buff",
+        "name": "Mortefi_Burning Rhapsody",
+        "label": "Burning Rhapsody",
+        "target": "@Self",
+        "duration": "(@Self.Sequence >= 4 ? 17 : 10)",
+        "maxStacks": 1
+      }
+    ],
+    "hitMults": ["159.05%"],
+    "input": "Liberation",
+    "priority": "@Default.LibPriority",
+    "comboWindow": 0,
+    "actionDuration": 120,
+    "cooldown": 20,
+    "freezeTime": 120,
+    "swapTiming": 120,
+    "motionStop": 64,
+    "damageTimeframe": {
+      "start": 62,
+      "end": 62
+    }
+  },
+  "Mortefi_Marcato Cue (Basic)": {
+    "name": "Marcato Cue (Basic)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Basic] IF ((@Self.HasBuff(@Mortefi(Burning Rhapsody)) && @Hit.OnField) && @Self.Cooldown(Marcato) <= 0)",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Marcato",
+        "target": "@Self",
+        "value": 0.35
+      },
+      {
+        "type": "tracker",
+        "name": "Mortefi_Marcato Cue Basic",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Mortefi_Marcato": {
+    "name": "Marcato",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Mortefi_Marcato Cue Basic]",
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Fusion", "Liberation", "Coordinated"],
+    "hitMults": ["31.81%"],
+    "damageTimeframe": {
+      "start": 32,
+      "end": 32
+    }
+  },
+  "Mortefi_Marcato Cue (Heavy)": {
+    "name": "Marcato Cue (Heavy)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Heavy] IF ((@Self.HasBuff(@Mortefi(Burning Rhapsody)) && @Hit.OnField) && @Self.Cooldown(Marcato) <= 0)",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Marcato",
+        "target": "@Self",
+        "value": 0.35
+      },
+      {
+        "type": "tracker",
+        "name": "Mortefi_Marcato Cue Heavy",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Mortefi_Marcato (Heavy)": {
+    "name": "Marcato (Heavy)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Mortefi_Marcato Cue Heavy]",
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Fusion", "Liberation", "Coordinated"],
+    "hitMults": ["31.81%", "31.81%"],
+    "damageTimeframe": {
+      "start": 32,
+      "end": 32
+    }
+  },
+  "Mortefi_Marcato Cue (Skill)": {
+    "name": "Marcato Cue (Skill)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnCast[Skill] IF ((@Self.Sequence >= 1 && @Self.HasBuff(@Mortefi(Burning Rhapsody))) && @Self.Cooldown(Marcato) <= 0)",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Marcato",
+        "target": "@Self",
+        "value": 0.35
+      },
+      {
+        "type": "tracker",
+        "name": "Mortefi_Marcato Cue Skill",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Mortefi_Marcato (Skill)": {
+    "name": "Marcato (Skill)",
+    "category": "Resonance Liberation",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Mortefi_Marcato Cue Skill]",
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Fusion", "Liberation", "Coordinated"],
+    "hitMults": ["31.81%", "31.81%"],
+    "damageTimeframe": {
+      "start": 32,
+      "end": 32
+    }
+  },
+  "Mortefi_Rhythmic Vibrato": {
+    "name": "Rhythmic Vibrato",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "AfterHit[Self, Coordinated] IF (@Self.HasBuff(@Mortefi(Burning Rhapsody)))",
+    "cooldown": 0.35,
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mortefi_Rhythmic Vibrato",
+        "label": "Rhythmic Vibrato",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "1.5%",
+        "maxStacks": 50,
+        "applyTo": ["@Mortefi(Marcato)", "@Mortefi(Marcato (Heavy))", "@Mortefi(Marcato (Skill))", "@Mortefi(Marcato (Funerary Quartet))"]
+      }
+    ]
+  },
+  "Mortefi_Rhythmic Vibrato (End)": {
+    "name": "Rhythmic Vibrato (End)",
+    "category": "Inherent Skill",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Mortefi_Burning Rhapsody]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Mortefi_Rhythmic Vibrato",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Mortefi_Intro: Dissonance": {
+    "name": "Intro: Dissonance",
+    "category": "Intro",
+    "isSwapInDefault": true,
+    "outroBuffStart": 50,
+    "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
+    "castResources": {
+      "concerto": 10
+    },
+    "hitResources": {
+      "energy": [10],
+      "tune": [0.8],
+      "forte1": [60]
+    },
+    "cancelTimings": [
+      {
+        "time": 44
+      }
+    ],
+    "hitMults": ["168.99%"],
+    "priority": "@Default.IntroPriority",
+    "comboWindow": 0,
+    "actionDuration": 90,
+    "swapTiming": 90,
+    "motionStop": 49,
+    "damageTimeframe": {
+      "start": 44,
+      "end": 44
+    }
+  },
+  "Mortefi_Outro: Rage Transposition": {
+    "name": "Outro: Rage Transposition",
+    "category": "Outro",
+    "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
+    "castTypes": ["Outro"],
+    "castResources": {
+      "concerto": -100
+    },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mortefi_Rage Transposition",
+        "label": "Rage Transposition",
+        "target": "@Next",
+        "duration": 14,
+        "stat": "Heavy DMG Amp",
+        "value": "38%",
+        "removeOnSwap": true,
+        "startsOnIntro": true
+      }
+    ],
+    "priority": "@Default.OutroPriority",
+    "actionDuration": 0
+  },
+  "Mortefi_Sequence 2: Hypocritical Hymn": {
+    "name": "Sequence 2: Hypocritical Hymn",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, Echo] IF (@Self.Sequence >= 2)",
+    "cooldown": 20,
+    "effects": [
+      {
+        "type": "resource",
+        "name": "energy",
+        "value": 10
+      }
+    ]
+  },
+  "Mortefi_Sequence 3: Flaming Recitativo": {
+    "name": "Sequence 3: Flaming Recitativo",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ALWAYS IF (@Self.Sequence >= 3 && @Self.HasBuff(@Mortefi(Burning Rhapsody)))",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mortefi_S3 Crit DMG",
+        "label": "Flaming Recitativo",
+        "duration": "@Default.PermanentDuration",
+        "stat": "CR DMG",
+        "value": "30%",
+        "applyTo": ["@Mortefi(Marcato)", "@Mortefi(Marcato (Heavy))", "@Mortefi(Marcato (Skill))", "@Mortefi(Marcato (Funerary Quartet))"]
+      }
+    ]
+  },
+  "Mortefi_Marcato (Funerary Quartet) (Trigger)": {
+    "name": "Marcato (Funerary Quartet) (Trigger)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Mortefi(Passionate Variation)], AfterHit(1)[@Mortefi(Fury Fugue)]) IF (@Self.Sequence >= 5)",
+    "cooldown": 0.5,
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Mortefi_Marcato (Funerary Quartet) Trigger",
+        "action": "add",
+        "value": 1
+      }
+    ]
+  },
+  "Mortefi_Marcato (Funerary Quartet)": {
+    "name": "Marcato (Funerary Quartet)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnTrackerAdd[Mortefi_Marcato (Funerary Quartet) Trigger]",
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Fusion", "Liberation", "Coordinated"],
+    "hitMults": ["31.81%", "31.81%", "31.81%", "31.81%"],
+    "damageTimeframe": {
+      "start": 39,
+      "end": 45
+    }
+  },
+  "Mortefi_Sequence 5: Funerary Quartet": {
+    "name": "Sequence 5: Funerary Quartet",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "IF (@Self.Sequence >= 5)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mortefi_S5 Marcato",
+        "label": "Funerary Quartet",
+        "duration": "@Default.PermanentDuration",
+        "stat": "DMG Bonus",
+        "value": "-50%",
+        "applyTo": ["@Mortefi(Marcato (Funerary Quartet))"]
+      }
+    ]
+  },
+  "Mortefi_Sequence 6: Apoplectic Instrumental": {
+    "name": "Sequence 6: Apoplectic Instrumental",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Mortefi(Violent Finale)] IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mortefi_S6 ATK",
+        "label": "Apoplectic Instrumental",
+        "target": "@Team",
+        "duration": 20,
+        "stat": "ATK %",
+        "value": "20%",
+        "maxStacks": 1
+      }
+    ]
+  }
+}
