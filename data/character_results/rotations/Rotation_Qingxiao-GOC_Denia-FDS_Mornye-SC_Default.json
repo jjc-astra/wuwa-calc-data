@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "0eced26a48ef94d3",
+  "hash": "9d3ade8d35ba8a06",
   "rotation": [
     {
       "unit": "Qingxiao",
@@ -74,17 +74,17 @@
     },
     {
       "unit": "Denia",
-      "action": "System_Tune Break",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Denia",
       "action": "Denia_Stagecraft Form Stage 4",
       "timing": "Auto"
     },
     {
       "unit": "Denia",
       "action": "Denia_Phantom Bubble",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Denia",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -219,12 +219,12 @@
     },
     {
       "unit": "Qingxiao",
-      "action": "System_Tune Break",
+      "action": "Qingxiao_Stringblade 2",
       "timing": "Auto"
     },
     {
       "unit": "Qingxiao",
-      "action": "Qingxiao_Stringblade 2",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -473,6 +473,10 @@
           "mainStat": "CR Rate",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -487,10 +491,6 @@
             {
               "name": "ATK",
               "value": 40
-            },
-            {
-              "name": "HP %",
-              "value": 8.6
             }
           ]
         },
@@ -498,6 +498,10 @@
           "mainStat": "Aero DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -510,12 +514,8 @@
               "value": 8.6
             },
             {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "N/A",
-              "value": ""
+              "name": "HP %",
+              "value": 8.6
             }
           ]
         },
@@ -598,13 +598,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 83.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 0,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -637,30 +637,9 @@
           "mainStat": "CR Rate",
           "substats": [
             {
-              "name": "CR DMG",
-              "value": 15
+              "name": "ER %",
+              "value": 9.2
             },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "Lib DMG",
-              "value": 8.6
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            }
-          ]
-        },
-        {
-          "mainStat": "Fusion DMG",
-          "substats": [
             {
               "name": "CR DMG",
               "value": 15
@@ -676,10 +655,31 @@
             {
               "name": "ATK %",
               "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "ATK",
-              "value": 40
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
             }
           ]
         },
@@ -693,14 +693,14 @@
             {
               "name": "CR Rate",
               "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
             },
             {
               "name": "HP %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -762,13 +762,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 0,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -801,30 +801,9 @@
           "mainStat": "DEF %",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "ER %",
+              "value": 9.2
             },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "DEF %",
-              "value": 10.9
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "Fusion DMG",
-          "substats": [
             {
               "name": "CR Rate",
               "value": 7.5
@@ -840,6 +819,27 @@
             {
               "name": "N/A",
               "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
             },
             {
               "name": "N/A",
@@ -848,11 +848,11 @@
           ]
         },
         {
-          "mainStat": "Fusion DMG",
+          "mainStat": "ER %",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "ER %",
+              "value": 9.2
             },
             {
               "name": "CR DMG",
@@ -876,8 +876,8 @@
           "mainStat": "DEF %",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "ER %",
+              "value": 9.2
             },
             {
               "name": "CR DMG",
@@ -901,16 +901,16 @@
           "mainStat": "DEF %",
           "substats": [
             {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
               "name": "CR DMG",
               "value": 15
             },
             {
               "name": "DEF %",
               "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -930,16 +930,16 @@
         "percentAtk": 0,
         "flatDef": 0,
         "percentDef": 132.3,
-        "critRate": 37.5,
+        "critRate": 15,
         "critDamage": 75,
-        "energyRegen": 0,
+        "energyRegen": 68.8,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 0,
         "spectroDmgBonus": 0,
-        "fusionDmgBonus": 60,
+        "fusionDmgBonus": 30,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
         "electroDmgBonus": 0,
@@ -959,6 +959,6 @@
     "res": 20,
     "hp": 3000000
   },
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs"
 }

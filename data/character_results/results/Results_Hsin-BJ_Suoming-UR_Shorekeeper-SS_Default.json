@@ -1,8 +1,8 @@
 {
   "format": 2,
-  "hash": "3bbb0caa65936dea",
+  "hash": "2aae9f3b8a053a4c",
   "build": "default",
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs",
   "team": [
     {
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 100606.28463476071,
-      "firstLoopDps": 111146.87622789784,
-      "avgLoopDps": 111251.21642279974,
-      "twoMinDps": 102690.91666666667
+      "firstLoopDps": 110426.02080624187,
+      "avgLoopDps": 110478.14830875977,
+      "twoMinDps": 102322.39166666666
     },
     "contribution": {
       "opener": {
@@ -601,7 +601,7 @@
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2036637
+            "dmg": 2038536
           },
           {
             "label": "Suoming",
@@ -628,7 +628,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 28687
+              "dmg": 30586
             },
             {
               "castType": "Basic",
@@ -683,15 +683,15 @@
         "fieldTime": {
           "Shorekeeper": 4.583333333333333,
           "Suoming": 9.166666666666666,
-          "Hsin": 11.7
+          "Hsin": 11.883333333333333
         },
-        "duration": 25.45
+        "duration": 25.633333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2038056.3333333333
+            "dmg": 2038644.6666666667
           },
           {
             "label": "Suoming",
@@ -718,7 +718,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 29997.666666666668
+              "dmg": 30586
             },
             {
               "castType": "Basic",
@@ -773,19 +773,19 @@
         "fieldTime": {
           "Shorekeeper": 4.583333333333333,
           "Suoming": 9.155555555555555,
-          "Hsin": 11.700000000000001
+          "Hsin": 11.883333333333333
         },
-        "duration": 25.438888888888886
+        "duration": 25.62222222222222
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 8793988
+            "dmg": 8793787
           },
           {
             "label": "Suoming",
-            "dmg": 3088175
+            "dmg": 3044153
           },
           {
             "label": "Shorekeeper",
@@ -808,7 +808,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 124737
+              "dmg": 124536
             },
             {
               "castType": "Outro",
@@ -822,7 +822,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 2252966
+              "dmg": 2208944
             },
             {
               "castType": "Echo",
@@ -862,22 +862,20 @@
         },
         "fieldTime": {
           "Shorekeeper": 23.666666666666668,
-          "Suoming": 43.86666666666667,
-          "Hsin": 52.46666666666667
+          "Suoming": 43.31666666666667,
+          "Hsin": 53.016666666666666
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Answering Form 2: Combo requirement not met for Answering Form 2."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.613,
-      "peak": 1.567,
-      "reactionLoss": 0.02
+      "stars": 1.592,
+      "peak": 1.57,
+      "reactionLoss": 0.026
     }
   }
 }

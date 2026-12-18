@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "538ef3a7df4fc0ea",
+  "hash": "f4a9aad7a5f39803",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 81851.9566526189,
-      "firstLoopDps": 99767.80548628428,
-      "avgLoopDps": 99767.80548628428,
-      "twoMinDps": 89281.39166666666
+      "firstLoopDps": 98549.96341463416,
+      "avgLoopDps": 98549.96341463414,
+      "twoMinDps": 89191.89166666666
     },
     "contribution": {
       "opener": {
@@ -609,7 +609,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 214034
+            "dmg": 240607
           },
           {
             "label": "TuneBreak",
@@ -672,7 +672,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 186339
+              "dmg": 212912
             },
             {
               "castType": "Echo",
@@ -681,11 +681,11 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 7.183333333333334,
+          "Chisa": 7.783333333333333,
           "Lucilla": 7.15,
           "Hiyuki": 12.4
         },
-        "duration": 26.733333333333334
+        "duration": 27.333333333333332
       },
       "avgLoop": {
         "team": [
@@ -699,7 +699,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 214034
+            "dmg": 240607
           },
           {
             "label": "TuneBreak",
@@ -762,7 +762,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 186339
+              "dmg": 212912
             },
             {
               "castType": "Echo",
@@ -771,25 +771,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 7.183333333333334,
+          "Chisa": 7.783333333333334,
           "Lucilla": 7.1499999999999995,
           "Hiyuki": 12.4
         },
-        "duration": 26.733333333333334
+        "duration": 27.333333333333332
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 7962687
+            "dmg": 7940747
           },
           {
             "label": "Lucilla",
-            "dmg": 1396140
+            "dmg": 1301048
           },
           {
             "label": "Chisa",
-            "dmg": 1062548
+            "dmg": 1168840
           },
           {
             "label": "TuneBreak",
@@ -800,7 +800,7 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 3282475
+              "dmg": 3260535
             },
             {
               "castType": "Liberation",
@@ -830,7 +830,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1057741
+              "dmg": 962649
             },
             {
               "castType": "Echo",
@@ -848,7 +848,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 928695
+              "dmg": 1034987
             },
             {
               "castType": "Echo",
@@ -861,8 +861,8 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 36.86666666666667,
-          "Lucilla": 33.53333333333333,
+          "Chisa": 39.266666666666666,
+          "Lucilla": 31.133333333333333,
           "Hiyuki": 49.6
         },
         "duration": 120
@@ -870,14 +870,12 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Sawring Eradication: Combo requirement not met for Sawring Eradication."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.956,
-      "peak": 2.093,
-      "reactionLoss": 0.012
+      "stars": 1.935,
+      "peak": 2.083,
+      "reactionLoss": 0.014
     }
   }
 }

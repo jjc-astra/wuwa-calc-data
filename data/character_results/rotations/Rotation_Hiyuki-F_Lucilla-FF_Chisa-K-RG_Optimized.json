@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "538ef3a7df4fc0ea",
+  "hash": "f4a9aad7a5f39803",
   "rotation": [
     {
       "unit": "Chisa",
@@ -295,7 +295,7 @@
     },
     {
       "unit": "Chisa",
-      "action": "Chisa_Sawring Blitz 2",
+      "action": "Chisa_Sawring Blitz 2 (Hold)",
       "timing": "Auto"
     },
     {
@@ -866,6 +866,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -880,10 +884,6 @@
             {
               "name": "Lib DMG",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
@@ -922,14 +922,14 @@
             {
               "name": "CR Rate",
               "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
             },
             {
               "name": "HP %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -997,7 +997,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,

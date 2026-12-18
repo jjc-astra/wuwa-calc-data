@@ -1,8 +1,8 @@
 {
   "format": 2,
-  "hash": "0eced26a48ef94d3",
+  "hash": "9d3ade8d35ba8a06",
   "build": "default",
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs",
   "team": [
     {
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 76804.01785714286,
-      "firstLoopDps": 106701.90159574468,
-      "avgLoopDps": 106712.2513321492,
-      "twoMinDps": 91977.83333333333
+      "openerDps": 76227.90076335878,
+      "firstLoopDps": 107571.8,
+      "avgLoopDps": 107002.22666666667,
+      "twoMinDps": 92016.66666666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1378956
+            "dmg": 1375918
           },
           {
             "label": "Denia",
-            "dmg": 377710
+            "dmg": 372187
           },
           {
             "label": "Mornye",
-            "dmg": 56147
+            "dmg": 54734
           },
           {
             "label": "TuneBreak",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 364861
+              "dmg": 361823
             },
             {
               "castType": "Skill",
@@ -560,11 +560,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 8722
+              "dmg": 6601
             },
             {
               "castType": "Skill",
-              "dmg": 9299
+              "dmg": 5897
             },
             {
               "castType": "Liberation",
@@ -594,16 +594,16 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4929
+              "dmg": 3516
             }
           ]
         },
         "fieldTime": {
           "Mornye": 7.116666666666666,
           "Denia": 4.7,
-          "Qingxiao": 14.316666666666666
+          "Qingxiao": 14.383333333333333
         },
-        "duration": 26.133333333333333
+        "duration": 26.2
       },
       "firstLoop": {
         "team": [
@@ -613,7 +613,7 @@
           },
           {
             "label": "Denia",
-            "dmg": 429037
+            "dmg": 443671
           },
           {
             "label": "Mornye",
@@ -658,7 +658,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 378947
+              "dmg": 393581
             },
             {
               "castType": "Intro",
@@ -706,10 +706,10 @@
         },
         "fieldTime": {
           "Mornye": 5.183333333333334,
-          "Denia": 5.5,
+          "Denia": 5.433333333333334,
           "Qingxiao": 14.383333333333333
         },
-        "duration": 25.066666666666666
+        "duration": 25
       },
       "avgLoop": {
         "team": [
@@ -719,7 +719,7 @@
           },
           {
             "label": "Denia",
-            "dmg": 441430.3333333333
+            "dmg": 446308.3333333333
           },
           {
             "label": "Mornye",
@@ -764,7 +764,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 392932.3333333333
+              "dmg": 397810.3333333333
             },
             {
               "castType": "Intro",
@@ -812,24 +812,24 @@
         },
         "fieldTime": {
           "Mornye": 5.183333333333334,
-          "Denia": 5.455555555555556,
+          "Denia": 5.433333333333334,
           "Qingxiao": 14.383333333333333
         },
-        "duration": 25.022222222222222
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 7817957
+            "dmg": 7814919
           },
           {
             "label": "Denia",
-            "dmg": 2132466
+            "dmg": 2141577
           },
           {
             "label": "Mornye",
-            "dmg": 441233
+            "dmg": 439820
           },
           {
             "label": "TuneBreak",
@@ -848,7 +848,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1960676
+              "dmg": 1957638
             },
             {
               "castType": "Skill",
@@ -874,15 +874,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 50184
+              "dmg": 48063
             },
             {
               "castType": "Skill",
-              "dmg": 43143
+              "dmg": 39741
             },
             {
               "castType": "Liberation",
-              "dmg": 1893167
+              "dmg": 1907801
             },
             {
               "castType": "Echo",
@@ -908,7 +908,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 25449
+              "dmg": 24036
             },
             {
               "castType": "Intro",
@@ -918,23 +918,20 @@
         },
         "fieldTime": {
           "Mornye": 27.85,
-          "Denia": 26.5,
-          "Qingxiao": 65.65
+          "Denia": 26.433333333333334,
+          "Qingxiao": 65.71666666666667
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Stagecraft Form Stage 4: Combo requirement not met for Stagecraft Form Stage 4.",
-        "Stringblade 2: Combo requirement not met for Stringblade 2."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.639,
-      "peak": 1.604,
-      "reactionLoss": 0.003
+      "stars": 1.629,
+      "peak": 1.656,
+      "reactionLoss": 0.002
     }
   }
 }

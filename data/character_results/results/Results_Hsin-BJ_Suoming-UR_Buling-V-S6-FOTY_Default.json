@@ -1,8 +1,8 @@
 {
   "format": 2,
-  "hash": "ba0bdc2ebaa38a21",
+  "hash": "c9fdc68a5434e176",
   "build": "default",
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs",
   "team": [
     {
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 101264.21052631579,
-      "firstLoopDps": 103586.35700066357,
-      "avgLoopDps": 103937.4927889949,
-      "twoMinDps": 96606.86666666667
+      "openerDps": 100775.68573397657,
+      "firstLoopDps": 104098.92,
+      "avgLoopDps": 104120.49333333333,
+      "twoMinDps": 96620.19166666667
     },
     "contribution": {
       "opener": {
@@ -597,15 +597,15 @@
         "fieldTime": {
           "Buling": 4.7,
           "Suoming": 9.166666666666666,
-          "Hsin": 10.2
+          "Hsin": 10.316666666666666
         },
-        "duration": 24.066666666666666
+        "duration": 24.183333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1874645
+            "dmg": 1875374
           },
           {
             "label": "Suoming",
@@ -636,7 +636,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 23856
+              "dmg": 24585
             },
             {
               "castType": "Basic",
@@ -690,16 +690,16 @@
         },
         "fieldTime": {
           "Buling": 5.25,
-          "Suoming": 9.55,
+          "Suoming": 9.433333333333334,
           "Hsin": 10.316666666666666
         },
-        "duration": 25.116666666666667
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1875421
+            "dmg": 1875954
           },
           {
             "label": "Suoming",
@@ -730,7 +730,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 24632
+              "dmg": 25165
             },
             {
               "castType": "Basic",
@@ -784,16 +784,16 @@
         },
         "fieldTime": {
           "Buling": 5.25,
-          "Suoming": 9.472222222222223,
+          "Suoming": 9.433333333333334,
           "Hsin": 10.316666666666666
         },
-        "duration": 25.038888888888888
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 8134483
+            "dmg": 8136082
           },
           {
             "label": "Suoming",
@@ -824,7 +824,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 102987
+              "dmg": 104586
             },
             {
               "castType": "Outro",
@@ -878,22 +878,20 @@
         },
         "fieldTime": {
           "Buling": 25.7,
-          "Suoming": 47.016666666666666,
-          "Hsin": 47.28333333333333
+          "Suoming": 46.9,
+          "Hsin": 47.4
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Pillars Aligned 3: Combo requirement not met for Pillars Aligned 3."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.541,
-      "peak": 1.699,
-      "reactionLoss": 0.01
+      "stars": 1.506,
+      "peak": 1.684,
+      "reactionLoss": 0.012
     }
   }
 }

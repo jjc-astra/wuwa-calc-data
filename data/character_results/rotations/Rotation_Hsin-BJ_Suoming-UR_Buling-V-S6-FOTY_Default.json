@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "ba0bdc2ebaa38a21",
+  "hash": "c9fdc68a5434e176",
   "rotation": [
     {
       "unit": "Buling",
@@ -189,13 +189,8 @@
     },
     {
       "unit": "Hsin",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Hsin",
       "action": "Hsin_Pillars Aligned 3",
-      "timing": "Cancel_0"
+      "timing": "Auto"
     },
     {
       "unit": "Hsin",
@@ -458,6 +453,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -472,6 +471,27 @@
             {
               "name": "ATK",
               "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
             },
             {
               "name": "Skill DMG",
@@ -491,33 +511,8 @@
               "value": 15
             },
             {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
               "name": "Skill DMG",
               "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -583,13 +578,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 0,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 17.2,
         "basicDmgBonus": 0,
@@ -622,6 +617,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -636,6 +635,27 @@
             {
               "name": "ATK",
               "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Electro DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
             },
             {
               "name": "Basic DMG",
@@ -655,33 +675,8 @@
               "value": 15
             },
             {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
               "name": "Basic DMG",
               "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Electro DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -747,13 +742,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 0,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -944,6 +939,6 @@
     "res": 20,
     "hp": 3000000
   },
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs"
 }

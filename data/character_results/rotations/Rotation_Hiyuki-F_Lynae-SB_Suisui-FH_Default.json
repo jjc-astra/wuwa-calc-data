@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "f3873d0172732d4f",
+  "hash": "0b1b5ca6c7c64daa",
   "rotation": [
     {
       "unit": "Suisui",
@@ -185,6 +185,11 @@
     {
       "unit": "Hiyuki",
       "action": "Hiyuki_Foreclaimed Self 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Hiyuki",
+      "action": "System_Dodge",
       "timing": "Auto"
     },
     {
@@ -518,6 +523,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -532,10 +541,6 @@
             {
               "name": "Lib DMG",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
@@ -574,14 +579,14 @@
             {
               "name": "CR Rate",
               "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
             },
             {
               "name": "HP %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -649,7 +654,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -682,6 +687,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -696,10 +705,6 @@
             {
               "name": "Basic DMG",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
@@ -740,12 +745,12 @@
               "value": 15
             },
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "ATK",
+              "value": 40
             },
             {
-              "name": "N/A",
-              "value": ""
+              "name": "HP %",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -813,7 +818,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -846,6 +851,31 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -868,32 +898,7 @@
           ]
         },
         {
-          "mainStat": "Glacio DMG",
-          "substats": [
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "HP %",
-              "value": 8.6
-            },
-            {
-              "name": "HP",
-              "value": 430
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            }
-          ]
-        },
-        {
-          "mainStat": "Glacio DMG",
+          "mainStat": "ER %",
           "substats": [
             {
               "name": "CR DMG",
@@ -929,8 +934,8 @@
               "value": 7.5
             },
             {
-              "name": "N/A",
-              "value": ""
+              "name": "ATK",
+              "value": 40
             },
             {
               "name": "N/A",
@@ -977,7 +982,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 73.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -985,7 +990,7 @@
         "libDmgBonus": 0,
         "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
-        "glacioDmgBonus": 60,
+        "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
         "electroDmgBonus": 0,
         "havocDmgBonus": 0,
@@ -1004,6 +1009,6 @@
     "res": 20,
     "hp": 3000000
   },
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs"
 }

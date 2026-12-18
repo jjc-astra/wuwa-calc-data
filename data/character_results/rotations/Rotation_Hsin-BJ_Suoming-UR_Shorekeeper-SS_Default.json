@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "3bbb0caa65936dea",
+  "hash": "2aae9f3b8a053a4c",
   "rotation": [
     {
       "unit": "Shorekeeper",
@@ -465,12 +465,12 @@
     },
     {
       "unit": "Hsin",
-      "action": "System_Tune Break",
+      "action": "Hsin_Answering Form 2",
       "timing": "Auto"
     },
     {
       "unit": "Hsin",
-      "action": "Hsin_Answering Form 2",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -508,6 +508,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -522,10 +526,6 @@
             {
               "name": "ATK",
               "value": 40
-            },
-            {
-              "name": "Skill DMG",
-              "value": 8.6
             }
           ]
         },
@@ -566,8 +566,8 @@
               "value": 15
             },
             {
-              "name": "N/A",
-              "value": ""
+              "name": "Skill DMG",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -639,7 +639,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 17.2,
         "basicDmgBonus": 0,
@@ -672,6 +672,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -686,10 +690,6 @@
             {
               "name": "ATK",
               "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
             }
           ]
         },
@@ -730,8 +730,8 @@
               "value": 15
             },
             {
-              "name": "N/A",
-              "value": ""
+              "name": "Basic DMG",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -803,7 +803,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 0,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -836,30 +836,9 @@
           "mainStat": "Healing Bonus",
           "substats": [
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "ER %",
+              "value": 9.2
             },
-            {
-              "name": "HP",
-              "value": 430
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "Spectro DMG",
-          "substats": [
             {
               "name": "HP %",
               "value": 8.6
@@ -875,10 +854,6 @@
             {
               "name": "ATK %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             }
           ]
         },
@@ -886,6 +861,10 @@
           "mainStat": "Spectro DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "HP %",
               "value": 8.6
             },
@@ -894,8 +873,29 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
             },
             {
               "name": "N/A",
@@ -911,16 +911,16 @@
           "mainStat": "HP %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "HP %",
               "value": 8.6
             },
             {
               "name": "HP",
               "value": 430
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
             },
             {
               "name": "N/A",
@@ -936,12 +936,12 @@
           "mainStat": "HP %",
           "substats": [
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "HP %",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -965,15 +965,15 @@
         "percentAtk": 17.2,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 37.5,
+        "critRate": 7.5,
         "critDamage": 0,
-        "energyRegen": 0,
+        "energyRegen": 78,
         "healingBonus": 26.4,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 0,
-        "spectroDmgBonus": 60,
+        "spectroDmgBonus": 30,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
@@ -994,6 +994,6 @@
     "res": 20,
     "hp": 3000000
   },
-  "rotationType": "linear",
+  "rotationType": "default",
   "author": "ChemCalcs"
 }
