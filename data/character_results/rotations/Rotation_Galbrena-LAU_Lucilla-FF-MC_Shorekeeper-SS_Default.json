@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "7310211e8c2757b8",
+  "hash": "00f3f605847fba79",
   "rotation": [
     {
       "unit": "Galbrena",
@@ -24,6 +24,11 @@
     },
     {
       "unit": "Shorekeeper",
+      "action": "System_Jump",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
       "action": "Shorekeeper_Mid-air Attack",
       "timing": "Auto"
     },
@@ -135,8 +140,7 @@
     {
       "unit": "Galbrena",
       "action": "Galbrena_Intro: Hellflare Overload",
-      "timing": "Auto",
-      "loopSplit": true
+      "timing": "Auto"
     },
     {
       "unit": "Galbrena",
@@ -241,115 +245,120 @@
     {
       "unit": "Shorekeeper",
       "action": "Shorekeeper_Intro: Discernment",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Mid-air Attack",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "System_Tune Break",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Illation",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Chaos Theory",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_End Loop",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Fallacy of No Return_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Outro: Binary Butterfly",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Intro: Clip It",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Spotlight",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Clear As Day (Echo)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 3 (3 Photos)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Letting It Go (Echo)",
-      "timing": "Full"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Impermanence Heron_Attack",
-      "timing": "Instant_Cancel"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Outro: Montage",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Galbrena",
-      "action": "Galbrena_Intro: Hellflare Overload",
       "timing": "Auto",
       "loopStartOverride": true
     },
     {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Basic Attack 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Basic Attack 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Basic Attack 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "System_Jump",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Mid-air Attack",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Illation",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Chaos Theory",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_End Loop",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Fallacy of No Return_Attack",
+      "timing": "Simultaneous"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "Shorekeeper_Outro: Binary Butterfly",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Intro: Clip It",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Spotlight",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Clear As Day (Echo)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Tracing Forms 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Tracing Forms 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Tracing Forms 3 (3 Photos)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Letting It Go (Echo)",
+      "timing": "Full"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Impermanence Heron_Attack",
+      "timing": "Instant_Cancel"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "System_Dodge",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Lucilla",
+      "action": "Lucilla_Outro: Montage",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Galbrena",
+      "action": "Galbrena_Intro: Hellflare Overload",
+      "timing": "Auto"
+    },
+    {
       "unit": "Galbrena",
       "action": "Galbrena_Volley of Death 2",
       "timing": "Auto"
@@ -452,111 +461,6 @@
     {
       "unit": "Galbrena",
       "action": "Galbrena_Outro: Ashen Pursuit",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Intro: Discernment",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Mid-air Attack",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "System_Tune Break",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Illation",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Chaos Theory",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_End Loop",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Fallacy of No Return_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Outro: Binary Butterfly",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Intro: Clip It",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Spotlight",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Clear As Day (Echo)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Tracing Forms 3 (3 Photos)",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Letting It Go (Echo)",
-      "timing": "Full"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Impermanence Heron_Attack",
-      "timing": "Instant_Cancel"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "System_Dodge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lucilla",
-      "action": "Lucilla_Outro: Montage",
       "timing": "Auto"
     },
     {

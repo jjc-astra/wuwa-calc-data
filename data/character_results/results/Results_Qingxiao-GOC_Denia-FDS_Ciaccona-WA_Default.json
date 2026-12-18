@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "b095cfab23d9ec7a",
+  "hash": "261ce4be811f8840",
   "build": "default",
   "rotationType": "linear",
   "author": "Arti",
@@ -171,170 +171,6 @@
     },
     {
       "index": 1,
-      "character": "Ciaccona",
-      "sequence": 0,
-      "mode": "None",
-      "weapon": "Woodland Aria",
-      "rank": 1,
-      "layout": "4 3 3 1 1",
-      "mainSet": "Gusts of Welkin",
-      "subSet": "",
-      "subSet2a": "",
-      "subSet2b": "",
-      "mainEcho": "Fleurdelys",
-      "echoes": [
-        {
-          "mainStat": "CR DMG",
-          "substats": [
-            {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            }
-          ]
-        },
-        {
-          "mainStat": "Aero DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "HP %",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "ATK %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "ATK %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "ATK %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        }
-      ],
-      "echoStats": {
-        "flatHP": 4560,
-        "percentHP": 8.6,
-        "flatAtk": 430,
-        "percentAtk": 83.2,
-        "flatDef": 0,
-        "percentDef": 0,
-        "critRate": 37.5,
-        "critDamage": 119,
-        "energyRegen": 9.2,
-        "healingBonus": 0,
-        "skillDmgBonus": 0,
-        "basicDmgBonus": 0,
-        "heavyDmgBonus": 0,
-        "libDmgBonus": 0,
-        "spectroDmgBonus": 0,
-        "fusionDmgBonus": 0,
-        "glacioDmgBonus": 0,
-        "aeroDmgBonus": 30,
-        "electroDmgBonus": 0,
-        "havocDmgBonus": 0,
-        "physicalDmgBonus": 0
-      }
-    },
-    {
-      "index": 2,
       "character": "Denia",
       "sequence": 0,
       "mode": "mode2",
@@ -496,6 +332,170 @@
         "havocDmgBonus": 0,
         "physicalDmgBonus": 0
       }
+    },
+    {
+      "index": 2,
+      "character": "Ciaccona",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Woodland Aria",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Gusts of Welkin",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fleurdelys",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 9.2,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 30,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
     }
   ],
   "enemy": {
@@ -505,29 +505,29 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 46648.54368932039,
-      "firstLoopDps": 93584.52591656131,
-      "avgLoopDps": 79845.09333333334,
-      "twoMinDps": 73525.975
+      "openerDps": 71130.03968253969,
+      "firstLoopDps": 81222.96,
+      "avgLoopDps": 82583.45333333334,
+      "twoMinDps": 73510.65
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 106473
-          },
-          {
-            "label": "Ciaccona",
-            "dmg": 193086
+            "dmg": 1276511
           },
           {
             "label": "Denia",
-            "dmg": 154345
+            "dmg": 186299
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 193943
           },
           {
             "label": "System",
-            "dmg": 18893
+            "dmg": 47961
           },
           {
             "label": "TuneBreak",
@@ -538,33 +538,27 @@
           "Qingxiao": [
             {
               "castType": "Liberation",
-              "dmg": 87303
+              "dmg": 482749
             },
             {
               "castType": "Echo",
               "dmg": 19170
-            }
-          ],
-          "Ciaccona": [
+            },
+            {
+              "castType": "Intro",
+              "dmg": 13737
+            },
             {
               "castType": "Basic",
-              "dmg": 63723
+              "dmg": 307398
             },
             {
               "castType": "Skill",
-              "dmg": 8904
-            },
-            {
-              "castType": "Echo",
-              "dmg": 19605
+              "dmg": 20128
             },
             {
               "castType": "Heavy",
-              "dmg": 39179
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 61675
+              "dmg": 433329
             }
           ],
           "Denia": [
@@ -582,190 +576,262 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 142452
+              "dmg": 164271
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10135
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Basic",
+              "dmg": 61884
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8904
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19605
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 39179
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 64371
             }
           ]
         },
         "fieldTime": {
-          "Qingxiao": 0.2,
-          "Ciaccona": 6.8,
+          "Qingxiao": 13.483333333333333,
+          "Ciaccona": 6.7,
           "Denia": 5.016666666666667
         },
-        "duration": 12.016666666666667
+        "duration": 25.2
       },
       "firstLoop": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1170038
-          },
-          {
-            "label": "Ciaccona",
-            "dmg": 2696
+            "dmg": 1445490
           },
           {
             "label": "Denia",
-            "dmg": 31954
+            "dmg": 228220
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 210965
           },
           {
             "label": "System",
-            "dmg": 29068
+            "dmg": 58136
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 87763
           }
         ],
         "units": {
           "Qingxiao": [
             {
+              "castType": "Outro",
+              "dmg": 74868
+            },
+            {
+              "castType": "Echo",
+              "dmg": 36476
+            },
+            {
               "castType": "Intro",
-              "dmg": 13737
+              "dmg": 18948
             },
             {
               "castType": "Basic",
-              "dmg": 307398
+              "dmg": 354068
             },
             {
               "castType": "Skill",
-              "dmg": 20128
+              "dmg": 21011
             },
             {
               "castType": "Heavy",
-              "dmg": 433329
+              "dmg": 491545
             },
             {
               "castType": "Liberation",
-              "dmg": 395446
-            }
-          ],
-          "Ciaccona": [
-            {
-              "castType": "Liberation",
-              "dmg": 2696
+              "dmg": 448574
             }
           ],
           "Denia": [
             {
+              "castType": "Liberation",
+              "dmg": 203738
+            },
+            {
+              "castType": "Intro",
+              "dmg": 4189
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5125
+            },
+            {
+              "castType": "Skill",
+              "dmg": 4589
+            },
+            {
               "castType": "Echo",
-              "dmg": 10135
+              "dmg": 10579
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Intro",
+              "dmg": 9327
+            },
+            {
+              "castType": "Basic",
+              "dmg": 67894
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8904
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19605
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 39179
             },
             {
               "castType": "Liberation",
-              "dmg": 21819
+              "dmg": 66056
             }
           ]
         },
         "fieldTime": {
-          "Qingxiao": 13.183333333333334
+          "Ciaccona": 6.833333333333333,
+          "Denia": 4.966666666666667,
+          "Qingxiao": 13.2
         },
-        "duration": 13.183333333333334
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 703663.6666666666
-          },
-          {
-            "label": "Ciaccona",
-            "dmg": 105482.5
+            "dmg": 1475319.3333333333
           },
           {
             "label": "Denia",
-            "dmg": 114756.83333333333
+            "dmg": 229980.66666666666
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 210965
           },
           {
             "label": "System",
-            "dmg": 30279.166666666668
+            "dmg": 60558.333333333336
           },
           {
             "label": "TuneBreak",
-            "dmg": 43881.5
+            "dmg": 87763
           }
         ],
         "units": {
           "Qingxiao": [
             {
-              "castType": "Intro",
-              "dmg": 8605.5
-            },
-            {
-              "castType": "Basic",
-              "dmg": 170757.83333333334
-            },
-            {
-              "castType": "Skill",
-              "dmg": 10358.333333333334
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 238758.33333333334
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 217886.33333333334
-            },
-            {
               "castType": "Outro",
-              "dmg": 38527
+              "dmg": 77054
             },
             {
               "castType": "Echo",
-              "dmg": 18770.333333333332
-            }
-          ],
-          "Ciaccona": [
-            {
-              "castType": "Liberation",
-              "dmg": 33028
+              "dmg": 37540.666666666664
             },
             {
               "castType": "Intro",
-              "dmg": 4663.5
+              "dmg": 18948
             },
             {
               "castType": "Basic",
-              "dmg": 33947
+              "dmg": 360076.6666666667
             },
             {
               "castType": "Skill",
-              "dmg": 4452
-            },
-            {
-              "castType": "Echo",
-              "dmg": 9802.5
+              "dmg": 21011
             },
             {
               "castType": "Heavy",
-              "dmg": 19589.5
+              "dmg": 502299
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 458390
             }
           ],
           "Denia": [
             {
-              "castType": "Echo",
-              "dmg": 5215.5
-            },
-            {
               "castType": "Liberation",
-              "dmg": 102386.5
+              "dmg": 205092
             },
             {
               "castType": "Intro",
-              "dmg": 2155.5
+              "dmg": 4311
             },
             {
               "castType": "Basic",
-              "dmg": 2637.1666666666665
+              "dmg": 5274.333333333333
             },
             {
               "castType": "Skill",
-              "dmg": 2362.1666666666665
+              "dmg": 4724.333333333333
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10579
+            }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Intro",
+              "dmg": 9327
+            },
+            {
+              "castType": "Basic",
+              "dmg": 67894
+            },
+            {
+              "castType": "Skill",
+              "dmg": 8904
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19605
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 39179
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 66056
             }
           ]
         },
         "fieldTime": {
-          "Qingxiao": 6.591666666666666,
-          "Ciaccona": 3.4166666666666665,
-          "Denia": 2.4916666666666667
+          "Ciaccona": 6.833333333333333,
+          "Denia": 4.966666666666667,
+          "Qingxiao": 13.200000000000001
         },
-        "duration": 12.5
+        "duration": 25
       },
       "twoMin": {
         "team": [
@@ -774,12 +840,12 @@
             "dmg": 5980515
           },
           {
-            "label": "Ciaccona",
-            "dmg": 1038631
-          },
-          {
             "label": "Denia",
             "dmg": 1091918
+          },
+          {
+            "label": "Ciaccona",
+            "dmg": 1036792
           },
           {
             "label": "System",
@@ -821,32 +887,6 @@
               "dmg": 309309
             }
           ],
-          "Ciaccona": [
-            {
-              "castType": "Basic",
-              "dmg": 335299
-            },
-            {
-              "castType": "Skill",
-              "dmg": 44520
-            },
-            {
-              "castType": "Echo",
-              "dmg": 98025
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 195895
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 327584
-            },
-            {
-              "castType": "Intro",
-              "dmg": 37308
-            }
-          ],
           "Denia": [
             {
               "castType": "Intro",
@@ -868,25 +908,49 @@
               "castType": "Echo",
               "dmg": 52451
             }
+          ],
+          "Ciaccona": [
+            {
+              "castType": "Basic",
+              "dmg": 333460
+            },
+            {
+              "castType": "Skill",
+              "dmg": 44520
+            },
+            {
+              "castType": "Echo",
+              "dmg": 98025
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 195895
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 327584
+            },
+            {
+              "castType": "Intro",
+              "dmg": 37308
+            }
           ]
         },
         "fieldTime": {
-          "Qingxiao": 60.916666666666664,
-          "Ciaccona": 34.13333333333333,
-          "Denia": 24.95
+          "Qingxiao": 61.083333333333336,
+          "Ciaccona": 34.03333333333333,
+          "Denia": 24.883333333333333
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Quadruple Time Steps Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.884,
-      "peak": 1.868,
+      "stars": 1.89,
+      "peak": 1.882,
       "reactionLoss": 0.008
     }
   }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "dc491fa16a6653a9",
+  "hash": "8d051dc3ce4f32e3",
   "rotation": [
     {
       "unit": "Lupa",
@@ -115,8 +115,7 @@
     {
       "unit": "Jingran",
       "action": "Jingran_Intro: Question the Tombs",
-      "timing": "Auto",
-      "loopSplit": true
+      "timing": "Auto"
     },
     {
       "unit": "Jingran",
@@ -196,7 +195,8 @@
     {
       "unit": "Lupa",
       "action": "Lupa_Intro: Nowhere to Run!",
-      "timing": "Auto"
+      "timing": "Auto",
+      "loopStartOverride": true
     },
     {
       "unit": "Lupa",
@@ -306,8 +306,7 @@
     {
       "unit": "Jingran",
       "action": "Jingran_Intro: Question the Tombs",
-      "timing": "Auto",
-      "loopStartOverride": true
+      "timing": "Auto"
     },
     {
       "unit": "Jingran",
@@ -382,111 +381,6 @@
     {
       "unit": "Jingran",
       "action": "Jingran_Outro: Rising Fortune and Ebbing Evil",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Intro: Nowhere to Run!",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Fire-Kissed Glory",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lioness of Glory_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Foebreaker",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Flaming Star Mid-air Attack 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Flaming Star Mid-air Attack 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Mid-air Attack: Firestrike",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Heavy Attack: Wolf's Claw",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Dance With the Wolf: Climax",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lupa",
-      "action": "Lupa_Outro: Stand by Me, Warrior",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Intro: Illuminated Manifestation",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Beneath Lunar Tides",
-      "timing": "Full"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Lady of the Sea_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Heavy Attack: Flux - Moonbow",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Enhanced Moonbow 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Enhanced Moonbow 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Enhanced Moonbow 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Enhanced Arc Beyond the Edge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Enhanced Arc Beyond the Edge",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Heavy Attack: Absolute Fullness",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Iuno",
-      "action": "Iuno_Outro: From Gloom to Gleam",
       "timing": "Auto"
     },
     {

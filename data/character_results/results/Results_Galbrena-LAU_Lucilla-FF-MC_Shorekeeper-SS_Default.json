@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "7310211e8c2757b8",
+  "hash": "00f3f605847fba79",
   "build": "default",
   "rotationType": "linear",
   "author": "Arti",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 18268.122699386502,
-      "firstLoopDps": 71913.76,
-      "avgLoopDps": 71231.37254901961,
-      "twoMinDps": 63439.075
+      "openerDps": 61916.81177976952,
+      "firstLoopDps": 70906.96161353285,
+      "avgLoopDps": 71590.10291219619,
+      "twoMinDps": 64334.558333333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 2102
+            "dmg": 1365861
           },
           {
             "label": "Lucilla",
@@ -534,7 +534,19 @@
           "Galbrena": [
             {
               "castType": "Heavy",
-              "dmg": 2102
+              "dmg": 327069
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7299
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1030881
+            },
+            {
+              "castType": "Basic",
+              "dmg": 612
             }
           ],
           "Lucilla": [
@@ -575,17 +587,17 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 0.2,
-          "Shorekeeper": 5.55,
+          "Galbrena": 12.9,
+          "Shorekeeper": 5.3,
           "Lucilla": 7.833333333333333
         },
-        "duration": 13.583333333333334
+        "duration": 26.033333333333335
       },
       "firstLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1458041
+            "dmg": 1476597
           },
           {
             "label": "Lucilla",
@@ -607,24 +619,24 @@
         "units": {
           "Galbrena": [
             {
+              "castType": "Outro",
+              "dmg": 66316
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 373065
+            },
+            {
               "castType": "Intro",
               "dmg": 7299
             },
             {
-              "castType": "Heavy",
-              "dmg": 352933
-            },
-            {
               "castType": "Echo",
-              "dmg": 1030881
+              "dmg": 1029305
             },
             {
               "castType": "Basic",
               "dmg": 612
-            },
-            {
-              "castType": "Outro",
-              "dmg": 66316
             }
           ],
           "Lucilla": [
@@ -669,111 +681,111 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 12.7,
           "Shorekeeper": 4.466666666666667,
-          "Lucilla": 7.833333333333333
+          "Lucilla": 7.833333333333333,
+          "Galbrena": 13.316666666666666
         },
-        "duration": 25
+        "duration": 25.616666666666667
       },
       "avgLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 738298.5
+            "dmg": 1476597
           },
           {
             "label": "Lucilla",
-            "dmg": 118414.5
+            "dmg": 236829
           },
           {
             "label": "Shorekeeper",
-            "dmg": 19967.5
+            "dmg": 39935
           },
           {
             "label": "TuneBreak",
-            "dmg": 31344
+            "dmg": 62688
           },
           {
             "label": "System",
-            "dmg": 175.5
+            "dmg": 351
           }
         ],
         "units": {
           "Galbrena": [
             {
-              "castType": "Intro",
-              "dmg": 3649.5
+              "castType": "Outro",
+              "dmg": 66316
             },
             {
               "castType": "Heavy",
-              "dmg": 186532.5
+              "dmg": 373065
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7299
             },
             {
               "castType": "Echo",
-              "dmg": 514652.5
+              "dmg": 1029305
             },
             {
               "castType": "Basic",
-              "dmg": 306
-            },
-            {
-              "castType": "Outro",
-              "dmg": 33158
+              "dmg": 612
             }
           ],
           "Lucilla": [
             {
               "castType": "Intro",
-              "dmg": 2375
+              "dmg": 4750
             },
             {
               "castType": "Skill",
-              "dmg": 17044.5
+              "dmg": 34089
             },
             {
               "castType": "Echo",
-              "dmg": 78696
+              "dmg": 157392
             },
             {
               "castType": "Basic",
-              "dmg": 20299
+              "dmg": 40598
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
-              "dmg": 13957.5
+              "dmg": 27915
             },
             {
               "castType": "Basic",
-              "dmg": 2056
+              "dmg": 4112
             },
             {
               "castType": "Echo",
-              "dmg": 2694
+              "dmg": 5388
             },
             {
               "castType": "Heavy",
-              "dmg": 475
+              "dmg": 950
             },
             {
               "castType": "Skill",
-              "dmg": 785
+              "dmg": 1570
             }
           ]
         },
         "fieldTime": {
-          "Galbrena": 6.658333333333334,
-          "Shorekeeper": 2.1750000000000003,
-          "Lucilla": 3.9166666666666665
+          "Shorekeeper": 4.222222222222222,
+          "Lucilla": 7.833333333333333,
+          "Galbrena": 13.316666666666668
         },
-        "duration": 12.75
+        "duration": 25.37222222222222
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 6007437
+            "dmg": 6114895
           },
           {
             "label": "Lucilla",
@@ -804,7 +816,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4158733
+              "dmg": 4266191
             },
             {
               "castType": "Basic",
@@ -857,8 +869,8 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 57.766666666666666,
-          "Shorekeeper": 23.066666666666666,
+          "Galbrena": 58.766666666666666,
+          "Shorekeeper": 22.066666666666666,
           "Lucilla": 39.166666666666664
         },
         "duration": 120
@@ -866,14 +878,12 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Mid-air Attack: Stance mismatch: Requires Midair, but character is Grounded."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.838,
-      "peak": 1.842,
-      "reactionLoss": 0.01
+      "stars": 2.04,
+      "peak": 2.049,
+      "reactionLoss": 0.019
     }
   }
 }

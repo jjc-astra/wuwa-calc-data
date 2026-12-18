@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "02213ccfc057a042",
+  "hash": "7e9e4d269cc1080e",
   "build": "default",
   "rotationType": "linear",
   "author": "Arti",
@@ -23,6 +23,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -37,10 +41,31 @@
             {
               "name": "Basic DMG",
               "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "ATK",
-              "value": 40
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
             }
           ]
         },
@@ -56,37 +81,12 @@
               "value": 15
             },
             {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            },
-            {
               "name": "ATK",
               "value": 40
-            }
-          ]
-        },
-        {
-          "mainStat": "ER %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
             },
             {
               "name": "HP %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -148,20 +148,20 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 32,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
         "heavyDmgBonus": 0,
         "libDmgBonus": 0,
         "spectroDmgBonus": 0,
-        "fusionDmgBonus": 30,
+        "fusionDmgBonus": 60,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
         "electroDmgBonus": 0,
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 34175.78689528476,
-      "firstLoopDps": 45818.42345276873,
-      "avgLoopDps": 45714.746543778805,
-      "twoMinDps": 42612.333333333336
+      "openerDps": 35981.922841396205,
+      "firstLoopDps": 48448.46254927727,
+      "avgLoopDps": 48448.46254927727,
+      "twoMinDps": 45000.09166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Encore",
-            "dmg": 524778
+            "dmg": 573935
           },
           {
             "label": "Lupa",
@@ -534,15 +534,15 @@
           "Encore": [
             {
               "castType": "Intro",
-              "dmg": 17039
+              "dmg": 18995
             },
             {
               "castType": "Basic",
-              "dmg": 450422
+              "dmg": 492352
             },
             {
               "castType": "Skill",
-              "dmg": 57317
+              "dmg": 62588
             }
           ],
           "Lupa": [
@@ -605,11 +605,11 @@
         "team": [
           {
             "label": "Encore",
-            "dmg": 622548
+            "dmg": 681275
           },
           {
             "label": "Lupa",
-            "dmg": 370904
+            "dmg": 368965
           },
           {
             "label": "Mornye",
@@ -624,23 +624,23 @@
           "Encore": [
             {
               "castType": "Outro",
-              "dmg": 63756
+              "dmg": 70010
             },
             {
               "castType": "Liberation",
-              "dmg": 34014
+              "dmg": 37330
             },
             {
               "castType": "Intro",
-              "dmg": 17039
+              "dmg": 18995
             },
             {
               "castType": "Basic",
-              "dmg": 450422
+              "dmg": 492352
             },
             {
               "castType": "Skill",
-              "dmg": 57317
+              "dmg": 62588
             }
           ],
           "Lupa": [
@@ -650,7 +650,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 22916
+              "dmg": 20977
             },
             {
               "castType": "Skill",
@@ -694,20 +694,20 @@
         },
         "fieldTime": {
           "Mornye": 5.483333333333333,
-          "Lupa": 8.45,
+          "Lupa": 8.233333333333333,
           "Encore": 11.65
         },
-        "duration": 25.583333333333332
+        "duration": 25.366666666666667
       },
       "avgLoop": {
         "team": [
           {
             "label": "Encore",
-            "dmg": 608997.6666666666
+            "dmg": 681275
           },
           {
             "label": "Lupa",
-            "dmg": 369611.3333333333
+            "dmg": 368965
           },
           {
             "label": "Mornye",
@@ -722,23 +722,23 @@
           "Encore": [
             {
               "castType": "Outro",
-              "dmg": 65761.66666666667
+              "dmg": 70010
             },
             {
               "castType": "Liberation",
-              "dmg": 22676
+              "dmg": 37330
             },
             {
               "castType": "Intro",
-              "dmg": 17039
+              "dmg": 18995
             },
             {
               "castType": "Basic",
-              "dmg": 447586.3333333333
+              "dmg": 492352
             },
             {
               "castType": "Skill",
-              "dmg": 55934.666666666664
+              "dmg": 62588
             }
           ],
           "Lupa": [
@@ -748,7 +748,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 21623.333333333332
+              "dmg": 20977
             },
             {
               "castType": "Skill",
@@ -791,21 +791,21 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.622222222222223,
-          "Lupa": 8.305555555555555,
-          "Encore": 11.38888888888889
+          "Mornye": 5.483333333333333,
+          "Lupa": 8.233333333333333,
+          "Encore": 11.65
         },
-        "duration": 25.316666666666666
+        "duration": 25.366666666666664
       },
       "twoMin": {
         "team": [
           {
             "label": "Encore",
-            "dmg": 2513425
+            "dmg": 2803834
           },
           {
             "label": "Lupa",
-            "dmg": 1765724
+            "dmg": 1761846
           },
           {
             "label": "Mornye",
@@ -820,23 +820,23 @@
           "Encore": [
             {
               "castType": "Intro",
-              "dmg": 85195
+              "dmg": 94975
             },
             {
               "castType": "Basic",
-              "dmg": 1840026
+              "dmg": 2029147
             },
             {
               "castType": "Skill",
-              "dmg": 225121
+              "dmg": 250352
             },
             {
               "castType": "Outro",
-              "dmg": 261041
+              "dmg": 280040
             },
             {
               "castType": "Liberation",
-              "dmg": 102042
+              "dmg": 149320
             }
           ],
           "Lupa": [
@@ -846,7 +846,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 108420
+              "dmg": 104542
             },
             {
               "castType": "Skill",
@@ -893,9 +893,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 29.616666666666667,
-          "Lupa": 41.666666666666664,
-          "Encore": 48.71666666666667
+          "Mornye": 29.2,
+          "Lupa": 41.233333333333334,
+          "Encore": 49.56666666666667
         },
         "duration": 120
       }
@@ -905,9 +905,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.364,
-      "peak": 1.156,
-      "reactionLoss": 0.011
+      "stars": 1.291,
+      "peak": 1.133,
+      "reactionLoss": 0.012
     }
   }
 }

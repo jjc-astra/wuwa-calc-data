@@ -340,6 +340,41 @@
     },
     "stanceResult": "Grounded"
   },
+  "Suisui_Swallow's Cut (Release)": {
+    "name": "Swallow's Cut (Release)",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle Heavy Attack))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
+    "hitResources": {
+      "energy": [2.82],
+      "concerto": [9.03],
+      "tune": [0.9024]
+    },
+    "cancelTimings": [
+      {
+        "time": 33
+      }
+    ],
+    "hitMults": ["107.65%"],
+    "input": "Basic",
+    "inputType": "Release",
+    "stanceReq": "Grounded",
+    "priority": "@Default.SkillPriority + 1",
+    "priorityTimeline": [
+      {
+        "time": 58,
+        "priority": "@Default.BasicPriority"
+      }
+    ],
+    "comboWindow": 31,
+    "actionDuration": 60,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 33,
+      "end": 33
+    }
+  },
   "Suisui_Drizzle Heavy Attack": {
     "name": "Drizzle Heavy Attack",
     "category": "Forte Circuit",

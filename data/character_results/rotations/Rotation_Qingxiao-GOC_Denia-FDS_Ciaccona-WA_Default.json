@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "b095cfab23d9ec7a",
+  "hash": "261ce4be811f8840",
   "rotation": [
     {
       "unit": "Qingxiao",
@@ -16,6 +16,11 @@
       "unit": "Ciaccona",
       "action": "Ciaccona_Quadruple Time Steps 1",
       "timing": "Instant_Cancel"
+    },
+    {
+      "unit": "Ciaccona",
+      "action": "System_Jump",
+      "timing": "Auto"
     },
     {
       "unit": "Ciaccona",
@@ -175,8 +180,7 @@
     {
       "unit": "Qingxiao",
       "action": "Qingxiao_Intro: Tonality Shift",
-      "timing": "Auto",
-      "loopStartOverride": true
+      "timing": "Auto"
     },
     {
       "unit": "Qingxiao",
@@ -256,7 +260,8 @@
     {
       "unit": "Ciaccona",
       "action": "Ciaccona_Intro: Roaming with the Wind",
-      "timing": "Auto"
+      "timing": "Auto",
+      "loopStartOverride": true
     },
     {
       "unit": "Ciaccona",
@@ -406,6 +411,86 @@
     {
       "unit": "Denia",
       "action": "Denia_Outro: Unfinished Lies",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Intro: Tonality Shift",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Mid-air Stringblade 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Mid-air Stringblade 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Mid-air Stringblade 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Stringblade 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Stringblade 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Judgement",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Heavy Attack: Stringblade",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Ephemeral Transcendence 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Ephemeral Transcendence 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Ephemeral Transcendence 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Ephemeral Transcendence 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Heaven's Reckoning (Heaven's Clarity)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Billows Beneath Heaven",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Calamity Effigy_Attack",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "Qingxiao_Outro: Lingering Song",
       "timing": "Auto"
     },
     {
@@ -581,170 +666,6 @@
     },
     {
       "index": 1,
-      "character": "Ciaccona",
-      "sequence": 0,
-      "mode": "None",
-      "weapon": "Woodland Aria",
-      "rank": 1,
-      "layout": "4 3 3 1 1",
-      "mainSet": "Gusts of Welkin",
-      "subSet": "",
-      "subSet2a": "",
-      "subSet2b": "",
-      "mainEcho": "Fleurdelys",
-      "echoes": [
-        {
-          "mainStat": "CR DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "Basic DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "Aero DMG",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
-            }
-          ]
-        },
-        {
-          "mainStat": "ATK %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
-              "name": "Heavy DMG",
-              "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "ATK %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "HP %",
-              "value": 8.6
-            },
-            {
-              "name": "HP",
-              "value": 430
-            },
-            {
-              "name": "Skill DMG",
-              "value": 8.6
-            }
-          ]
-        },
-        {
-          "mainStat": "ATK %",
-          "substats": [
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "DEF %",
-              "value": 10.9
-            },
-            {
-              "name": "DEF",
-              "value": 50
-            },
-            {
-              "name": "Lib DMG",
-              "value": 8.6
-            }
-          ]
-        }
-      ],
-      "echoStats": {
-        "flatHP": 4990,
-        "percentHP": 8.6,
-        "flatAtk": 430,
-        "percentAtk": 83.2,
-        "flatDef": 50,
-        "percentDef": 10.9,
-        "critRate": 37.5,
-        "critDamage": 119,
-        "energyRegen": 18.4,
-        "healingBonus": 0,
-        "skillDmgBonus": 8.6,
-        "basicDmgBonus": 8.6,
-        "heavyDmgBonus": 8.6,
-        "libDmgBonus": 8.6,
-        "spectroDmgBonus": 0,
-        "fusionDmgBonus": 0,
-        "glacioDmgBonus": 0,
-        "aeroDmgBonus": 30,
-        "electroDmgBonus": 0,
-        "havocDmgBonus": 0,
-        "physicalDmgBonus": 0
-      }
-    },
-    {
-      "index": 2,
       "character": "Denia",
       "sequence": 0,
       "mode": "mode2",
@@ -902,6 +823,170 @@
         "fusionDmgBonus": 60,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Ciaccona",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Woodland Aria",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Gusts of Welkin",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fleurdelys",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Aero DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "ER %",
+              "value": 9.2
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "Heavy DMG",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "Skill DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "DEF",
+              "value": 50
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4990,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 83.2,
+        "flatDef": 50,
+        "percentDef": 10.9,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 8.6,
+        "basicDmgBonus": 8.6,
+        "heavyDmgBonus": 8.6,
+        "libDmgBonus": 8.6,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 30,
         "electroDmgBonus": 0,
         "havocDmgBonus": 0,
         "physicalDmgBonus": 0

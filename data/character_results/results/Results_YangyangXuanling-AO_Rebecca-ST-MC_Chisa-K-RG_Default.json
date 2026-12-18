@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "8d3d24046e4f19ba",
+  "hash": "321c0d0b5abcb47f",
   "build": "default",
   "rotationType": "linear",
   "author": "Wind",
@@ -505,69 +505,13 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 20710.647737355812,
-      "firstLoopDps": 166342.35294117645,
-      "avgLoopDps": 84169.28825622777,
+      "openerDps": 74651.32960893855,
+      "firstLoopDps": 84233.13167259785,
+      "avgLoopDps": 84271.94543297746,
       "twoMinDps": 79268.06666666667
     },
     "contribution": {
       "opener": {
-        "team": [
-          {
-            "label": "Rebecca",
-            "dmg": 188470
-          },
-          {
-            "label": "Chisa",
-            "dmg": 200545
-          }
-        ],
-        "units": {
-          "Yangyang Xuanling": [],
-          "Rebecca": [
-            {
-              "castType": "Intro",
-              "dmg": 12732
-            },
-            {
-              "castType": "Basic",
-              "dmg": 162142
-            },
-            {
-              "castType": "Skill",
-              "dmg": 11362
-            },
-            {
-              "castType": "Echo",
-              "dmg": 2234
-            }
-          ],
-          "Chisa": [
-            {
-              "castType": "Skill",
-              "dmg": 7307
-            },
-            {
-              "castType": "Basic",
-              "dmg": 10503
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 179253
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3482
-            }
-          ]
-        },
-        "fieldTime": {
-          "Chisa": 9.45,
-          "Rebecca": 9.333333333333334
-        },
-        "duration": 18.783333333333335
-      },
-      "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
@@ -575,7 +519,11 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 191144
+            "dmg": 379614
+          },
+          {
+            "label": "Chisa",
+            "dmg": 200545
           },
           {
             "label": "TuneBreak",
@@ -603,122 +551,251 @@
           ],
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 7170
+              "castType": "Intro",
+              "dmg": 12732
             },
             {
               "castType": "Basic",
-              "dmg": 47608
+              "dmg": 209750
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11362
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2234
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7170
             },
             {
               "castType": "TuneHack",
               "dmg": 136366
             }
           ],
-          "Chisa": []
+          "Chisa": [
+            {
+              "castType": "Skill",
+              "dmg": 7307
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10503
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 179253
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3482
+            }
+          ]
         },
         "fieldTime": {
+          "Chisa": 9.45,
+          "Rebecca": 9.333333333333334,
           "Yangyang Xuanling": 11.05
         },
-        "duration": 11.05
+        "duration": 29.833333333333332
       },
-      "avgLoop": {
+      "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 809394.5
+            "dmg": 1620778
           },
           {
             "label": "Rebecca",
-            "dmg": 179981
+            "dmg": 359991
           },
           {
             "label": "Chisa",
-            "dmg": 157008
+            "dmg": 313792
           },
           {
             "label": "TuneBreak",
-            "dmg": 36195
+            "dmg": 72390
           }
         ],
         "units": {
           "Yangyang Xuanling": [
             {
+              "castType": "Outro",
+              "dmg": 37662
+            },
+            {
               "castType": "Intro",
-              "dmg": 5840
+              "dmg": 11680
             },
             {
               "castType": "Basic",
-              "dmg": 30779
+              "dmg": 61558
             },
             {
               "castType": "Heavy",
-              "dmg": 739984
+              "dmg": 1482759
             },
             {
               "castType": "Echo",
-              "dmg": 13527.166666666666
-            },
-            {
-              "castType": "Outro",
-              "dmg": 19264.333333333332
+              "dmg": 27119
             }
           ],
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 3614
+              "castType": "Intro",
+              "dmg": 14040
             },
             {
               "castType": "Basic",
-              "dmg": 93905
-            },
-            {
-              "castType": "TuneHack",
-              "dmg": 68183
-            },
-            {
-              "castType": "Intro",
-              "dmg": 7020
+              "dmg": 187810
             },
             {
               "castType": "Skill",
-              "dmg": 6142
+              "dmg": 12284
             },
             {
               "castType": "Echo",
-              "dmg": 1117
+              "dmg": 2234
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7257
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 136366
             }
           ],
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 3299.3333333333335
+              "dmg": 7262
             },
             {
               "castType": "Skill",
-              "dmg": 6453.833333333333
+              "dmg": 12843
             },
             {
               "castType": "Basic",
-              "dmg": 5658.5
+              "dmg": 10961
             },
             {
               "castType": "Liberation",
-              "dmg": 139803.83333333334
+              "dmg": 279141
             },
             {
               "castType": "Echo",
-              "dmg": 1792.5
+              "dmg": 3585
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 5.5249999999999995,
-          "Chisa": 4.733333333333333,
-          "Rebecca": 3.7916666666666665
+          "Chisa": 9.466666666666667,
+          "Rebecca": 7.583333333333333,
+          "Yangyang Xuanling": 11.05
         },
-        "duration": 14.049999999999999
+        "duration": 28.1
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1621644.6666666667
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 359991
+          },
+          {
+            "label": "Chisa",
+            "dmg": 314016
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 72390
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 38528.666666666664
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11680
+            },
+            {
+              "castType": "Basic",
+              "dmg": 61558
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1482759
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27119
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 14040
+            },
+            {
+              "castType": "Basic",
+              "dmg": 187810
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12284
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2234
+            },
+            {
+              "castType": "Outro",
+              "dmg": 7257
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 136366
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 6598.666666666667
+            },
+            {
+              "castType": "Skill",
+              "dmg": 12907.666666666666
+            },
+            {
+              "castType": "Basic",
+              "dmg": 11317
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 279607.6666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3585
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 9.466666666666667,
+          "Rebecca": 7.583333333333333,
+          "Yangyang Xuanling": 11.049999999999999
+        },
+        "duration": 28.099999999999998
       },
       "twoMin": {
         "team": [

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "6b86e23da403b50d",
+  "hash": "36c720de41ca6240",
   "rotation": [
     {
       "unit": "Lucy",
@@ -170,8 +170,7 @@
     {
       "unit": "Lucy",
       "action": "Lucy_Intro: Outdated Hallucination",
-      "timing": "Auto",
-      "loopSplit": true
+      "timing": "Auto"
     },
     {
       "unit": "Lucy",
@@ -261,7 +260,8 @@
     {
       "unit": "Shorekeeper",
       "action": "Shorekeeper_Intro: Discernment",
-      "timing": "Auto"
+      "timing": "Auto",
+      "loopStartOverride": true
     },
     {
       "unit": "Shorekeeper",
@@ -366,8 +366,7 @@
     {
       "unit": "Lucy",
       "action": "Lucy_Intro: Outdated Hallucination",
-      "timing": "Auto",
-      "loopStartOverride": true
+      "timing": "Auto"
     },
     {
       "unit": "Lucy",
@@ -452,111 +451,6 @@
     {
       "unit": "Lucy",
       "action": "Lucy_Outro: Countermeasure Program",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Intro: Discernment",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Chaos Theory",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Basic Attack 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Illation",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_End Loop",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Fallacy of No Return_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Shorekeeper",
-      "action": "Shorekeeper_Outro: Binary Butterfly",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Intro: Yo, It's Big Boomin' Time!",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Guts 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Guts 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Guts 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Come 'n' Get Me!",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Rat-tat-tat!: Huntress",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Party 'til Dawn!",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "NM Adam Smasher_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_BOOM! Fireworks!",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Rebecca",
-      "action": "Rebecca_Outro: Preem Choom",
       "timing": "Auto"
     },
     {

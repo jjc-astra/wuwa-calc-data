@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 38523.44139650873,
-      "firstLoopDps": 46234.82071713147,
-      "avgLoopDps": 45810.45152722444,
-      "twoMinDps": 42442.15833333333
+      "openerDps": 39055.473815461344,
+      "firstLoopDps": 47051.633466135456,
+      "avgLoopDps": 46627.26427622842,
+      "twoMinDps": 43073.23333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 731126
+            "dmg": 745349
           },
           {
             "label": "Sanhua",
@@ -554,11 +554,11 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 43604
+              "dmg": 38759
             },
             {
               "castType": "Liberation",
-              "dmg": 152544
+              "dmg": 171612
             }
           ],
           "Sanhua": [
@@ -613,7 +613,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 789125
+            "dmg": 809627
           },
           {
             "label": "Sanhua",
@@ -652,11 +652,11 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 60560
+              "dmg": 53293
             },
             {
               "castType": "Liberation",
-              "dmg": 171612
+              "dmg": 199381
             }
           ],
           "Sanhua": [
@@ -715,7 +715,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 784679.3333333334
+            "dmg": 805181.3333333334
           },
           {
             "label": "Sanhua",
@@ -754,11 +754,11 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 55715.333333333336
+              "dmg": 48448.333333333336
             },
             {
               "castType": "Liberation",
-              "dmg": 171612
+              "dmg": 199381
             }
           ],
           "Sanhua": [
@@ -817,7 +817,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 3417481
+            "dmg": 3493210
           },
           {
             "label": "Sanhua",
@@ -856,11 +856,11 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 222862
+              "dmg": 196216
             },
             {
               "castType": "Liberation",
-              "dmg": 667380
+              "dmg": 769755
             }
           ],
           "Sanhua": [
@@ -918,15 +918,12 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Tempest Mid-air Attack 3: Combo requirement not met for Tempest Mid-air Attack 3.",
-        "Tempest Mid-air Attack 3: Stance mismatch: Requires Midair, but character is Grounded."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.728,
+      "stars": 1.767,
       "peak": 1.838,
-      "reactionLoss": 0
+      "reactionLoss": 0.006
     }
   }
 }

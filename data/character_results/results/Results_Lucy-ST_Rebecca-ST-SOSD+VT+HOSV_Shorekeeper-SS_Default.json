@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "6b86e23da403b50d",
+  "hash": "36c720de41ca6240",
   "build": "default",
   "rotationType": "linear",
   "author": "Wind",
@@ -505,8 +505,8 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 28367.823529411766,
-      "firstLoopDps": 80047.53451676528,
+      "openerDps": 67461.26165660999,
+      "firstLoopDps": 80431.16217990807,
       "avgLoopDps": 80431.16217990807,
       "twoMinDps": 72229.68333333333
     },
@@ -515,26 +515,46 @@
         "team": [
           {
             "label": "Lucy",
-            "dmg": 106764
+            "dmg": 1332461
           },
           {
             "label": "Rebecca",
-            "dmg": 360299
+            "dmg": 607477
           },
           {
             "label": "Shorekeeper",
             "dmg": 15190
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 94570
           }
         ],
         "units": {
           "Lucy": [
             {
               "castType": "Heavy",
-              "dmg": 64418
+              "dmg": 1026745
             },
             {
               "castType": "TuneHack",
-              "dmg": 42346
+              "dmg": 177082
+            },
+            {
+              "castType": "Intro",
+              "dmg": 12294
+            },
+            {
+              "castType": "Basic",
+              "dmg": 35683
+            },
+            {
+              "castType": "Skill",
+              "dmg": 43430
+            },
+            {
+              "castType": "Echo",
+              "dmg": 37227
             }
           ],
           "Rebecca": [
@@ -544,7 +564,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 294535
+              "dmg": 386038
             },
             {
               "castType": "Skill",
@@ -553,6 +573,14 @@
             {
               "castType": "Echo",
               "dmg": 24528
+            },
+            {
+              "castType": "Outro",
+              "dmg": 16250
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 139425
             }
           ],
           "Shorekeeper": [
@@ -575,21 +603,21 @@
           ]
         },
         "fieldTime": {
-          "Lucy": 2,
+          "Lucy": 15.383333333333333,
           "Shorekeeper": 5.666666666666667,
           "Rebecca": 9.333333333333334
         },
-        "duration": 17
+        "duration": 30.383333333333333
       },
       "firstLoop": {
         "team": [
           {
             "label": "Lucy",
-            "dmg": 1261958
+            "dmg": 1273864
           },
           {
             "label": "Rebecca",
-            "dmg": 627380
+            "dmg": 627880
           },
           {
             "label": "Shorekeeper",
@@ -603,6 +631,10 @@
         "units": {
           "Lucy": [
             {
+              "castType": "Heavy",
+              "dmg": 1009207
+            },
+            {
               "castType": "Intro",
               "dmg": 12294
             },
@@ -615,34 +647,22 @@
               "dmg": 43430
             },
             {
-              "castType": "Heavy",
-              "dmg": 998588
-            },
-            {
               "castType": "TuneHack",
               "dmg": 134736
             },
             {
               "castType": "Echo",
-              "dmg": 37227
+              "dmg": 38514
             }
           ],
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 16250
+              "castType": "Intro",
+              "dmg": 27581
             },
             {
               "castType": "Basic",
               "dmg": 391192
-            },
-            {
-              "castType": "TuneHack",
-              "dmg": 139425
-            },
-            {
-              "castType": "Intro",
-              "dmg": 27581
             },
             {
               "castType": "Skill",
@@ -651,6 +671,14 @@
             {
               "castType": "Echo",
               "dmg": 28800
+            },
+            {
+              "castType": "Outro",
+              "dmg": 16750
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 139425
             }
           ],
           "Shorekeeper": [
@@ -677,113 +705,113 @@
           ]
         },
         "fieldTime": {
-          "Lucy": 13.383333333333333,
           "Shorekeeper": 4.383333333333334,
-          "Rebecca": 7.583333333333333
+          "Rebecca": 7.583333333333333,
+          "Lucy": 13.416666666666666
         },
-        "duration": 25.35
+        "duration": 25.383333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Lucy",
-            "dmg": 636932
+            "dmg": 1273864
           },
           {
             "label": "Rebecca",
-            "dmg": 313940
+            "dmg": 627880
           },
           {
             "label": "Shorekeeper",
-            "dmg": 22648.5
+            "dmg": 45297
           },
           {
             "label": "TuneBreak",
-            "dmg": 47285
+            "dmg": 94570
           }
         ],
         "units": {
           "Lucy": [
             {
+              "castType": "Heavy",
+              "dmg": 1009207
+            },
+            {
               "castType": "Intro",
-              "dmg": 6147
+              "dmg": 12294
             },
             {
               "castType": "Basic",
-              "dmg": 17841.5
+              "dmg": 35683
             },
             {
               "castType": "Skill",
-              "dmg": 21715
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 504603.5
+              "dmg": 43430
             },
             {
               "castType": "TuneHack",
-              "dmg": 67368
+              "dmg": 134736
             },
             {
               "castType": "Echo",
-              "dmg": 19257
+              "dmg": 38514
             }
           ],
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 8375
+              "castType": "Intro",
+              "dmg": 27581
             },
             {
               "castType": "Basic",
-              "dmg": 195596
-            },
-            {
-              "castType": "TuneHack",
-              "dmg": 69712.5
-            },
-            {
-              "castType": "Intro",
-              "dmg": 13790.5
+              "dmg": 391192
             },
             {
               "castType": "Skill",
-              "dmg": 12066
+              "dmg": 24132
             },
             {
               "castType": "Echo",
-              "dmg": 14400
+              "dmg": 28800
+            },
+            {
+              "castType": "Outro",
+              "dmg": 16750
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 139425
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
-              "dmg": 15040.5
+              "dmg": 30081
             },
             {
               "castType": "Basic",
-              "dmg": 3795
+              "dmg": 7590
             },
             {
               "castType": "Skill",
-              "dmg": 922.5
+              "dmg": 1845
             },
             {
               "castType": "Echo",
-              "dmg": 2330.5
+              "dmg": 4661
             },
             {
               "castType": "Heavy",
-              "dmg": 560
+              "dmg": 1120
             }
           ]
         },
         "fieldTime": {
-          "Lucy": 6.708333333333333,
-          "Shorekeeper": 2.191666666666667,
-          "Rebecca": 3.7916666666666665
+          "Shorekeeper": 4.383333333333334,
+          "Rebecca": 7.583333333333333,
+          "Lucy": 13.416666666666666
         },
-        "duration": 12.691666666666668
+        "duration": 25.383333333333336
       },
       "twoMin": {
         "team": [

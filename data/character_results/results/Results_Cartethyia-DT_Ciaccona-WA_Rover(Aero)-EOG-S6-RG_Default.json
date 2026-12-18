@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 51838.48229342327,
-      "firstLoopDps": 67650.54958938724,
-      "avgLoopDps": 66847.21415034744,
-      "twoMinDps": 60132.275
+      "openerDps": 51236.99831365936,
+      "firstLoopDps": 65488.88186986734,
+      "avgLoopDps": 65374.188250157924,
+      "twoMinDps": 59012.075
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1049855
+            "dmg": 1032021
           },
           {
             "label": "Ciaccona",
@@ -546,11 +546,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 588656
+              "dmg": 588991
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 131724
+              "dmg": 113555
             },
             {
               "castType": "Skill",
@@ -617,7 +617,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1209778
+            "dmg": 1157288
           },
           {
             "label": "Ciaccona",
@@ -629,18 +629,14 @@
           },
           {
             "label": "System",
-            "dmg": 149529
+            "dmg": 144987
           }
         ],
         "units": {
           "Cartethyia": [
             {
               "castType": "Liberation",
-              "dmg": 371509
-            },
-            {
-              "castType": "Aero Erosion",
-              "dmg": 131724
+              "dmg": 382275
             },
             {
               "castType": "Echo",
@@ -652,7 +648,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 588656
+              "dmg": 588991
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 68133
             },
             {
               "castType": "Skill",
@@ -719,7 +719,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1153144.6666666667
+            "dmg": 1115795.3333333333
           },
           {
             "label": "Ciaccona",
@@ -731,7 +731,7 @@
           },
           {
             "label": "System",
-            "dmg": 141292.33333333334
+            "dmg": 139778.33333333334
           },
           {
             "label": "TuneBreak",
@@ -742,11 +742,7 @@
           "Cartethyia": [
             {
               "castType": "Liberation",
-              "dmg": 314875.6666666667
-            },
-            {
-              "castType": "Aero Erosion",
-              "dmg": 131724
+              "dmg": 325641.6666666667
             },
             {
               "castType": "Echo",
@@ -758,7 +754,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 588656
+              "dmg": 588991
+            },
+            {
+              "castType": "Aero Erosion",
+              "dmg": 83273.66666666667
             },
             {
               "castType": "Skill",
@@ -825,7 +825,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 4509289
+            "dmg": 4379407
           },
           {
             "label": "Ciaccona",
@@ -837,7 +837,7 @@
           },
           {
             "label": "System",
-            "dmg": 553419
+            "dmg": 548877
           },
           {
             "label": "TuneBreak",
@@ -856,11 +856,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 2354624
+              "dmg": 2355964
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 526896
+              "dmg": 363376
             },
             {
               "castType": "Skill",
@@ -868,7 +868,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1157002
+              "dmg": 1189300
             }
           ],
           "Ciaccona": [
@@ -933,9 +933,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.016,
+      "stars": 2.004,
       "peak": 1.833,
-      "reactionLoss": 0.005
+      "reactionLoss": 0.003
     }
   }
 }

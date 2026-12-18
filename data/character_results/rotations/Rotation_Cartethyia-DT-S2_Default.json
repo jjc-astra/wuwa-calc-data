@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "hash": "e91adf173cef5123",
+  "team": [
+    {
+      "index": 0,
+      "character": "Cartethyia",
+      "sequence": 2,
+      "mode": "None",
+      "weapon": "Defiers Thorn",
+      "rank": 1,
+      "layout": "4 4 1 1 1",
+      "mainSet": "Windward Pilgrimage",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fleurdelys",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 6840,
+        "percentHP": 85.6,
+        "flatAtk": 340,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 59.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 36,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 22,
+        "critDamage": 0,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "electroDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "havocDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "",
+      "echoes": [
+        {
+          "mainStat": "CR Rate",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": ""
+            },
+            {
+              "name": "CR DMG",
+              "value": ""
+            },
+            {
+              "name": "ATK %",
+              "value": ""
+            },
+            {
+              "name": "ER %",
+              "value": ""
+            },
+            {
+              "name": "ATK",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 0,
+        "flatAtk": 350,
+        "percentAtk": 36,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 22,
+        "critDamage": 0,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "fusionDmgBonus": 60,
+        "electroDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "havocDmgBonus": 0
+      }
+    }
+  ],
+  "rotation": [
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 1",
+      "timing": "Auto",
+      "loopStartOverride": true
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Bear Their Names",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Heavy Attack: Sword to Carve My Forms",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Plunging Attack (3 Sword Shadows)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_A Knight's Heartfelt Prayers",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Fleurdelys_Attack",
+      "timing": "Simultaneous"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Answer Waves' Call",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest Mid-air Attack 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest Mid-air Attack 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_May Tempest Break the Tides",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Avatar: Cartethyia",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "System_Dodge",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Bear Their Names",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Heavy Attack: Sword to Carve My Forms",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Plunging Attack (3 Sword Shadows)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Avatar: Fleurdelys",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest 5",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Avatar: Cartethyia",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "System_Dodge",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Bear Their Names",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Heavy Attack: Sword to Carve My Forms",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Plunging Attack (3 Sword Shadows)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Avatar: Fleurdelys",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Tempest 5",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Blade of Howling Squall",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 1",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 2",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "Cartethyia_Sword to Carve My Forms 4",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cartethyia",
+      "action": "System_Dodge",
+      "timing": "Auto"
+    },
+    {
+      "unit": "",
+      "action": "",
+      "timing": "Auto"
+    }
+  ],
+  "settings": {
+    "startEnergy": true,
+    "startConcerto": false,
+    "endingRotationEnabled": false,
+    "endRotationStartsEarlier": false
+  },
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "rotationType": "linear",
+  "author": "Astrais"
+}

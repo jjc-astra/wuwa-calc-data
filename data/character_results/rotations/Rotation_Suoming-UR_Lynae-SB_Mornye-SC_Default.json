@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "dac7d50ccdd73e52",
+  "hash": "4f46561b647fd0e0",
   "rotation": [
     {
       "unit": "Mornye",
@@ -115,8 +115,7 @@
     {
       "unit": "Suoming",
       "action": "Suoming_Intro: Flash Rift",
-      "timing": "Auto",
-      "loopSplit": true
+      "timing": "Auto"
     },
     {
       "unit": "Suoming",
@@ -196,7 +195,8 @@
     {
       "unit": "Mornye",
       "action": "Mornye_Intro: Convergence",
-      "timing": "Auto"
+      "timing": "Auto",
+      "loopStartOverride": true
     },
     {
       "unit": "Mornye",
@@ -296,8 +296,7 @@
     {
       "unit": "Suoming",
       "action": "Suoming_Intro: Flash Rift",
-      "timing": "Auto",
-      "loopStartOverride": true
+      "timing": "Auto"
     },
     {
       "unit": "Suoming",
@@ -552,106 +551,6 @@
     {
       "unit": "Suoming",
       "action": "Suoming_Outro: Canopy Rumble",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Intro: Convergence",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Critical Protocol",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Wide Field Observation 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Wide Field Observation 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Wide Field Observation 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Distributed Array",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Inversion",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Reactor Husk_Attack",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "Mornye_Outro: Recursion",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Intro: Time to Show Some Colors!",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Lynae-Style Palettes",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "System_Tune Break",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Prismatic Overblast",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Hyvatia_Attack",
-      "timing": "Simultaneous"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Spark Collision Lv. 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Polychrome Leap 1",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Polychrome Leap 2",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Polychrome Leap 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Visual Impact",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "Lynae_Outro: Let's Hit the Road!",
       "timing": "Auto"
     },
     {

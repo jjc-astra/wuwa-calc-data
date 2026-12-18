@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "55d73a32708d8ca9",
+  "hash": "075cb36ed6cf38b6",
   "rotation": [
     {
       "unit": "Shorekeeper",
@@ -125,6 +125,11 @@
     {
       "unit": "Camellya",
       "action": "Camellya_Intro: Everblooming",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Camellya",
+      "action": "System_Jump",
       "timing": "Auto"
     },
     {
@@ -306,6 +311,11 @@
     {
       "unit": "Camellya",
       "action": "Camellya_Intro: Everblooming",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Camellya",
+      "action": "System_Jump",
       "timing": "Auto"
     },
     {

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "1e8617cf00c295b9",
+  "hash": "84baa2c9501c0698",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 65445.25119617225,
-      "firstLoopDps": 68969.3918918919,
-      "avgLoopDps": 68980.88963963964,
-      "twoMinDps": 67916.79166666667
+      "openerDps": 64691.74925373134,
+      "firstLoopDps": 68253.99662731872,
+      "avgLoopDps": 68265.47498594716,
+      "twoMinDps": 67228.93333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1226573
+            "dmg": 1208810
           },
           {
             "label": "Denia",
@@ -538,19 +538,19 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 1033185
+              "dmg": 1044105
             },
             {
               "castType": "Intro",
               "dmg": 48271
             },
             {
-              "castType": "Skill",
-              "dmg": 73990
-            },
-            {
               "castType": "Liberation",
               "dmg": 71127
+            },
+            {
+              "castType": "Skill",
+              "dmg": 45307
             }
           ],
           "Denia": [
@@ -595,17 +595,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 4.416666666666667,
+          "Lupa": 4.466666666666667,
           "Brant": 18.083333333333332,
           "Denia": 5.366666666666666
         },
-        "duration": 27.866666666666667
+        "duration": 27.916666666666668
       },
       "firstLoop": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1267231
+            "dmg": 1249468
           },
           {
             "label": "Denia",
@@ -632,19 +632,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1042713
+              "dmg": 1053633
             },
             {
               "castType": "Intro",
               "dmg": 48271
             },
             {
-              "castType": "Skill",
-              "dmg": 73990
-            },
-            {
               "castType": "Liberation",
               "dmg": 71127
+            },
+            {
+              "castType": "Skill",
+              "dmg": 45307
             }
           ],
           "Denia": [
@@ -689,17 +689,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 4.783333333333333,
+          "Lupa": 4.833333333333333,
           "Brant": 19.45,
           "Denia": 5.366666666666666
         },
-        "duration": 29.6
+        "duration": 29.65
       },
       "avgLoop": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1267231
+            "dmg": 1249468
           },
           {
             "label": "Denia",
@@ -726,19 +726,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1042713
+              "dmg": 1053633
             },
             {
               "castType": "Intro",
               "dmg": 48271
             },
             {
-              "castType": "Skill",
-              "dmg": 73990
-            },
-            {
               "castType": "Liberation",
               "dmg": 71127
+            },
+            {
+              "castType": "Skill",
+              "dmg": 45307
             }
           ],
           "Denia": [
@@ -783,17 +783,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 4.783333333333333,
+          "Lupa": 4.833333333333333,
           "Brant": 19.45,
           "Denia": 5.366666666666667
         },
-        "duration": 29.599999999999998
+        "duration": 29.650000000000002
       },
       "twoMin": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 5048247
+            "dmg": 4965704
           },
           {
             "label": "Denia",
@@ -816,19 +816,19 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 4172815
+              "dmg": 4205004
             },
             {
               "castType": "Intro",
               "dmg": 193084
             },
             {
-              "castType": "Skill",
-              "dmg": 295960
-            },
-            {
               "castType": "Liberation",
               "dmg": 284508
+            },
+            {
+              "castType": "Skill",
+              "dmg": 181228
             },
             {
               "castType": "Echo",
@@ -877,8 +877,8 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 19.9,
-          "Brant": 78.63333333333334,
+          "Lupa": 20.1,
+          "Brant": 78.43333333333334,
           "Denia": 21.466666666666665
         },
         "duration": 120
@@ -887,14 +887,13 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Mid-air Attack 4: Combo requirement not met for Mid-air Attack 4.",
-        "Anchors Aweigh!: Stance mismatch: Requires Grounded, but character is Midair."
+        "Mid-air Attack 4: Combo requirement not met for Mid-air Attack 4."
       ]
     },
     "difficulty": {
-      "stars": 2.87,
-      "peak": 2.637,
-      "reactionLoss": 0.035
+      "stars": 2.862,
+      "peak": 2.624,
+      "reactionLoss": 0.034
     }
   }
 }

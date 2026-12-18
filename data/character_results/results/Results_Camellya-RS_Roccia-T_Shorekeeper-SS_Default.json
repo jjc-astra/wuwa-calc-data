@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "55d73a32708d8ca9",
+  "hash": "075cb36ed6cf38b6",
   "build": "default",
   "rotationType": "linear",
   "author": "アント・クラッシャー",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 47081.150442477876,
-      "firstLoopDps": 51817.28041639557,
-      "avgLoopDps": 51817.28041639558,
-      "twoMinDps": 48060.88333333333
+      "openerDps": 46674.230043997486,
+      "firstLoopDps": 51370.944372574384,
+      "avgLoopDps": 51370.944372574384,
+      "twoMinDps": 47711.74166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 976522
+            "dmg": 972794
           },
           {
             "label": "Roccia",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 846443
+              "dmg": 842715
             },
             {
               "castType": "Liberation",
@@ -589,15 +589,15 @@
         "fieldTime": {
           "Shorekeeper": 5.133333333333334,
           "Roccia": 6.25,
-          "Camellya": 14.983333333333333
+          "Camellya": 15.133333333333333
         },
-        "duration": 26.366666666666667
+        "duration": 26.516666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 1033603
+            "dmg": 1029875
           },
           {
             "label": "Roccia",
@@ -624,7 +624,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 850548
+              "dmg": 846820
             },
             {
               "castType": "Liberation",
@@ -679,15 +679,15 @@
         "fieldTime": {
           "Shorekeeper": 4.383333333333334,
           "Roccia": 6.25,
-          "Camellya": 14.983333333333333
+          "Camellya": 15.133333333333333
         },
-        "duration": 25.616666666666667
+        "duration": 25.766666666666666
       },
       "avgLoop": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 1033603
+            "dmg": 1029875
           },
           {
             "label": "Roccia",
@@ -714,7 +714,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 850548
+              "dmg": 846820
             },
             {
               "castType": "Liberation",
@@ -769,15 +769,15 @@
         "fieldTime": {
           "Shorekeeper": 4.383333333333334,
           "Roccia": 6.25,
-          "Camellya": 14.983333333333334
+          "Camellya": 15.133333333333333
         },
-        "duration": 25.616666666666664
+        "duration": 25.766666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 4390011
+            "dmg": 4348114
           },
           {
             "label": "Roccia",
@@ -800,7 +800,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 3527712
+              "dmg": 3485815
             },
             {
               "castType": "Liberation",
@@ -869,9 +869,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.695,
-      "peak": 1.657,
-      "reactionLoss": 0.021
+      "stars": 1.744,
+      "peak": 1.648,
+      "reactionLoss": 0.032
     }
   }
 }

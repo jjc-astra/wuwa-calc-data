@@ -712,7 +712,7 @@
   "Cartethyia_Tempest Mid-air Attack 3": {
     "name": "Tempest Mid-air Attack 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.PrevAction == @Cartethyia(Tempest Mid-air Attack 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -729,6 +729,7 @@
     "hitMults": ["2.20%"],
     "scalar": "HP",
     "input": "Basic",
+    "inputType": "Hold",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
     "comboOrder": 2,
@@ -885,7 +886,8 @@
       "start": 5,
       "end": 54
     },
-    "hitFrames": [11, 17, 23]
+    "hitFrames": [11, 17, 23],
+    "stanceResult": "Midair"
   },
   "Cartethyia_May Tempest Break the Tides": {
     "name": "May Tempest Break the Tides",
@@ -927,13 +929,14 @@
       "start": 50,
       "end": 92
     },
-    "hitFrames": [56, 80, 86]
+    "hitFrames": [56, 80, 86],
+    "stanceResult": "Grounded"
   },
   "Cartethyia_Aero Erosion Burst (Trigger)": {
     "name": "Aero Erosion Burst (Trigger)",
     "category": "Resonance Liberation",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(2)[@Cartethyia(Tempest 5)], AfterHit(3)[@Cartethyia(Tempest Mid-air Attack 2)], AfterHit(5)[@Cartethyia(May Tempest Break the Tides)]) IF (@Enemy.HasBuff(Aero Erosion))",
+    "triggerRule": "ANY(AfterHit(2)[@Cartethyia(Tempest 5)], AfterHit(3)[@Cartethyia(Tempest Mid-air Attack 2)], AfterHit(5)[@Cartethyia(May Tempest Break the Tides)]) IF (@Enemy.HasBuff(Aero Erosion) && @Self.HasBuff(@Cartethyia(Fleurdelys)))",
     "effects": [
       {
         "type": "tracker",
@@ -1028,6 +1031,15 @@
     "hitResources": {
       "tune": [2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4]
     },
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Cartethyia_Fleurdelys",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ],
     "hitMults": ["13.12%", "13.12%", "13.12%", "13.12%", "13.12%", "13.12%", "13.12%"],
     "scalar": "HP",
     "input": "Liberation",
@@ -1562,6 +1574,48 @@
         "stat": "Multiplicative Mult",
         "value": "200%",
         "applyTo": ["@Cartethyia(Plunging Attack)", "@Cartethyia(Plunging Attack (1 Sword Shadow))", "@Cartethyia(Plunging Attack (2 Sword Shadows))", "@Cartethyia(Plunging Attack (3 Sword Shadows))", "@Cartethyia(Avatar: Cartethyia (Mid-air))"]
+      }
+    ]
+  },
+  "Cartethyia_Sequence 2: Blade Broken by Tempest (Cooldown 1)": {
+    "name": "Sequence 2: Blade Broken by Tempest (Cooldown 1)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Cartethyia(Plunging Attack (1 Sword Shadow))] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Sword to Bear Their Names",
+        "target": "@Self",
+        "value": "Math.max(@Self.Cooldown(Sword to Bear Their Names) - 1, 0)"
+      }
+    ]
+  },
+  "Cartethyia_Sequence 2: Blade Broken by Tempest (Cooldown 2)": {
+    "name": "Sequence 2: Blade Broken by Tempest (Cooldown 2)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Cartethyia(Plunging Attack (2 Sword Shadows))] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Sword to Bear Their Names",
+        "target": "@Self",
+        "value": "Math.max(@Self.Cooldown(Sword to Bear Their Names) - 2, 0)"
+      }
+    ]
+  },
+  "Cartethyia_Sequence 2: Blade Broken by Tempest (Cooldown 3)": {
+    "name": "Sequence 2: Blade Broken by Tempest (Cooldown 3)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Cartethyia(Plunging Attack (3 Sword Shadows))] IF (@Self.Sequence >= 2)",
+    "effects": [
+      {
+        "type": "cooldown",
+        "name": "Sword to Bear Their Names",
+        "target": "@Self",
+        "value": "Math.max(@Self.Cooldown(Sword to Bear Their Names) - 3, 0)"
       }
     ]
   },

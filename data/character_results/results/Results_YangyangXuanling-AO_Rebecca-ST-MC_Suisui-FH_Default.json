@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "f1fc200064d2f5f3",
+  "hash": "2b66a3a37e0cf824",
   "build": "default",
   "rotationType": "linear",
   "author": "Wind",
@@ -505,69 +505,13 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 17581.620057859207,
-      "firstLoopDps": 175629.32126696833,
-      "avgLoopDps": 90914.02359108781,
+      "openerDps": 79220.22352941177,
+      "firstLoopDps": 91249.10878112713,
+      "avgLoopDps": 91298.59764089122,
       "twoMinDps": 79817.825
     },
     "contribution": {
       "opener": {
-        "team": [
-          {
-            "label": "Rebecca",
-            "dmg": 252340
-          },
-          {
-            "label": "Suisui",
-            "dmg": 49618
-          },
-          {
-            "label": "System",
-            "dmg": 1911
-          }
-        ],
-        "units": {
-          "Yangyang Xuanling": [],
-          "Rebecca": [
-            {
-              "castType": "Intro",
-              "dmg": 17801
-            },
-            {
-              "castType": "Basic",
-              "dmg": 216043
-            },
-            {
-              "castType": "Skill",
-              "dmg": 15574
-            },
-            {
-              "castType": "Echo",
-              "dmg": 2922
-            }
-          ],
-          "Suisui": [
-            {
-              "castType": "Basic",
-              "dmg": 8549
-            },
-            {
-              "castType": "Skill",
-              "dmg": 38872
-            },
-            {
-              "castType": "Echo",
-              "dmg": 2197
-            }
-          ]
-        },
-        "fieldTime": {
-          "Suisui": 7.95,
-          "Rebecca": 9.333333333333334
-        },
-        "duration": 17.283333333333335
-      },
-      "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
@@ -575,11 +519,15 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 205453
+            "dmg": 457793
+          },
+          {
+            "label": "Suisui",
+            "dmg": 49618
           },
           {
             "label": "System",
-            "dmg": 2764
+            "dmg": 4675
           },
           {
             "label": "TuneBreak",
@@ -607,118 +555,239 @@
           ],
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 9827
+              "castType": "Intro",
+              "dmg": 17801
             },
             {
               "castType": "Basic",
-              "dmg": 63534
+              "dmg": 279577
+            },
+            {
+              "castType": "Skill",
+              "dmg": 15574
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2922
+            },
+            {
+              "castType": "Outro",
+              "dmg": 9827
             },
             {
               "castType": "TuneHack",
               "dmg": 132092
             }
           ],
-          "Suisui": []
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 8549
+            },
+            {
+              "castType": "Skill",
+              "dmg": 38872
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2197
+            }
+          ]
         },
         "fieldTime": {
+          "Suisui": 7.95,
+          "Rebecca": 9.333333333333334,
           "Yangyang Xuanling": 11.05
         },
-        "duration": 11.05
+        "duration": 28.333333333333332
       },
-      "avgLoop": {
+      "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 861768.1666666666
+            "dmg": 1731990
           },
           {
             "label": "Rebecca",
-            "dmg": 223056
+            "dmg": 446096
           },
           {
             "label": "Suisui",
-            "dmg": 33402.666666666664
+            "dmg": 66582
           },
           {
             "label": "System",
-            "dmg": 5785.333333333333
+            "dmg": 12104
           },
           {
             "label": "TuneBreak",
-            "dmg": 32111.166666666668
+            "dmg": 63997
           }
         ],
         "units": {
           "Yangyang Xuanling": [
             {
+              "castType": "Outro",
+              "dmg": 38456
+            },
+            {
               "castType": "Intro",
-              "dmg": 6354.833333333333
+              "dmg": 14262
             },
             {
               "castType": "Basic",
-              "dmg": 27797.833333333332
+              "dmg": 61116
             },
             {
               "castType": "Heavy",
-              "dmg": 792815
+              "dmg": 1587011
             },
             {
               "castType": "Echo",
-              "dmg": 15572.5
-            },
-            {
-              "castType": "Outro",
-              "dmg": 19228
+              "dmg": 31145
             }
           ],
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 4955.166666666667
+              "castType": "Intro",
+              "dmg": 19522
             },
             {
               "castType": "Basic",
-              "dmg": 132016.33333333334
-            },
-            {
-              "castType": "TuneHack",
-              "dmg": 66278.5
-            },
-            {
-              "castType": "Intro",
-              "dmg": 9761
+              "dmg": 264443
             },
             {
               "castType": "Skill",
-              "dmg": 8541.5
+              "dmg": 17083
             },
             {
               "castType": "Echo",
-              "dmg": 1503.5
+              "dmg": 3007
+            },
+            {
+              "castType": "Outro",
+              "dmg": 9949
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 132092
             }
           ],
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 26554.5
+              "dmg": 53109
             },
             {
               "castType": "Basic",
-              "dmg": 5141.166666666667
+              "dmg": 10059
             },
             {
               "castType": "Echo",
-              "dmg": 1707
+              "dmg": 3414
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 5.5249999999999995,
-          "Suisui": 2.966666666666667,
-          "Rebecca": 4.2250000000000005
+          "Suisui": 5.933333333333334,
+          "Rebecca": 8.45,
+          "Yangyang Xuanling": 11.05
         },
-        "duration": 12.716666666666667
+        "duration": 25.433333333333334
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1731778.6666666667
+          },
+          {
+            "label": "Rebecca",
+            "dmg": 447030
+          },
+          {
+            "label": "Suisui",
+            "dmg": 66805.33333333333
+          },
+          {
+            "label": "System",
+            "dmg": 11966
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 64447.666666666664
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 38456
+            },
+            {
+              "castType": "Intro",
+              "dmg": 14262
+            },
+            {
+              "castType": "Basic",
+              "dmg": 61116
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1586799.6666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31145
+            }
+          ],
+          "Rebecca": [
+            {
+              "castType": "Intro",
+              "dmg": 19522
+            },
+            {
+              "castType": "Basic",
+              "dmg": 264443
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17083
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3007
+            },
+            {
+              "castType": "Outro",
+              "dmg": 9953
+            },
+            {
+              "castType": "TuneHack",
+              "dmg": 133022
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 53109
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10282.333333333334
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3414
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 5.933333333333334,
+          "Rebecca": 8.450000000000001,
+          "Yangyang Xuanling": 11.049999999999999
+        },
+        "duration": 25.433333333333334
       },
       "twoMin": {
         "team": [
