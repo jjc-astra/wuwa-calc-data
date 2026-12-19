@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "f960f0adff411fa5",
+  "hash": "f6f8852bec961b13",
   "rotation": [
     {
       "unit": "Phrolova",
@@ -310,6 +310,11 @@
     },
     {
       "unit": "Shorekeeper",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
       "action": "Shorekeeper_Illation",
       "timing": "Auto"
     },
@@ -361,11 +366,6 @@
     {
       "unit": "Cantarella",
       "action": "Cantarella_Delusive Dive",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Cantarella",
-      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "d46a1a63bd1841d4",
+  "hash": "567ecf6a9e50d306",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -373,7 +373,7 @@
           ]
         },
         {
-          "mainStat": "Spectro DMG",
+          "mainStat": "ER %",
           "substats": [
             {
               "name": "ER %",
@@ -482,13 +482,13 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 68.8,
+        "energyRegen": 100.80000000000001,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 17.2,
-        "spectroDmgBonus": 30,
+        "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 30445.417256011315,
-      "firstLoopDps": 39832.9018789144,
-      "avgLoopDps": 36815.48444842247,
-      "twoMinDps": 33756.85
+      "openerDps": 30328.3026874116,
+      "firstLoopDps": 42327.807933194155,
+      "avgLoopDps": 39222.935779816515,
+      "twoMinDps": 35727.75
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 12528
+            "dmg": 9768
           }
         ],
         "units": {
@@ -570,15 +570,15 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 4217
+              "dmg": 3243
             },
             {
               "castType": "Liberation",
-              "dmg": 5126
+              "dmg": 4075
             },
             {
               "castType": "Echo",
-              "dmg": 3185
+              "dmg": 2450
             }
           ]
         },
@@ -597,15 +597,15 @@
           },
           {
             "label": "Zhezhi",
-            "dmg": 198287
+            "dmg": 198127
           },
           {
             "label": "Verina",
-            "dmg": 12675
+            "dmg": 9900
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 125376
           }
         ],
         "units": {
@@ -630,7 +630,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 156082
+              "dmg": 155922
             },
             {
               "castType": "Intro",
@@ -652,19 +652,19 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 1504
+              "dmg": 1157
             },
             {
               "castType": "Liberation",
-              "dmg": 5819
-            },
-            {
-              "castType": "Basic",
-              "dmg": 2167
+              "dmg": 4626
             },
             {
               "castType": "Echo",
-              "dmg": 3185
+              "dmg": 2450
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1667
             }
           ]
         },
@@ -683,15 +683,15 @@
           },
           {
             "label": "Zhezhi",
-            "dmg": 204378.33333333334
+            "dmg": 204218.33333333334
           },
           {
             "label": "Verina",
-            "dmg": 12574.666666666666
+            "dmg": 9818.333333333334
           },
           {
             "label": "TuneBreak",
-            "dmg": 20896
+            "dmg": 83584
           }
         ],
         "units": {
@@ -716,7 +716,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 162173.33333333334
+              "dmg": 162013.33333333334
             },
             {
               "castType": "Intro",
@@ -738,19 +738,19 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 1594
+              "dmg": 1226.3333333333333
             },
             {
               "castType": "Liberation",
-              "dmg": 5628.666666666667
-            },
-            {
-              "castType": "Basic",
-              "dmg": 2167
+              "dmg": 4475
             },
             {
               "castType": "Echo",
-              "dmg": 3185
+              "dmg": 2450
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1667
             }
           ]
         },
@@ -769,15 +769,15 @@
           },
           {
             "label": "Zhezhi",
-            "dmg": 952754
+            "dmg": 952274
           },
           {
             "label": "Verina",
-            "dmg": 62734
+            "dmg": 48970
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 313440
           }
         ],
         "units": {
@@ -806,7 +806,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 743545
+              "dmg": 743065
             },
             {
               "castType": "Skill",
@@ -824,19 +824,19 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 12885
+              "dmg": 9911
             },
             {
               "castType": "Liberation",
-              "dmg": 27638
+              "dmg": 21973
             },
             {
               "castType": "Echo",
-              "dmg": 15925
+              "dmg": 12250
             },
             {
               "castType": "Heavy",
-              "dmg": 6286
+              "dmg": 4836
             }
           ]
         },
@@ -849,15 +849,17 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
-        "Arboreal Flourish: Verina has 150.9 out of the required 175 Resonance Energy (Needs 35% ER on top of the current 221% ER)."
+        "Arboreal Flourish: Verina has 171.9 out of the required 175 Resonance Energy (Needs 4% ER on top of the current 253% ER)."
       ]
     },
     "difficulty": {
-      "stars": 1.752,
-      "peak": 1.485,
-      "reactionLoss": 0.023
+      "stars": 1.782,
+      "peak": 1.475,
+      "reactionLoss": 0.025
     }
   }
 }

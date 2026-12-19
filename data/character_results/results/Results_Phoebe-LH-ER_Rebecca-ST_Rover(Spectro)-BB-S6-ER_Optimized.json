@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e45512f0fb36afb6",
+  "hash": "c5822117db4c0589",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 49208.90745501285,
+      "openerDps": 49177.30250481696,
       "firstLoopDps": 59161.798045602605,
-      "avgLoopDps": 58602.381262199095,
-      "twoMinDps": 57453.25
+      "avgLoopDps": 58601.171112556935,
+      "twoMinDps": 57407.875
     },
     "contribution": {
       "opener": {
@@ -617,9 +617,9 @@
         "fieldTime": {
           "Rebecca": 8.1,
           "Rover (Spectro)": 6.9,
-          "Phoebe": 10.933333333333334
+          "Phoebe": 10.95
         },
-        "duration": 25.933333333333334
+        "duration": 25.95
       },
       "firstLoop": {
         "team": [
@@ -743,7 +743,7 @@
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 688371
+            "dmg": 688340
           },
           {
             "label": "Rebecca",
@@ -782,7 +782,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 308322
+              "dmg": 308291
             },
             {
               "castType": "Liberation",
@@ -861,11 +861,11 @@
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 2984969
+            "dmg": 2979678
           },
           {
             "label": "Rebecca",
-            "dmg": 2096265
+            "dmg": 2096111
           },
           {
             "label": "Rover (Spectro)",
@@ -896,7 +896,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1308611
+              "dmg": 1308518
             },
             {
               "castType": "Liberation",
@@ -904,7 +904,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 443086
+              "dmg": 437888
             },
             {
               "castType": "Outro",
@@ -934,7 +934,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 30933
+              "dmg": 30779
             },
             {
               "castType": "TuneHack",
@@ -979,13 +979,13 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Chamuel's Star 2: Combo requirement not met for Chamuel's Star 2."
+        "Tune Break: Combo requirement not met for Tune Break."
       ]
     },
     "difficulty": {
-      "stars": 2.444,
-      "peak": 1.787,
-      "reactionLoss": 0.058
+      "stars": 2.425,
+      "peak": 1.79,
+      "reactionLoss": 0.057
     }
   }
 }

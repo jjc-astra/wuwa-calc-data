@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e7535104cde24b0a",
+  "hash": "2c6fc04a06dd3ab8",
   "rotation": [
     {
       "unit": "Phrolova",
@@ -119,6 +119,11 @@
     },
     {
       "unit": "Cantarella",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Cantarella",
       "action": "Cantarella_Graceful Step",
       "timing": "Auto"
     },
@@ -135,11 +140,6 @@
     {
       "unit": "Cantarella",
       "action": "Cantarella_Delusive Dive",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Cantarella",
-      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {

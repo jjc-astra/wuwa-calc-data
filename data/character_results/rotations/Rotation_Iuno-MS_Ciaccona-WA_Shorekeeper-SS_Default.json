@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "fcd946a49f55d197",
+  "hash": "5b63a08f9c22a41d",
   "rotation": [
     {
       "unit": "Shorekeeper",
@@ -286,6 +286,11 @@
     {
       "unit": "Shorekeeper",
       "action": "Shorekeeper_Basic Attack 3",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {

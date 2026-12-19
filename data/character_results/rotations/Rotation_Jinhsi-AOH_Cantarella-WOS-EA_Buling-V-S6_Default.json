@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "241bfd369598ea1b",
+  "hash": "b784f18170d761d2",
   "rotation": [
     {
       "unit": "Buling",
@@ -159,12 +159,12 @@
     },
     {
       "unit": "Cantarella",
-      "action": "Cantarella_Perception Drain",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
       "unit": "Cantarella",
-      "action": "System_Tune Break",
+      "action": "Cantarella_Perception Drain",
       "timing": "Auto"
     },
     {
@@ -320,6 +320,11 @@
     },
     {
       "unit": "Jinhsi",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Jinhsi",
       "action": "Jinhsi_Illuminous Epiphany",
       "timing": "Auto"
     },
@@ -336,11 +341,6 @@
     {
       "unit": "Cantarella",
       "action": "Cantarella_Intro: Ripple",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Cantarella",
-      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -386,7 +386,7 @@
     {
       "unit": "Cantarella",
       "action": "Cantarella_Perception Drain",
-      "timing": "Full"
+      "timing": "Auto"
     },
     {
       "unit": "Cantarella",

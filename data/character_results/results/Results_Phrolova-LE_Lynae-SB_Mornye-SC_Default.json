@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "02e8c70653e16a9a",
+  "hash": "c4e1e44026d84f37",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -607,8 +607,8 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 21.95,
-          "Mornye": 5.133333333333334,
+          "Phrolova": 21.9,
+          "Mornye": 5.183333333333334,
           "Lynae": 6.683333333333334
         },
         "duration": 33.766666666666666
@@ -913,21 +913,23 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 61.65,
-          "Mornye": 25.866666666666667,
+          "Phrolova": 61.6,
+          "Mornye": 25.916666666666668,
           "Lynae": 32.483333333333334
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
         "Basic Attack 2: Combo requirement not met for Basic Attack 2."
       ]
     },
     "difficulty": {
-      "stars": 1.393,
+      "stars": 1.406,
       "peak": 1.422,
       "reactionLoss": 0
     }

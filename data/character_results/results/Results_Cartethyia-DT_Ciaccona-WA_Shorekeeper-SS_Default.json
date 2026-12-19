@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "002559bcf44256ca",
+  "hash": "7693dedde64eca30",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 53680.9125,
-      "firstLoopDps": 57902.01030927835,
-      "avgLoopDps": 57753.58247422681,
-      "twoMinDps": 55532.175
+      "firstLoopDps": 60323.00257731959,
+      "avgLoopDps": 60176.25000000001,
+      "twoMinDps": 57651.51666666667
     },
     "contribution": {
       "opener": {
@@ -617,7 +617,7 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 285439
+            "dmg": 285374
           },
           {
             "label": "Shorekeeper",
@@ -625,7 +625,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 65363
+            "dmg": 128051
           },
           {
             "label": "System",
@@ -662,7 +662,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 107924
+              "dmg": 107859
             },
             {
               "castType": "Intro",
@@ -723,7 +723,7 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 285395.6666666667
+            "dmg": 285374
           },
           {
             "label": "Shorekeeper",
@@ -731,7 +731,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 21787.666666666668
+            "dmg": 84475.66666666667
           },
           {
             "label": "System",
@@ -768,7 +768,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 107880.66666666667
+              "dmg": 107859
             },
             {
               "castType": "Intro",
@@ -829,7 +829,7 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 1379919
+            "dmg": 1379854
           },
           {
             "label": "Shorekeeper",
@@ -837,11 +837,11 @@
           },
           {
             "label": "System",
-            "dmg": 249076
+            "dmg": 252710
           },
           {
             "label": "TuneBreak",
-            "dmg": 65363
+            "dmg": 316115
           }
         ],
         "units": {
@@ -894,7 +894,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 518791
+              "dmg": 518726
             }
           ],
           "Shorekeeper": [
@@ -929,13 +929,15 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.113,
-      "peak": 1.766,
-      "reactionLoss": 0.038
+      "stars": 2.072,
+      "peak": 1.748,
+      "reactionLoss": 0.037
     }
   }
 }

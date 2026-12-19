@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "0abbc63d2c7ddf34",
+  "hash": "0b140848f6006208",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -507,8 +507,8 @@
     "dpsStats": {
       "openerDps": 52948.99308983218,
       "firstLoopDps": 71165.29880478088,
-      "avgLoopDps": 73850.38512616201,
-      "twoMinDps": 65337.65833333333
+      "avgLoopDps": 73598.82470119522,
+      "twoMinDps": 65369.125
     },
     "contribution": {
       "opener": {
@@ -678,8 +678,8 @@
         },
         "fieldTime": {
           "Lily": 6.45,
-          "Lucilla": 8.1,
-          "Phrolova": 10.55
+          "Lucilla": 8.183333333333334,
+          "Phrolova": 10.466666666666667
         },
         "duration": 25.1
       },
@@ -687,7 +687,7 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1342327.6666666667
+            "dmg": 1336013.5
           },
           {
             "label": "Lucilla",
@@ -710,7 +710,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 721504.6666666666
+              "dmg": 715190.5
             },
             {
               "castType": "Skill",
@@ -764,8 +764,8 @@
         },
         "fieldTime": {
           "Lily": 6.902777777777778,
-          "Lucilla": 8.1,
-          "Phrolova": 10.097222222222223
+          "Lucilla": 8.158333333333333,
+          "Phrolova": 10.03888888888889
         },
         "duration": 25.099999999999998
       },
@@ -773,7 +773,7 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 5579940
+            "dmg": 5583716
           },
           {
             "label": "Lucilla",
@@ -804,7 +804,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 3044066
+              "dmg": 3047842
             }
           ],
           "Lucilla": [
@@ -849,9 +849,9 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 50.18333333333333,
+          "Phrolova": 49.96666666666667,
           "Lily": 34,
-          "Lucilla": 35.81666666666667
+          "Lucilla": 36.03333333333333
         },
         "duration": 120
       }
@@ -859,15 +859,15 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Tracing Forms 2: Combo requirement not met for Tracing Forms 2.",
         "Heavy Attack: Phantasm's End: Combo requirement not met for Heavy Attack: Phantasm's End.",
-        "Basic Attack 2: Combo requirement not met for Basic Attack 2."
+        "Basic Attack 2: Combo requirement not met for Basic Attack 2.",
+        "Tune Break: Combo requirement not met for Tune Break."
       ]
     },
     "difficulty": {
-      "stars": 1.453,
-      "peak": 1.384,
-      "reactionLoss": 0.006
+      "stars": 1.456,
+      "peak": 1.492,
+      "reactionLoss": 0.004
     }
   }
 }

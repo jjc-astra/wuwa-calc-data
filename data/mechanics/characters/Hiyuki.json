@@ -2,7 +2,6 @@
   "Hiyuki_Present Self 1": {
     "name": "Present Self 1",
     "category": "Basic Attack",
-    "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
@@ -18,6 +17,12 @@
     ],
     "hitMults": ["37.72%", "37.72%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboWindow": 50,
@@ -31,6 +36,7 @@
   "Hiyuki_Present Self 2": {
     "name": "Present Self 2",
     "category": "Basic Attack",
+    "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Present Self 1))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
@@ -46,6 +52,12 @@
     ],
     "hitMults": ["90.25%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
@@ -60,7 +72,7 @@
   "Hiyuki_Present Self 3": {
     "name": "Present Self 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Present Self 2), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Present Self)), @Self.PrevAction == @System(Tune Break)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Present Self 2), @Self.PrevAction == @Hiyuki(Skill - Present Self),  @Self.PrevAction == @Hiyuki(Intro: Frostedge (Present Self)), @Self.PrevAction == @System(Tune Break)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "castResources": {
@@ -78,6 +90,12 @@
     ],
     "hitMults": ["4.92%", "4.92%", "4.92%", "4.92%", "4.92%", "98.37%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
@@ -106,24 +124,29 @@
         "time": 37
       }
     ],
-    "hitMults": ["128.18%"],
-    "input": "Basic",
-    "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
         "time": 37,
         "priority": "@Default.SkillPriority + 1"
       }
     ],
+    "hitMults": ["128.18%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
+    "priority": "@Default.SkillPriority + 2",
     "comboWindow": 20,
     "actionDuration": 52,
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
       "start": 37,
       "end": 37
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Hiyuki_Heavy Attack: Frost Splinter": {
     "name": "Heavy Attack: Frost Splinter",
@@ -144,6 +167,12 @@
         "time": 105
       }
     ],
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.SkillPriority + 5"
+      }
+    ],
     "effects": [
       {
         "type": "buff",
@@ -159,12 +188,6 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
-    "priorityTimeline": [
-      {
-        "time": 0,
-        "priority": "@Default.SkillPriority + 5"
-      }
-    ],
     "comboWindow": 20,
     "actionDuration": 132,
     "swapTiming": 120,
@@ -313,7 +336,12 @@
     ],
     "hitMults": ["25.16%", "25.16%", "25.16%", "25.16%", "67.08%"],
     "input": "Basic",
-    "stanceResult": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
     "comboWindow": 54,
@@ -465,16 +493,22 @@
         "time": 35
       }
     ],
-    "hitMults": ["111.60%"],
-    "input": "Basic",
-    "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
         "time": 0,
         "priority": "@Default.HeavyPriority"
       }
     ],
+    "hitMults": ["111.60%"],
+    "input": "Basic",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
+    "priority": "@Default.BasicPriority",
     "comboOrder": 2,
     "comboWindow": 20,
     "actionDuration": 50,
@@ -482,8 +516,7 @@
     "damageTimeframe": {
       "start": 35,
       "end": 35
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Hiyuki_Foreclaimed Self Heavy Attack": {
     "name": "Foreclaimed Self Heavy Attack",
@@ -530,20 +563,20 @@
       "energy": [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 6.4],
       "tune": [0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 6.72]
     },
-    "hitMults": ["15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "493.05%"],
-    "input": "Basic",
-    "inputType": "Hold",
-    "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
         "time": 0,
         "priority": "@Default.LibPriority"
       }
     ],
+    "hitMults": ["15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "493.05%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "priority": "@Default.BasicPriority",
     "comboWindow": 40,
     "actionDuration": 150,
-    "freezeTime": 150,
     "swapTiming": 150,
+    "freezeTime": 150,
     "motionStop": 150,
     "damageTimeframe": {
       "start": 10,
@@ -571,19 +604,24 @@
     "hitMults": ["66.01%", "66.01%", "66.01%", "66.01%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 0
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 86,
     "actionDuration": 39,
     "cooldown": 12,
+    "maxCharges": 2,
+    "shareCooldownWith": "Frostblight: Petalfall",
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
       "start": 18,
       "end": 34
     },
-    "hitFrames": [23, 29],
-    "stanceResult": "Midair",
-    "maxCharges": 2,
-    "shareCooldownWith": "Frostblight: Petalfall"
+    "hitFrames": [23, 29]
   },
   "Hiyuki_Frostblight: Petalfall": {
     "name": "Frostblight: Petalfall",
@@ -609,29 +647,29 @@
     "comboWindow": 42,
     "actionDuration": 55,
     "cooldown": 12,
+    "maxCharges": 2,
+    "shareCooldownWith": "Frostblight: Jade Cleave",
     "swapTiming": "@Default.SwapTime",
     "damageTimeframe": {
       "start": 16,
       "end": 34
     },
-    "hitFrames": [20, 26, 29],
-    "maxCharges": 2,
-    "shareCooldownWith": "Frostblight: Jade Cleave"
+    "hitFrames": [20, 26, 29]
   },
   "Hiyuki_Iai Stance": {
     "name": "Iai Stance",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Frostheart >= 100 && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self 4), @Self.PrevAction == @Hiyuki(Foreclaimed Self 5), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Self.PrevAction == @Hiyuki(Frostblight: Jade Cleave), @Self.PrevAction == @Hiyuki(Frostblight: Petalfall), @Self.PrevAction == @Hiyuki(Basic Attack: Iai), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
     "castTypes": ["Dodge"],
-    "input": "Dodge",
-    "altInputs": ["Skill"],
-    "priority": "@Default.DodgePriority",
     "priorityTimeline": [
       {
         "time": 0,
         "priority": "@Default.HeavyPriority"
       }
     ],
+    "input": "Dodge",
+    "altInputs": [],
+    "priority": "@Default.DodgePriority",
     "comboWindow": 270,
     "actionDuration": 30,
     "swapTiming": "@Default.SwapTime"
@@ -656,15 +694,15 @@
         "hits": 5
       }
     ],
-    "hitMults": ["283.82%", "47.31%", "47.31%", "47.31%", "47.31%"],
-    "input": "Basic",
-    "priority": "@Default.BasicPriority + 1",
     "priorityTimeline": [
       {
         "time": 15,
         "priority": "@Default.HeavyPriority"
       }
     ],
+    "hitMults": ["283.82%", "47.31%", "47.31%", "47.31%", "47.31%"],
+    "input": "Basic",
+    "priority": "@Default.BasicPriority + 1",
     "comboWindow": 81,
     "actionDuration": 41,
     "swapTiming": "@Default.SwapTime",
@@ -734,8 +772,8 @@
     "comboWindow": 0,
     "actionDuration": 240,
     "cooldown": 25,
-    "freezeTime": 240,
     "swapTiming": 240,
+    "freezeTime": 240,
     "motionStop": 240,
     "damageTimeframe": {
       "start": 210,
@@ -771,18 +809,23 @@
     ],
     "hitMults": ["198.81%", "795.24%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
     "cooldown": 25,
-    "freezeTime": 360,
     "swapTiming": 360,
+    "freezeTime": 360,
     "motionStop": 360,
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Hiyuki_Foreclaiming: Blade Liberation (3 Snowforged Blades)": {
     "name": "Foreclaiming: Blade Liberation (3 Snowforged Blades)",
@@ -814,18 +857,23 @@
     ],
     "hitMults": ["675.95%", "2703.82%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
     "cooldown": 25,
-    "freezeTime": 360,
     "swapTiming": 360,
+    "freezeTime": 360,
     "motionStop": 360,
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Hiyuki_Foreclaiming: Blade Liberation (1 Snowforged Blade)": {
     "name": "Foreclaiming: Blade Liberation (1 Snowforged Blade)",
@@ -858,18 +906,23 @@
     "hitMults": ["357.86%", "1431.43%"],
     "input": "Liberation",
     "inputType": "Hold",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
     "cooldown": 25,
-    "freezeTime": 360,
     "swapTiming": 360,
+    "freezeTime": 360,
     "motionStop": 360,
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Hiyuki_Foreclaiming: Blade Liberation (2 Snowforged Blades)": {
     "name": "Foreclaiming: Blade Liberation (2 Snowforged Blades)",
@@ -902,18 +955,23 @@
     "hitMults": ["516.91%", "2067.62%"],
     "input": "Liberation",
     "inputType": "Hold",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
     "cooldown": 25,
-    "freezeTime": 360,
     "swapTiming": 360,
+    "freezeTime": 360,
     "motionStop": 360,
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Hiyuki_Foreclaimed Self (End)": {
     "name": "Foreclaimed Self (End)",
@@ -1226,7 +1284,6 @@
     "name": "Intro: Frostedge (Present Self)",
     "category": "Intro",
     "isSwapInDefault": true,
-    "outroBuffStart": 30,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
     "castTypes": ["Intro"],
     "dmgTypes": ["Glacio", "Liberation"],
@@ -1248,6 +1305,7 @@
     "comboWindow": 50,
     "actionDuration": 64,
     "swapTiming": 60,
+    "outroBuffStart": 30,
     "motionStop": 36,
     "damageTimeframe": {
       "start": 42,
@@ -1258,7 +1316,6 @@
     "name": "Intro: Frostedge (Foreclaimed Self)",
     "category": "Intro",
     "isSwapInDefault": true,
-    "outroBuffStart": 30,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
     "castTypes": ["Intro"],
     "dmgTypes": ["Glacio", "Liberation"],
@@ -1274,17 +1331,18 @@
         "time": 42
       }
     ],
-    "hitMults": ["156.15%"],
-    "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
         "time": 64,
         "priority": "@Default.BasicPriority - 1"
       }
     ],
+    "hitMults": ["156.15%"],
+    "priority": "@Default.IntroPriority",
     "comboWindow": 46,
     "actionDuration": 68,
     "swapTiming": 60,
+    "outroBuffStart": 30,
     "motionStop": 36,
     "damageTimeframe": {
       "start": 42,

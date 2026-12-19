@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "36e56f903be9e2af",
+  "hash": "6eeb571fb5774765",
   "rotation": [
     {
       "unit": "Mornye",
@@ -240,6 +240,11 @@
     },
     {
       "unit": "Mornye",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Mornye",
       "action": "Mornye_Inversion",
       "timing": "Auto"
     },
@@ -375,12 +380,12 @@
     },
     {
       "unit": "Augusta",
-      "action": "Augusta_Heavy Attack: Steelclash",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
       "unit": "Augusta",
-      "action": "System_Tune Break",
+      "action": "Augusta_Heavy Attack: Steelclash",
       "timing": "Auto"
     },
     {

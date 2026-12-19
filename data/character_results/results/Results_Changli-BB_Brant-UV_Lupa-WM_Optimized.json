@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "0e8ab4f03dae4814",
+  "hash": "58b74ace649100ec",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 64842.46091094494,
+      "openerDps": 65038.04214819851,
       "firstLoopDps": 56357.89349112426,
       "avgLoopDps": 58528.168783285546,
-      "twoMinDps": 57928.925
+      "twoMinDps": 57968.88333333333
     },
     "contribution": {
       "opener": {
@@ -519,7 +519,7 @@
           },
           {
             "label": "Brant",
-            "dmg": 585450
+            "dmg": 590245
           },
           {
             "label": "Lupa",
@@ -552,7 +552,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 480616
+              "dmg": 485411
             },
             {
               "castType": "Intro",
@@ -591,9 +591,9 @@
           ]
         },
         "fieldTime": {
-          "Changli": 9.483333333333333,
+          "Changli": 9.366666666666667,
           "Lupa": 6.95,
-          "Brant": 8.083333333333334
+          "Brant": 8.2
         },
         "duration": 24.516666666666666
       },
@@ -793,7 +793,7 @@
           },
           {
             "label": "Brant",
-            "dmg": 2634136
+            "dmg": 2638931
           },
           {
             "label": "Lupa",
@@ -834,7 +834,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 2138071
+              "dmg": 2142866
             },
             {
               "castType": "Intro",
@@ -873,20 +873,22 @@
           ]
         },
         "fieldTime": {
-          "Changli": 45.13333333333333,
+          "Changli": 45.016666666666666,
           "Lupa": 30.216666666666665,
-          "Brant": 44.65
+          "Brant": 44.766666666666666
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded."
+      ]
     },
     "difficulty": {
-      "stars": 2.371,
-      "peak": 2.205,
+      "stars": 2.352,
+      "peak": 2.173,
       "reactionLoss": 0.006
     }
   }

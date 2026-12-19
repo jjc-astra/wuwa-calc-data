@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "a20d4161070e20aa",
+  "hash": "4a0645cc105455c6",
   "rotation": [
     {
       "unit": "Aemeath",
@@ -345,6 +345,11 @@
     },
     {
       "unit": "Denia",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Denia",
       "action": "Lioness of Glory_Attack",
       "timing": "Simultaneous"
     },
@@ -382,11 +387,6 @@
       "unit": "Aemeath",
       "action": "Sigilum_Attack",
       "timing": "Simultaneous"
-    },
-    {
-      "unit": "Aemeath",
-      "action": "System_Tune Break",
-      "timing": "Auto"
     },
     {
       "unit": "Aemeath",

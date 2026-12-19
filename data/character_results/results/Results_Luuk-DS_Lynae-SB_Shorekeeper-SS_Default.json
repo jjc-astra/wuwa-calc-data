@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "37a1dfb60f2c5f4a",
+  "hash": "657707fce9d990ad",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 63307.85854616896,
-      "firstLoopDps": 74179.4,
-      "avgLoopDps": 76916.46666666666,
-      "twoMinDps": 68673.34166666666
+      "openerDps": 63683.201581027664,
+      "firstLoopDps": 74473.8,
+      "avgLoopDps": 77112.76,
+      "twoMinDps": 69187.975
     },
     "contribution": {
       "opener": {
@@ -591,11 +591,11 @@
           ]
         },
         "fieldTime": {
-          "Luuk": 13.583333333333334,
+          "Luuk": 13.433333333333334,
           "Shorekeeper": 5.333333333333333,
           "Lynae": 6.533333333333333
         },
-        "duration": 25.45
+        "duration": 25.3
       },
       "firstLoop": {
         "team": [
@@ -605,7 +605,7 @@
           },
           {
             "label": "Lynae",
-            "dmg": 297914
+            "dmg": 305274
           },
           {
             "label": "Shorekeeper",
@@ -650,7 +650,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 177422
+              "dmg": 184782
             },
             {
               "castType": "Outro",
@@ -699,7 +699,7 @@
           },
           {
             "label": "Lynae",
-            "dmg": 314135.6666666667
+            "dmg": 319043
           },
           {
             "label": "Shorekeeper",
@@ -744,7 +744,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 187464.66666666666
+              "dmg": 192372
             },
             {
               "castType": "Outro",
@@ -789,11 +789,11 @@
         "team": [
           {
             "label": "Luuk",
-            "dmg": 6040273
+            "dmg": 6087307
           },
           {
             "label": "Lynae",
-            "dmg": 1536943
+            "dmg": 1551665
           },
           {
             "label": "Shorekeeper",
@@ -808,7 +808,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 5555502
+              "dmg": 5602536
             },
             {
               "castType": "Skill",
@@ -838,7 +838,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 922362
+              "dmg": 937084
             },
             {
               "castType": "Outro",
@@ -881,17 +881,20 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
         "Golden Reflux: Combo requirement not met for Golden Reflux.",
+        "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded.",
         "Basic Attack 1: Combo requirement not met for Basic Attack 1.",
         "Basic Attack 1: Stance mismatch: Requires Grounded, but character is Midair."
       ]
     },
     "difficulty": {
-      "stars": 1.713,
-      "peak": 1.641,
-      "reactionLoss": 0.004
+      "stars": 1.689,
+      "peak": 1.555,
+      "reactionLoss": 0.008
     }
   }
 }

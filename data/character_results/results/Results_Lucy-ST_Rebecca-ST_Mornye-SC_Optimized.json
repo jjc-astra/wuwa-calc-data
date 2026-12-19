@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "64a56b6076211800",
+  "hash": "fcb7457bc280a776",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 71920.51401869158,
-      "firstLoopDps": 93657.83644558919,
-      "avgLoopDps": 88341.08213820079,
-      "twoMinDps": 77514.88333333333
+      "firstLoopDps": 96892.4,
+      "avgLoopDps": 90141.9234608985,
+      "twoMinDps": 79669.85
     },
     "contribution": {
       "opener": {
@@ -613,11 +613,11 @@
         "team": [
           {
             "label": "Lucy",
-            "dmg": 1376216
+            "dmg": 1379546
           },
           {
             "label": "Rebecca",
-            "dmg": 783124
+            "dmg": 777927
           },
           {
             "label": "Mornye",
@@ -632,19 +632,19 @@
           "Lucy": [
             {
               "castType": "Heavy",
-              "dmg": 1030780
+              "dmg": 1027864
             },
             {
               "castType": "Basic",
-              "dmg": 40804
-            },
-            {
-              "castType": "Skill",
-              "dmg": 39885
+              "dmg": 47050
             },
             {
               "castType": "TuneHack",
               "dmg": 215577
+            },
+            {
+              "castType": "Skill",
+              "dmg": 39885
             },
             {
               "castType": "Intro",
@@ -665,12 +665,12 @@
               "dmg": 40863
             },
             {
-              "castType": "Basic",
-              "dmg": 389191
-            },
-            {
               "castType": "TuneHack",
               "dmg": 290124
+            },
+            {
+              "castType": "Basic",
+              "dmg": 383882
             },
             {
               "castType": "Echo",
@@ -678,7 +678,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 14360
+              "dmg": 14472
             }
           ],
           "Mornye": [
@@ -711,19 +711,19 @@
         "fieldTime": {
           "Mornye": 5.183333333333334,
           "Rebecca": 6.95,
-          "Lucy": 13.75
+          "Lucy": 12.866666666666667
         },
-        "duration": 25.883333333333333
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Lucy",
-            "dmg": 1329846
+            "dmg": 1331511
           },
           {
             "label": "Rebecca",
-            "dmg": 711189
+            "dmg": 708241
           },
           {
             "label": "Mornye",
@@ -738,19 +738,19 @@
           "Lucy": [
             {
               "castType": "Heavy",
-              "dmg": 1021332
+              "dmg": 1019874
             },
             {
               "castType": "Basic",
-              "dmg": 44302.5
-            },
-            {
-              "castType": "Skill",
-              "dmg": 39885
+              "dmg": 47425.5
             },
             {
               "castType": "TuneHack",
               "dmg": 175156.5
+            },
+            {
+              "castType": "Skill",
+              "dmg": 39885
             },
             {
               "castType": "Intro",
@@ -771,12 +771,12 @@
               "dmg": 41026.5
             },
             {
-              "castType": "Basic",
-              "dmg": 383386.5
-            },
-            {
               "castType": "TuneHack",
               "dmg": 220411.5
+            },
+            {
+              "castType": "Basic",
+              "dmg": 380436.5
             },
             {
               "castType": "Echo",
@@ -784,7 +784,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 14394
+              "dmg": 14396
             }
           ],
           "Mornye": [
@@ -816,20 +816,20 @@
         },
         "fieldTime": {
           "Mornye": 5.183333333333334,
-          "Rebecca": 7.516666666666667,
-          "Lucy": 12.866666666666667
+          "Rebecca": 7.433333333333334,
+          "Lucy": 12.424999999999999
         },
-        "duration": 25.566666666666666
+        "duration": 25.041666666666668
       },
       "twoMin": {
         "team": [
           {
             "label": "Lucy",
-            "dmg": 5492667
+            "dmg": 5499327
           },
           {
             "label": "Rebecca",
-            "dmg": 2882060
+            "dmg": 3133996
           },
           {
             "label": "Mornye",
@@ -844,7 +844,7 @@
           "Lucy": [
             {
               "castType": "Heavy",
-              "dmg": 4150928
+              "dmg": 4145096
             },
             {
               "castType": "TuneHack",
@@ -852,7 +852,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 219232
+              "dmg": 231724
             },
             {
               "castType": "Skill",
@@ -878,11 +878,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1538707
+              "dmg": 1762255
             },
             {
               "castType": "Outro",
-              "dmg": 57872
+              "dmg": 57988
             },
             {
               "castType": "TuneHack",
@@ -890,7 +890,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 84816
+              "dmg": 113088
             }
           ],
           "Mornye": [
@@ -921,9 +921,9 @@
           ]
         },
         "fieldTime": {
-          "Lucy": 58.53333333333333,
+          "Lucy": 57.083333333333336,
           "Mornye": 27.85,
-          "Rebecca": 33.61666666666667
+          "Rebecca": 35.06666666666667
         },
         "duration": 120
       }
@@ -937,9 +937,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.321,
-      "peak": 2.094,
-      "reactionLoss": 0.003
+      "stars": 2.39,
+      "peak": 2.069,
+      "reactionLoss": 0.022
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "3225a1a5cfd2c830",
+  "hash": "ed90b9f1bfbdb064",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 58718.626760563384,
-      "firstLoopDps": 83298.21862348178,
-      "avgLoopDps": 82290.85447263016,
-      "twoMinDps": 72586.71666666666
+      "openerDps": 65889.07317073172,
+      "firstLoopDps": 79711.4,
+      "avgLoopDps": 81318.72,
+      "twoMinDps": 73482.36666666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1249091
+            "dmg": 1280746
           },
           {
             "label": "Lynae",
-            "dmg": 296750
+            "dmg": 304422
           },
           {
             "label": "Mornye",
@@ -527,18 +527,18 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 68956
+            "dmg": 162988
           }
         ],
         "units": {
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 1179969
+              "dmg": 1240951
             },
             {
               "castType": "Skill",
-              "dmg": 38441
+              "dmg": 9114
             },
             {
               "castType": "Intro",
@@ -560,15 +560,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 189578
+              "dmg": 196918
             },
             {
               "castType": "Outro",
-              "dmg": 7903
+              "dmg": 8014
             },
             {
               "castType": "Echo",
-              "dmg": 20130
+              "dmg": 20351
             }
           ],
           "Mornye": [
@@ -595,36 +595,40 @@
           ]
         },
         "fieldTime": {
-          "Luuk": 14.75,
+          "Luuk": 13.983333333333333,
           "Mornye": 7.116666666666666,
-          "Lynae": 6.533333333333333
+          "Lynae": 6.233333333333333
         },
-        "duration": 28.4
+        "duration": 27.333333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1398013
+            "dmg": 1439951
           },
           {
             "label": "Lynae",
-            "dmg": 349569
+            "dmg": 334876
           },
           {
             "label": "Mornye",
-            "dmg": 121820
+            "dmg": 123926
           },
           {
             "label": "TuneBreak",
-            "dmg": 188064
+            "dmg": 94032
           }
         ],
         "units": {
           "Luuk": [
             {
               "castType": "Outro",
-              "dmg": 57357
+              "dmg": 71425
+            },
+            {
+              "castType": "Skill",
+              "dmg": 27870
             },
             {
               "castType": "Intro",
@@ -646,11 +650,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 199167
+              "dmg": 196404
             },
             {
               "castType": "Liberation",
-              "dmg": 75480
+              "dmg": 63550
             },
             {
               "castType": "Outro",
@@ -664,15 +668,15 @@
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2864
+              "dmg": 3815
             },
             {
               "castType": "Liberation",
-              "dmg": 100025
+              "dmg": 100722
             },
             {
               "castType": "Basic",
-              "dmg": 4474
+              "dmg": 4932
             },
             {
               "castType": "Skill",
@@ -691,34 +695,38 @@
         "fieldTime": {
           "Mornye": 5.533333333333333,
           "Lynae": 6.533333333333333,
-          "Luuk": 12.633333333333333
+          "Luuk": 12.933333333333334
         },
-        "duration": 24.7
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1469165.6666666667
+            "dmg": 1483145
           },
           {
             "label": "Lynae",
-            "dmg": 346504
+            "dmg": 341606.3333333333
           },
           {
             "label": "Mornye",
-            "dmg": 113482.66666666667
+            "dmg": 114184.66666666667
           },
           {
             "label": "TuneBreak",
-            "dmg": 125376
+            "dmg": 94032
           }
         ],
         "units": {
           "Luuk": [
             {
               "castType": "Outro",
-              "dmg": 64326.666666666664
+              "dmg": 69016
+            },
+            {
+              "castType": "Skill",
+              "dmg": 27481.333333333332
             },
             {
               "castType": "Intro",
@@ -727,10 +735,6 @@
             {
               "castType": "Basic",
               "dmg": 1357373.6666666667
-            },
-            {
-              "castType": "Skill",
-              "dmg": 18191.333333333332
             }
           ],
           "Lynae": [
@@ -744,11 +748,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 202387
+              "dmg": 201466
             },
             {
               "castType": "Liberation",
-              "dmg": 70926.66666666667
+              "dmg": 66950
             },
             {
               "castType": "Outro",
@@ -762,15 +766,15 @@
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 3198.3333333333335
+              "dmg": 3515.3333333333335
             },
             {
               "castType": "Liberation",
-              "dmg": 92573.33333333333
+              "dmg": 92805.66666666667
             },
             {
               "castType": "Basic",
-              "dmg": 4390.666666666667
+              "dmg": 4543.333333333333
             },
             {
               "castType": "Skill",
@@ -787,25 +791,25 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.7,
+          "Mornye": 5.533333333333334,
           "Lynae": 6.633333333333333,
-          "Luuk": 12.633333333333333
+          "Luuk": 12.833333333333334
         },
-        "duration": 24.96666666666667
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 5977316
+            "dmg": 6089709
           },
           {
             "label": "Lynae",
-            "dmg": 1688690
+            "dmg": 1681669
           },
           {
             "label": "Mornye",
-            "dmg": 505284
+            "dmg": 507390
           },
           {
             "label": "TuneBreak",
@@ -816,11 +820,11 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 5444599
+              "dmg": 5544381
             },
             {
               "castType": "Skill",
-              "dmg": 120979
+              "dmg": 119522
             },
             {
               "castType": "Intro",
@@ -828,7 +832,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 262473
+              "dmg": 276541
             }
           ],
           "Lynae": [
@@ -838,7 +842,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 333470
+              "dmg": 321540
             },
             {
               "castType": "Skill",
@@ -846,21 +850,21 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1005790
+              "dmg": 1010367
             },
             {
               "castType": "Outro",
-              "dmg": 43500
+              "dmg": 43611
             },
             {
               "castType": "Echo",
-              "dmg": 114198
+              "dmg": 114419
             }
           ],
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 21390
+              "dmg": 21848
             },
             {
               "castType": "Heavy",
@@ -868,7 +872,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 409360
+              "dmg": 410057
             },
             {
               "castType": "Skill",
@@ -880,30 +884,33 @@
             },
             {
               "castType": "Intro",
-              "dmg": 13044
+              "dmg": 13995
             }
           ]
         },
         "fieldTime": {
-          "Luuk": 56.88333333333333,
-          "Mornye": 29.85,
-          "Lynae": 33.266666666666666
+          "Luuk": 57.78333333333333,
+          "Mornye": 29.25,
+          "Lynae": 32.96666666666667
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
         "Golden Reflux: Combo requirement not met for Golden Reflux.",
+        "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded.",
         "Ground State Calibration 1: Combo requirement not met for Ground State Calibration 1.",
         "Ground State Calibration 1: Stance mismatch: Requires Grounded, but character is Midair."
       ]
     },
     "difficulty": {
-      "stars": 1.687,
-      "peak": 1.482,
-      "reactionLoss": 0.009
+      "stars": 1.606,
+      "peak": 1.435,
+      "reactionLoss": 0.005
     }
   }
 }

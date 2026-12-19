@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "2322dfc1a0e3e1cb",
+  "hash": "a6cbc258c3aaeb58",
   "rotation": [
     {
       "unit": "Changli",
@@ -69,6 +69,11 @@
     },
     {
       "unit": "Mornye",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Mornye",
       "action": "Reactor Husk_Attack",
       "timing": "Auto"
     },
@@ -85,11 +90,6 @@
     {
       "unit": "Lynae",
       "action": "Lynae_Prismatic Overblast",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Lynae",
-      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -199,12 +199,12 @@
     },
     {
       "unit": "Changli",
-      "action": "Changli_Flaming Sacrifice",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
       "unit": "Changli",
-      "action": "System_Tune Break",
+      "action": "Changli_Flaming Sacrifice",
       "timing": "Auto"
     },
     {

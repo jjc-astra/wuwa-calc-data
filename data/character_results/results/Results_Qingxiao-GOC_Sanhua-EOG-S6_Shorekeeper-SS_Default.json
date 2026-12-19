@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "c77782550ce9aa2a",
+  "hash": "2b7978ee5f1b3de3",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 40756.8992248062,
-      "firstLoopDps": 53166.85258964143,
-      "avgLoopDps": 57458.80319148936,
-      "twoMinDps": 49554.166666666664
+      "openerDps": 45978.09708737864,
+      "firstLoopDps": 57114.77045908183,
+      "avgLoopDps": 59018.40319361277,
+      "twoMinDps": 51750.65
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 931487
+            "dmg": 994939
           },
           {
             "label": "Sanhua",
@@ -524,13 +524,17 @@
           {
             "label": "Shorekeeper",
             "dmg": 12559
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68956
           }
         ],
         "units": {
           "Qingxiao": [
             {
               "castType": "Liberation",
-              "dmg": 309658
+              "dmg": 373110
             },
             {
               "castType": "Intro",
@@ -593,15 +597,15 @@
         "fieldTime": {
           "Shorekeeper": 5.333333333333333,
           "Sanhua": 3.4,
-          "Qingxiao": 17.066666666666666
+          "Qingxiao": 17.016666666666666
         },
-        "duration": 25.8
+        "duration": 25.75
       },
       "firstLoop": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1125020
+            "dmg": 1221257
           },
           {
             "label": "Sanhua",
@@ -620,31 +624,31 @@
           "Qingxiao": [
             {
               "castType": "Outro",
-              "dmg": 69425
+              "dmg": 71091
             },
             {
               "castType": "Echo",
-              "dmg": 32769
+              "dmg": 33556
             },
             {
               "castType": "Intro",
-              "dmg": 14672
+              "dmg": 15023
             },
             {
               "castType": "Basic",
-              "dmg": 412535
+              "dmg": 445890
             },
             {
               "castType": "Skill",
-              "dmg": 15398
+              "dmg": 15766
             },
             {
               "castType": "Heavy",
-              "dmg": 308624
+              "dmg": 340339
             },
             {
               "castType": "Liberation",
-              "dmg": 271597
+              "dmg": 299592
             }
           ],
           "Sanhua": [
@@ -695,15 +699,15 @@
         "fieldTime": {
           "Shorekeeper": 4.583333333333333,
           "Sanhua": 3.4,
-          "Qingxiao": 17.116666666666667
+          "Qingxiao": 17.066666666666666
         },
-        "duration": 25.1
+        "duration": 25.05
       },
       "avgLoop": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1230832.6666666667
+            "dmg": 1268943
           },
           {
             "label": "Sanhua",
@@ -722,31 +726,31 @@
           "Qingxiao": [
             {
               "castType": "Outro",
-              "dmg": 70535.66666666667
+              "dmg": 71091
             },
             {
               "castType": "Echo",
-              "dmg": 33293.666666666664
+              "dmg": 33556
             },
             {
               "castType": "Intro",
-              "dmg": 14906
+              "dmg": 15023
             },
             {
               "castType": "Basic",
-              "dmg": 448853.6666666667
+              "dmg": 462011.3333333333
             },
             {
               "castType": "Skill",
-              "dmg": 15643.333333333334
+              "dmg": 15766
             },
             {
               "castType": "Heavy",
-              "dmg": 344406.3333333333
+              "dmg": 357097.6666666667
             },
             {
               "castType": "Liberation",
-              "dmg": 303194
+              "dmg": 314398
             }
           ],
           "Sanhua": [
@@ -797,15 +801,15 @@
         "fieldTime": {
           "Shorekeeper": 4.583333333333333,
           "Sanhua": 3.4,
-          "Qingxiao": 17.083333333333332
+          "Qingxiao": 17.066666666666666
         },
-        "duration": 25.066666666666666
+        "duration": 25.05
       },
       "twoMin": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 5057543
+            "dmg": 5252165
           },
           {
             "label": "Sanhua",
@@ -817,38 +821,38 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 206868
+            "dmg": 275824
           }
         ],
         "units": {
           "Qingxiao": [
             {
               "castType": "Liberation",
-              "dmg": 1219240
+              "dmg": 1316304
             },
             {
               "castType": "Intro",
-              "dmg": 71063
+              "dmg": 71414
             },
             {
               "castType": "Basic",
-              "dmg": 1892324
+              "dmg": 1948636
             },
             {
               "castType": "Skill",
-              "dmg": 78094
+              "dmg": 78462
             },
             {
               "castType": "Heavy",
-              "dmg": 1380687
+              "dmg": 1418761
             },
             {
               "castType": "Outro",
-              "dmg": 282698
+              "dmg": 284364
             },
             {
               "castType": "Echo",
-              "dmg": 133437
+              "dmg": 134224
             }
           ],
           "Sanhua": [
@@ -911,9 +915,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.748,
-      "peak": 1.749,
-      "reactionLoss": 0.022
+      "stars": 1.721,
+      "peak": 1.747,
+      "reactionLoss": 0.021
     }
   }
 }

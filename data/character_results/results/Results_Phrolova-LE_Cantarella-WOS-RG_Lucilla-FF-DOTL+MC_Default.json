@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e7535104cde24b0a",
+  "hash": "2c6fc04a06dd3ab8",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -857,16 +857,18 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
         "Letting It Go: Combo requirement not met for Letting It Go.",
         "Basic Attack 2: Combo requirement not met for Basic Attack 2."
       ]
     },
     "difficulty": {
-      "stars": 1.492,
-      "peak": 1.49,
-      "reactionLoss": 0.012
+      "stars": 1.485,
+      "peak": 1.459,
+      "reactionLoss": 0.011
     }
   }
 }

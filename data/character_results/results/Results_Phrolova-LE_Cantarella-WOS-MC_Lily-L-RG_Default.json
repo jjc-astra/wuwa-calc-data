@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "a982fe0a00cd5715",
+  "hash": "aaf635e172bdb088",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 50882.132280355385,
-      "firstLoopDps": 64655.97609561752,
-      "avgLoopDps": 70214.93359893758,
-      "twoMinDps": 61826.725
+      "firstLoopDps": 67153.5059760956,
+      "avgLoopDps": 71463.69853917664,
+      "twoMinDps": 62871.525
     },
     "contribution": {
       "opener": {
@@ -606,6 +606,10 @@
           {
             "label": "Lily",
             "dmg": 91358
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -687,7 +691,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 64025.5
+            "dmg": 95369.5
           }
         ],
         "units": {
@@ -769,7 +773,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 253427
+            "dmg": 378803
           }
         ],
         "units": {
@@ -837,14 +841,17 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
-        "Basic Attack 2: Combo requirement not met for Basic Attack 2."
+        "Basic Attack 2: Combo requirement not met for Basic Attack 2.",
+        "Tune Break: Combo requirement not met for Tune Break."
       ]
     },
     "difficulty": {
-      "stars": 1.631,
-      "peak": 1.426,
+      "stars": 1.638,
+      "peak": 1.418,
       "reactionLoss": 0.005
     }
   }

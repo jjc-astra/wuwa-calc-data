@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "4935a50d080b51db",
+  "hash": "2021e4b4958e6a8b",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 70005.5729492799,
-      "firstLoopDps": 78157.7108433735,
-      "avgLoopDps": 80079.66622162884,
-      "twoMinDps": 72175.80833333333
+      "openerDps": 71621.01217168482,
+      "firstLoopDps": 81024.4578313253,
+      "avgLoopDps": 81056.56875834445,
+      "twoMinDps": 72793.21666666666
     },
     "contribution": {
       "opener": {
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 3133
+            "dmg": 3158
           },
           {
             "label": "TuneBreak",
@@ -591,17 +591,17 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.85,
+          "Yangyang Xuanling": 10.25,
           "Suisui": 8.15,
           "Iuno": 7.616666666666666
         },
-        "duration": 26.616666666666667
+        "duration": 26.016666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1282272
+            "dmg": 1352194
           },
           {
             "label": "Iuno",
@@ -609,7 +609,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 58294
+            "dmg": 59754
           },
           {
             "label": "System",
@@ -628,7 +628,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1176196
+              "dmg": 1246118
             },
             {
               "castType": "Intro",
@@ -668,7 +668,7 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 48342
+              "dmg": 50048
             },
             {
               "castType": "Skill",
@@ -680,14 +680,14 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2513
+              "dmg": 2267
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 6.733333333333333,
+          "Suisui": 7.333333333333333,
           "Iuno": 7.616666666666666,
-          "Yangyang Xuanling": 10.55
+          "Yangyang Xuanling": 9.95
         },
         "duration": 24.9
       },
@@ -695,7 +695,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1333160.3333333333
+            "dmg": 1356090.3333333333
           },
           {
             "label": "Iuno",
@@ -703,7 +703,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 58294
+            "dmg": 59754
           },
           {
             "label": "System",
@@ -722,7 +722,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1227084.3333333333
+              "dmg": 1250014.3333333333
             },
             {
               "castType": "Intro",
@@ -762,7 +762,7 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 48342
+              "dmg": 50048
             },
             {
               "castType": "Skill",
@@ -774,14 +774,14 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2513
+              "dmg": 2267
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 6.8,
+          "Suisui": 7.3999999999999995,
           "Iuno": 7.616666666666667,
-          "Yangyang Xuanling": 10.549999999999999
+          "Yangyang Xuanling": 9.950000000000001
         },
         "duration": 24.96666666666667
       },
@@ -789,7 +789,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5433473
+            "dmg": 5501697
           },
           {
             "label": "Iuno",
@@ -797,11 +797,11 @@
           },
           {
             "label": "Suisui",
-            "dmg": 281719
+            "dmg": 287559
           },
           {
             "label": "System",
-            "dmg": 38494
+            "dmg": 38519
           },
           {
             "label": "TuneBreak",
@@ -812,7 +812,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 4959793
+              "dmg": 5028017
             },
             {
               "castType": "Intro",
@@ -864,17 +864,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 12000
+              "dmg": 11016
             },
             {
               "castType": "Intro",
-              "dmg": 193368
+              "dmg": 200192
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 46.53333333333333,
-          "Suisui": 35.38333333333333,
+          "Yangyang Xuanling": 44.13333333333333,
+          "Suisui": 37.78333333333333,
           "Iuno": 38.083333333333336
         },
         "duration": 120
@@ -882,12 +882,14 @@
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Intro: Tinkling Jade (Sky Over Water): Combo requirement not met for Intro: Tinkling Jade (Sky Over Water)."
+      ]
     },
     "difficulty": {
-      "stars": 1.673,
+      "stars": 1.678,
       "peak": 1.872,
-      "reactionLoss": 0.002
+      "reactionLoss": 0.003
     }
   }
 }

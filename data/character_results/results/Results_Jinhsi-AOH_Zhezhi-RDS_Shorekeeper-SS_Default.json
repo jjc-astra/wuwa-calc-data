@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "f13eff43a7f76861",
+  "hash": "4d3446fd1cf52128",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 32344.58846403111,
-      "firstLoopDps": 45977.20250521921,
-      "avgLoopDps": 42981.11881852763,
-      "twoMinDps": 38639.01666666667
+      "firstLoopDps": 48594.65553235908,
+      "avgLoopDps": 45801.41418661893,
+      "twoMinDps": 41003.625
     },
     "contribution": {
       "opener": {
@@ -609,7 +609,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 125376
           }
         ],
         "units": {
@@ -687,7 +687,7 @@
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 750609.6666666666
+            "dmg": 757943.3333333334
           },
           {
             "label": "Zhezhi",
@@ -699,14 +699,14 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 20896
+            "dmg": 83584
           }
         ],
         "units": {
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 605218.6666666666
+              "dmg": 612552.3333333334
             },
             {
               "castType": "Intro",
@@ -777,7 +777,7 @@
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3233240
+            "dmg": 3266241
           },
           {
             "label": "Zhezhi",
@@ -789,7 +789,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 313440
           }
         ],
         "units": {
@@ -800,7 +800,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2531577
+              "dmg": 2564578
             },
             {
               "castType": "Liberation",
@@ -865,13 +865,15 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.79,
-      "peak": 1.604,
-      "reactionLoss": 0.009
+      "stars": 1.762,
+      "peak": 1.592,
+      "reactionLoss": 0.01
     }
   }
 }

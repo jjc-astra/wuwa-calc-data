@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "834b1f54d29163e6",
+  "hash": "4225205517044315",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 52922.94383473208,
-      "firstLoopDps": 55515.07957559682,
-      "avgLoopDps": 55749.46317657497,
-      "twoMinDps": 52767.183333333334
+      "openerDps": 52651.02119460501,
+      "firstLoopDps": 58374.8,
+      "avgLoopDps": 58374.8,
+      "twoMinDps": 54868.475
     },
     "contribution": {
       "opener": {
@@ -587,17 +587,17 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 13.5,
+          "Carlotta": 13.633333333333333,
           "Shorekeeper": 5.333333333333333,
           "Zhezhi": 6.983333333333333
         },
-        "duration": 25.816666666666666
+        "duration": 25.95
       },
       "firstLoop": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1103647
+            "dmg": 1105050
           },
           {
             "label": "Zhezhi",
@@ -606,6 +606,10 @@
           {
             "label": "Shorekeeper",
             "dmg": 32994
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -620,7 +624,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 20564
+              "dmg": 21967
             },
             {
               "castType": "Skill",
@@ -677,17 +681,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.483333333333333,
+          "Shorekeeper": 5.35,
           "Zhezhi": 6.983333333333333,
           "Carlotta": 12.666666666666666
         },
-        "duration": 25.133333333333333
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1104582.3333333333
+            "dmg": 1105050
           },
           {
             "label": "Zhezhi",
@@ -696,6 +700,10 @@
           {
             "label": "Shorekeeper",
             "dmg": 32994
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -710,7 +718,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 21499.333333333332
+              "dmg": 21967
             },
             {
               "castType": "Skill",
@@ -767,17 +775,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.394444444444445,
+          "Shorekeeper": 5.3500000000000005,
           "Zhezhi": 6.983333333333333,
           "Carlotta": 12.666666666666666
         },
-        "duration": 25.044444444444448
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 4906231
+            "dmg": 4907634
           },
           {
             "label": "Zhezhi",
@@ -789,7 +797,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 69045
+            "dmg": 319797
           }
         ],
         "units": {
@@ -800,7 +808,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 109037
+              "dmg": 110440
             },
             {
               "castType": "Basic",
@@ -861,21 +869,25 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 58.21666666666667,
-          "Shorekeeper": 26.866666666666667,
+          "Carlotta": 58.35,
+          "Shorekeeper": 26.733333333333334,
           "Zhezhi": 34.916666666666664
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
-      "warnings": []
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
+      "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break."
+      ]
     },
     "difficulty": {
-      "stars": 1.641,
-      "peak": 1.611,
-      "reactionLoss": 0.008
+      "stars": 1.611,
+      "peak": 1.604,
+      "reactionLoss": 0.007
     }
   }
 }

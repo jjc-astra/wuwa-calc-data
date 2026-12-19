@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "002559bcf44256ca",
+  "hash": "7693dedde64eca30",
   "rotation": [
     {
       "unit": "Shorekeeper",
@@ -267,6 +267,11 @@
       "action": "Shorekeeper_Intro: Discernment",
       "timing": "Auto",
       "loopStartOverride": true
+    },
+    {
+      "unit": "Shorekeeper",
+      "action": "System_Tune Break",
+      "timing": "Auto"
     },
     {
       "unit": "Shorekeeper",

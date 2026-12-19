@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "241bfd369598ea1b",
+  "hash": "b784f18170d761d2",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,29 +505,29 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 39735.24930747922,
-      "firstLoopDps": 43794.91655969191,
-      "avgLoopDps": 43460.70603337612,
-      "twoMinDps": 41039.125
+      "openerDps": 39087.985714285714,
+      "firstLoopDps": 42758.84,
+      "avgLoopDps": 42890.53333333333,
+      "twoMinDps": 40420.84166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 621311
+            "dmg": 620346
           },
           {
             "label": "Cantarella",
-            "dmg": 232747
+            "dmg": 187815
           },
           {
             "label": "Buling",
-            "dmg": 23392
+            "dmg": 23880
           },
           {
             "label": "System",
-            "dmg": 16157
+            "dmg": 17324
           },
           {
             "label": "TuneBreak",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 507353
+              "dmg": 506388
             },
             {
               "castType": "Liberation",
@@ -568,7 +568,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 188032
+              "dmg": 143100
             },
             {
               "castType": "Heavy",
@@ -590,34 +590,34 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 14932
+              "dmg": 15420
             }
           ]
         },
         "fieldTime": {
           "Buling": 4.7,
           "Jinhsi": 12.083333333333334,
-          "Cantarella": 7.283333333333333
+          "Cantarella": 6.55
         },
-        "duration": 24.066666666666666
+        "duration": 23.333333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 762218
+            "dmg": 747107
           },
           {
             "label": "Cantarella",
-            "dmg": 244641
+            "dmg": 198883
           },
           {
             "label": "Buling",
-            "dmg": 33013
+            "dmg": 32198
           },
           {
             "label": "System",
-            "dmg": 34648
+            "dmg": 28095
           },
           {
             "label": "TuneBreak",
@@ -628,7 +628,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 634444
+              "dmg": 619333
             },
             {
               "castType": "Intro",
@@ -646,7 +646,7 @@
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 198786
+              "dmg": 153028
             },
             {
               "castType": "Intro",
@@ -667,20 +667,20 @@
           ],
           "Buling": [
             {
-              "castType": "Liberation",
-              "dmg": 20560
-            },
-            {
               "castType": "Intro",
-              "dmg": 2520
+              "dmg": 2610
             },
             {
               "castType": "Basic",
               "dmg": 5300
             },
             {
+              "castType": "Liberation",
+              "dmg": 19585
+            },
+            {
               "castType": "Skill",
-              "dmg": 2663
+              "dmg": 2733
             },
             {
               "castType": "Echo",
@@ -689,29 +689,29 @@
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Jinhsi": 13.083333333333334,
-          "Cantarella": 7.633333333333334
+          "Buling": 5.366666666666666,
+          "Jinhsi": 12.966666666666667,
+          "Cantarella": 6.666666666666667
         },
-        "duration": 25.966666666666665
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 759432.6666666666
+            "dmg": 750543
           },
           {
             "label": "Cantarella",
-            "dmg": 243837.66666666666
+            "dmg": 198857.66666666666
           },
           {
             "label": "Buling",
-            "dmg": 32291.666666666668
+            "dmg": 32079.666666666668
           },
           {
             "label": "System",
-            "dmg": 30279.666666666668
+            "dmg": 28095
           },
           {
             "label": "TuneBreak",
@@ -722,7 +722,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 631658.6666666666
+              "dmg": 622769
             },
             {
               "castType": "Intro",
@@ -740,7 +740,7 @@
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 198185.33333333334
+              "dmg": 153002.66666666666
             },
             {
               "castType": "Intro",
@@ -748,7 +748,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 20914.333333333332
+              "dmg": 21117
             },
             {
               "castType": "Echo",
@@ -761,20 +761,20 @@
           ],
           "Buling": [
             {
-              "castType": "Liberation",
-              "dmg": 19885.333333333332
-            },
-            {
               "castType": "Intro",
-              "dmg": 2520
+              "dmg": 2550
             },
             {
               "castType": "Basic",
               "dmg": 5300
             },
             {
+              "castType": "Liberation",
+              "dmg": 19585
+            },
+            {
               "castType": "Skill",
-              "dmg": 2616.3333333333335
+              "dmg": 2674.6666666666665
             },
             {
               "castType": "Echo",
@@ -783,29 +783,29 @@
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Jinhsi": 13.083333333333334,
-          "Cantarella": 7.633333333333333
+          "Buling": 5.288888888888889,
+          "Jinhsi": 13.044444444444444,
+          "Cantarella": 6.666666666666667
         },
-        "duration": 25.96666666666667
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3254527
+            "dmg": 3276262
           },
           {
             "label": "Cantarella",
-            "dmg": 1076174
+            "dmg": 979461
           },
           {
             "label": "Buling",
-            "dmg": 150265
+            "dmg": 151634
           },
           {
             "label": "System",
-            "dmg": 130289
+            "dmg": 129704
           },
           {
             "label": "TuneBreak",
@@ -816,11 +816,11 @@
           "Jinhsi": [
             {
               "castType": "Intro",
-              "dmg": 114647
+              "dmg": 127575
             },
             {
               "castType": "Skill",
-              "dmg": 2642401
+              "dmg": 2651208
             },
             {
               "castType": "Liberation",
@@ -838,7 +838,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 104065
+              "dmg": 104977
             },
             {
               "castType": "Echo",
@@ -846,7 +846,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 848951
+              "dmg": 751326
             },
             {
               "castType": "Heavy",
@@ -860,7 +860,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 12189
+              "dmg": 12399
             },
             {
               "castType": "Echo",
@@ -868,32 +868,35 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 92203
+              "dmg": 93272
             },
             {
               "castType": "Intro",
-              "dmg": 10080
+              "dmg": 10170
             }
           ]
         },
         "fieldTime": {
-          "Buling": 25.7,
-          "Jinhsi": 58.666666666666664,
-          "Cantarella": 35.63333333333333
+          "Buling": 25.816666666666666,
+          "Jinhsi": 60.96666666666667,
+          "Cantarella": 33.21666666666667
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2).",
+        "Outro: Gentle Tentacles: Not enough Concerto (Needs 100)."
+      ],
       "warnings": [
         "Outro: Temporal Bender (Unison): Combo requirement not met for Outro: Temporal Bender (Unison)."
       ]
     },
     "difficulty": {
-      "stars": 1.726,
-      "peak": 1.687,
-      "reactionLoss": 0.004
+      "stars": 1.794,
+      "peak": 1.722,
+      "reactionLoss": 0.005
     }
   }
 }

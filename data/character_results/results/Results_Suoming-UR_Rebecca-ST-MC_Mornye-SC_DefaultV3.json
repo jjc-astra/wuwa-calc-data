@@ -351,10 +351,6 @@
           "mainStat": "DEF %",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -365,6 +361,10 @@
             {
               "name": "DEF %",
               "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -376,9 +376,30 @@
           "mainStat": "Fusion DMG",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "CR Rate",
+              "value": 7.5
             },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "DEF %",
+              "value": 10.9
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "Fusion DMG",
+          "substats": [
             {
               "name": "CR Rate",
               "value": 7.5
@@ -394,15 +415,19 @@
             {
               "name": "N/A",
               "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
             }
           ]
         },
         {
-          "mainStat": "ER %",
+          "mainStat": "DEF %",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "CR Rate",
+              "value": 7.5
             },
             {
               "name": "CR DMG",
@@ -426,8 +451,8 @@
           "mainStat": "DEF %",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
+              "name": "CR Rate",
+              "value": 7.5
             },
             {
               "name": "CR DMG",
@@ -436,31 +461,6 @@
             {
               "name": "DEF %",
               "value": 10.9
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "DEF %",
-          "substats": [
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "DEF %",
-              "value": 10.9
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -480,16 +480,16 @@
         "percentAtk": 0,
         "flatDef": 0,
         "percentDef": 132.3,
-        "critRate": 15,
+        "critRate": 37.5,
         "critDamage": 75,
-        "energyRegen": 68.8,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 0,
         "spectroDmgBonus": 0,
-        "fusionDmgBonus": 30,
+        "fusionDmgBonus": 60,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
         "electroDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 72128.12135355893,
-      "firstLoopDps": 90353.26810176125,
-      "avgLoopDps": 86581.17685518143,
-      "twoMinDps": 80175.475
+      "openerDps": 72275.25087514585,
+      "firstLoopDps": 90587.55381604696,
+      "avgLoopDps": 86815.99869238313,
+      "twoMinDps": 80410.03333333334
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 51218
+            "dmg": 55421
           },
           {
             "label": "TuneBreak",
@@ -570,19 +570,19 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 3943
+              "dmg": 6024
             },
             {
               "castType": "Heavy",
-              "dmg": 3158
+              "dmg": 4860
             },
             {
               "castType": "Liberation",
-              "dmg": 42845
+              "dmg": 42573
             },
             {
               "castType": "Skill",
-              "dmg": 1272
+              "dmg": 1964
             }
           ]
         },
@@ -605,7 +605,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 65186
+            "dmg": 71172
           },
           {
             "label": "TuneBreak",
@@ -656,23 +656,23 @@
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2543
+              "dmg": 3921
             },
             {
               "castType": "Liberation",
-              "dmg": 54126
+              "dmg": 54107
             },
             {
               "castType": "Basic",
-              "dmg": 3284
+              "dmg": 5070
             },
             {
               "castType": "Skill",
-              "dmg": 1992
+              "dmg": 3076
             },
             {
               "castType": "Heavy",
-              "dmg": 3241
+              "dmg": 4998
             }
           ]
         },
@@ -695,7 +695,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 65186
+            "dmg": 71172
           },
           {
             "label": "TuneBreak",
@@ -746,23 +746,23 @@
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2543
+              "dmg": 3921
             },
             {
               "castType": "Liberation",
-              "dmg": 54126
+              "dmg": 54107
             },
             {
               "castType": "Basic",
-              "dmg": 3284
+              "dmg": 5070
             },
             {
               "castType": "Skill",
-              "dmg": 1992
+              "dmg": 3076
             },
             {
               "castType": "Heavy",
-              "dmg": 3241
+              "dmg": 4998
             }
           ]
         },
@@ -785,7 +785,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 311962
+            "dmg": 340109
           },
           {
             "label": "TuneBreak",
@@ -836,23 +836,23 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 17079
+              "dmg": 26304
             },
             {
               "castType": "Heavy",
-              "dmg": 16122
+              "dmg": 24852
             },
             {
               "castType": "Liberation",
-              "dmg": 259349
+              "dmg": 259001
             },
             {
               "castType": "Skill",
-              "dmg": 9240
+              "dmg": 14268
             },
             {
               "castType": "Intro",
-              "dmg": 10172
+              "dmg": 15684
             }
           ]
         },

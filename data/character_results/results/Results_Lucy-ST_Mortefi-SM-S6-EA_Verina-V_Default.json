@@ -373,7 +373,7 @@
           ]
         },
         {
-          "mainStat": "Spectro DMG",
+          "mainStat": "ER %",
           "substats": [
             {
               "name": "ER %",
@@ -482,13 +482,13 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 68.8,
+        "energyRegen": 100.80000000000001,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 17.2,
-        "spectroDmgBonus": 30,
+        "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 59757.40540540541,
-      "firstLoopDps": 42856.777629826895,
-      "avgLoopDps": 46679.360284318085,
-      "twoMinDps": 44516.60833333333
+      "openerDps": 59621.42084942085,
+      "firstLoopDps": 42730.90545938748,
+      "avgLoopDps": 46553.37627721013,
+      "twoMinDps": 44387.11666666667
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 13361
+            "dmg": 10426
           },
           {
             "label": "TuneBreak",
@@ -582,15 +582,15 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 4544
+              "dmg": 3496
             },
             {
               "castType": "Liberation",
-              "dmg": 5385
+              "dmg": 4290
             },
             {
               "castType": "Echo",
-              "dmg": 3432
+              "dmg": 2640
             }
           ]
         },
@@ -613,7 +613,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 14363
+            "dmg": 11212
           }
         ],
         "units": {
@@ -668,19 +668,19 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 2128
+              "dmg": 1637
             },
             {
               "castType": "Liberation",
-              "dmg": 5960
+              "dmg": 4748
             },
             {
               "castType": "Basic",
-              "dmg": 2843
+              "dmg": 2187
             },
             {
               "castType": "Echo",
-              "dmg": 3432
+              "dmg": 2640
             }
           ]
         },
@@ -703,7 +703,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 14363
+            "dmg": 11212
           },
           {
             "label": "TuneBreak",
@@ -762,19 +762,19 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 2128
+              "dmg": 1637
             },
             {
               "castType": "Liberation",
-              "dmg": 5960
+              "dmg": 4748
             },
             {
               "castType": "Basic",
-              "dmg": 2843
+              "dmg": 2187
             },
             {
               "castType": "Echo",
-              "dmg": 3432
+              "dmg": 2640
             }
           ]
         },
@@ -797,7 +797,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 70813
+            "dmg": 55274
           },
           {
             "label": "TuneBreak",
@@ -856,19 +856,19 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 15916
+              "dmg": 12244
             },
             {
               "castType": "Liberation",
-              "dmg": 29225
+              "dmg": 23282
             },
             {
               "castType": "Echo",
-              "dmg": 17160
+              "dmg": 13200
             },
             {
               "castType": "Heavy",
-              "dmg": 8512
+              "dmg": 6548
             }
           ]
         },
@@ -883,7 +883,7 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Arboreal Flourish: Verina has 146.1 out of the required 175 Resonance Energy (Needs 44% ER on top of the current 221% ER).",
+        "Arboreal Flourish: Verina has 166.4 out of the required 175 Resonance Energy (Needs 13% ER on top of the current 253% ER).",
         "Locked Thread 2: Combo requirement not met for Locked Thread 2."
       ]
     },

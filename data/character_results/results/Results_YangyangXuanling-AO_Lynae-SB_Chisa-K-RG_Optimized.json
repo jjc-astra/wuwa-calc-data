@@ -376,6 +376,10 @@
           "mainStat": "Havoc DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -390,10 +394,6 @@
             {
               "name": "Lib DMG",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
@@ -476,13 +476,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 77236.84904416611,
-      "firstLoopDps": 88662.2,
-      "avgLoopDps": 88680.69148936169,
-      "twoMinDps": 78781.425
+      "openerDps": 77096.87541199736,
+      "firstLoopDps": 88442.6,
+      "avgLoopDps": 88460.47872340425,
+      "twoMinDps": 78567.80833333333
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 199578
+            "dmg": 196039
           },
           {
             "label": "TuneBreak",
@@ -582,15 +582,15 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12393
+              "dmg": 12154
             },
             {
               "castType": "Skill",
-              "dmg": 7198
+              "dmg": 7064
             },
             {
               "castType": "Liberation",
-              "dmg": 176505
+              "dmg": 173339
             },
             {
               "castType": "Echo",
@@ -617,7 +617,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 315754
+            "dmg": 310264
           },
           {
             "label": "TuneBreak",
@@ -680,19 +680,19 @@
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 6269
+              "dmg": 6161
             },
             {
               "castType": "Skill",
-              "dmg": 12959
+              "dmg": 12733
             },
             {
               "castType": "Basic",
-              "dmg": 9923
+              "dmg": 9753
             },
             {
               "castType": "Liberation",
-              "dmg": 281631
+              "dmg": 276645
             },
             {
               "castType": "Echo",
@@ -719,7 +719,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 317392
+            "dmg": 311872
           },
           {
             "label": "TuneBreak",
@@ -782,19 +782,19 @@
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 6269
+              "dmg": 6161
             },
             {
               "castType": "Skill",
-              "dmg": 13272.333333333334
+              "dmg": 13041
             },
             {
               "castType": "Basic",
-              "dmg": 11247.666666666666
+              "dmg": 11053
             },
             {
               "castType": "Liberation",
-              "dmg": 281631
+              "dmg": 276645
             },
             {
               "castType": "Echo",
@@ -821,7 +821,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 1469965
+            "dmg": 1444331
           },
           {
             "label": "TuneBreak",
@@ -884,15 +884,15 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 58046
+              "dmg": 57016
             },
             {
               "castType": "Skill",
-              "dmg": 60444
+              "dmg": 59382
             },
             {
               "castType": "Liberation",
-              "dmg": 1303029
+              "dmg": 1279919
             },
             {
               "castType": "Echo",
@@ -900,7 +900,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 25076
+              "dmg": 24644
             }
           ]
         },
@@ -914,9 +914,7 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Moment of Nihility: Chisa has 125.0 out of the required 125 Resonance Energy (Needs 0% ER on top of the current 119% ER)."
-      ]
+      "warnings": []
     },
     "difficulty": {
       "stars": 1.686,

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "877786fe3ebc2945",
+  "hash": "e56c3ba56c9e434c",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 46324.33778857837,
-      "firstLoopDps": 53547.92,
-      "avgLoopDps": 53893.573333333334,
-      "twoMinDps": 49096.01666666667
+      "openerDps": 46887.19901719902,
+      "firstLoopDps": 53607.48,
+      "avgLoopDps": 53950.49333333333,
+      "twoMinDps": 49230.99166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1081568
+            "dmg": 1082943
           },
           {
             "label": "Sanhua",
@@ -534,7 +534,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 1035678
+              "dmg": 1037053
             },
             {
               "castType": "Skill",
@@ -587,17 +587,17 @@
           ]
         },
         "fieldTime": {
-          "Luuk": 18.25,
+          "Luuk": 17.95,
           "Shorekeeper": 5.783333333333333,
           "Sanhua": 3.4
         },
-        "duration": 27.433333333333334
+        "duration": 27.133333333333333
       },
       "firstLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1129230
+            "dmg": 1130719
           },
           {
             "label": "Sanhua",
@@ -620,7 +620,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1074069
+              "dmg": 1075558
             },
             {
               "castType": "Intro",
@@ -673,9 +673,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.816666666666666,
+          "Shorekeeper": 4.966666666666667,
           "Sanhua": 3.4,
-          "Luuk": 16.783333333333335
+          "Luuk": 16.633333333333333
         },
         "duration": 25
       },
@@ -683,7 +683,7 @@
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1137871.3333333333
+            "dmg": 1139294.3333333333
           },
           {
             "label": "Sanhua",
@@ -706,7 +706,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1082274.3333333333
+              "dmg": 1083697.3333333333
             },
             {
               "castType": "Intro",
@@ -759,9 +759,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.816666666666666,
+          "Shorekeeper": 4.966666666666667,
           "Sanhua": 3.4,
-          "Luuk": 16.783333333333335
+          "Luuk": 16.633333333333333
         },
         "duration": 25
       },
@@ -769,7 +769,7 @@
         "team": [
           {
             "label": "Luuk",
-            "dmg": 4933343
+            "dmg": 4949540
           },
           {
             "label": "Sanhua",
@@ -788,7 +788,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 4664847
+              "dmg": 4681044
             },
             {
               "castType": "Skill",
@@ -849,8 +849,8 @@
           ]
         },
         "fieldTime": {
-          "Luuk": 77.95,
-          "Shorekeeper": 25.05,
+          "Luuk": 77.35,
+          "Shorekeeper": 25.65,
           "Sanhua": 17
         },
         "duration": 120
@@ -859,16 +859,17 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Mid-air Attack 2: Resection: Combo requirement not met for Mid-air Attack 2: Resection.",
+        "Tune Break: Combo requirement not met for Tune Break.",
+        "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded.",
         "Basic Attack 2: Combo requirement not met for Basic Attack 2.",
         "Mid-air Attack 1: Combo requirement not met for Mid-air Attack 1.",
         "Golden Reflux: Combo requirement not met for Golden Reflux."
       ]
     },
     "difficulty": {
-      "stars": 2.073,
-      "peak": 1.776,
-      "reactionLoss": 0.008
+      "stars": 2.037,
+      "peak": 1.756,
+      "reactionLoss": 0.009
     }
   }
 }

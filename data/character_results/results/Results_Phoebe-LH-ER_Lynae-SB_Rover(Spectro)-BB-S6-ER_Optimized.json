@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "1077628ecaaffa51",
+  "hash": "651e8ab2c2be63ca",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,7 +505,7 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 52809.59223300971,
+      "openerDps": 52775.433376455374,
       "firstLoopDps": 61685.36423841059,
       "avgLoopDps": 61685.3642384106,
       "twoMinDps": 60121.36666666667
@@ -583,12 +583,12 @@
               "dmg": 5324
             },
             {
-              "castType": "Echo",
-              "dmg": 14266
-            },
-            {
               "castType": "TuneRupture",
               "dmg": 110531
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14266
             }
           ],
           "Rover (Spectro)": [
@@ -617,9 +617,9 @@
         "fieldTime": {
           "Rover (Spectro)": 8.333333333333334,
           "Lynae": 6.483333333333333,
-          "Phoebe": 10.933333333333334
+          "Phoebe": 10.95
         },
-        "duration": 25.75
+        "duration": 25.766666666666666
       },
       "firstLoop": {
         "team": [
@@ -933,12 +933,12 @@
               "dmg": 26620
             },
             {
-              "castType": "Echo",
-              "dmg": 71330
-            },
-            {
               "castType": "TuneRupture",
               "dmg": 552655
+            },
+            {
+              "castType": "Echo",
+              "dmg": 71330
             }
           ],
           "Rover (Spectro)": [
@@ -980,12 +980,12 @@
       "errors": [],
       "warnings": [
         "Basic Attack 2: Combo requirement not met for Basic Attack 2.",
-        "Chamuel's Star 2: Combo requirement not met for Chamuel's Star 2."
+        "Tune Break: Combo requirement not met for Tune Break."
       ]
     },
     "difficulty": {
-      "stars": 2.239,
-      "peak": 1.697,
+      "stars": 2.224,
+      "peak": 1.703,
       "reactionLoss": 0.028
     }
   }

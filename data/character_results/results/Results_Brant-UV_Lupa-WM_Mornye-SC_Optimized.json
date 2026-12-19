@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "7e809ae7bf6b8892",
+  "hash": "f3c1d91268e704f5",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 44217.64705882353,
-      "firstLoopDps": 63518.491965389374,
-      "avgLoopDps": 63722.3238566131,
-      "twoMinDps": 59279.2
+      "openerDps": 44452.17391304348,
+      "firstLoopDps": 64176.059664387816,
+      "avgLoopDps": 64179.51522684897,
+      "twoMinDps": 59470.825
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 898051
+            "dmg": 898161
           },
           {
             "label": "Lupa",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 777321
+              "dmg": 777431
             },
             {
               "castType": "Liberation",
@@ -592,16 +592,16 @@
         },
         "fieldTime": {
           "Mornye": 7.116666666666666,
-          "Brant": 16.333333333333332,
+          "Brant": 16.183333333333334,
           "Lupa": 5.45
         },
-        "duration": 28.9
+        "duration": 28.75
       },
       "firstLoop": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1235873
+            "dmg": 1243237
           },
           {
             "label": "Lupa",
@@ -609,7 +609,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 133763
+            "dmg": 134505
           },
           {
             "label": "TuneBreak",
@@ -620,7 +620,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 1104806
+              "dmg": 1112170
             },
             {
               "castType": "Intro",
@@ -660,11 +660,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 107512
+              "dmg": 107788
             },
             {
               "castType": "Basic",
-              "dmg": 5342
+              "dmg": 5808
             },
             {
               "castType": "Skill",
@@ -682,16 +682,16 @@
         },
         "fieldTime": {
           "Mornye": 5.183333333333334,
-          "Brant": 16.333333333333332,
+          "Brant": 16.183333333333334,
           "Lupa": 5.45
         },
-        "duration": 26.966666666666665
+        "duration": 26.816666666666666
       },
       "avgLoop": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1240782.3333333333
+            "dmg": 1243237
           },
           {
             "label": "Lupa",
@@ -699,7 +699,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 134350.33333333334
+            "dmg": 134597.66666666666
           },
           {
             "label": "TuneBreak",
@@ -710,7 +710,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 1109715.3333333333
+              "dmg": 1112170
             },
             {
               "castType": "Intro",
@@ -750,11 +750,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 107711.33333333333
+              "dmg": 107803.33333333333
             },
             {
               "castType": "Basic",
-              "dmg": 5652.666666666667
+              "dmg": 5808
             },
             {
               "castType": "Skill",
@@ -772,16 +772,16 @@
         },
         "fieldTime": {
           "Mornye": 5.183333333333334,
-          "Brant": 16.333333333333332,
+          "Brant": 16.183333333333334,
           "Lupa": 5.45
         },
-        "duration": 26.96666666666667
+        "duration": 26.816666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 5018140
+            "dmg": 5040393
           },
           {
             "label": "Lupa",
@@ -789,7 +789,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 592429
+            "dmg": 593171
           },
           {
             "label": "TuneBreak",
@@ -804,7 +804,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 4479095
+              "dmg": 4501348
             },
             {
               "castType": "Liberation",
@@ -836,7 +836,7 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 26709
+              "dmg": 27175
             },
             {
               "castType": "Heavy",
@@ -844,7 +844,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 473790
+              "dmg": 474066
             },
             {
               "castType": "Skill",
@@ -862,20 +862,22 @@
         },
         "fieldTime": {
           "Mornye": 27.85,
-          "Brant": 68.33333333333333,
-          "Lupa": 23.816666666666666
+          "Brant": 67.95,
+          "Lupa": 24.2
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded."
+      ]
     },
     "difficulty": {
-      "stars": 2.53,
-      "peak": 2.16,
-      "reactionLoss": 0.025
+      "stars": 2.496,
+      "peak": 2.153,
+      "reactionLoss": 0.022
     }
   }
 }

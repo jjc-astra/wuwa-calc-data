@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "02e8c70653e16a9a",
+  "hash": "c4e1e44026d84f37",
   "rotation": [
     {
       "unit": "Phrolova",
@@ -94,17 +94,17 @@
     },
     {
       "unit": "Mornye",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Mornye",
       "action": "Mornye_Critical Protocol",
       "timing": "Auto"
     },
     {
       "unit": "Mornye",
       "action": "Mornye_Inversion",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "b400310f3cee5731",
+  "hash": "db301ea30c66ab12",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 61597.79195915763,
-      "firstLoopDps": 71995.26104417672,
-      "avgLoopDps": 71995.27369826434,
-      "twoMinDps": 64047.058333333334
+      "openerDps": 61117.86075949368,
+      "firstLoopDps": 71527.18562874252,
+      "avgLoopDps": 71732.5615435795,
+      "twoMinDps": 63913.166666666664
     },
     "contribution": {
       "opener": {
@@ -527,7 +527,7 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 72390
+            "dmg": 73098
           }
         ],
         "units": {
@@ -591,17 +591,17 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.283333333333333,
+          "Yangyang Xuanling": 10.5,
           "Chisa": 9.583333333333334,
           "Roccia": 6.25
         },
-        "duration": 26.116666666666667
+        "duration": 26.333333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1297954
+            "dmg": 1297074
           },
           {
             "label": "Roccia",
@@ -609,7 +609,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 253084
+            "dmg": 253038
           },
           {
             "label": "TuneBreak",
@@ -624,7 +624,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1153953
+              "dmg": 1153073
             },
             {
               "castType": "Intro",
@@ -676,7 +676,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 222491
+              "dmg": 222445
             },
             {
               "castType": "Echo",
@@ -686,16 +686,16 @@
         },
         "fieldTime": {
           "Chisa": 8.6,
-          "Roccia": 6.316666666666666,
-          "Yangyang Xuanling": 9.983333333333333
+          "Roccia": 6.25,
+          "Yangyang Xuanling": 10.2
         },
-        "duration": 24.9
+        "duration": 25.05
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1302502
+            "dmg": 1301915.3333333333
           },
           {
             "label": "Roccia",
@@ -703,11 +703,11 @@
           },
           {
             "label": "Chisa",
-            "dmg": 253572
+            "dmg": 253341.33333333334
           },
           {
             "label": "TuneBreak",
-            "dmg": 72862
+            "dmg": 73098
           }
         ],
         "units": {
@@ -718,7 +718,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1158501
+              "dmg": 1157914.3333333333
             },
             {
               "castType": "Intro",
@@ -770,7 +770,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 222706.33333333334
+              "dmg": 222475.66666666666
             },
             {
               "castType": "Echo",
@@ -779,17 +779,17 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.666666666666666,
-          "Roccia": 6.316666666666666,
-          "Yangyang Xuanling": 9.983333333333333
+          "Chisa": 8.6,
+          "Roccia": 6.25,
+          "Yangyang Xuanling": 10.200000000000001
         },
-        "duration": 24.96666666666667
+        "duration": 25.05
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5341149
+            "dmg": 5324681
           },
           {
             "label": "Roccia",
@@ -797,18 +797,18 @@
           },
           {
             "label": "Chisa",
-            "dmg": 1214110
+            "dmg": 1213095
           },
           {
             "label": "TuneBreak",
-            "dmg": 290976
+            "dmg": 292392
           }
         ],
         "units": {
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 4665269
+              "dmg": 4648801
             },
             {
               "castType": "Intro",
@@ -860,7 +860,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1067438
+              "dmg": 1066423
             },
             {
               "castType": "Echo",
@@ -873,20 +873,22 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 44.2,
-          "Chisa": 44.28333333333333,
-          "Roccia": 31.516666666666666
+          "Yangyang Xuanling": 44.766666666666666,
+          "Chisa": 43.983333333333334,
+          "Roccia": 31.25
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break."
+      ]
     },
     "difficulty": {
-      "stars": 1.302,
-      "peak": 1.106,
+      "stars": 1.41,
+      "peak": 1.173,
       "reactionLoss": 0.008
     }
   }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "651581601b312493",
+  "hash": "3bd0bc15e93b7b77",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 50470.09871668312,
-      "firstLoopDps": 67072.58964143426,
-      "avgLoopDps": 69831.31474103587,
-      "twoMinDps": 62403.183333333334
+      "openerDps": 50519.970355731224,
+      "firstLoopDps": 67312.62948207172,
+      "avgLoopDps": 69871.3213811421,
+      "twoMinDps": 62453.39166666667
     },
     "contribution": {
       "opener": {
@@ -579,21 +579,21 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 19.15,
+          "Phrolova": 18.883333333333333,
           "Lily": 6.55,
-          "Qiuyuan": 8.066666666666666
+          "Qiuyuan": 8.3
         },
-        "duration": 33.766666666666666
+        "duration": 33.733333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1245405
+            "dmg": 1251104
           },
           {
             "label": "Qiuyuan",
-            "dmg": 275875
+            "dmg": 276201
           },
           {
             "label": "Lily",
@@ -608,7 +608,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 654273
+              "dmg": 659972
             },
             {
               "castType": "Skill",
@@ -622,11 +622,11 @@
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 164626
+              "dmg": 164838
             },
             {
               "castType": "Echo",
-              "dmg": 111249
+              "dmg": 111363
             }
           ],
           "Lily": [
@@ -653,9 +653,9 @@
           ]
         },
         "fieldTime": {
-          "Lily": 6.45,
+          "Lily": 6.483333333333333,
           "Qiuyuan": 8.35,
-          "Phrolova": 10.3
+          "Phrolova": 10.266666666666667
         },
         "duration": 25.1
       },
@@ -663,11 +663,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1313895
+            "dmg": 1314844.8333333333
           },
           {
             "label": "Qiuyuan",
-            "dmg": 276076
+            "dmg": 276130.3333333333
           },
           {
             "label": "Lily",
@@ -682,7 +682,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 694377.6666666666
+              "dmg": 695327.5
             },
             {
               "castType": "Skill",
@@ -696,11 +696,11 @@
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 164732
+              "dmg": 164767.33333333334
             },
             {
               "castType": "Echo",
-              "dmg": 111344
+              "dmg": 111363
             }
           ],
           "Lily": [
@@ -727,9 +727,9 @@
           ]
         },
         "fieldTime": {
-          "Lily": 6.361111111111111,
-          "Qiuyuan": 8.313888888888888,
-          "Phrolova": 10.424999999999999
+          "Lily": 6.366666666666667,
+          "Qiuyuan": 8.325000000000001,
+          "Phrolova": 10.408333333333333
         },
         "duration": 25.099999999999998
       },
@@ -737,11 +737,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 5494705
+            "dmg": 5500404
           },
           {
             "label": "Qiuyuan",
-            "dmg": 1229785
+            "dmg": 1230111
           },
           {
             "label": "Lily",
@@ -764,17 +764,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2954780
+              "dmg": 2960479
             }
           ],
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 687535
+              "dmg": 687747
             },
             {
               "castType": "Echo",
-              "dmg": 542250
+              "dmg": 542364
             }
           ],
           "Lily": [
@@ -801,9 +801,9 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 50.35,
-          "Lily": 32.05,
-          "Qiuyuan": 37.6
+          "Phrolova": 49.983333333333334,
+          "Lily": 32.083333333333336,
+          "Qiuyuan": 37.93333333333333
         },
         "duration": 120
       }
@@ -811,13 +811,14 @@
     "issues": {
       "errors": [],
       "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break.",
         "Basic Attack 2: Combo requirement not met for Basic Attack 2."
       ]
     },
     "difficulty": {
-      "stars": 1.62,
-      "peak": 1.509,
-      "reactionLoss": 0.017
+      "stars": 1.61,
+      "peak": 1.546,
+      "reactionLoss": 0.018
     }
   }
 }

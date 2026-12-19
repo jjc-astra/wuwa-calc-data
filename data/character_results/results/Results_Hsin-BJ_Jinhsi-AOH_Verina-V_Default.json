@@ -373,31 +373,6 @@
           ]
         },
         {
-          "mainStat": "Spectro DMG",
-          "substats": [
-            {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "CR DMG",
-              "value": 15
-            },
-            {
-              "name": "Lib DMG",
-              "value": 8.6
-            },
-            {
-              "name": "HP %",
-              "value": 8.6
-            }
-          ]
-        },
-        {
           "mainStat": "ER %",
           "substats": [
             {
@@ -413,8 +388,33 @@
               "value": 15
             },
             {
-              "name": "N/A",
-              "value": ""
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
             },
             {
               "name": "N/A",
@@ -426,16 +426,16 @@
           "mainStat": "ATK %",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "CR Rate",
               "value": 7.5
             },
             {
               "name": "CR DMG",
               "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -476,19 +476,19 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 350,
-        "percentAtk": 44.6,
+        "flatAtk": 390,
+        "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 68.8,
+        "energyRegen": 82.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 17.2,
-        "spectroDmgBonus": 30,
+        "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 58020.54580896687,
-      "firstLoopDps": 68481.94353250164,
-      "avgLoopDps": 68260.22324359816,
-      "twoMinDps": 62716.65
+      "openerDps": 57930.60428849903,
+      "firstLoopDps": 68374.55022980958,
+      "avgLoopDps": 68152.8299409061,
+      "twoMinDps": 62606.558333333334
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 12528
+            "dmg": 10221
           },
           {
             "label": "TuneBreak",
@@ -574,15 +574,15 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 4217
+              "dmg": 3454
             },
             {
               "castType": "Liberation",
-              "dmg": 5126
+              "dmg": 4317
             },
             {
               "castType": "Echo",
-              "dmg": 3185
+              "dmg": 2450
             }
           ]
         },
@@ -605,7 +605,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 14886
+            "dmg": 12160
           },
           {
             "label": "TuneBreak",
@@ -656,19 +656,19 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 1766
+              "dmg": 1447
             },
             {
               "castType": "Liberation",
-              "dmg": 6837
+              "dmg": 5763
             },
             {
               "castType": "Basic",
-              "dmg": 2544
+              "dmg": 2074
             },
             {
               "castType": "Echo",
-              "dmg": 3739
+              "dmg": 2876
             }
           ]
         },
@@ -691,7 +691,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 14886
+            "dmg": 12160
           },
           {
             "label": "TuneBreak",
@@ -742,19 +742,19 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 1766
+              "dmg": 1447
             },
             {
               "castType": "Liberation",
-              "dmg": 6837
+              "dmg": 5763
             },
             {
               "castType": "Basic",
-              "dmg": 2544
+              "dmg": 2074
             },
             {
               "castType": "Echo",
-              "dmg": 3739
+              "dmg": 2876
             }
           ]
         },
@@ -777,7 +777,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 72072
+            "dmg": 58861
           },
           {
             "label": "TuneBreak",
@@ -828,19 +828,19 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 14393
+              "dmg": 11750
             },
             {
               "castType": "Liberation",
-              "dmg": 32474
+              "dmg": 27369
             },
             {
               "castType": "Echo",
-              "dmg": 18141
+              "dmg": 13954
             },
             {
               "castType": "Heavy",
-              "dmg": 7064
+              "dmg": 5788
             }
           ]
         },
@@ -855,9 +855,7 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Arboreal Flourish: Verina has 170.6 out of the required 175 Resonance Energy (Needs 6% ER on top of the current 221% ER).",
-        "Pillars Aligned 3: Combo requirement not met for Pillars Aligned 3.",
-        "Arboreal Flourish: Verina has 168.2 out of the required 175 Resonance Energy (Needs 9% ER on top of the current 221% ER)."
+        "Pillars Aligned 3: Combo requirement not met for Pillars Aligned 3."
       ]
     },
     "difficulty": {

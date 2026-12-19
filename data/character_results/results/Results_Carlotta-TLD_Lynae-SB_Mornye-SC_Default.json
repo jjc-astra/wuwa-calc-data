@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "9083cdea821c62e8",
+  "hash": "e43036efec21679b",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 57674.427619624475,
-      "firstLoopDps": 65065.56,
-      "avgLoopDps": 66484.43605683837,
-      "twoMinDps": 60871.48333333333
+      "firstLoopDps": 76196.8,
+      "avgLoopDps": 77605.79040852576,
+      "twoMinDps": 70080.325
     },
     "contribution": {
       "opener": {
@@ -613,19 +613,19 @@
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1032225
+            "dmg": 1065305
           },
           {
             "label": "Lynae",
-            "dmg": 389887
+            "dmg": 523530
           },
           {
             "label": "Mornye",
-            "dmg": 107863
+            "dmg": 125389
           },
           {
             "label": "TuneBreak",
-            "dmg": 96664
+            "dmg": 190696
           }
         ],
         "units": {
@@ -640,15 +640,15 @@
             },
             {
               "castType": "Intro",
-              "dmg": 26843
+              "dmg": 31097
             },
             {
               "castType": "Skill",
-              "dmg": 896908
+              "dmg": 924048
             },
             {
               "castType": "Basic",
-              "dmg": 10640
+              "dmg": 12326
             }
           ],
           "Lynae": [
@@ -666,19 +666,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 168584
-            },
-            {
-              "castType": "Outro",
-              "dmg": 5720
-            },
-            {
-              "castType": "Echo",
-              "dmg": 15660
+              "dmg": 187156
             },
             {
               "castType": "TuneRupture",
-              "dmg": 110531
+              "dmg": 221062
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6930
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18990
             }
           ],
           "Mornye": [
@@ -708,7 +708,7 @@
             },
             {
               "castType": "TuneRupture",
-              "dmg": 17526
+              "dmg": 35052
             }
           ]
         },
@@ -723,19 +723,19 @@
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1042197
+            "dmg": 1075277
           },
           {
             "label": "Lynae",
-            "dmg": 403323.6666666667
+            "dmg": 536966.6666666666
           },
           {
             "label": "Mornye",
-            "dmg": 121403.66666666667
+            "dmg": 138929.66666666666
           },
           {
             "label": "TuneBreak",
-            "dmg": 96664
+            "dmg": 190696
           }
         ],
         "units": {
@@ -750,15 +750,15 @@
             },
             {
               "castType": "Intro",
-              "dmg": 26483
+              "dmg": 30737
             },
             {
               "castType": "Skill",
-              "dmg": 896908
+              "dmg": 924048
             },
             {
               "castType": "Basic",
-              "dmg": 10640
+              "dmg": 12326
             }
           ],
           "Lynae": [
@@ -776,19 +776,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 170840
-            },
-            {
-              "castType": "Outro",
-              "dmg": 5720
-            },
-            {
-              "castType": "Echo",
-              "dmg": 15660
+              "dmg": 189412
             },
             {
               "castType": "TuneRupture",
-              "dmg": 110531
+              "dmg": 221062
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6930
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18990
             }
           ],
           "Mornye": [
@@ -818,7 +818,7 @@
             },
             {
               "castType": "TuneRupture",
-              "dmg": 17526
+              "dmg": 35052
             }
           ]
         },
@@ -833,34 +833,34 @@
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 4480393
+            "dmg": 4604650
           },
           {
             "label": "Lynae",
-            "dmg": 1892332
+            "dmg": 2426904
           },
           {
             "label": "Mornye",
-            "dmg": 545197
+            "dmg": 615301
           },
           {
             "label": "TuneBreak",
-            "dmg": 386656
+            "dmg": 762784
           }
         ],
         "units": {
           "Carlotta": [
             {
               "castType": "Skill",
-              "dmg": 3855622
+              "dmg": 3956119
             },
             {
               "castType": "Intro",
-              "dmg": 132055
+              "dmg": 149071
             },
             {
               "castType": "Basic",
-              "dmg": 54886
+              "dmg": 61630
             },
             {
               "castType": "Outro",
@@ -886,19 +886,19 @@
             },
             {
               "castType": "Basic",
-              "dmg": 851503
+              "dmg": 925791
             },
             {
               "castType": "TuneRupture",
-              "dmg": 442124
+              "dmg": 884248
             },
             {
               "castType": "Outro",
-              "dmg": 30055
+              "dmg": 34895
             },
             {
               "castType": "Echo",
-              "dmg": 81630
+              "dmg": 94950
             }
           ],
           "Mornye": [
@@ -924,7 +924,7 @@
             },
             {
               "castType": "TuneRupture",
-              "dmg": 70104
+              "dmg": 140208
             },
             {
               "castType": "Intro",
@@ -941,13 +941,15 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.344,
-      "peak": 1.282,
-      "reactionLoss": 0.006
+      "stars": 1.342,
+      "peak": 1.238,
+      "reactionLoss": 0.007
     }
   }
 }

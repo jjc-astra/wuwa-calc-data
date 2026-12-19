@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e2e14041c2da99b4",
+  "hash": "9a1b696c4843e502",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 79032.64033264032,
-      "firstLoopDps": 87339.48586118252,
-      "avgLoopDps": 87487.71208226221,
-      "twoMinDps": 82329.95
+      "openerDps": 78326.99175824175,
+      "firstLoopDps": 91562.4128686327,
+      "avgLoopDps": 91355.85040071238,
+      "twoMinDps": 84990.10833333334
     },
     "contribution": {
       "opener": {
@@ -545,12 +545,12 @@
               "dmg": 18112
             },
             {
-              "castType": "Liberation",
-              "dmg": 924263
-            },
-            {
               "castType": "Echo",
               "dmg": 36824
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 924263
             },
             {
               "castType": "Fusion Burst",
@@ -605,19 +605,19 @@
         "fieldTime": {
           "Denia": 4.65,
           "Lupa": 6.633333333333334,
-          "Aemeath": 12.766666666666667
+          "Aemeath": 12.983333333333333
         },
-        "duration": 24.05
+        "duration": 24.266666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1334992
+            "dmg": 1335201
           },
           {
             "label": "Denia",
-            "dmg": 489654
+            "dmg": 495025
           },
           {
             "label": "Lupa",
@@ -629,14 +629,14 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 68956
           }
         ],
         "units": {
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 166437
+              "dmg": 166646
             },
             {
               "castType": "Intro",
@@ -670,7 +670,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 435762
+              "dmg": 441133
             },
             {
               "castType": "Echo",
@@ -702,20 +702,20 @@
         },
         "fieldTime": {
           "Denia": 5.65,
-          "Lupa": 8.15,
+          "Lupa": 7.083333333333333,
           "Aemeath": 12.133333333333333
         },
-        "duration": 25.933333333333334
+        "duration": 24.866666666666667
       },
       "avgLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1333487
+            "dmg": 1334161.3333333333
           },
           {
             "label": "Denia",
-            "dmg": 489654
+            "dmg": 493699.6666666667
           },
           {
             "label": "Lupa",
@@ -727,14 +727,14 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 68956
           }
         ],
         "units": {
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 163862
+              "dmg": 164001.33333333334
             },
             {
               "castType": "Intro",
@@ -750,7 +750,7 @@
             },
             {
               "castType": "Fusion Burst",
-              "dmg": 190426
+              "dmg": 190961
             }
           ],
           "Denia": [
@@ -764,11 +764,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 10216
+              "dmg": 10098.666666666666
             },
             {
               "castType": "Liberation",
-              "dmg": 435762
+              "dmg": 439925
             },
             {
               "castType": "Echo",
@@ -799,21 +799,21 @@
           ]
         },
         "fieldTime": {
-          "Denia": 5.6499999999999995,
-          "Lupa": 8.15,
+          "Denia": 5.738888888888888,
+          "Lupa": 7.083333333333333,
           "Aemeath": 12.133333333333333
         },
-        "duration": 25.933333333333334
+        "duration": 24.955555555555552
       },
       "twoMin": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 5616179
+            "dmg": 5881763
           },
           {
             "label": "Denia",
-            "dmg": 2168592
+            "dmg": 2197155
           },
           {
             "label": "Lupa",
@@ -825,30 +825,30 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 319708
+            "dmg": 344780
           }
         ],
         "units": {
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 728890
+              "dmg": 787867
             },
             {
               "castType": "Intro",
               "dmg": 90560
             },
             {
-              "castType": "Liberation",
-              "dmg": 3903241
+              "castType": "Echo",
+              "dmg": 184120
             },
             {
-              "castType": "Echo",
-              "dmg": 147296
+              "castType": "Liberation",
+              "dmg": 3976741
             },
             {
               "castType": "Fusion Burst",
-              "dmg": 746192
+              "dmg": 842475
             }
           ],
           "Denia": [
@@ -858,11 +858,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 45847
+              "dmg": 45319
             },
             {
               "castType": "Liberation",
-              "dmg": 1916151
+              "dmg": 1945242
             },
             {
               "castType": "Echo",
@@ -901,21 +901,26 @@
           ]
         },
         "fieldTime": {
-          "Denia": 27.25,
-          "Lupa": 39.233333333333334,
-          "Aemeath": 53.516666666666666
+          "Denia": 27.65,
+          "Lupa": 34.96666666666667,
+          "Aemeath": 57.38333333333333
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
-      "warnings": []
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
+      "warnings": [
+        "Tune Break: Combo requirement not met for Tune Break.",
+        "Basic Attack: Mech Stage 2: Combo requirement not met for Basic Attack: Mech Stage 2."
+      ]
     },
     "difficulty": {
-      "stars": 1.909,
-      "peak": 1.731,
-      "reactionLoss": 0.034
+      "stars": 1.724,
+      "peak": 1.569,
+      "reactionLoss": 0.02
     }
   }
 }

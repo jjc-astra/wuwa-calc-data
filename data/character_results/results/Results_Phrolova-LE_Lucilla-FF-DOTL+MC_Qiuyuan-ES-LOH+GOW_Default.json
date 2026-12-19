@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "599063e8bfa41ef9",
+  "hash": "0aacccf1fdc91ffd",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 57685.211267605635,
-      "firstLoopDps": 78272.54980079681,
-      "avgLoopDps": 79742.69588313413,
-      "twoMinDps": 74178.475
+      "firstLoopDps": 78240.91633466135,
+      "avgLoopDps": 79492.09827357238,
+      "twoMinDps": 74014.01666666666
     },
     "contribution": {
       "opener": {
@@ -589,7 +589,7 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1267716
+            "dmg": 1266922
           },
           {
             "label": "Lucilla",
@@ -612,7 +612,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 796674
+              "dmg": 795880
             },
             {
               "castType": "Skill",
@@ -653,8 +653,8 @@
           ]
         },
         "fieldTime": {
-          "Qiuyuan": 5.1,
-          "Lucilla": 9.633333333333333,
+          "Qiuyuan": 5.333333333333333,
+          "Lucilla": 9.4,
           "Phrolova": 10.366666666666667
         },
         "duration": 25.1
@@ -663,7 +663,7 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1304616.6666666667
+            "dmg": 1298326.6666666667
           },
           {
             "label": "Lucilla",
@@ -686,7 +686,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 820865.3333333334
+              "dmg": 814575.3333333334
             },
             {
               "castType": "Skill",
@@ -727,8 +727,8 @@
           ]
         },
         "fieldTime": {
-          "Qiuyuan": 5.1000000000000005,
-          "Lucilla": 9.533333333333333,
+          "Qiuyuan": 5.333333333333333,
+          "Lucilla": 9.299999999999999,
           "Phrolova": 10.466666666666667
         },
         "duration": 25.099999999999998
@@ -737,7 +737,7 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 5772264
+            "dmg": 5752529
           },
           {
             "label": "Lucilla",
@@ -768,7 +768,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 3669746
+              "dmg": 3650011
             }
           ],
           "Lucilla": [
@@ -801,23 +801,25 @@
           ]
         },
         "fieldTime": {
-          "Lucilla": 43.733333333333334,
+          "Lucilla": 42.8,
           "Phrolova": 50.53333333333333,
-          "Qiuyuan": 25.733333333333334
+          "Qiuyuan": 26.666666666666668
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
         "Basic Attack 2: Combo requirement not met for Basic Attack 2."
       ]
     },
     "difficulty": {
-      "stars": 1.45,
-      "peak": 1.38,
-      "reactionLoss": 0.003
+      "stars": 1.394,
+      "peak": 1.395,
+      "reactionLoss": 0.006
     }
   }
 }

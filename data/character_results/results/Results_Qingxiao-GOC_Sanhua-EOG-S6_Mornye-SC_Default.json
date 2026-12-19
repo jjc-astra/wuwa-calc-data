@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "30528a62b0ee1502",
+  "hash": "ac5709f91d8ad559",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 51961.3413897281,
-      "firstLoopDps": 61327.992202729045,
-      "avgLoopDps": 64546.78362573099,
-      "twoMinDps": 57243.15833333333
+      "openerDps": 51917.65558912387,
+      "firstLoopDps": 61251.6179337232,
+      "avgLoopDps": 64521.32553606237,
+      "twoMinDps": 57216.791666666664
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1198144
+            "dmg": 1196939
           },
           {
             "label": "Sanhua",
@@ -542,11 +542,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 450520
+              "dmg": 446437
             },
             {
               "castType": "Skill",
-              "dmg": 15747
+              "dmg": 18625
             },
             {
               "castType": "Heavy",
@@ -609,7 +609,7 @@
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1324881
+            "dmg": 1322922
           },
           {
             "label": "Sanhua",
@@ -640,7 +640,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 436486
+              "dmg": 434527
             },
             {
               "castType": "Skill",
@@ -715,7 +715,7 @@
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1380359
+            "dmg": 1379706
           },
           {
             "label": "Sanhua",
@@ -746,7 +746,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 453817.6666666667
+              "dmg": 453164.6666666667
             },
             {
               "castType": "Skill",
@@ -821,7 +821,7 @@
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 5586840
+            "dmg": 5583676
           },
           {
             "label": "Sanhua",
@@ -848,11 +848,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1892268
+              "dmg": 1886226
             },
             {
               "castType": "Skill",
-              "dmg": 80246
+              "dmg": 83124
             },
             {
               "castType": "Heavy",
@@ -925,11 +925,13 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.578,
+      "stars": 1.579,
       "peak": 1.69,
       "reactionLoss": 0.005
     }

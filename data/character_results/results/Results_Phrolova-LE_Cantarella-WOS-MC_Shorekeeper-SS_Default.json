@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "f960f0adff411fa5",
+  "hash": "f6f8852bec961b13",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -837,14 +837,16 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": [
         "Basic Attack 2: Combo requirement not met for Basic Attack 2."
       ]
     },
     "difficulty": {
-      "stars": 1.724,
-      "peak": 1.485,
+      "stars": 1.721,
+      "peak": 1.487,
       "reactionLoss": 0.021
     }
   }

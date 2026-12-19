@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "c77782550ce9aa2a",
+  "hash": "2b7978ee5f1b3de3",
   "rotation": [
     {
       "unit": "Qingxiao",
@@ -205,6 +205,11 @@
     {
       "unit": "Qingxiao",
       "action": "Qingxiao_Heaven's Reckoning (Heaven's Clarity)",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Qingxiao",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -448,6 +453,10 @@
           "mainStat": "CR Rate",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -462,10 +471,6 @@
             {
               "name": "ATK",
               "value": 40
-            },
-            {
-              "name": "HP %",
-              "value": 8.6
             }
           ]
         },
@@ -473,6 +478,10 @@
           "mainStat": "Aero DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -485,12 +494,8 @@
               "value": 8.6
             },
             {
-              "name": "ATK",
-              "value": 40
-            },
-            {
-              "name": "N/A",
-              "value": ""
+              "name": "HP %",
+              "value": 8.6
             }
           ]
         },
@@ -573,13 +578,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 83.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 0,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -776,30 +781,9 @@
           "mainStat": "Healing Bonus",
           "substats": [
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "ER %",
+              "value": 9.2
             },
-            {
-              "name": "HP",
-              "value": 430
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
-            },
-            {
-              "name": "ATK %",
-              "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
-            }
-          ]
-        },
-        {
-          "mainStat": "Spectro DMG",
-          "substats": [
             {
               "name": "HP %",
               "value": 8.6
@@ -815,10 +799,6 @@
             {
               "name": "ATK %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             }
           ]
         },
@@ -826,6 +806,10 @@
           "mainStat": "Spectro DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "HP %",
               "value": 8.6
             },
@@ -834,8 +818,29 @@
               "value": 430
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
             },
             {
               "name": "N/A",
@@ -851,16 +856,16 @@
           "mainStat": "HP %",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "HP %",
               "value": 8.6
             },
             {
               "name": "HP",
               "value": 430
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
             },
             {
               "name": "N/A",
@@ -876,12 +881,12 @@
           "mainStat": "HP %",
           "substats": [
             {
-              "name": "HP %",
-              "value": 8.6
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "HP %",
+              "value": 8.6
             },
             {
               "name": "N/A",
@@ -905,15 +910,15 @@
         "percentAtk": 17.2,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 37.5,
+        "critRate": 7.5,
         "critDamage": 0,
-        "energyRegen": 0,
+        "energyRegen": 78,
         "healingBonus": 26.4,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
         "heavyDmgBonus": 0,
         "libDmgBonus": 0,
-        "spectroDmgBonus": 60,
+        "spectroDmgBonus": 30,
         "fusionDmgBonus": 0,
         "glacioDmgBonus": 0,
         "aeroDmgBonus": 0,

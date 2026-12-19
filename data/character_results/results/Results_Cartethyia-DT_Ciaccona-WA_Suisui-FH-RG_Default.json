@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "dda6a902153dd370",
+  "hash": "a685b3bbb99607af",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 58143.66308648954,
-      "firstLoopDps": 65663.8229870928,
-      "avgLoopDps": 66883.66318377382,
-      "twoMinDps": 61798.01666666667
+      "firstLoopDps": 68056.0049170252,
+      "avgLoopDps": 69459.61893054702,
+      "twoMinDps": 64132.01666666667
     },
     "contribution": {
       "opener": {
@@ -621,11 +621,11 @@
           },
           {
             "label": "System",
-            "dmg": 160964
+            "dmg": 163144
           },
           {
             "label": "TuneBreak",
-            "dmg": 65363
+            "dmg": 128051
           }
         ],
         "units": {
@@ -715,7 +715,7 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 296194
+            "dmg": 296574
           },
           {
             "label": "Suisui",
@@ -723,11 +723,11 @@
           },
           {
             "label": "System",
-            "dmg": 171808
+            "dmg": 178591.33333333334
           },
           {
             "label": "TuneBreak",
-            "dmg": 21787.666666666668
+            "dmg": 84475.66666666667
           }
         ],
         "units": {
@@ -760,7 +760,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 111420
+              "dmg": 111800
             },
             {
               "castType": "Intro",
@@ -817,7 +817,7 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 1205224
+            "dmg": 1206934
           },
           {
             "label": "Suisui",
@@ -825,11 +825,11 @@
           },
           {
             "label": "System",
-            "dmg": 670476
+            "dmg": 698094
           },
           {
             "label": "TuneBreak",
-            "dmg": 65363
+            "dmg": 316115
           }
         ],
         "units": {
@@ -882,7 +882,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 430445
+              "dmg": 432155
             }
           ],
           "Suisui": [
@@ -913,13 +913,15 @@
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Tune Break: Not enough Tune (Needs 39.2)."
+      ],
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.729,
-      "peak": 1.644,
-      "reactionLoss": 0.006
+      "stars": 1.707,
+      "peak": 1.632,
+      "reactionLoss": 0.008
     }
   }
 }

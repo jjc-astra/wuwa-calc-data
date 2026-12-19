@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "87aeab275ee1b429",
+  "hash": "159b59459bb0126c",
   "rotation": [
     {
       "unit": "Luuk",
@@ -39,6 +39,11 @@
     },
     {
       "unit": "Mornye",
+      "action": "System_Tune Break",
+      "timing": "Auto"
+    },
+    {
+      "unit": "Mornye",
       "action": "Mornye_Wide Field Observation 1",
       "timing": "Auto"
     },
@@ -50,11 +55,6 @@
     {
       "unit": "Mornye",
       "action": "Mornye_Wide Field Observation 3",
-      "timing": "Auto"
-    },
-    {
-      "unit": "Mornye",
-      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
@@ -199,12 +199,12 @@
     },
     {
       "unit": "Luuk",
-      "action": "Luuk_Golden Impale",
+      "action": "System_Tune Break",
       "timing": "Auto"
     },
     {
       "unit": "Luuk",
-      "action": "System_Tune Break",
+      "action": "Luuk_Golden Impale",
       "timing": "Auto"
     },
     {

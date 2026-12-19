@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "9ed6b0187969e2d9",
+  "hash": "1a5d5194093ad971",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 66068.80733944954,
+      "openerDps": 66460.77785102175,
       "firstLoopDps": 68644.86173633441,
       "avgLoopDps": 68944.56591639871,
-      "twoMinDps": 64779.725
+      "twoMinDps": 65068.99166666667
     },
     "contribution": {
       "opener": {
@@ -587,11 +587,11 @@
           ]
         },
         "fieldTime": {
-          "Verina": 3.183333333333333,
+          "Verina": 3.033333333333333,
           "Sanhua": 3.4,
           "Suoming": 18.85
         },
-        "duration": 25.433333333333334
+        "duration": 25.283333333333335
       },
       "firstLoop": {
         "team": [
@@ -761,7 +761,7 @@
         "team": [
           {
             "label": "Suoming",
-            "dmg": 6947522
+            "dmg": 6982234
           },
           {
             "label": "Sanhua",
@@ -784,7 +784,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 6279867
+              "dmg": 6314579
             },
             {
               "castType": "Liberation",
@@ -833,9 +833,9 @@
           ]
         },
         "fieldTime": {
-          "Verina": 15.916666666666666,
+          "Verina": 15.766666666666667,
           "Sanhua": 17.666666666666668,
-          "Suoming": 86.41666666666667
+          "Suoming": 86.56666666666666
         },
         "duration": 120
       }
@@ -844,13 +844,14 @@
       "errors": [],
       "warnings": [
         "Whirling Thunder 1: Combo requirement not met for Whirling Thunder 1.",
-        "Rift Cleaver: Combo requirement not met for Rift Cleaver."
+        "Rift Cleaver: Combo requirement not met for Rift Cleaver.",
+        "Mid-air Attack 1: Starflower Blooms: Stance mismatch: Requires Midair, but character is Grounded."
       ]
     },
     "difficulty": {
-      "stars": 2.187,
-      "peak": 1.921,
-      "reactionLoss": 0.032
+      "stars": 2.221,
+      "peak": 1.931,
+      "reactionLoss": 0.036
     }
   }
 }
