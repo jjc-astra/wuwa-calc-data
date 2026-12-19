@@ -859,11 +859,11 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Tune Break: Combo requirement not met for Tune Break.",
+        "Tune Break: Tune Break prompt not available.",
         "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded.",
-        "Basic Attack 2: Combo requirement not met for Basic Attack 2.",
-        "Mid-air Attack 1: Combo requirement not met for Mid-air Attack 1.",
-        "Golden Reflux: Combo requirement not met for Golden Reflux."
+        "Basic Attack 2: Combo requirement not met for Basic Attack 2: needs Basic Attack 1, Chaos Theory or Transmutation first, not Mid-air Attack.",
+        "Mid-air Attack 1: Combo requirement not met for Mid-air Attack 1: not next in combo.",
+        "Golden Reflux: Combo requirement not met for Golden Reflux: blocked by Aureole of Execution."
       ]
     },
     "difficulty": {
