@@ -111,6 +111,7 @@
   "Hiyuki_Present Self Mid-air Attack": {
     "name": "Present Self Mid-air Attack",
     "category": "Basic Attack",
+    "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
@@ -151,12 +152,9 @@
   "Hiyuki_Heavy Attack: Frost Splinter": {
     "name": "Heavy Attack: Frost Splinter",
     "category": "Forte Circuit",
-    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Dedication >= 300)",
     "castTypes": ["Heavy"],
     "dmgTypes": ["Glacio", "Liberation"],
-    "castResources": {
-      "forte1": -300
-    },
     "hitResources": {
       "energy": [1.31, 1.31, 2.61],
       "concerto": [2.5, 2.5, 4.99],
@@ -173,16 +171,6 @@
         "priority": "@Default.SkillPriority + 5"
       }
     ],
-    "effects": [
-      {
-        "type": "buff",
-        "name": "Hiyuki_Inward Vision Ready",
-        "label": "Foreclaiming: Inward Vision",
-        "target": "@Self",
-        "duration": "@Default.PermanentDuration",
-        "removeOnSwap": true
-      }
-    ],
     "hitMults": ["79.31%", "79.31%", "158.61%"],
     "input": "Basic",
     "inputType": "Hold",
@@ -196,6 +184,26 @@
       "end": 105
     },
     "hitFrames": [44]
+  },
+  "Hiyuki_Frost Splinter (Last Arrow)": {
+    "name": "Frost Splinter (Last Arrow)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "AfterHit(3)[@Hiyuki(Heavy Attack: Frost Splinter)]",
+    "effects": [
+      {
+        "type": "resource",
+        "name": "forte1",
+        "value": -300
+      },
+      {
+        "type": "buff",
+        "name": "Hiyuki_Inward Vision Ready",
+        "label": "Foreclaiming: Inward Vision",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ]
   },
   "Hiyuki_Skill - Present Self": {
     "name": "Skill - Present Self",
@@ -260,6 +268,7 @@
   "Hiyuki_Foreclaimed Self 1": {
     "name": "Foreclaimed Self 1",
     "category": "Forte Circuit",
+    "isSwapInDefault": true,
     "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
@@ -289,7 +298,7 @@
   "Hiyuki_Foreclaimed Self 2": {
     "name": "Foreclaimed Self 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self)), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -418,6 +427,7 @@
   "Hiyuki_Foreclaimed Self Mid-air Attack 1": {
     "name": "Foreclaimed Self Mid-air Attack 1",
     "category": "Forte Circuit",
+    "isSwapInDefault": true,
     "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
@@ -448,7 +458,7 @@
   "Hiyuki_Foreclaimed Self Mid-air Attack 2": {
     "name": "Foreclaimed Self Mid-air Attack 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.HasBuff(@Hiyuki(Mid-air Cycle 1))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -479,7 +489,7 @@
   "Hiyuki_Foreclaimed Self Mid-air Attack 3": {
     "name": "Foreclaimed Self Mid-air Attack 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.HasBuff(@Hiyuki(Mid-air Cycle 2))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -517,6 +527,114 @@
       "start": 35,
       "end": 35
     }
+  },
+  "Hiyuki_Foreclaimed Self Mid-air Plunge": {
+    "name": "Foreclaimed Self Mid-air Plunge",
+    "category": "Forte Circuit",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Liberation"],
+    "hitResources": {
+      "energy": [1.89],
+      "concerto": [3.61],
+      "tune": [0.6416],
+      "forte2": [22]
+    },
+    "cancelTimings": [
+      {
+        "time": 35
+      }
+    ],
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "@Default.HeavyPriority"
+      }
+    ],
+    "hitMults": ["111.60%"],
+    "input": "Basic",
+    "inputType": "Hold",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
+    "priority": "@Default.BasicPriority",
+    "comboWindow": 20,
+    "actionDuration": 50,
+    "swapTiming": "@Default.SwapTime",
+    "damageTimeframe": {
+      "start": 35,
+      "end": 35
+    }
+  },
+  "Hiyuki_Mid-air Cycle (Stage 1)": {
+    "name": "Mid-air Cycle (Stage 1)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Hiyuki(Foreclaimed Self Mid-air Attack 1)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Mid-air Cycle 1",
+        "label": "Mid-air Attack - Foreclaimed Self",
+        "target": "@Self",
+        "duration": 3.2
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Mid-air Cycle 2",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Hiyuki_Mid-air Cycle (Stage 2)": {
+    "name": "Mid-air Cycle (Stage 2)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self, @Hiyuki(Foreclaimed Self Mid-air Attack 2)]",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Hiyuki_Mid-air Cycle 2",
+        "label": "Mid-air Attack - Foreclaimed Self",
+        "target": "@Self",
+        "duration": 3.63
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Mid-air Cycle 1",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
+  },
+  "Hiyuki_Mid-air Cycle (Reset)": {
+    "name": "Mid-air Cycle (Reset)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Hiyuki(Foreclaimed Self Mid-air Attack 3)], OnCast[Self, @Hiyuki(Foreclaimed Self Mid-air Plunge)], OnCast[Self, @Hiyuki(Basic Attack: Iai)])",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Mid-air Cycle 1",
+        "target": "@Self",
+        "value": "ALL"
+      },
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Hiyuki_Mid-air Cycle 2",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
   },
   "Hiyuki_Foreclaimed Self Heavy Attack": {
     "name": "Foreclaimed Self Heavy Attack",
@@ -571,6 +689,12 @@
     ],
     "hitMults": ["15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "15.41%", "493.05%"],
     "input": "Basic",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 0
+      }
+    ],
     "inputType": "Hold",
     "priority": "@Default.BasicPriority",
     "comboWindow": 40,
@@ -607,7 +731,7 @@
     "stanceChanges": [
       {
         "stance": "Midair",
-        "time": 0
+        "time": 13
       }
     ],
     "priority": "@Default.SkillPriority",
@@ -659,7 +783,7 @@
   "Hiyuki_Iai Stance": {
     "name": "Iai Stance",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Frostheart >= 100 && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self 4), @Self.PrevAction == @Hiyuki(Foreclaimed Self 5), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Self.PrevAction == @Hiyuki(Frostblight: Jade Cleave), @Self.PrevAction == @Hiyuki(Frostblight: Petalfall), @Self.PrevAction == @Hiyuki(Basic Attack: Iai), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Frostheart >= 100 && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self 4), @Self.PrevAction == @Hiyuki(Foreclaimed Self 5), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Plunge), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Self.PrevAction == @Hiyuki(Frostblight: Jade Cleave), @Self.PrevAction == @Hiyuki(Frostblight: Petalfall), @Self.PrevAction == @Hiyuki(Basic Attack: Iai), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
     "castTypes": ["Dodge"],
     "priorityTimeline": [
       {
@@ -668,7 +792,12 @@
       }
     ],
     "input": "Dodge",
-    "altInputs": [],
+    "altInputs": [
+      {
+        "input": "Skill",
+        "inputType": "Hold"
+      }
+    ],
     "priority": "@Default.DodgePriority",
     "comboWindow": 270,
     "actionDuration": 30,
@@ -992,7 +1121,7 @@
     "name": "Glacio Chafe (1 Stack)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(6)[@Hiyuki(Present Self 3)], AfterHit(3)[@Hiyuki(Heavy Attack: Frost Splinter)], AfterHit(5)[@Hiyuki(Foreclaimed Self 3)], AfterHit(5)[@Hiyuki(Foreclaimed Self 4)], AfterHit(1)[@Hiyuki(Foreclaimed Self 5)], AfterHit(4)[@Hiyuki(Foreclaimed Self Mid-air Attack 2)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Attack 3)], AfterHit(9)[@Hiyuki(Heavy Attack: Bitterfrost)], AfterHit(1)[@Hiyuki(Intro: Frostedge (Present Self))], AfterHit(1)[@Hiyuki(Intro: Frostedge (Foreclaimed Self))])",
+    "triggerRule": "ANY(AfterHit(6)[@Hiyuki(Present Self 3)], AfterHit(3)[@Hiyuki(Heavy Attack: Frost Splinter)], AfterHit(5)[@Hiyuki(Foreclaimed Self 3)], AfterHit(5)[@Hiyuki(Foreclaimed Self 4)], AfterHit(1)[@Hiyuki(Foreclaimed Self 5)], AfterHit(4)[@Hiyuki(Foreclaimed Self Mid-air Attack 2)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Attack 3)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Plunge)], AfterHit(9)[@Hiyuki(Heavy Attack: Bitterfrost)], AfterHit(1)[@Hiyuki(Intro: Frostedge (Present Self))], AfterHit(1)[@Hiyuki(Intro: Frostedge (Foreclaimed Self))])",
     "effects": [
       {
         "type": "buff",
@@ -1386,7 +1515,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "120%",
-        "applyTo": ["@Hiyuki(Foreclaimed Self 1)", "@Hiyuki(Foreclaimed Self 2)", "@Hiyuki(Foreclaimed Self 3)", "@Hiyuki(Foreclaimed Self 4)", "@Hiyuki(Foreclaimed Self 5)", "@Hiyuki(Foreclaimed Self Mid-air Attack 1)", "@Hiyuki(Foreclaimed Self Mid-air Attack 2)", "@Hiyuki(Foreclaimed Self Mid-air Attack 3)", "@Hiyuki(Foreclaimed Self Heavy Attack)"]
+        "applyTo": ["@Hiyuki(Foreclaimed Self 1)", "@Hiyuki(Foreclaimed Self 2)", "@Hiyuki(Foreclaimed Self 3)", "@Hiyuki(Foreclaimed Self 4)", "@Hiyuki(Foreclaimed Self 5)", "@Hiyuki(Foreclaimed Self Mid-air Attack 1)", "@Hiyuki(Foreclaimed Self Mid-air Attack 2)", "@Hiyuki(Foreclaimed Self Mid-air Attack 3)", "@Hiyuki(Foreclaimed Self Mid-air Plunge)", "@Hiyuki(Foreclaimed Self Heavy Attack)"]
       }
     ]
   },
@@ -1495,11 +1624,11 @@
       }
     ]
   },
-  "Hiyuki_Sequence 2: To Burn Cold in Silence (Inward Vision)": {
-    "name": "Sequence 2: To Burn Cold in Silence (Inward Vision)",
+  "Hiyuki_Sequence 2: To Burn Cold in Silence (Start)": {
+    "name": "Sequence 2: To Burn Cold in Silence (Start)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "OnCast[Self, @Hiyuki(Foreclaiming: Inward Vision)] IF (@Self.Sequence >= 2)",
+    "triggerRule": "OnStart IF (@Self.Sequence >= 2)",
     "effects": [
       {
         "type": "buff",

@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 77634.53860640302,
-      "firstLoopDps": 94104.26966292136,
-      "avgLoopDps": 96879.11602209944,
-      "twoMinDps": 86280.93333333333
+      "firstLoopDps": 94097.32980832784,
+      "avgLoopDps": 96872.1546961326,
+      "twoMinDps": 86275.1
     },
     "contribution": {
       "opener": {
@@ -605,7 +605,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 64016
+            "dmg": 63841
           },
           {
             "label": "System",
@@ -664,7 +664,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 7305
+              "dmg": 7130
             },
             {
               "castType": "Echo",
@@ -691,7 +691,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 64016
+            "dmg": 63841
           },
           {
             "label": "System",
@@ -750,7 +750,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 7305
+              "dmg": 7130
             },
             {
               "castType": "Echo",
@@ -777,7 +777,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 307169
+            "dmg": 306469
           },
           {
             "label": "System",
@@ -832,7 +832,7 @@
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 37935
+              "dmg": 37235
             },
             {
               "castType": "Skill",
@@ -859,12 +859,11 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Sword Stance Flow: Azure: Combo requirement not met for Sword Stance Flow: Azure: needs Melody <= 0.",
-        "Intro: Tinkling Jade (Sky Over Water): Combo requirement not met for Intro: Tinkling Jade (Sky Over Water): needs Cooldown(Sky Over Water) <= 0."
+        "Sword Stance Flow: Azure: Combo requirement not met: needs Melody <= 0."
       ]
     },
     "difficulty": {
-      "stars": 1.738,
+      "stars": 1.789,
       "peak": 1.783,
       "reactionLoss": 0.009
     }

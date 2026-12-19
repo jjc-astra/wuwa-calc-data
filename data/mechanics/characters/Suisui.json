@@ -20,6 +20,12 @@
     ],
     "hitMults": ["63.15%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboWindow": 72,
@@ -50,6 +56,12 @@
     ],
     "hitMults": ["61.00%", "61.00%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
@@ -81,6 +93,12 @@
     ],
     "hitMults": ["41.80%", "41.80%", "55.74%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
@@ -113,6 +131,12 @@
     ],
     "hitMults": ["15.91%", "15.91%", "15.91%", "15.91%", "15.91%", "79.53%"],
     "input": "Basic",
+    "altInputs": [
+      {
+        "input": "Basic",
+        "inputType": "Hold"
+      }
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority - 2",
     "comboOrder": 3,
@@ -128,6 +152,7 @@
   "Suisui_Zephyr Mid-air Attack": {
     "name": "Zephyr Mid-air Attack",
     "category": "Basic Attack",
+    "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
@@ -183,6 +208,7 @@
   "Suisui_Drizzle 1": {
     "name": "Drizzle 1",
     "category": "Forte Circuit",
+    "isSwapInDefault": true,
     "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Move.IsNextInCombo)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
@@ -278,7 +304,7 @@
   "Suisui_Drizzle 4": {
     "name": "Drizzle 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && (@Self.PrevAction == @Suisui(Drizzle 3) || (@Self.Sequence >= 3 && @Self.PrevAction == @Suisui(Skill - Drizzle Stance))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -308,6 +334,7 @@
   "Suisui_Swallow's Cut": {
     "name": "Swallow's Cut",
     "category": "Forte Circuit",
+    "isSwapInDefault": true,
     "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
@@ -519,8 +546,7 @@
         "name": "Suisui_Drizzle Stance",
         "label": "Drizzle Stance",
         "target": "@Self",
-        "duration": 15,
-        "removeOnSwap": true
+        "duration": 15
       },
       {
         "type": "resource",
@@ -575,8 +601,7 @@
         "name": "Suisui_Drizzle Stance",
         "label": "Drizzle Stance",
         "target": "@Self",
-        "duration": 15,
-        "removeOnSwap": true
+        "duration": 15
       },
       {
         "type": "resource",
@@ -622,8 +647,7 @@
         "name": "Suisui_Drizzle Stance",
         "label": "Drizzle Stance",
         "target": "@Self",
-        "duration": 15,
-        "removeOnSwap": true
+        "duration": 15
       },
       {
         "type": "resource",
@@ -690,8 +714,7 @@
         "name": "Suisui_Drizzle Stance",
         "label": "Drizzle Stance",
         "target": "@Self",
-        "duration": 15,
-        "removeOnSwap": true
+        "duration": 15
       },
       {
         "type": "resource",
@@ -806,7 +829,7 @@
     "name": "Ceaseless Landscape Max Stacks",
     "category": "Resonance Liberation",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted]) IF (@Team.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe]) IF (@Team.HasBuff(@Suisui(Ceaseless Landscape)))",
     "effects": [
       {
         "type": "buff",
@@ -1061,7 +1084,7 @@
         "type": "buff",
         "name": "Suisui_Plume Step 1",
         "label": "Plume Step 1",
-        "target": "@Self",
+        "target": "@OnField",
         "duration": 24
       }
     ]
@@ -1070,7 +1093,8 @@
     "name": "Undulating Mist",
     "category": "Outro",
     "isPassive": true,
-    "triggerRule": "OnCast[Outro] IF (@Self.HasBuff(@Suisui(Plume Step 1)) && @Active.Name != @Self.Name)",
+    "triggerRule": "OnCast[Outro] IF (@Self.HasBuff(@Suisui(Plume Step 1)))",
+    "actsForUnit": true,
     "effects": [
       {
         "type": "buff",
@@ -1080,13 +1104,6 @@
         "duration": 14,
         "removeOnSwap": true,
         "startsOnIntro": true
-      },
-      {
-        "type": "buffAction",
-        "action": "remove",
-        "name": "Suisui_Plume Step 1",
-        "target": "@Self",
-        "value": "ALL"
       }
     ]
   },
@@ -1107,6 +1124,21 @@
         "value": "(@Self.Tracker(Suisui_Undulating Mist ATK))%",
         "maxStacks": 1,
         "removeOnSwap": true
+      }
+    ]
+  },
+  "Suisui_Undulating Mist (End)": {
+    "name": "Undulating Mist (End)",
+    "category": "Outro",
+    "isPassive": true,
+    "triggerRule": "OnBuffExpire[Suisui_Undulating Mist]",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Suisui_Undulating Mist ATK",
+        "target": "@Team",
+        "value": "ALL"
       }
     ]
   },

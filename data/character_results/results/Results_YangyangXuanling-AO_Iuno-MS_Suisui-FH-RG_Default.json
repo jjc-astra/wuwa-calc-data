@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 71621.01217168482,
-      "firstLoopDps": 81024.4578313253,
-      "avgLoopDps": 81056.56875834445,
-      "twoMinDps": 72793.21666666666
+      "firstLoopDps": 81121.0843373494,
+      "avgLoopDps": 81152.93724966621,
+      "twoMinDps": 72873.41666666667
     },
     "contribution": {
       "opener": {
@@ -601,7 +601,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1352194
+            "dmg": 1356060
           },
           {
             "label": "Iuno",
@@ -609,7 +609,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 59754
+            "dmg": 58294
           },
           {
             "label": "System",
@@ -628,7 +628,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1246118
+              "dmg": 1249984
             },
             {
               "castType": "Intro",
@@ -668,7 +668,7 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 50048
+              "dmg": 48342
             },
             {
               "castType": "Skill",
@@ -680,7 +680,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2267
+              "dmg": 2513
             }
           ]
         },
@@ -695,7 +695,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1356090.3333333333
+            "dmg": 1359956.3333333333
           },
           {
             "label": "Iuno",
@@ -703,7 +703,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 59754
+            "dmg": 58294
           },
           {
             "label": "System",
@@ -722,7 +722,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1250014.3333333333
+              "dmg": 1253880.3333333333
             },
             {
               "castType": "Intro",
@@ -762,7 +762,7 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 50048
+              "dmg": 48342
             },
             {
               "castType": "Skill",
@@ -774,7 +774,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2267
+              "dmg": 2513
             }
           ]
         },
@@ -789,7 +789,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5501697
+            "dmg": 5517161
           },
           {
             "label": "Iuno",
@@ -797,7 +797,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 287559
+            "dmg": 281719
           },
           {
             "label": "System",
@@ -812,7 +812,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 5028017
+              "dmg": 5043481
             },
             {
               "castType": "Intro",
@@ -864,11 +864,11 @@
             },
             {
               "castType": "Echo",
-              "dmg": 11016
+              "dmg": 12000
             },
             {
               "castType": "Intro",
-              "dmg": 200192
+              "dmg": 193368
             }
           ]
         },
@@ -882,14 +882,12 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Intro: Tinkling Jade (Sky Over Water): Combo requirement not met for Intro: Tinkling Jade (Sky Over Water): needs Cooldown(Sky Over Water) <= 0."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.678,
+      "stars": 1.718,
       "peak": 1.872,
-      "reactionLoss": 0.003
+      "reactionLoss": 0
     }
   }
 }

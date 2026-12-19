@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 62905.25706940874,
-      "firstLoopDps": 72530.36144578314,
-      "avgLoopDps": 72681.00133511348,
-      "twoMinDps": 63723.25
+      "firstLoopDps": 72823.5341365462,
+      "avgLoopDps": 72909.62616822429,
+      "twoMinDps": 63906.88333333333
     },
     "contribution": {
       "opener": {
@@ -601,7 +601,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1435766
+            "dmg": 1442802
           },
           {
             "label": "Roccia",
@@ -609,7 +609,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 62343
+            "dmg": 62607
           },
           {
             "label": "System",
@@ -624,11 +624,11 @@
           "Yangyang Xuanling": [
             {
               "castType": "Outro",
-              "dmg": 31402
+              "dmg": 33450
             },
             {
               "castType": "Heavy",
-              "dmg": 1289611
+              "dmg": 1294599
             },
             {
               "castType": "Intro",
@@ -680,7 +680,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2886
+              "dmg": 3150
             }
           ]
         },
@@ -695,7 +695,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1442055.3333333333
+            "dmg": 1447499.3333333333
           },
           {
             "label": "Roccia",
@@ -703,7 +703,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 62343
+            "dmg": 62607
           },
           {
             "label": "System",
@@ -718,11 +718,11 @@
           "Yangyang Xuanling": [
             {
               "castType": "Outro",
-              "dmg": 32767.333333333332
+              "dmg": 33450
             },
             {
               "castType": "Heavy",
-              "dmg": 1294535
+              "dmg": 1299296.3333333333
             },
             {
               "castType": "Intro",
@@ -774,7 +774,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2886
+              "dmg": 3150
             }
           ]
         },
@@ -789,7 +789,7 @@
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5880969
+            "dmg": 5901949
           },
           {
             "label": "Roccia",
@@ -797,7 +797,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 300477
+            "dmg": 301533
           },
           {
             "label": "System",
@@ -812,7 +812,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 5214657
+              "dmg": 5233589
             },
             {
               "castType": "Intro",
@@ -828,7 +828,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 131752
+              "dmg": 133800
             }
           ],
           "Roccia": [
@@ -864,7 +864,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 13741
+              "dmg": 14797
             },
             {
               "castType": "Intro",
@@ -883,14 +883,13 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Tune Break: Tune Break prompt not available.",
-        "Intro: Tinkling Jade (Sky Over Water): Combo requirement not met for Intro: Tinkling Jade (Sky Over Water): needs Cooldown(Sky Over Water) <= 0."
+        "Tune Break: Tune Break prompt not available."
       ]
     },
     "difficulty": {
-      "stars": 1.258,
+      "stars": 1.3,
       "peak": 1.213,
-      "reactionLoss": 0.006
+      "reactionLoss": 0.002
     }
   }
 }
