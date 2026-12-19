@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 69851.76618478945,
-      "firstLoopDps": 84364.72,
-      "avgLoopDps": 84617.14666666667,
-      "twoMinDps": 76764.28333333334
+      "firstLoopDps": 84307.72,
+      "avgLoopDps": 84571,
+      "twoMinDps": 76726.95833333333
     },
     "contribution": {
       "opener": {
@@ -613,7 +613,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 65645
+            "dmg": 64220
           },
           {
             "label": "System",
@@ -672,7 +672,7 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 54179
+              "dmg": 52477
             },
             {
               "castType": "Skill",
@@ -684,7 +684,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2689
+              "dmg": 2966
             }
           ]
         },
@@ -699,7 +699,7 @@
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1331010.3333333333
+            "dmg": 1331281.6666666667
           },
           {
             "label": "Denia",
@@ -707,7 +707,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 65645
+            "dmg": 64220
           },
           {
             "label": "System",
@@ -722,7 +722,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 117142.66666666667
+              "dmg": 117414
             },
             {
               "castType": "Intro",
@@ -766,7 +766,7 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 54179
+              "dmg": 52477
             },
             {
               "castType": "Skill",
@@ -778,7 +778,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2689
+              "dmg": 2966
             }
           ]
         },
@@ -793,7 +793,7 @@
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 5602441
+            "dmg": 5603662
           },
           {
             "label": "Denia",
@@ -801,7 +801,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 313685
+            "dmg": 307985
           },
           {
             "label": "System",
@@ -816,7 +816,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 535658
+              "dmg": 536879
             },
             {
               "castType": "Intro",
@@ -868,11 +868,11 @@
             },
             {
               "castType": "Echo",
-              "dmg": 12953
+              "dmg": 14061
             },
             {
               "castType": "Intro",
-              "dmg": 216716
+              "dmg": 209908
             }
           ]
         },
@@ -886,14 +886,12 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Intro: Tinkling Jade (Sky Over Water): Combo requirement not met for Intro: Tinkling Jade (Sky Over Water): needs Cooldown(Sky Over Water) <= 0."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 1.363,
+      "stars": 1.397,
       "peak": 1.378,
-      "reactionLoss": 0.002
+      "reactionLoss": 0.001
     }
   }
 }
