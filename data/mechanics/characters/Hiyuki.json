@@ -37,7 +37,7 @@
     "name": "Present Self 2",
     "category": "Basic Attack",
     "isSwapInDefault": true,
-    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Present Self 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && (@Self.PrevAction == @Hiyuki(Present Self 1) || @Prev.Unit != @Self.Name))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
