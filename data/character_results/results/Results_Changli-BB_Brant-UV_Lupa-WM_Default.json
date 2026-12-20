@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 54681.55813953488,
-      "firstLoopDps": 58906.44430459408,
-      "avgLoopDps": 58870.22026431718,
-      "twoMinDps": 56388.575
+      "openerDps": 56075.14437242192,
+      "firstLoopDps": 59886.333973128596,
+      "avgLoopDps": 59849.50735764555,
+      "twoMinDps": 56909.74166666667
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Lupa",
-            "dmg": 187619
+            "dmg": 206073
           },
           {
             "label": "TuneBreak",
@@ -578,7 +578,7 @@
           "Lupa": [
             {
               "castType": "Echo",
-              "dmg": 13630
+              "dmg": 32084
             },
             {
               "castType": "Skill",
@@ -599,11 +599,11 @@
           ]
         },
         "fieldTime": {
-          "Changli": 13.266666666666667,
-          "Lupa": 7.35,
-          "Brant": 8.05
+          "Changli": 13.116666666666667,
+          "Lupa": 7.25,
+          "Brant": 7.916666666666667
         },
-        "duration": 28.666666666666668
+        "duration": 28.283333333333335
       },
       "firstLoop": {
         "team": [
@@ -667,10 +667,6 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 18454
-            },
-            {
               "castType": "Liberation",
               "dmg": 252471
             },
@@ -685,15 +681,19 @@
             {
               "castType": "Heavy",
               "dmg": 20060
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18454
             }
           ]
         },
         "fieldTime": {
-          "Lupa": 7.716666666666667,
-          "Brant": 7.55,
-          "Changli": 11.216666666666667
+          "Lupa": 7.616666666666666,
+          "Brant": 7.416666666666667,
+          "Changli": 11.016666666666667
         },
-        "duration": 26.483333333333334
+        "duration": 26.05
       },
       "avgLoop": {
         "team": [
@@ -757,10 +757,6 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 18454
-            },
-            {
               "castType": "Liberation",
               "dmg": 252471
             },
@@ -775,15 +771,19 @@
             {
               "castType": "Heavy",
               "dmg": 20060
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18454
             }
           ]
         },
         "fieldTime": {
-          "Lupa": 7.716666666666666,
-          "Brant": 7.55,
-          "Changli": 11.216666666666667
+          "Lupa": 7.616666666666667,
+          "Brant": 7.416666666666667,
+          "Changli": 11.016666666666666
         },
-        "duration": 26.483333333333334
+        "duration": 26.05
       },
       "twoMin": {
         "team": [
@@ -793,7 +793,7 @@
           },
           {
             "label": "Brant",
-            "dmg": 2329523
+            "dmg": 2392063
           },
           {
             "label": "Lupa",
@@ -846,7 +846,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1907130
+              "dmg": 1969670
             }
           ],
           "Lupa": [
@@ -873,9 +873,9 @@
           ]
         },
         "fieldTime": {
-          "Changli": 46.916666666666664,
-          "Lupa": 38.21666666666667,
-          "Brant": 34.86666666666667
+          "Changli": 46.166666666666664,
+          "Lupa": 37.71666666666667,
+          "Brant": 36.11666666666667
         },
         "duration": 120
       }
@@ -885,9 +885,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.969,
-      "peak": 1.995,
-      "reactionLoss": 0.018
+      "stars": 1.895,
+      "peak": 1.81,
+      "reactionLoss": 0.022
     }
   }
 }

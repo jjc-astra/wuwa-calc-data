@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 83833.74701670645,
-      "firstLoopDps": 108669.81398332265,
-      "avgLoopDps": 108669.81398332265,
-      "twoMinDps": 94597.43333333333
+      "openerDps": 85675.74832009773,
+      "firstLoopDps": 111436.53947368421,
+      "avgLoopDps": 111434.07894736843,
+      "twoMinDps": 96364.94166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1931051
+            "dmg": 1926815
           },
           {
             "label": "Lucilla",
@@ -537,6 +537,10 @@
               "dmg": 789175
             },
             {
+              "castType": "Echo",
+              "dmg": 47303
+            },
+            {
               "castType": "Liberation",
               "dmg": 974285
             },
@@ -545,15 +549,15 @@
               "dmg": 15037
             },
             {
-              "castType": "Echo",
-              "dmg": 47303
-            },
-            {
               "castType": "Skill",
-              "dmg": 105251
+              "dmg": 101015
             }
           ],
           "Lucilla": [
+            {
+              "castType": "Echo",
+              "dmg": 20673
+            },
             {
               "castType": "Intro",
               "dmg": 5033
@@ -561,10 +565,6 @@
             {
               "castType": "Skill",
               "dmg": 44209
-            },
-            {
-              "castType": "Echo",
-              "dmg": 20673
             },
             {
               "castType": "Basic",
@@ -588,16 +588,16 @@
         },
         "fieldTime": {
           "Suisui": 7.783333333333333,
-          "Lucilla": 7.75,
-          "Hiyuki": 12.4
+          "Lucilla": 7.333333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.933333333333334
+        "duration": 27.283333333333335
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2331983
+            "dmg": 2331354
           },
           {
             "label": "Lucilla",
@@ -605,7 +605,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 80145
+            "dmg": 80229
           },
           {
             "label": "TuneBreak",
@@ -620,7 +620,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 130500
+              "dmg": 129871
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47303
             },
             {
               "castType": "Liberation",
@@ -629,13 +633,13 @@
             {
               "castType": "Basic",
               "dmg": 18105
-            },
-            {
-              "castType": "Echo",
-              "dmg": 47303
             }
           ],
           "Lucilla": [
+            {
+              "castType": "Echo",
+              "dmg": 23981
+            },
             {
               "castType": "Intro",
               "dmg": 8538
@@ -643,10 +647,6 @@
             {
               "castType": "Skill",
               "dmg": 51604
-            },
-            {
-              "castType": "Echo",
-              "dmg": 23981
             },
             {
               "castType": "Basic",
@@ -663,27 +663,27 @@
               "dmg": 2560
             },
             {
-              "castType": "Basic",
-              "dmg": 9677
-            },
-            {
               "castType": "Echo",
               "dmg": 3896
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9761
             }
           ]
         },
         "fieldTime": {
           "Suisui": 5.833333333333333,
-          "Lucilla": 7.75,
-          "Hiyuki": 12.4
+          "Lucilla": 7.333333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 25.983333333333334
+        "duration": 25.333333333333332
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2331983
+            "dmg": 2331277.6666666665
           },
           {
             "label": "Lucilla",
@@ -691,7 +691,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 80145
+            "dmg": 80243
           },
           {
             "label": "TuneBreak",
@@ -706,22 +706,26 @@
             },
             {
               "castType": "Skill",
-              "dmg": 130500
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 1305833
-            },
-            {
-              "castType": "Basic",
-              "dmg": 18105
+              "dmg": 129871
             },
             {
               "castType": "Echo",
               "dmg": 47303
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1305756.6666666667
+            },
+            {
+              "castType": "Basic",
+              "dmg": 18105
             }
           ],
           "Lucilla": [
+            {
+              "castType": "Echo",
+              "dmg": 23981
+            },
             {
               "castType": "Intro",
               "dmg": 8538
@@ -729,10 +733,6 @@
             {
               "castType": "Skill",
               "dmg": 51604
-            },
-            {
-              "castType": "Echo",
-              "dmg": 23981
             },
             {
               "castType": "Basic",
@@ -749,27 +749,27 @@
               "dmg": 2560
             },
             {
-              "castType": "Basic",
-              "dmg": 9677
-            },
-            {
               "castType": "Echo",
               "dmg": 3896
+            },
+            {
+              "castType": "Basic",
+              "dmg": 9775
             }
           ]
         },
         "fieldTime": {
           "Suisui": 5.833333333333333,
-          "Lucilla": 7.75,
-          "Hiyuki": 12.4
+          "Lucilla": 7.333333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 25.983333333333334
+        "duration": 25.333333333333332
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 9037191
+            "dmg": 9248914
           },
           {
             "label": "Lucilla",
@@ -777,7 +777,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 370524
+            "dmg": 370902
           },
           {
             "label": "TuneBreak",
@@ -788,26 +788,30 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 3364843
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 4891784
-            },
-            {
-              "castType": "Basic",
-              "dmg": 69352
+              "dmg": 3465243
             },
             {
               "castType": "Echo",
-              "dmg": 189212
+              "dmg": 236515
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 4940215
+            },
+            {
+              "castType": "Basic",
+              "dmg": 87457
             },
             {
               "castType": "Skill",
-              "dmg": 522000
+              "dmg": 519484
             }
           ],
           "Lucilla": [
+            {
+              "castType": "Echo",
+              "dmg": 116597
+            },
             {
               "castType": "Intro",
               "dmg": 39185
@@ -817,10 +821,6 @@
               "dmg": 250625
             },
             {
-              "castType": "Echo",
-              "dmg": 116597
-            },
-            {
               "castType": "Basic",
               "dmg": 1286818
             }
@@ -828,7 +828,7 @@
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 46262
+              "dmg": 46640
             },
             {
               "castType": "Skill",
@@ -846,8 +846,8 @@
         },
         "fieldTime": {
           "Suisui": 31.116666666666667,
-          "Lucilla": 38.75,
-          "Hiyuki": 50.13333333333333
+          "Lucilla": 36.666666666666664,
+          "Hiyuki": 52.21666666666667
         },
         "duration": 120
       }
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.62,
-      "peak": 2.072,
-      "reactionLoss": 0.005
+      "stars": 1.691,
+      "peak": 2.179,
+      "reactionLoss": 0.009
     }
   }
 }

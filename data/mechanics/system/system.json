@@ -13,9 +13,14 @@
     "provider": "System",
     "castTypes": ["Jump"],
     "input": "Jump",
-    "stanceResult": "Midair",
     "priority": "@Default.DodgePriority",
-    "actionDuration": 9
+    "actionDuration": 3,
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 3
+      }
+    ]
   },
   "System_Tune Break": {
     "name": "Tune Break",

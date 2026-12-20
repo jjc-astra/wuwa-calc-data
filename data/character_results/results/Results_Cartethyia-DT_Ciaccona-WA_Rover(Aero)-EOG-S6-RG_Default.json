@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e625e136ac66e3ba",
+  "hash": "2c0781411ab92055",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 51236.99831365936,
-      "firstLoopDps": 65488.88186986734,
-      "avgLoopDps": 65374.188250157924,
-      "twoMinDps": 59012.075
+      "openerDps": 49625.13071895425,
+      "firstLoopDps": 66766.32678132679,
+      "avgLoopDps": 64839.29975429975,
+      "twoMinDps": 58645.825
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1032021
+            "dmg": 1027479
           },
           {
             "label": "Ciaccona",
@@ -523,11 +523,11 @@
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 131806
+            "dmg": 131158
           },
           {
             "label": "System",
-            "dmg": 102653
+            "dmg": 107195
           },
           {
             "label": "TuneBreak",
@@ -550,7 +550,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 113555
+              "dmg": 109013
             },
             {
               "castType": "Skill",
@@ -594,7 +594,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 92278
+              "dmg": 91630
             },
             {
               "castType": "Liberation",
@@ -607,29 +607,33 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 8.366666666666667,
-          "Ciaccona": 6.316666666666666,
+          "Rover (Aero)": 9.366666666666667,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 14.966666666666667
         },
-        "duration": 29.65
+        "duration": 30.6
       },
       "firstLoop": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1157288
+            "dmg": 1181109
           },
           {
             "label": "Ciaccona",
-            "dmg": 224364
+            "dmg": 224638
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 201176
+            "dmg": 194588
           },
           {
             "label": "System",
-            "dmg": 144987
+            "dmg": 145895
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -652,17 +656,17 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 68133
+              "dmg": 90844
             },
             {
               "castType": "Skill",
-              "dmg": 81511
+              "dmg": 82621
             }
           ],
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 84230
+              "dmg": 84504
             },
             {
               "castType": "Intro",
@@ -692,7 +696,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 140928
+              "dmg": 134340
             },
             {
               "castType": "Liberation",
@@ -709,33 +713,33 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 5.05,
-          "Ciaccona": 6.316666666666666,
+          "Rover (Aero)": 5.85,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 15.016666666666667
         },
-        "duration": 26.383333333333333
+        "duration": 27.133333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1115795.3333333333
+            "dmg": 1124475.6666666667
           },
           {
             "label": "Ciaccona",
-            "dmg": 224942.66666666666
+            "dmg": 224679.33333333334
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 200697.33333333334
+            "dmg": 196228.66666666666
           },
           {
             "label": "System",
-            "dmg": 139778.33333333334
+            "dmg": 148559.66666666666
           },
           {
             "label": "TuneBreak",
-            "dmg": 43575.333333333336
+            "dmg": 65363
           }
         ],
         "units": {
@@ -758,17 +762,17 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 83273.66666666667
+              "dmg": 90844
             },
             {
               "castType": "Skill",
-              "dmg": 81511
+              "dmg": 82621
             }
           ],
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 84808.66666666667
+              "dmg": 84545.33333333333
             },
             {
               "castType": "Intro",
@@ -794,11 +798,11 @@
           "Rover (Aero)": [
             {
               "castType": "Intro",
-              "dmg": 10491.333333333334
+              "dmg": 11688
             },
             {
               "castType": "Skill",
-              "dmg": 140928
+              "dmg": 135262.66666666666
             },
             {
               "castType": "Liberation",
@@ -815,29 +819,29 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 5.05,
-          "Ciaccona": 6.316666666666666,
+          "Rover (Aero)": 5.8500000000000005,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 15.016666666666666
         },
-        "duration": 26.383333333333336
+        "duration": 27.133333333333336
       },
       "twoMin": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 4379407
+            "dmg": 4400906
           },
           {
             "label": "Ciaccona",
-            "dmg": 957357
+            "dmg": 894474
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 934356
+            "dmg": 916893
           },
           {
             "label": "System",
-            "dmg": 548877
+            "dmg": 563774
           },
           {
             "label": "TuneBreak",
@@ -860,11 +864,11 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 363376
+              "dmg": 381545
             },
             {
               "castType": "Skill",
-              "dmg": 326044
+              "dmg": 329374
             },
             {
               "castType": "Liberation",
@@ -878,15 +882,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 268613
+              "dmg": 232978
             },
             {
               "castType": "Skill",
-              "dmg": 55592
+              "dmg": 44132
             },
             {
               "castType": "Heavy",
-              "dmg": 208109
+              "dmg": 193067
             },
             {
               "castType": "Echo",
@@ -894,7 +898,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 325692
+              "dmg": 324946
             }
           ],
           "Rover (Aero)": [
@@ -904,7 +908,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 655990
+              "dmg": 633142
             },
             {
               "castType": "Liberation",
@@ -916,13 +920,13 @@
             },
             {
               "castType": "Intro",
-              "dmg": 41726
+              "dmg": 47111
             }
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 28.566666666666666,
-          "Ciaccona": 31.416666666666668,
+          "Rover (Aero)": 32.766666666666666,
+          "Ciaccona": 27.216666666666665,
           "Cartethyia": 60.016666666666666
         },
         "duration": 120
@@ -933,9 +937,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.004,
-      "peak": 1.833,
-      "reactionLoss": 0.003
+      "stars": 2.061,
+      "peak": 1.866,
+      "reactionLoss": 0.024
     }
   }
 }

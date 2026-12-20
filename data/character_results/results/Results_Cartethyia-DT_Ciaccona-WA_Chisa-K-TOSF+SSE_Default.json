@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 66425.85185185185,
-      "firstLoopDps": 76523.50159744409,
-      "avgLoopDps": 76722.73482428116,
-      "twoMinDps": 71991.1
+      "openerDps": 65107.42537313433,
+      "firstLoopDps": 77781.44236960722,
+      "avgLoopDps": 77282.16355441081,
+      "twoMinDps": 72572.76666666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1169457
+            "dmg": 1145260
           },
           {
             "label": "Ciaccona",
-            "dmg": 224113
+            "dmg": 223896
           },
           {
             "label": "Chisa",
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 120731
+            "dmg": 96526
           }
         ],
         "units": {
@@ -550,7 +550,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 145182
+              "dmg": 120985
             },
             {
               "castType": "Liberation",
@@ -564,15 +564,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 53584
+              "dmg": 53517
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24573
             },
             {
               "castType": "Skill",
               "dmg": 11164
-            },
-            {
-              "castType": "Echo",
-              "dmg": 24723
             },
             {
               "castType": "Heavy",
@@ -585,6 +585,10 @@
           ],
           "Chisa": [
             {
+              "castType": "Echo",
+              "dmg": 27675
+            },
+            {
               "castType": "Basic",
               "dmg": 10375
             },
@@ -595,25 +599,21 @@
             {
               "castType": "Liberation",
               "dmg": 233408
-            },
-            {
-              "castType": "Echo",
-              "dmg": 27675
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 8.05,
-          "Ciaccona": 5.066666666666666,
+          "Chisa": 7.9,
+          "Ciaccona": 5.016666666666667,
           "Cartethyia": 13.883333333333333
         },
-        "duration": 27
+        "duration": 26.8
       },
       "firstLoop": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1255591
+            "dmg": 1253489
           },
           {
             "label": "Ciaccona",
@@ -624,12 +624,12 @@
             "dmg": 248274
           },
           {
-            "label": "TuneBreak",
-            "dmg": 73098
+            "label": "System",
+            "dmg": 161633
           },
           {
-            "label": "System",
-            "dmg": 142276
+            "label": "TuneBreak",
+            "dmg": 73098
           }
         ],
         "units": {
@@ -640,7 +640,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 23406
+              "dmg": 21304
             },
             {
               "castType": "Basic",
@@ -673,12 +673,12 @@
               "dmg": 64232
             },
             {
-              "castType": "Skill",
-              "dmg": 13244
-            },
-            {
               "castType": "Echo",
               "dmg": 29160
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13244
             },
             {
               "castType": "Heavy",
@@ -686,6 +686,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 30940
+            },
             {
               "castType": "Intro",
               "dmg": 5282
@@ -701,25 +705,21 @@
             {
               "castType": "Liberation",
               "dmg": 193981
-            },
-            {
-              "castType": "Echo",
-              "dmg": 30940
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 7.133333333333334,
-          "Ciaccona": 5.066666666666666,
+          "Chisa": 6.983333333333333,
+          "Ciaccona": 5.016666666666667,
           "Cartethyia": 13.883333333333333
         },
-        "duration": 26.083333333333332
+        "duration": 25.883333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1255109.6666666667
+            "dmg": 1253277
           },
           {
             "label": "Ciaccona",
@@ -730,12 +730,12 @@
             "dmg": 248274
           },
           {
-            "label": "TuneBreak",
-            "dmg": 73098
+            "label": "System",
+            "dmg": 148922
           },
           {
-            "label": "System",
-            "dmg": 147954
+            "label": "TuneBreak",
+            "dmg": 73098
           }
         ],
         "units": {
@@ -746,7 +746,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 22924.666666666668
+              "dmg": 22705.333333333332
             },
             {
               "castType": "Basic",
@@ -762,7 +762,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 120985
+              "dmg": 119371.66666666667
             }
           ],
           "Ciaccona": [
@@ -779,12 +779,12 @@
               "dmg": 64232
             },
             {
-              "castType": "Skill",
-              "dmg": 13244
-            },
-            {
               "castType": "Echo",
               "dmg": 29160
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13244
             },
             {
               "castType": "Heavy",
@@ -792,6 +792,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 30940
+            },
             {
               "castType": "Intro",
               "dmg": 5282
@@ -807,29 +811,25 @@
             {
               "castType": "Liberation",
               "dmg": 193981
-            },
-            {
-              "castType": "Echo",
-              "dmg": 30940
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 7.133333333333333,
-          "Ciaccona": 5.066666666666666,
+          "Chisa": 6.983333333333333,
+          "Ciaccona": 5.016666666666667,
           "Cartethyia": 13.883333333333333
         },
-        "duration": 26.083333333333332
+        "duration": 25.883333333333336
       },
       "twoMin": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 5133751
+            "dmg": 5199518
           },
           {
             "label": "Ciaccona",
-            "dmg": 1327898
+            "dmg": 1327681
           },
           {
             "label": "Chisa",
@@ -837,7 +837,7 @@
           },
           {
             "label": "System",
-            "dmg": 612598
+            "dmg": 616848
           },
           {
             "label": "TuneBreak",
@@ -848,15 +848,15 @@
           "Cartethyia": [
             {
               "castType": "Intro",
-              "dmg": 113041
+              "dmg": 110281
             },
             {
               "castType": "Basic",
-              "dmg": 2514765
+              "dmg": 2594908
             },
             {
               "castType": "Echo",
-              "dmg": 69684
+              "dmg": 87105
             },
             {
               "castType": "Skill",
@@ -864,7 +864,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 508137
+              "dmg": 479100
             },
             {
               "castType": "Liberation",
@@ -878,15 +878,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 310512
+              "dmg": 310445
+            },
+            {
+              "castType": "Echo",
+              "dmg": 141213
             },
             {
               "castType": "Skill",
               "dmg": 64140
-            },
-            {
-              "castType": "Echo",
-              "dmg": 141363
             },
             {
               "castType": "Heavy",
@@ -898,6 +898,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 151435
+            },
             {
               "castType": "Basic",
               "dmg": 43823
@@ -911,19 +915,15 @@
               "dmg": 1009332
             },
             {
-              "castType": "Echo",
-              "dmg": 151435
-            },
-            {
               "castType": "Intro",
               "dmg": 21128
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 36.583333333333336,
-          "Ciaccona": 25.333333333333332,
-          "Cartethyia": 58.083333333333336
+          "Chisa": 35.833333333333336,
+          "Ciaccona": 25.083333333333332,
+          "Cartethyia": 59.083333333333336
         },
         "duration": 120
       }
@@ -935,9 +935,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.714,
-      "peak": 1.642,
-      "reactionLoss": 0.02
+      "stars": 1.797,
+      "peak": 1.84,
+      "reactionLoss": 0.017
     }
   }
 }

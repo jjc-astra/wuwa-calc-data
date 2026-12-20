@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "51be68a0d6b3c421",
+  "hash": "be5b184b36296f50",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 65828.15697266994,
-      "firstLoopDps": 71037.26907630522,
-      "avgLoopDps": 71146.08811748998,
-      "twoMinDps": 68581.73333333334
+      "openerDps": 69946.30654962863,
+      "firstLoopDps": 72293.93213572854,
+      "avgLoopDps": 72473.0579613591,
+      "twoMinDps": 69685.425
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1292681
+            "dmg": 1441275
           },
           {
             "label": "Mortefi",
-            "dmg": 153996
+            "dmg": 166287
           },
           {
             "label": "Suisui",
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 3158
+            "dmg": 3168
           },
           {
             "label": "TuneBreak",
@@ -538,7 +538,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 1216610
+              "dmg": 1365204
             },
             {
               "castType": "Intro",
@@ -564,7 +564,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 78594
+              "dmg": 90885
             },
             {
               "castType": "Basic",
@@ -591,17 +591,17 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.25,
+          "Yangyang Xuanling": 11.3,
           "Suisui": 8.15,
-          "Mortefi": 5.383333333333334
+          "Mortefi": 5.233333333333333
         },
-        "duration": 23.783333333333335
+        "duration": 24.683333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1463442
+            "dmg": 1505577
           },
           {
             "label": "Mortefi",
@@ -627,10 +627,6 @@
               "dmg": 37134
             },
             {
-              "castType": "Heavy",
-              "dmg": 1323937
-            },
-            {
               "castType": "Intro",
               "dmg": 12557
             },
@@ -641,13 +637,13 @@
             {
               "castType": "Echo",
               "dmg": 28783
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1366072
             }
           ],
           "Mortefi": [
-            {
-              "castType": "Liberation",
-              "dmg": 92015
-            },
             {
               "castType": "Intro",
               "dmg": 7298
@@ -655,6 +651,10 @@
             {
               "castType": "Skill",
               "dmg": 42232
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 92015
             },
             {
               "castType": "Basic",
@@ -675,27 +675,27 @@
               "dmg": 1863
             },
             {
-              "castType": "Basic",
-              "dmg": 6777
-            },
-            {
               "castType": "Echo",
               "dmg": 2833
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6777
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 9.566666666666666,
-          "Mortefi": 5.383333333333334,
-          "Yangyang Xuanling": 9.95
+          "Suisui": 8.666666666666666,
+          "Mortefi": 5.233333333333333,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 24.9
+        "duration": 25.05
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1468614.3333333333
+            "dmg": 1505368
           },
           {
             "label": "Mortefi",
@@ -721,10 +721,6 @@
               "dmg": 37134
             },
             {
-              "castType": "Heavy",
-              "dmg": 1329109.3333333333
-            },
-            {
               "castType": "Intro",
               "dmg": 12557
             },
@@ -735,13 +731,13 @@
             {
               "castType": "Echo",
               "dmg": 28783
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1365863
             }
           ],
           "Mortefi": [
-            {
-              "castType": "Liberation",
-              "dmg": 91988.33333333333
-            },
             {
               "castType": "Intro",
               "dmg": 7298
@@ -749,6 +745,10 @@
             {
               "castType": "Skill",
               "dmg": 42232
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 91988.33333333333
             },
             {
               "castType": "Basic",
@@ -769,31 +769,31 @@
               "dmg": 1863
             },
             {
-              "castType": "Basic",
-              "dmg": 6777
-            },
-            {
               "castType": "Echo",
               "dmg": 2833
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6777
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 9.633333333333333,
-          "Mortefi": 5.383333333333333,
-          "Yangyang Xuanling": 9.950000000000001
+          "Suisui": 8.633333333333333,
+          "Mortefi": 5.233333333333333,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 24.96666666666667
+        "duration": 25.016666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 6820439
+            "dmg": 6952858
           },
           {
             "label": "Mortefi",
-            "dmg": 814645
+            "dmg": 814659
           },
           {
             "label": "Suisui",
@@ -801,7 +801,7 @@
           },
           {
             "label": "System",
-            "dmg": 38519
+            "dmg": 38529
           },
           {
             "label": "TuneBreak",
@@ -812,7 +812,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 6191427
+              "dmg": 6323846
             },
             {
               "castType": "Intro",
@@ -842,7 +842,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 422611
+              "dmg": 422625
             },
             {
               "castType": "Basic",
@@ -873,9 +873,9 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 46.36666666666667,
-          "Suisui": 46.71666666666667,
-          "Mortefi": 26.916666666666668
+          "Yangyang Xuanling": 51.166666666666664,
+          "Suisui": 42.666666666666664,
+          "Mortefi": 26.166666666666668
         },
         "duration": 120
       }
@@ -885,8 +885,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.42,
-      "peak": 1.373,
+      "stars": 1.442,
+      "peak": 1.389,
       "reactionLoss": 0.002
     }
   }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "87b903f28101f88c",
+  "hash": "b22e9624574477df",
   "build": "default",
   "rotationType": "default",
   "author": "アント・クラッシャー",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 89753.39076923077,
-      "firstLoopDps": 103775.09660226516,
-      "avgLoopDps": 104025.22318454365,
-      "twoMinDps": 90249.025
+      "openerDps": 90357.55102040817,
+      "firstLoopDps": 104000.72,
+      "avgLoopDps": 104251.01333333334,
+      "twoMinDps": 90471.90833333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 2020837
+            "dmg": 2025152
           },
           {
             "label": "Chisa",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1903820
+              "dmg": 1908135
             },
             {
               "castType": "Echo",
@@ -554,6 +554,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 3265
+            },
             {
               "castType": "Intro",
               "dmg": 5444
@@ -569,10 +573,6 @@
             {
               "castType": "Liberation",
               "dmg": 252251
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3265
             }
           ],
           "Suisui": [
@@ -592,16 +592,16 @@
         },
         "fieldTime": {
           "Suisui": 8.216666666666667,
-          "Chisa": 7.816666666666666,
-          "Yangyang Xuanling": 11.05
+          "Chisa": 7.666666666666667,
+          "Yangyang Xuanling": 11.066666666666666
         },
-        "duration": 27.083333333333332
+        "duration": 26.95
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 2089024
+            "dmg": 2093339
           },
           {
             "label": "Chisa",
@@ -609,7 +609,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 77855
+            "dmg": 77451
           },
           {
             "label": "System",
@@ -636,7 +636,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1905729
+              "dmg": 1910044
             },
             {
               "castType": "Echo",
@@ -644,6 +644,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 3393
+            },
             {
               "castType": "Intro",
               "dmg": 8284
@@ -659,10 +663,6 @@
             {
               "castType": "Liberation",
               "dmg": 303028
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3393
             }
           ],
           "Suisui": [
@@ -676,22 +676,22 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4333
+              "dmg": 3929
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 6.15,
-          "Chisa": 7.816666666666666,
-          "Yangyang Xuanling": 11.05
+          "Suisui": 6.266666666666667,
+          "Chisa": 7.666666666666667,
+          "Yangyang Xuanling": 11.066666666666666
         },
-        "duration": 25.016666666666666
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 2089024
+            "dmg": 2093339
           },
           {
             "label": "Chisa",
@@ -699,7 +699,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 77855
+            "dmg": 77451
           },
           {
             "label": "System",
@@ -726,7 +726,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1905729
+              "dmg": 1910044
             },
             {
               "castType": "Echo",
@@ -734,6 +734,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 3393
+            },
             {
               "castType": "Intro",
               "dmg": 8284
@@ -749,10 +753,6 @@
             {
               "castType": "Liberation",
               "dmg": 303028
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3393
             }
           ],
           "Suisui": [
@@ -766,22 +766,22 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4333
+              "dmg": 3929
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 6.1499999999999995,
-          "Chisa": 7.816666666666666,
-          "Yangyang Xuanling": 11.049999999999999
+          "Suisui": 6.266666666666667,
+          "Chisa": 7.666666666666667,
+          "Yangyang Xuanling": 11.066666666666668
         },
-        "duration": 25.016666666666666
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 8452734
+            "dmg": 8481096
           },
           {
             "label": "Chisa",
@@ -789,7 +789,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 360400
+            "dmg": 358784
           },
           {
             "label": "System",
@@ -812,7 +812,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 7641504
+              "dmg": 7669866
             },
             {
               "castType": "Echo",
@@ -824,6 +824,10 @@
             }
           ],
           "Chisa": [
+            {
+              "castType": "Echo",
+              "dmg": 16837
+            },
             {
               "castType": "Intro",
               "dmg": 38580
@@ -839,10 +843,6 @@
             {
               "castType": "Liberation",
               "dmg": 1464363
-            },
-            {
-              "castType": "Echo",
-              "dmg": 16837
             }
           ],
           "Suisui": [
@@ -856,7 +856,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 19506
+              "dmg": 17890
             },
             {
               "castType": "Intro",
@@ -865,20 +865,22 @@
           ]
         },
         "fieldTime": {
-          "Suisui": 32.81666666666667,
-          "Chisa": 39.083333333333336,
-          "Yangyang Xuanling": 48.1
+          "Suisui": 33.28333333333333,
+          "Chisa": 38.333333333333336,
+          "Yangyang Xuanling": 48.38333333333333
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Swallow's Cut: Stance mismatch: Requires Midair, but character is Grounded."
+      ]
     },
     "difficulty": {
-      "stars": 1.262,
-      "peak": 1.298,
+      "stars": 1.264,
+      "peak": 1.309,
       "reactionLoss": 0.009
     }
   }

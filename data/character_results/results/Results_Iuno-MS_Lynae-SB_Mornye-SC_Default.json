@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 73192.64367816092,
-      "firstLoopDps": 80600.75697211154,
-      "avgLoopDps": 80600.75697211156,
-      "twoMinDps": 74808.24166666667
+      "openerDps": 72636.04562737643,
+      "firstLoopDps": 80574.10358565737,
+      "avgLoopDps": 80615.16600265604,
+      "twoMinDps": 74837.475
     },
     "contribution": {
       "opener": {
@@ -537,12 +537,12 @@
               "dmg": 16970
             },
             {
-              "castType": "Skill",
-              "dmg": 54925
-            },
-            {
               "castType": "Echo",
               "dmg": 38753
+            },
+            {
+              "castType": "Skill",
+              "dmg": 54925
             },
             {
               "castType": "Liberation",
@@ -607,21 +607,21 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.116666666666666,
-          "Lynae": 6.533333333333333,
-          "Iuno": 12.45
+          "Mornye": 6.966666666666667,
+          "Lynae": 6.583333333333333,
+          "Iuno": 12.75
         },
-        "duration": 26.1
+        "duration": 26.3
       },
       "firstLoop": {
         "team": [
           {
             "label": "Iuno",
-            "dmg": 1430326
+            "dmg": 1429622
           },
           {
             "label": "Lynae",
-            "dmg": 395709
+            "dmg": 395744
           },
           {
             "label": "Mornye",
@@ -640,19 +640,19 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1305881
+              "dmg": 1305177
             },
             {
               "castType": "Intro",
               "dmg": 17399
             },
             {
-              "castType": "Skill",
-              "dmg": 57673
-            },
-            {
               "castType": "Echo",
               "dmg": 40700
+            },
+            {
+              "castType": "Skill",
+              "dmg": 57673
             }
           ],
           "Lynae": [
@@ -674,7 +674,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7005
+              "dmg": 7040
             },
             {
               "castType": "TuneRupture",
@@ -717,9 +717,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.466666666666667,
-          "Iuno": 12.45
+          "Mornye": 5.033333333333333,
+          "Lynae": 7.316666666666666,
+          "Iuno": 12.75
         },
         "duration": 25.1
       },
@@ -727,11 +727,11 @@
         "team": [
           {
             "label": "Iuno",
-            "dmg": 1430326
+            "dmg": 1429622
           },
           {
             "label": "Lynae",
-            "dmg": 395709
+            "dmg": 396774.6666666667
           },
           {
             "label": "Mornye",
@@ -750,19 +750,19 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1305881
+              "dmg": 1305177
             },
             {
               "castType": "Intro",
               "dmg": 17399
             },
             {
-              "castType": "Skill",
-              "dmg": 57673
-            },
-            {
               "castType": "Echo",
               "dmg": 40700
+            },
+            {
+              "castType": "Skill",
+              "dmg": 57673
             }
           ],
           "Lynae": [
@@ -780,11 +780,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 168114
+              "dmg": 169144.66666666666
             },
             {
               "castType": "Outro",
-              "dmg": 7005
+              "dmg": 7040
             },
             {
               "castType": "TuneRupture",
@@ -827,9 +827,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.466666666666666,
-          "Iuno": 12.450000000000001
+          "Mornye": 5.033333333333333,
+          "Lynae": 7.316666666666666,
+          "Iuno": 12.75
         },
         "duration": 25.099999999999998
       },
@@ -837,11 +837,11 @@
         "team": [
           {
             "label": "Iuno",
-            "dmg": 6061345
+            "dmg": 6058529
           },
           {
             "label": "Lynae",
-            "dmg": 1966796
+            "dmg": 1973120
           },
           {
             "label": "Mornye",
@@ -859,16 +859,16 @@
               "dmg": 86566
             },
             {
-              "castType": "Skill",
-              "dmg": 285617
-            },
-            {
               "castType": "Echo",
               "dmg": 201553
             },
             {
+              "castType": "Skill",
+              "dmg": 285617
+            },
+            {
               "castType": "Liberation",
-              "dmg": 5452917
+              "dmg": 5450101
             },
             {
               "castType": "Outro",
@@ -890,11 +890,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 838626
+              "dmg": 844810
             },
             {
               "castType": "Outro",
-              "dmg": 35410
+              "dmg": 35550
             },
             {
               "castType": "TuneRupture",
@@ -937,9 +937,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 27.85,
-          "Lynae": 36.4,
-          "Iuno": 55.75
+          "Mornye": 27.1,
+          "Lynae": 35.85,
+          "Iuno": 57.05
         },
         "duration": 120
       }
@@ -949,9 +949,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.633,
-      "peak": 1.473,
-      "reactionLoss": 0.003
+      "stars": 1.666,
+      "peak": 1.479,
+      "reactionLoss": 0.012
     }
   }
 }

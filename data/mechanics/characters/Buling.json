@@ -4,12 +4,26 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.53, 0.53],
-      "concerto": [1.67, 1.67],
-      "tune": [0.1668, 0.1668]
+      "energy": [
+        0.53,
+        0.53
+      ],
+      "concerto": [
+        1.67,
+        1.67
+      ],
+      "tune": [
+        0.1668,
+        0.1668
+      ]
     },
     "cancelTimings": [
       {
@@ -17,7 +31,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["20.73%", "20.73%"],
+    "hitMults": [
+      "20.73%",
+      "20.73%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -33,12 +50,26 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Buling(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.85, 0.85],
-      "concerto": [2.7, 2.7],
-      "tune": [0.2692, 0.2692]
+      "energy": [
+        0.85,
+        0.85
+      ],
+      "concerto": [
+        2.7,
+        2.7
+      ],
+      "tune": [
+        0.2692,
+        0.2692
+      ]
     },
     "cancelTimings": [
       {
@@ -46,7 +77,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["33.45%", "33.45%"],
+    "hitMults": [
+      "33.45%",
+      "33.45%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -63,12 +97,26 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Buling(Basic Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.6, 0.6],
-      "concerto": [1.9, 1.9],
-      "tune": [0.1892, 0.1892]
+      "energy": [
+        0.6,
+        0.6
+      ],
+      "concerto": [
+        1.9,
+        1.9
+      ],
+      "tune": [
+        0.1892,
+        0.1892
+      ]
     },
     "cancelTimings": [
       {
@@ -76,7 +124,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["23.51%", "23.51%"],
+    "hitMults": [
+      "23.51%",
+      "23.51%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -93,19 +144,32 @@
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Buling(Basic Attack 3), @Self.PrevAction == @Buling(In Shadow Thunder Stirs)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [2.36],
-      "concerto": [7.54],
-      "tune": [0.7536]
+      "energy": [
+        2.36
+      ],
+      "concerto": [
+        7.54
+      ],
+      "tune": [
+        0.7536
+      ]
     },
     "cancelTimings": [
       {
         "time": 23
       }
     ],
-    "hitMults": ["93.64%"],
+    "hitMults": [
+      "93.64%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -121,19 +185,32 @@
   "Buling_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.24],
-      "concerto": [4.96],
-      "tune": [0.496]
+      "energy": [
+        1.24
+      ],
+      "concerto": [
+        4.96
+      ],
+      "tune": [
+        0.496
+      ]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": ["73.96%"],
+    "hitMults": [
+      "73.96%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -194,14 +271,23 @@
     "name": "Heavy Attack: Mountain Over Thunder",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 12)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 15
     },
     "hitResources": {
-      "energy": [3],
-      "tune": [0.8]
+      "energy": [
+        3
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
@@ -230,7 +316,9 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["178.93%"],
+    "hitMults": [
+      "178.93%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -247,14 +335,23 @@
     "name": "Heavy Attack: Thunder Over Mountain",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 21)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 15
     },
     "hitResources": {
-      "energy": [3],
-      "tune": [0.8]
+      "energy": [
+        3
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
@@ -283,7 +380,9 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["89.47%"],
+    "hitMults": [
+      "89.47%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -300,7 +399,9 @@
     "name": "Heavy Attack: Twin Mountains",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 11)",
-    "castTypes": ["Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 15
     },
@@ -348,7 +449,9 @@
     "name": "Heavy Attack: Twin Thunders",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Trigrams >= 2 && (@Self.Tracker(Buling_Trigrams) - Math.floor((@Self.Tracker(Buling_Trigrams)) / 100) * 100) == 22)",
-    "castTypes": ["Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 15
     },
@@ -404,7 +507,9 @@
     "category": "Basic Attack",
     "isPassive": true,
     "triggerRule": "OnTick(1) IF (@Self.HasBuff(@Buling(Twin Thunders)))",
-    "castTypes": ["Heal"],
+    "castTypes": [
+      "Heal"
+    ],
     "effects": [
       {
         "type": "tracker",
@@ -417,14 +522,43 @@
   "Buling_In Shadow Thunder Stirs": {
     "name": "In Shadow Thunder Stirs",
     "category": "Resonance Skill",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 23
     },
     "hitResources": {
-      "energy": [7.5, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75],
-      "tune": [0.3916, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392, 0.0392]
+      "energy": [
+        7.5,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "tune": [
+        0.3916,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392,
+        0.0392
+      ]
     },
     "cancelTimings": [
       {
@@ -432,7 +566,19 @@
         "hits": 11
       }
     ],
-    "hitMults": ["58.40%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%", "5.84%"],
+    "hitMults": [
+      "58.40%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%",
+      "5.84%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -450,27 +596,46 @@
       "start": 9,
       "end": 276
     },
-    "hitFrames": [60, 84, 108, 132, 156, 180, 204, 228, 252]
+    "hitFrames": [
+      60,
+      84,
+      108,
+      132,
+      156,
+      180,
+      204,
+      228,
+      252
+    ]
   },
   "Buling_Flashing Thunder Spell": {
     "name": "Flashing Thunder Spell",
     "category": "Resonance Liberation",
     "triggerRule": "IF (!(@Self.HasBuff(@Buling(Minor Yang)) && @Self.HasBuff(@Buling(Minor Yin))))",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Electro", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -100,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [3.6]
+      "tune": [
+        3.6
+      ]
     },
     "cancelTimings": [
       {
         "time": 231
       }
     ],
-    "hitMults": ["357.86%"],
+    "hitMults": [
+      "357.86%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
@@ -495,14 +660,21 @@
     "name": "Flashing Thunder Spell: Harmony",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Buling(Minor Yang)) && @Self.HasBuff(@Buling(Minor Yin)))",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Electro", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -100,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [7.2]
+      "tune": [
+        7.2
+      ]
     },
     "cancelTimings": [
       {
@@ -539,7 +711,9 @@
         "value": 0
       }
     ],
-    "hitMults": ["536.79%"],
+    "hitMults": [
+      "536.79%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority + 1",
     "priorityTimeline": [
@@ -565,9 +739,27 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Buling(Flashing Thunder Spell: Harmony)]",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Electro", "Liberation"],
-    "hitMults": ["19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Liberation"
+    ],
+    "hitMults": [
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%"
+    ],
     "damageTimeframe": {
       "start": 271,
       "end": 1591
@@ -646,13 +838,20 @@
     "isSwapInDefault": true,
     "outroBuffStart": 7,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Electro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "tune": [0.8792]
+      "tune": [
+        0.8792
+      ]
     },
     "cancelTimings": [
       {
@@ -668,7 +867,9 @@
         "value": 1
       }
     ],
-    "hitMults": ["131.10%"],
+    "hitMults": [
+      "131.10%"
+    ],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -748,7 +949,9 @@
     "name": "Outro: Exorcism Spell",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -786,7 +989,9 @@
     "category": "Outro",
     "isPassive": true,
     "triggerRule": "OnTick(1) IF (@Self.HasBuff(@Buling(Exorcism Healing)))",
-    "castTypes": ["Heal"],
+    "castTypes": [
+      "Heal"
+    ],
     "effects": [
       {
         "type": "tracker",
@@ -809,7 +1014,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "CR Rate",
         "value": "20%",
-        "applyTo": ["@Buling(Flashing Thunder Spell: Harmony)", "@Buling(Five Thunders Spell Array)"]
+        "applyTo": [
+          "@Buling(Flashing Thunder Spell: Harmony)",
+          "@Buling(Five Thunders Spell Array)"
+        ]
       }
     ]
   },

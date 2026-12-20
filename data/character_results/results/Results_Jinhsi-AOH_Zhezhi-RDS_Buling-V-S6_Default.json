@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 34891.43057503506,
-      "firstLoopDps": 40850.1055408971,
-      "avgLoopDps": 41044.36675461742,
-      "twoMinDps": 37719.95
+      "openerDps": 36396.24454148472,
+      "firstLoopDps": 41957.64,
+      "avgLoopDps": 41346.89333333333,
+      "twoMinDps": 38068.36666666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 582626
+            "dmg": 587335
           },
           {
             "label": "Zhezhi",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 23392
+            "dmg": 22904
           },
           {
             "label": "System",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 469275
+              "dmg": 473984
             },
             {
               "castType": "Liberation",
@@ -581,39 +581,39 @@
               "dmg": 5000
             },
             {
-              "castType": "Skill",
-              "dmg": 1747
-            },
-            {
               "castType": "Echo",
               "dmg": 1713
             },
             {
+              "castType": "Skill",
+              "dmg": 1747
+            },
+            {
               "castType": "Liberation",
-              "dmg": 14932
+              "dmg": 14444
             }
           ]
         },
         "fieldTime": {
-          "Buling": 4.7,
-          "Jinhsi": 12.083333333333334,
+          "Buling": 4.533333333333333,
+          "Jinhsi": 11.383333333333333,
           "Zhezhi": 6.983333333333333
         },
-        "duration": 23.766666666666666
+        "duration": 22.9
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 694718
+            "dmg": 709980
           },
           {
             "label": "Zhezhi",
-            "dmg": 218207
+            "dmg": 219049
           },
           {
             "label": "Buling",
-            "dmg": 30188
+            "dmg": 30879
           },
           {
             "label": "System",
@@ -628,7 +628,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 572599
+              "dmg": 587861
             },
             {
               "castType": "Intro",
@@ -646,7 +646,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 168568
+              "dmg": 169410
             },
             {
               "castType": "Intro",
@@ -668,38 +668,38 @@
           "Buling": [
             {
               "castType": "Intro",
-              "dmg": 2337
-            },
-            {
-              "castType": "Basic",
-              "dmg": 4917
+              "dmg": 2429
             },
             {
               "castType": "Liberation",
-              "dmg": 18462
+              "dmg": 18950
             },
             {
-              "castType": "Skill",
-              "dmg": 2502
+              "castType": "Basic",
+              "dmg": 4932
             },
             {
               "castType": "Echo",
               "dmg": 1970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2598
             }
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Jinhsi": 13.083333333333334,
-          "Zhezhi": 6.933333333333334
+          "Buling": 5.633333333333334,
+          "Jinhsi": 12,
+          "Zhezhi": 7.366666666666666
         },
-        "duration": 25.266666666666666
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 697593.3333333334
+            "dmg": 696144
           },
           {
             "label": "Zhezhi",
@@ -707,11 +707,11 @@
           },
           {
             "label": "Buling",
-            "dmg": 30145.333333333332
+            "dmg": 30397
           },
           {
             "label": "System",
-            "dmg": 28140
+            "dmg": 25955.666666666668
           },
           {
             "label": "TuneBreak",
@@ -722,7 +722,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 575474.3333333334
+              "dmg": 574025
             },
             {
               "castType": "Intro",
@@ -762,50 +762,50 @@
           "Buling": [
             {
               "castType": "Intro",
-              "dmg": 2337
-            },
-            {
-              "castType": "Basic",
-              "dmg": 4917
+              "dmg": 2367.6666666666665
             },
             {
               "castType": "Liberation",
-              "dmg": 18462
+              "dmg": 18624.666666666668
             },
             {
-              "castType": "Skill",
-              "dmg": 2459.3333333333335
+              "castType": "Basic",
+              "dmg": 4922
             },
             {
               "castType": "Echo",
               "dmg": 1970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2512.6666666666665
             }
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Jinhsi": 13.083333333333334,
-          "Zhezhi": 6.933333333333334
+          "Buling": 5.2,
+          "Jinhsi": 12.433333333333332,
+          "Zhezhi": 7.366666666666667
         },
-        "duration": 25.266666666666666
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3016485
+            "dmg": 3050413
           },
           {
             "label": "Zhezhi",
-            "dmg": 995812
+            "dmg": 1005178
           },
           {
             "label": "Buling",
-            "dmg": 142976
+            "dmg": 143243
           },
           {
             "label": "System",
-            "dmg": 120369
+            "dmg": 118618
           },
           {
             "label": "TuneBreak",
@@ -820,7 +820,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2414658
+              "dmg": 2448586
             },
             {
               "castType": "Liberation",
@@ -838,7 +838,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 750074
+              "dmg": 759440
             },
             {
               "castType": "Skill",
@@ -856,15 +856,15 @@
           "Buling": [
             {
               "castType": "Basic",
-              "dmg": 24668
-            },
-            {
-              "castType": "Skill",
-              "dmg": 11563
+              "dmg": 24683
             },
             {
               "castType": "Echo",
               "dmg": 9593
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11723
             },
             {
               "castType": "Liberation",
@@ -872,26 +872,29 @@
             },
             {
               "castType": "Intro",
-              "dmg": 9348
+              "dmg": 9440
             }
           ]
         },
         "fieldTime": {
-          "Buling": 25.7,
-          "Jinhsi": 59.583333333333336,
-          "Zhezhi": 34.71666666666667
+          "Buling": 25.116666666666667,
+          "Jinhsi": 58.43333333333333,
+          "Zhezhi": 36.45
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Outro: Temporal Bender (Unison): Combo requirement not met: needs Unison.",
+        "Outro: Temporal Bender: Combo requirement not met: blocked by Unison."
+      ]
     },
     "difficulty": {
-      "stars": 1.856,
-      "peak": 1.702,
-      "reactionLoss": 0.004
+      "stars": 1.843,
+      "peak": 1.72,
+      "reactionLoss": 0
     }
   }
 }

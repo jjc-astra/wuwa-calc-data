@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "567ecf6a9e50d306",
+  "hash": "15cb1066f2d8e17b",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,25 +505,29 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 30328.3026874116,
-      "firstLoopDps": 42327.807933194155,
-      "avgLoopDps": 39222.935779816515,
-      "twoMinDps": 35727.75
+      "openerDps": 34161.346998535875,
+      "firstLoopDps": 40384.39127375088,
+      "avgLoopDps": 38977.32187287944,
+      "twoMinDps": 36365.675
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 559586
+            "dmg": 559734
           },
           {
             "label": "Zhezhi",
-            "dmg": 145383
+            "dmg": 145703
           },
           {
             "label": "Verina",
-            "dmg": 9768
+            "dmg": 9615
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -534,7 +538,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 442604
+              "dmg": 442752
             },
             {
               "castType": "Liberation",
@@ -552,7 +556,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 104994
+              "dmg": 105314
             },
             {
               "castType": "Skill",
@@ -574,7 +578,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 4075
+              "dmg": 3922
             },
             {
               "castType": "Echo",
@@ -583,29 +587,29 @@
           ]
         },
         "fieldTime": {
-          "Verina": 3.183333333333333,
-          "Jinhsi": 13.4,
+          "Verina": 3.0833333333333335,
+          "Jinhsi": 12.7,
           "Zhezhi": 6.983333333333333
         },
-        "duration": 23.566666666666666
+        "duration": 22.766666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 680348
+            "dmg": 685099
           },
           {
             "label": "Zhezhi",
-            "dmg": 198127
+            "dmg": 198903
           },
           {
             "label": "Verina",
-            "dmg": 9900
+            "dmg": 9747
           },
           {
             "label": "TuneBreak",
-            "dmg": 125376
+            "dmg": 62688
           }
         ],
         "units": {
@@ -616,7 +620,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 554598
+              "dmg": 559349
             },
             {
               "castType": "Liberation",
@@ -630,7 +634,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 155922
+              "dmg": 156698
             },
             {
               "castType": "Intro",
@@ -656,7 +660,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 4626
+              "dmg": 4473
             },
             {
               "castType": "Echo",
@@ -669,29 +673,29 @@
           ]
         },
         "fieldTime": {
-          "Verina": 4.616666666666666,
-          "Jinhsi": 12.4,
-          "Zhezhi": 6.933333333333334
+          "Verina": 5.316666666666666,
+          "Jinhsi": 11.383333333333333,
+          "Zhezhi": 6.983333333333333
         },
-        "duration": 23.95
+        "duration": 23.683333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 676197.6666666666
+            "dmg": 680268.3333333334
           },
           {
             "label": "Zhezhi",
-            "dmg": 204218.33333333334
+            "dmg": 204617.66666666666
           },
           {
             "label": "Verina",
-            "dmg": 9818.333333333334
+            "dmg": 9752.333333333334
           },
           {
             "label": "TuneBreak",
-            "dmg": 83584
+            "dmg": 62688
           }
         ],
         "units": {
@@ -702,7 +706,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 550447.6666666666
+              "dmg": 554518.3333333334
             },
             {
               "castType": "Liberation",
@@ -716,7 +720,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 162013.33333333334
+              "dmg": 162412.66666666666
             },
             {
               "castType": "Intro",
@@ -738,11 +742,11 @@
           "Verina": [
             {
               "castType": "Heavy",
-              "dmg": 1226.3333333333333
+              "dmg": 1260.3333333333333
             },
             {
               "castType": "Liberation",
-              "dmg": 4475
+              "dmg": 4375
             },
             {
               "castType": "Echo",
@@ -755,25 +759,25 @@
           ]
         },
         "fieldTime": {
-          "Verina": 5.227777777777778,
-          "Jinhsi": 12.666666666666666,
-          "Zhezhi": 6.933333333333334
+          "Verina": 6.194444444444444,
+          "Jinhsi": 11.383333333333333,
+          "Zhezhi": 6.983333333333333
         },
-        "duration": 24.82777777777778
+        "duration": 24.561111111111114
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 2972646
+            "dmg": 3039450
           },
           {
             "label": "Zhezhi",
-            "dmg": 952274
+            "dmg": 962364
           },
           {
             "label": "Verina",
-            "dmg": 48970
+            "dmg": 48627
           },
           {
             "label": "TuneBreak",
@@ -788,7 +792,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2352664
+              "dmg": 2419468
             },
             {
               "castType": "Liberation",
@@ -806,7 +810,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 743065
+              "dmg": 753155
             },
             {
               "castType": "Skill",
@@ -828,7 +832,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 21973
+              "dmg": 21373
             },
             {
               "castType": "Echo",
@@ -836,14 +840,14 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 4836
+              "dmg": 5093
             }
           ]
         },
         "fieldTime": {
-          "Verina": 24,
-          "Jinhsi": 61.28333333333333,
-          "Zhezhi": 34.71666666666667
+          "Verina": 28.3,
+          "Jinhsi": 56.78333333333333,
+          "Zhezhi": 34.916666666666664
         },
         "duration": 120
       }
@@ -853,13 +857,14 @@
         "Tune Break: Not enough Tune (Needs 39.2)."
       ],
       "warnings": [
+        "Arboreal Flourish: Verina has 172.2 out of the required 175 Resonance Energy (Needs 4% ER on top of the current 253% ER).",
         "Arboreal Flourish: Verina has 171.9 out of the required 175 Resonance Energy (Needs 4% ER on top of the current 253% ER)."
       ]
     },
     "difficulty": {
-      "stars": 1.782,
-      "peak": 1.475,
-      "reactionLoss": 0.025
+      "stars": 1.725,
+      "peak": 1.482,
+      "reactionLoss": 0.011
     }
   }
 }

@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 46245.90998043053,
-      "firstLoopDps": 53317.05882352941,
-      "avgLoopDps": 56478.04270462633,
-      "twoMinDps": 54730.65833333333
+      "openerDps": 45593.49636483807,
+      "firstLoopDps": 55486.028513238285,
+      "avgLoopDps": 57212.58215962441,
+      "twoMinDps": 54937.6
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 679857
+            "dmg": 647966
           },
           {
             "label": "Rover (Spectro)",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 205061
+            "dmg": 205085
           },
           {
             "label": "System",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 393651
+              "dmg": 364477
             },
             {
               "castType": "Liberation",
@@ -554,7 +554,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 117947
+              "dmg": 115230
             },
             {
               "castType": "Echo",
@@ -586,7 +586,11 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12393
+              "dmg": 12417
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2782
             },
             {
               "castType": "Skill",
@@ -595,29 +599,25 @@
             {
               "castType": "Liberation",
               "dmg": 182440
-            },
-            {
-              "castType": "Echo",
-              "dmg": 2782
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 7.55,
-          "Rover (Spectro)": 6.083333333333333,
-          "Phoebe": 11.916666666666666
+          "Chisa": 7.4,
+          "Rover (Spectro)": 5.933333333333334,
+          "Phoebe": 11.883333333333333
         },
-        "duration": 25.55
+        "duration": 25.216666666666665
       },
       "firstLoop": {
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 736340
+            "dmg": 768531
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 202916
+            "dmg": 203535
           },
           {
             "label": "Chisa",
@@ -636,7 +636,11 @@
           "Phoebe": [
             {
               "castType": "Basic",
-              "dmg": 116154
+              "dmg": 119171
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 338899
             },
             {
               "castType": "Outro",
@@ -645,10 +649,6 @@
             {
               "castType": "Intro",
               "dmg": 27238
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 309725
             },
             {
               "castType": "Liberation",
@@ -666,7 +666,7 @@
           "Rover (Spectro)": [
             {
               "castType": "Basic",
-              "dmg": 21511
+              "dmg": 22130
             },
             {
               "castType": "Heavy",
@@ -691,6 +691,10 @@
               "dmg": 4869
             },
             {
+              "castType": "Echo",
+              "dmg": 4033
+            },
+            {
               "castType": "Skill",
               "dmg": 9242
             },
@@ -701,29 +705,25 @@
             {
               "castType": "Liberation",
               "dmg": 198713
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4033
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 7.4,
-          "Rover (Spectro)": 6.083333333333333,
-          "Phoebe": 11.45
+          "Chisa": 7.25,
+          "Rover (Spectro)": 5.933333333333334,
+          "Phoebe": 11.366666666666667
         },
-        "duration": 24.933333333333334
+        "duration": 24.55
       },
       "avgLoop": {
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 810555.3333333334
+            "dmg": 821385.6666666666
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 203328.66666666666
+            "dmg": 203535
           },
           {
             "label": "Chisa",
@@ -742,7 +742,11 @@
           "Phoebe": [
             {
               "castType": "Basic",
-              "dmg": 123799.33333333333
+              "dmg": 124905
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 377797.6666666667
             },
             {
               "castType": "Outro",
@@ -751,10 +755,6 @@
             {
               "castType": "Intro",
               "dmg": 27950.666666666668
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 368073
             },
             {
               "castType": "Liberation",
@@ -772,7 +772,7 @@
           "Rover (Spectro)": [
             {
               "castType": "Basic",
-              "dmg": 21923.666666666668
+              "dmg": 22130
             },
             {
               "castType": "Heavy",
@@ -797,6 +797,10 @@
               "dmg": 4869
             },
             {
+              "castType": "Echo",
+              "dmg": 4033
+            },
+            {
               "castType": "Skill",
               "dmg": 9242
             },
@@ -807,37 +811,33 @@
             {
               "castType": "Liberation",
               "dmg": 198713
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4033
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 7.444444444444444,
-          "Rover (Spectro)": 6.083333333333333,
-          "Phoebe": 11.450000000000001
+          "Chisa": 7.55,
+          "Rover (Spectro)": 5.933333333333334,
+          "Phoebe": 11.366666666666667
         },
-        "duration": 24.977777777777778
+        "duration": 24.849999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 3699044
+            "dmg": 3713932
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 1009626
+            "dmg": 1010245
           },
           {
             "label": "Chisa",
-            "dmg": 1117129
+            "dmg": 1117153
           },
           {
             "label": "System",
-            "dmg": 377098
+            "dmg": 386400
           },
           {
             "label": "TuneBreak",
@@ -864,7 +864,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 538541
+              "dmg": 553429
             },
             {
               "castType": "Echo",
@@ -878,7 +878,7 @@
           "Rover (Spectro)": [
             {
               "castType": "Basic",
-              "dmg": 107720
+              "dmg": 108339
             },
             {
               "castType": "Heavy",
@@ -900,7 +900,11 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 57033
+              "dmg": 57057
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18914
             },
             {
               "castType": "Skill",
@@ -911,31 +915,29 @@
               "dmg": 977292
             },
             {
-              "castType": "Echo",
-              "dmg": 18914
-            },
-            {
               "castType": "Intro",
               "dmg": 19476
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 37.35,
-          "Rover (Spectro)": 30.416666666666668,
-          "Phoebe": 52.233333333333334
+          "Chisa": 37.75,
+          "Rover (Spectro)": 29.666666666666668,
+          "Phoebe": 52.583333333333336
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Serrated Loop: Combo requirement not met: needs !@Next.Name || (@Next.Name == Name && !@Next.CastTypes.includes('Outro'))."
+      ]
     },
     "difficulty": {
-      "stars": 2.432,
-      "peak": 2.012,
-      "reactionLoss": 0.038
+      "stars": 2.379,
+      "peak": 2.022,
+      "reactionLoss": 0.027
     }
   }
 }

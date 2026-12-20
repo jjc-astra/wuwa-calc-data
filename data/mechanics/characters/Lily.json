@@ -4,20 +4,35 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1],
-      "concerto": [2.6],
-      "tune": [0.32],
-      "forte1": [49]
+      "energy": [
+        1
+      ],
+      "concerto": [
+        2.6
+      ],
+      "tune": [
+        0.32
+      ],
+      "forte1": [
+        49
+      ]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": ["63.62%"],
+    "hitMults": [
+      "63.62%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -33,20 +48,50 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Lily(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.46, 0.46, 0.46, 0.46],
-      "concerto": [1.2, 1.2, 1.2, 1.2],
-      "tune": [0.1466, 0.1466, 0.1466, 0.1466],
-      "forte1": [22, 22, 22, 22]
+      "energy": [
+        0.46,
+        0.46,
+        0.46,
+        0.46
+      ],
+      "concerto": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ],
+      "tune": [
+        0.1466,
+        0.1466,
+        0.1466,
+        0.1466
+      ],
+      "forte1": [
+        22,
+        22,
+        22,
+        22
+      ]
     },
     "cancelTimings": [
       {
         "time": 28
       }
     ],
-    "hitMults": ["29.15%", "29.15%", "29.15%", "29.15%"],
+    "hitMults": [
+      "29.15%",
+      "29.15%",
+      "29.15%",
+      "29.15%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -58,19 +103,35 @@
       "start": 6,
       "end": 28
     },
-    "hitFrames": [16, 22]
+    "hitFrames": [
+      16,
+      22
+    ]
   },
   "Lily_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Lily(Basic Attack 2), @Self.PrevAction == @Lily(Intro: First Bloom), @Self.PrevAction == @Lily(Intro: Eternal Bloom)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.5],
-      "concerto": [3.9],
-      "tune": [0.48],
-      "forte1": [72]
+      "energy": [
+        1.5
+      ],
+      "concerto": [
+        3.9
+      ],
+      "tune": [
+        0.48
+      ],
+      "forte1": [
+        72
+      ]
     },
     "cancelTimings": [
       {
@@ -78,7 +139,9 @@
         "hits": 1
       }
     ],
-    "hitMults": ["95.43%"],
+    "hitMults": [
+      "95.43%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -95,13 +158,38 @@
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Lily(Basic Attack 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.61, 0.61, 0.61, 0.61],
-      "concerto": [1.58, 1.58, 1.58, 1.58],
-      "tune": [0.1934, 0.1934, 0.1934, 0.1934],
-      "forte1": [28, 28, 28, 28]
+      "energy": [
+        0.61,
+        0.61,
+        0.61,
+        0.61
+      ],
+      "concerto": [
+        1.58,
+        1.58,
+        1.58,
+        1.58
+      ],
+      "tune": [
+        0.1934,
+        0.1934,
+        0.1934,
+        0.1934
+      ],
+      "forte1": [
+        28,
+        28,
+        28,
+        28
+      ]
     },
     "cancelTimings": [
       {
@@ -109,7 +197,12 @@
         "hits": 4
       }
     ],
-    "hitMults": ["38.45%", "38.45%", "38.45%", "38.45%"],
+    "hitMults": [
+      "38.45%",
+      "38.45%",
+      "38.45%",
+      "38.45%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -121,18 +214,34 @@
       "start": 26,
       "end": 57
     },
-    "hitFrames": [39, 48]
+    "hitFrames": [
+      39,
+      48
+    ]
   },
   "Lily_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.8],
-      "concerto": [4.68],
-      "tune": [0.576],
-      "forte1": [81]
+      "energy": [
+        1.8
+      ],
+      "concerto": [
+        4.68
+      ],
+      "tune": [
+        0.576
+      ],
+      "forte1": [
+        81
+      ]
     },
     "cancelTimings": [
       {
@@ -140,7 +249,9 @@
         "hits": 1
       }
     ],
-    "hitMults": ["114.52%"],
+    "hitMults": [
+      "114.52%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -168,15 +279,24 @@
     "name": "Nightmare Blend",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Lily(Woven Phantasm)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "castResources": {
       "energy": 2.5,
       "concerto": 8
     },
     "hitResources": {
-      "tune": [0.7736],
-      "forte1": [130]
+      "tune": [
+        0.7736
+      ],
+      "forte1": [
+        130
+      ]
     },
     "cancelTimings": [
       {
@@ -192,7 +312,9 @@
         "duration": "@Default.PermanentDuration"
       }
     ],
-    "hitMults": ["159.05%"],
+    "hitMults": [
+      "159.05%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -216,15 +338,24 @@
     "name": "Reverie Blend",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Lily(Woven Phantasm)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "castResources": {
       "energy": 2.5,
       "concerto": 8
     },
     "hitResources": {
-      "tune": [0.7736],
-      "forte1": [130]
+      "tune": [
+        0.7736
+      ],
+      "forte1": [
+        130
+      ]
     },
     "cancelTimings": [
       {
@@ -240,7 +371,9 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["159.05%"],
+    "hitMults": [
+      "159.05%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -264,16 +397,105 @@
     "name": "Heavy Attack: Woven Fairytale",
     "category": "Forte Circuit",
     "triggerRule": "IF (!@Self.HasBuff(@Lily(Woven Phantasm)) && @Self.DreamPerfume >= @Self.MaxDreamPerfume)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -300
     },
     "hitResources": {
-      "energy": [0.45, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78],
-      "tune": [0.1, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727, 0.1727],
-      "concerto": [0, 10, 0, 0, 0, 0, 10, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0],
-      "forte2": [0, 0, 38, 0, 38, 38, 0, 38, 38, 0, 38, 38, 0, 38, 38, 0, 38, 38, 0, 38]
+      "energy": [
+        0.45,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "tune": [
+        0.1,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727,
+        0.1727
+      ],
+      "concerto": [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forte2": [
+        0,
+        0,
+        38,
+        0,
+        38,
+        38,
+        0,
+        38,
+        38,
+        0,
+        38,
+        38,
+        0,
+        38,
+        38,
+        0,
+        38,
+        38,
+        0,
+        38
+      ]
     },
     "cancelTimings": [
       {
@@ -297,7 +519,28 @@
         "triggerRule": "OnCast[@Lily(Heavy Attack: Fairytale's Finale)] IF (@Self.Sequence < 3)"
       }
     ],
-    "hitMults": ["24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%", "24.86%"],
+    "hitMults": [
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%",
+      "24.86%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -318,23 +561,143 @@
       "start": 70,
       "end": 304
     },
-    "hitFrames": [88, 100, 112, 124, 136, 148, 160, 172, 184, 196, 208, 220, 232, 244, 256, 268, 280, 292]
+    "hitFrames": [
+      88,
+      100,
+      112,
+      124,
+      136,
+      148,
+      160,
+      172,
+      184,
+      196,
+      208,
+      220,
+      232,
+      244,
+      256,
+      268,
+      280,
+      292
+    ]
   },
   "Lily_Heavy Attack: Woven Phantasm": {
     "name": "Heavy Attack: Woven Phantasm",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Lily(Woven Phantasm)) && @Self.DreamPerfume >= @Self.MaxDreamPerfume)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": -300
     },
     "hitResources": {
-      "energy": [0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6],
-      "tune": [0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333],
-      "concerto": [0, 0, 0, 10, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-      "forte2": [0, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24, 0, 24, 24]
+      "energy": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "tune": [
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333,
+        0.1333
+      ],
+      "concerto": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forte2": [
+        0,
+        24,
+        0,
+        24,
+        24,
+        0,
+        24,
+        24,
+        0,
+        24,
+        24,
+        0,
+        24,
+        24,
+        0,
+        24,
+        24,
+        0,
+        24,
+        24,
+        0,
+        24,
+        24
+      ]
     },
     "cancelTimings": [
       {
@@ -366,7 +729,31 @@
         "value": 1
       }
     ],
-    "hitMults": ["21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%", "21.61%"],
+    "hitMults": [
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%",
+      "21.61%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -390,7 +777,9 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "ANY(AfterHit(2)[@Lily(Heavy Attack: Woven Fairytale)], AfterHit(7)[@Lily(Heavy Attack: Woven Fairytale)], AfterHit(4)[@Lily(Heavy Attack: Woven Phantasm)])",
-    "castTypes": ["Heal"],
+    "castTypes": [
+      "Heal"
+    ],
     "effects": [
       {
         "type": "tracker",
@@ -442,22 +831,35 @@
     "name": "Heavy Attack: Fairytale's Finale",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.PrevAction == @Lily(Heavy Attack: Woven Fairytale))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "castResources": {
       "forte2": -300
     },
     "hitResources": {
-      "energy": [20],
-      "concerto": [10],
-      "tune": [0.4]
+      "energy": [
+        20
+      ],
+      "concerto": [
+        10
+      ],
+      "tune": [
+        0.4
+      ]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": ["35.79%"],
+    "hitMults": [
+      "35.79%"
+    ],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -484,22 +886,35 @@
     "name": "Heavy Attack: Phantasm's End",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.PrevAction == @Lily(Heavy Attack: Woven Phantasm))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "castResources": {
       "forte2": -300
     },
     "hitResources": {
-      "energy": [20],
-      "concerto": [10],
-      "tune": [0.4]
+      "energy": [
+        20
+      ],
+      "concerto": [
+        10
+      ],
+      "tune": [
+        0.4
+      ]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": ["35.79%"],
+    "hitMults": [
+      "35.79%"
+    ],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -559,7 +974,9 @@
   "Lily_Into the Dream Cradle": {
     "name": "Into the Dream Cradle",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
     "castResources": {
       "energy": -175,
       "concerto": 20
@@ -617,9 +1034,11 @@
     "name": "Wake Up",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.PrevAction == @Lily(Into the Dream Cradle))",
-    "castTypes": ["Utility"],
+    "castTypes": [
+      "Utility"
+    ],
     "input": "Basic",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.LibPriority + 1",
     "priorityTimeline": [
       {
         "time": 0,
@@ -635,7 +1054,9 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTick(3) IF (@Self.HasBuff(@Lily(Slumberland)))",
-    "castTypes": ["Heal"],
+    "castTypes": [
+      "Heal"
+    ],
     "effects": [
       {
         "type": "tracker",
@@ -748,7 +1169,11 @@
         "duration": "@Default.PermanentDuration",
         "stat": "CR Rate",
         "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 100, 0) * 0.5, 80)%",
-        "applyTo": ["@Lily(Heavy Attack: Fairytale's Finale)", "@Lily(Heavy Attack: Phantasm's End)", "@Lily(Intro: Eternal Bloom)"]
+        "applyTo": [
+          "@Lily(Heavy Attack: Fairytale's Finale)",
+          "@Lily(Heavy Attack: Phantasm's End)",
+          "@Lily(Intro: Eternal Bloom)"
+        ]
       },
       {
         "type": "buff",
@@ -757,7 +1182,11 @@
         "duration": "@Default.PermanentDuration",
         "stat": "CR DMG",
         "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 100, 0), 160)%",
-        "applyTo": ["@Lily(Heavy Attack: Fairytale's Finale)", "@Lily(Heavy Attack: Phantasm's End)", "@Lily(Intro: Eternal Bloom)"]
+        "applyTo": [
+          "@Lily(Heavy Attack: Fairytale's Finale)",
+          "@Lily(Heavy Attack: Phantasm's End)",
+          "@Lily(Intro: Eternal Bloom)"
+        ]
       }
     ]
   },
@@ -766,21 +1195,41 @@
     "category": "Intro",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Lily(Eternal Bloom)))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Spectro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [0.86, 0.86, 0.86, 0.86],
-      "tune": [0.2734, 0.2734, 0.2734, 0.2734]
+      "energy": [
+        0.86,
+        0.86,
+        0.86,
+        0.86
+      ],
+      "tune": [
+        0.2734,
+        0.2734,
+        0.2734,
+        0.2734
+      ]
     },
     "cancelTimings": [
       {
         "time": 28
       }
     ],
-    "hitMults": ["54.36%", "54.36%", "54.36%", "54.36%"],
+    "hitMults": [
+      "54.36%",
+      "54.36%",
+      "54.36%",
+      "54.36%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 76,
     "actionDuration": 44,
@@ -790,7 +1239,10 @@
       "start": 6,
       "end": 28
     },
-    "hitFrames": [16, 22]
+    "hitFrames": [
+      16,
+      22
+    ]
   },
   "Lily_Intro: Eternal Bloom": {
     "name": "Intro: Eternal Bloom",
@@ -798,15 +1250,26 @@
     "isSwapInDefault": true,
     "outroBuffStart": 76,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Lily(Eternal Bloom)))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Spectro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [3.42],
-      "tune": [8.2936],
-      "forte1": [130]
+      "energy": [
+        3.42
+      ],
+      "tune": [
+        8.2936
+      ],
+      "forte1": [
+        130
+      ]
     },
     "cancelTimings": [
       {
@@ -837,7 +1300,9 @@
         "duration": 8
       }
     ],
-    "hitMults": ["36.10%"],
+    "hitMults": [
+      "36.10%"
+    ],
     "scalar": "HP",
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
@@ -859,7 +1324,9 @@
     "name": "Outro: Blooming Fragrance",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -905,7 +1372,9 @@
         "duration": 30,
         "stat": "CR Rate",
         "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 190, 0) / 7, 10)%",
-        "applyTo": ["Echo"],
+        "applyTo": [
+          "Echo"
+        ],
         "startsOnIntro": true
       },
       {
@@ -916,7 +1385,9 @@
         "duration": 30,
         "stat": "CR DMG",
         "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 190, 0) / 3.5, 20)%",
-        "applyTo": ["Echo"],
+        "applyTo": [
+          "Echo"
+        ],
         "startsOnIntro": true
       }
     ]
@@ -1049,7 +1520,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Forte Buildup Rate",
         "value": "163.2%",
-        "applyTo": ["@Lily(Heavy Attack: Woven Fairytale)"]
+        "applyTo": [
+          "@Lily(Heavy Attack: Woven Fairytale)"
+        ]
       },
       {
         "type": "buff",
@@ -1058,7 +1531,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Forte Buildup Rate",
         "value": "108.34%",
-        "applyTo": ["@Lily(Heavy Attack: Woven Phantasm)"]
+        "applyTo": [
+          "@Lily(Heavy Attack: Woven Phantasm)"
+        ]
       }
     ]
   },
@@ -1088,7 +1563,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "100%",
-        "applyTo": ["@Lily(Heavy Attack: Fairytale's Finale)", "@Lily(Heavy Attack: Phantasm's End)"]
+        "applyTo": [
+          "@Lily(Heavy Attack: Fairytale's Finale)",
+          "@Lily(Heavy Attack: Phantasm's End)"
+        ]
       },
       {
         "type": "buff",
@@ -1097,7 +1575,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "700%",
-        "applyTo": ["@Lily(Intro: Eternal Bloom)"]
+        "applyTo": [
+          "@Lily(Intro: Eternal Bloom)"
+        ]
       }
     ]
   }

@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 71086.10640870617,
-      "firstLoopDps": 87907.23658051691,
-      "avgLoopDps": 83446.26242544732,
-      "twoMinDps": 77715.86666666667
+      "openerDps": 71732.2879804759,
+      "firstLoopDps": 88432.28,
+      "avgLoopDps": 83943.34,
+      "twoMinDps": 78569.86666666667
     },
     "contribution": {
       "opener": {
@@ -519,7 +519,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 405758
+            "dmg": 405638
           },
           {
             "label": "Mornye",
@@ -560,7 +560,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7042
+              "dmg": 6922
             },
             {
               "castType": "TuneHack",
@@ -587,11 +587,11 @@
           ]
         },
         "fieldTime": {
-          "Rebecca": 8.666666666666666,
+          "Rebecca": 8.516666666666667,
           "Mornye": 7.066666666666666,
-          "Suoming": 11.833333333333334
+          "Suoming": 11.733333333333333
         },
-        "duration": 27.566666666666666
+        "duration": 27.316666666666666
       },
       "firstLoop": {
         "team": [
@@ -601,7 +601,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 535686
+            "dmg": 535626
           },
           {
             "label": "Mornye",
@@ -646,7 +646,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6982
+              "dmg": 6922
             }
           ],
           "Mornye": [
@@ -673,11 +673,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.283333333333333,
-          "Rebecca": 8.033333333333333,
-          "Suoming": 11.833333333333334
+          "Mornye": 5.383333333333334,
+          "Rebecca": 7.883333333333334,
+          "Suoming": 11.733333333333333
         },
-        "duration": 25.15
+        "duration": 25
       },
       "avgLoop": {
         "team": [
@@ -687,7 +687,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 471021
+            "dmg": 470931
           },
           {
             "label": "Mornye",
@@ -732,7 +732,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7012
+              "dmg": 6922
             }
           ],
           "Mornye": [
@@ -759,21 +759,21 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.283333333333333,
-          "Rebecca": 8.033333333333333,
-          "Suoming": 11.833333333333334
+          "Mornye": 5.383333333333333,
+          "Rebecca": 7.883333333333333,
+          "Suoming": 11.733333333333334
         },
-        "duration": 25.150000000000002
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 6225961
+            "dmg": 6328185
           },
           {
             "label": "Rebecca",
-            "dmg": 2284958
+            "dmg": 2285214
           },
           {
             "label": "Mornye",
@@ -788,7 +788,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 5378731
+              "dmg": 5480955
             },
             {
               "castType": "Liberation",
@@ -814,7 +814,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 30206
+              "dmg": 30462
             },
             {
               "castType": "TuneHack",
@@ -845,9 +845,9 @@
           ]
         },
         "fieldTime": {
-          "Rebecca": 40.8,
-          "Mornye": 28.2,
-          "Suoming": 51
+          "Rebecca": 40.05,
+          "Mornye": 28.6,
+          "Suoming": 51.35
         },
         "duration": 120
       }
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.394,
-      "peak": 1.211,
-      "reactionLoss": 0.026
+      "stars": 1.393,
+      "peak": 1.24,
+      "reactionLoss": 0.023
     }
   }
 }

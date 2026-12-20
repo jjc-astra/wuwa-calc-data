@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 91544.72885032538,
-      "firstLoopDps": 91931.84,
-      "avgLoopDps": 91949.32,
-      "twoMinDps": 88474.13333333333
+      "openerDps": 93319.71367215461,
+      "firstLoopDps": 91931.28,
+      "avgLoopDps": 91948.8,
+      "twoMinDps": 87054.525
     },
     "contribution": {
       "opener": {
@@ -524,6 +524,10 @@
           {
             "label": "Lily",
             "dmg": 36865
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -561,25 +565,25 @@
               "dmg": 1716
             },
             {
+              "castType": "Echo",
+              "dmg": 4409
+            },
+            {
               "castType": "Skill",
               "dmg": 992
             },
             {
               "castType": "Heavy",
               "dmg": 29748
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4409
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.15,
-          "Qiuyuan": 5.333333333333333,
-          "Sigrika": 11.566666666666666
+          "Qiuyuan": 5.383333333333334,
+          "Sigrika": 11.75
         },
-        "duration": 23.05
+        "duration": 23.283333333333335
       },
       "firstLoop": {
         "team": [
@@ -593,7 +597,7 @@
           },
           {
             "label": "Lily",
-            "dmg": 82401
+            "dmg": 82387
           },
           {
             "label": "TuneBreak",
@@ -648,7 +652,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 39184
+              "dmg": 39170
             },
             {
               "castType": "Echo",
@@ -657,9 +661,9 @@
           ]
         },
         "fieldTime": {
-          "Lily": 8.1,
-          "Qiuyuan": 5.333333333333333,
-          "Sigrika": 11.566666666666666
+          "Lily": 7.866666666666666,
+          "Qiuyuan": 5.383333333333334,
+          "Sigrika": 11.75
         },
         "duration": 25
       },
@@ -675,7 +679,7 @@
           },
           {
             "label": "Lily",
-            "dmg": 82838
+            "dmg": 82825
           },
           {
             "label": "TuneBreak",
@@ -730,7 +734,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 39621
+              "dmg": 39608
             },
             {
               "castType": "Echo",
@@ -739,9 +743,9 @@
           ]
         },
         "fieldTime": {
-          "Lily": 8.1,
-          "Qiuyuan": 5.333333333333333,
-          "Sigrika": 11.566666666666668
+          "Lily": 7.866666666666667,
+          "Qiuyuan": 5.383333333333333,
+          "Sigrika": 11.75
         },
         "duration": 25
       },
@@ -749,7 +753,7 @@
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 8631429
+            "dmg": 8461128
           },
           {
             "label": "Qiuyuan",
@@ -757,7 +761,7 @@
           },
           {
             "label": "Lily",
-            "dmg": 368217
+            "dmg": 368165
           },
           {
             "label": "TuneBreak",
@@ -776,7 +780,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 8049289
+              "dmg": 7878988
             },
             {
               "castType": "Skill",
@@ -803,16 +807,16 @@
               "dmg": 5340
             },
             {
+              "castType": "Echo",
+              "dmg": 45493
+            },
+            {
               "castType": "Skill",
               "dmg": 7032
             },
             {
               "castType": "Heavy",
-              "dmg": 188232
-            },
-            {
-              "castType": "Echo",
-              "dmg": 45493
+              "dmg": 188180
             },
             {
               "castType": "Intro",
@@ -821,9 +825,9 @@
           ]
         },
         "fieldTime": {
-          "Lily": 38.55,
-          "Qiuyuan": 26.666666666666668,
-          "Sigrika": 54.78333333333333
+          "Lily": 37.61666666666667,
+          "Qiuyuan": 26.916666666666668,
+          "Sigrika": 55.46666666666667
         },
         "duration": 120
       }
@@ -833,9 +837,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.487,
-      "peak": 1.379,
-      "reactionLoss": 0.022
+      "stars": 1.397,
+      "peak": 1.325,
+      "reactionLoss": 0.011
     }
   }
 }

@@ -4,21 +4,38 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.73],
-      "concerto": [1.45],
-      "tune": [0.2312],
-      "forte1": [15.2308],
-      "forte2": [1.48]
+      "energy": [
+        0.73
+      ],
+      "concerto": [
+        1.45
+      ],
+      "tune": [
+        0.2312
+      ],
+      "forte1": [
+        15.2308
+      ],
+      "forte2": [
+        1.48
+      ]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": ["57.46%"],
+    "hitMults": [
+      "57.46%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -34,21 +51,44 @@
     "name": "Hunter's Path 2",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Augusta(Hunter's Path 1), @Self.PrevAction == @Augusta(Heavy Attack: Steelclash)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.85, 0.85],
-      "concerto": [1.69, 1.69],
-      "tune": [0.2696, 0.2696],
-      "forte1": [17.6923, 17.6923],
-      "forte2": [1.72, 1.72]
+      "energy": [
+        0.85,
+        0.85
+      ],
+      "concerto": [
+        1.69,
+        1.69
+      ],
+      "tune": [
+        0.2696,
+        0.2696
+      ],
+      "forte1": [
+        17.6923,
+        17.6923
+      ],
+      "forte2": [
+        1.72,
+        1.72
+      ]
     },
     "cancelTimings": [
       {
         "time": 33
       }
     ],
-    "hitMults": ["67.00%", "67.00%"],
+    "hitMults": [
+      "67.00%",
+      "67.00%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -65,21 +105,50 @@
     "name": "Hunter's Path 3",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Augusta(Hunter's Path 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.83, 0.83, 0.83],
-      "concerto": [1.65, 1.65, 1.65],
-      "tune": [0.264, 0.264, 0.264],
-      "forte1": [17.2308, 17.2308, 17.2308],
-      "forte2": [1.68, 1.68, 1.68]
+      "energy": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "concerto": [
+        1.65,
+        1.65,
+        1.65
+      ],
+      "tune": [
+        0.264,
+        0.264,
+        0.264
+      ],
+      "forte1": [
+        17.2308,
+        17.2308,
+        17.2308
+      ],
+      "forte2": [
+        1.68,
+        1.68,
+        1.68
+      ]
     },
     "cancelTimings": [
       {
         "time": 54
       }
     ],
-    "hitMults": ["65.61%", "65.61%", "65.61%"],
+    "hitMults": [
+      "65.61%",
+      "65.61%",
+      "65.61%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -91,27 +160,58 @@
       "start": 14,
       "end": 54
     },
-    "hitFrames": [25]
+    "hitFrames": [
+      25
+    ]
   },
   "Augusta_Hunter's Path 4": {
     "name": "Hunter's Path 4",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Augusta(Hunter's Path 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.82, 0.82, 0.82],
-      "concerto": [1.63, 1.63, 1.63],
-      "tune": [0.2601, 0.2601, 0.2601],
-      "forte1": [17.0769, 17.0769, 17.0769],
-      "forte2": [1.66, 1.66, 1.66]
+      "energy": [
+        0.82,
+        0.82,
+        0.82
+      ],
+      "concerto": [
+        1.63,
+        1.63,
+        1.63
+      ],
+      "tune": [
+        0.2601,
+        0.2601,
+        0.2601
+      ],
+      "forte1": [
+        17.0769,
+        17.0769,
+        17.0769
+      ],
+      "forte2": [
+        1.66,
+        1.66,
+        1.66
+      ]
     },
     "cancelTimings": [
       {
         "time": 44
       }
     ],
-    "hitMults": ["64.63%", "64.63%", "64.63%"],
+    "hitMults": [
+      "64.63%",
+      "64.63%",
+      "64.63%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -123,26 +223,51 @@
       "start": 37,
       "end": 44
     },
-    "hitFrames": [42]
+    "hitFrames": [
+      42
+    ]
   },
   "Augusta_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.75, 0.75],
-      "concerto": [1.5, 1.5],
-      "tune": [0.24, 0.24],
-      "forte1": [3.8462, 3.8462],
-      "forte2": [1.54, 1.54]
+      "energy": [
+        0.75,
+        0.75
+      ],
+      "concerto": [
+        1.5,
+        1.5
+      ],
+      "tune": [
+        0.24,
+        0.24
+      ],
+      "forte1": [
+        3.8462,
+        3.8462
+      ],
+      "forte2": [
+        1.54,
+        1.54
+      ]
     },
     "cancelTimings": [
       {
         "time": 45
       }
     ],
-    "hitMults": ["59.65%", "59.65%"],
+    "hitMults": [
+      "59.65%",
+      "59.65%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -165,14 +290,39 @@
     "name": "Heavy Attack: Steelclash",
     "category": "Basic Attack",
     "triggerRule": "IF (!(@Self.Prowess >= 100))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [0.59, 0.59, 0.59],
-      "concerto": [1.17, 1.17, 1.17],
-      "tune": [0.1867, 0.1867, 0.1867],
-      "forte1": [17.5385, 17.5385, 17.5385],
-      "forte2": [1.7, 1.7, 1.7]
+      "energy": [
+        0.59,
+        0.59,
+        0.59
+      ],
+      "concerto": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "tune": [
+        0.1867,
+        0.1867,
+        0.1867
+      ],
+      "forte1": [
+        17.5385,
+        17.5385,
+        17.5385
+      ],
+      "forte2": [
+        1.7,
+        1.7,
+        1.7
+      ]
     },
     "cancelTimings": [
       {
@@ -180,7 +330,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["46.39%", "46.39%", "46.39%"],
+    "hitMults": [
+      "46.39%",
+      "46.39%",
+      "46.39%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -198,29 +352,46 @@
       "start": 22,
       "end": 36
     },
-    "hitFrames": [31]
+    "hitFrames": [
+      31
+    ]
   },
   "Augusta_Thunderoar: Backstep": {
     "name": "Thunderoar: Backstep",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Prowess >= 100)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [0.5],
-      "concerto": [1],
-      "tune": [0.16],
-      "forte2": [1]
+      "energy": [
+        0.5
+      ],
+      "concerto": [
+        1
+      ],
+      "tune": [
+        0.16
+      ],
+      "forte2": [
+        1
+      ]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": ["53.68%"],
+    "hitMults": [
+      "53.68%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -237,13 +408,34 @@
     "name": "Thunderoar: Spinslash",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Augusta(Thunderoar: Backstep))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.49, 1.49, 1.49],
-      "concerto": [2.97, 2.97, 2.97],
-      "tune": [0.4752, 0.4752, 0.4752],
-      "forte2": [4.96, 4.96, 4.96]
+      "energy": [
+        1.49,
+        1.49,
+        1.49
+      ],
+      "concerto": [
+        2.97,
+        2.97,
+        2.97
+      ],
+      "tune": [
+        0.4752,
+        0.4752,
+        0.4752
+      ],
+      "forte2": [
+        4.96,
+        4.96,
+        4.96
+      ]
     },
     "cancelTimings": [
       {
@@ -251,10 +443,14 @@
         "hits": 3
       }
     ],
-    "hitMults": ["141.72%", "141.72%", "141.72%"],
+    "hitMults": [
+      "141.72%",
+      "141.72%",
+      "141.72%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.SkillPriority + 1",
     "comboOrder": 1,
     "comboWindow": 12,
     "actionDuration": 67,
@@ -263,33 +459,57 @@
       "start": 24,
       "end": 53
     },
-    "hitFrames": [45]
+    "hitFrames": [
+      45
+    ]
   },
   "Augusta_Thunderoar: Uppercut": {
     "name": "Thunderoar: Uppercut",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Prowess >= 100)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [1.88, 1.88],
-      "concerto": [3.75, 3.75],
-      "tune": [0.6, 0.6],
-      "forte2": [3.82, 3.82]
+      "energy": [
+        1.88,
+        1.88
+      ],
+      "concerto": [
+        3.75,
+        3.75
+      ],
+      "tune": [
+        0.6,
+        0.6
+      ],
+      "forte2": [
+        3.82,
+        3.82
+      ]
     },
     "cancelTimings": [
       {
         "time": 30
       }
     ],
-    "hitMults": ["178.93%", "178.93%"],
+    "hitMults": [
+      "178.93%",
+      "178.93%"
+    ],
     "input": "Jump",
-    "altInputs": ["Skill"],
+    "altInputs": [
+      "Skill"
+    ],
     "stanceReq": "Grounded",
-    "priority": "@Default.JumpPriority + 1",
+    "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
         "time": 45,
@@ -309,18 +529,39 @@
     "name": "Warrior's Blade",
     "category": "Resonance Skill",
     "triggerRule": "IF (!(@Self.Ascendancy >= 100))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 10,
       "forte2": 10
     },
     "hitResources": {
-      "energy": [3, 3, 3],
-      "tune": [0.1497, 0.1497, 0.1497],
-      "forte1": [33.8462, 33.8462, 33.8462]
+      "energy": [
+        3,
+        3,
+        3
+      ],
+      "tune": [
+        0.1497,
+        0.1497,
+        0.1497
+      ],
+      "forte1": [
+        33.8462,
+        33.8462,
+        33.8462
+      ]
     },
-    "hitMults": ["218.70%", "218.70%", "218.70%"],
+    "hitMults": [
+      "218.70%",
+      "218.70%",
+      "218.70%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -332,27 +573,46 @@
       "start": 24,
       "end": 43
     },
-    "hitFrames": [31]
+    "hitFrames": [
+      31
+    ]
   },
   "Augusta_Undying Sunlight: Strike": {
     "name": "Undying Sunlight: Strike",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Ascendancy >= 100)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [2.5, 2.5],
-      "concerto": [3.5, 3.5],
-      "tune": [0.912, 0.912]
+      "energy": [
+        2.5,
+        2.5
+      ],
+      "concerto": [
+        3.5,
+        3.5
+      ],
+      "tune": [
+        0.912,
+        0.912
+      ]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": ["139.17%", "139.17%"],
+    "hitMults": [
+      "139.17%",
+      "139.17%"
+    ],
     "input": "Skill",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "comboWindow": 34,
     "actionDuration": 48,
     "swapTiming": "@Default.SwapTime",
@@ -366,21 +626,44 @@
     "name": "Undying Sunlight: Leap",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.PrevAction == @Augusta(Undying Sunlight: Strike))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [4, 0.5, 0.5],
-      "concerto": [5.6, 0.7, 0.7],
-      "tune": [0.896, 0.112, 0.112]
+      "energy": [
+        4,
+        0.5,
+        0.5
+      ],
+      "concerto": [
+        5.6,
+        0.7,
+        0.7
+      ],
+      "tune": [
+        0.896,
+        0.112,
+        0.112
+      ]
     },
     "cancelTimings": [
       {
         "time": 58
       }
     ],
-    "hitMults": ["222.67%", "27.84%", "27.84%"],
+    "hitMults": [
+      "222.67%",
+      "27.84%",
+      "27.84%"
+    ],
     "input": "Skill",
-    "altInputs": ["Basic"],
+    "altInputs": [
+      "Basic"
+    ],
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
     "comboOrder": 1,
@@ -391,33 +674,51 @@
       "start": 6,
       "end": 58
     },
-    "hitFrames": [17]
+    "hitFrames": [
+      17
+    ]
   },
   "Augusta_Undying Sunlight: Plunge": {
     "name": "Undying Sunlight: Plunge",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.PrevAction == @Augusta(Undying Sunlight: Leap))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 7,
       "forte2": -100,
       "forte3": 1
     },
     "hitResources": {
-      "energy": [1.1, 9.9],
-      "tune": [0.24, 2.16]
+      "energy": [
+        1.1,
+        9.9
+      ],
+      "tune": [
+        0.24,
+        2.16
+      ]
     },
     "cancelTimings": [
       {
         "time": 69
       }
     ],
-    "hitMults": ["86.59%", "779.24%"],
+    "hitMults": [
+      "86.59%",
+      "779.24%"
+    ],
     "input": "Skill",
-    "altInputs": ["Basic"],
+    "altInputs": [
+      "Basic"
+    ],
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 3",
+    "priority": "@Default.SkillPriority + 5",
     "comboOrder": 2,
     "comboWindow": 0,
     "actionDuration": 80,
@@ -455,23 +756,55 @@
   "Augusta_Sword of Eternal Oath": {
     "name": "Sword of Eternal Oath",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20,
       "forte2": 40
     },
     "hitResources": {
-      "energy": [0.15, 0.15, 0.57, 0.57, 0.57, 0.15, 0.15, 2.43],
-      "tune": [0.0881, 0.0881, 0.3521, 0.3521, 0.3521, 0.0881, 0.0881, 1.5255]
+      "energy": [
+        0.15,
+        0.15,
+        0.57,
+        0.57,
+        0.57,
+        0.15,
+        0.15,
+        2.43
+      ],
+      "tune": [
+        0.0881,
+        0.0881,
+        0.3521,
+        0.3521,
+        0.3521,
+        0.0881,
+        0.0881,
+        1.5255
+      ]
     },
     "cancelTimings": [
       {
         "time": 85
       }
     ],
-    "hitMults": ["32.99%", "32.99%", "131.94%", "131.94%", "131.94%", "32.99%", "32.99%", "571.70%"],
+    "hitMults": [
+      "32.99%",
+      "32.99%",
+      "131.94%",
+      "131.94%",
+      "131.94%",
+      "32.99%",
+      "32.99%",
+      "571.70%"
+    ],
     "input": "Liberation",
     "priority": "@Default.SkillPriority + 4",
     "comboWindow": 18,
@@ -482,21 +815,77 @@
       "start": 4,
       "end": 85
     },
-    "hitFrames": [10, 22, 28, 34, 62, 68],
+    "hitFrames": [
+      10,
+      22,
+      28,
+      34,
+      62,
+      68
+    ],
     "stanceResult": "Grounded"
   },
   "Augusta_Sublime is the Sun": {
     "name": "Sublime is the Sun",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.Majesty >= 2)",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Electro", "Heavy"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
     "castResources": {
       "forte3": -2
     },
     "hitResources": {
-      "concerto": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 7.5, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
-      "tune": [0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 1.008, 3.78, 0.0252, 0.0252, 0.0252, 0.0252, 0.0252, 0.0252, 0.0252, 0.0252, 0.0252, 0.0252]
+      "concerto": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        7.5,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "tune": [
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        1.008,
+        3.78,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252,
+        0.0252
+      ]
     },
     "effects": [
       {
@@ -508,7 +897,29 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "238.58%", "894.65%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%"],
+    "hitMults": [
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "119.29%",
+      "238.58%",
+      "894.65%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%",
+      "5.97%"
+    ],
     "input": "Liberation",
     "inputType": "Hold",
     "priority": "@Default.LibPriority + 1",
@@ -522,7 +933,27 @@
       "start": 100,
       "end": 477
     },
-    "hitFrames": [116, 141, 161, 178, 204, 225, 241, 268, 389, 425, 435, 440, 444, 449, 454, 458, 463, 468, 472],
+    "hitFrames": [
+      116,
+      141,
+      161,
+      178,
+      204,
+      225,
+      241,
+      268,
+      389,
+      425,
+      435,
+      440,
+      444,
+      449,
+      454,
+      458,
+      463,
+      468,
+      472
+    ],
     "stanceResult": "Grounded"
   },
   "Augusta_Crown of Wills (End)": {
@@ -576,23 +1007,37 @@
     "isSwapInDefault": true,
     "outroBuffStart": 59,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Electro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": 100,
       "forte2": 20
     },
     "hitResources": {
-      "energy": [5, 5],
-      "tune": [0.48, 0.48]
+      "energy": [
+        5,
+        5
+      ],
+      "tune": [
+        0.48,
+        0.48
+      ]
     },
     "cancelTimings": [
       {
         "time": 63
       }
     ],
-    "hitMults": ["99.41%", "99.41%"],
+    "hitMults": [
+      "99.41%",
+      "99.41%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 16,
     "actionDuration": 73,
@@ -607,7 +1052,9 @@
     "name": "Outro: Battlesong of the Unyielding",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -750,7 +1197,13 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "25%",
-        "applyTo": ["@Augusta(Thunderoar: Backstep)", "@Augusta(Thunderoar: Spinslash)", "@Augusta(Thunderoar: Uppercut)", "@Augusta(Undying Sunlight: Plunge)", "@Augusta(Sublime is the Sun)"]
+        "applyTo": [
+          "@Augusta(Thunderoar: Backstep)",
+          "@Augusta(Thunderoar: Spinslash)",
+          "@Augusta(Thunderoar: Uppercut)",
+          "@Augusta(Undying Sunlight: Plunge)",
+          "@Augusta(Sublime is the Sun)"
+        ]
       }
     ]
   },
@@ -832,9 +1285,17 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "ANY(OnCast[Self, @Augusta(Thunderoar: Spinslash)], OnCast[Self, @Augusta(Thunderoar: Uppercut)]) IF (@Self.Sequence >= 6)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Electro", "Heavy"],
-    "hitMults": ["100.00%", "100.00%"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Heavy"
+    ],
+    "hitMults": [
+      "100.00%",
+      "100.00%"
+    ],
     "damageTimeframe": {
       "start": 28,
       "end": 39

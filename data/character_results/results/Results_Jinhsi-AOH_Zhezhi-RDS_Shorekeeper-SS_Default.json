@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "4d3446fd1cf52128",
+  "hash": "325d92b806b5bef2",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,25 +505,29 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 32344.58846403111,
-      "firstLoopDps": 48594.65553235908,
-      "avgLoopDps": 45801.41418661893,
-      "twoMinDps": 41003.625
+      "openerDps": 35817.41207697412,
+      "firstLoopDps": 47145.26389866291,
+      "avgLoopDps": 45724.0036190907,
+      "twoMinDps": 41910.28333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 626412
+            "dmg": 631125
           },
           {
             "label": "Zhezhi",
-            "dmg": 192899
+            "dmg": 193331
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12484
+            "dmg": 12470
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -534,7 +538,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 490605
+              "dmg": 495793
             },
             {
               "castType": "Liberation",
@@ -542,7 +546,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14440
+              "dmg": 13965
             }
           ],
           "Zhezhi": [
@@ -552,7 +556,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 136957
+              "dmg": 137389
             },
             {
               "castType": "Skill",
@@ -570,7 +574,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6353
+              "dmg": 6339
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             },
             {
               "castType": "Heavy",
@@ -579,29 +587,25 @@
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Jinhsi": 13.4,
+          "Shorekeeper": 5.433333333333334,
+          "Jinhsi": 12.7,
           "Zhezhi": 6.983333333333333
         },
-        "duration": 25.716666666666665
+        "duration": 25.116666666666667
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 749446
+            "dmg": 765087
           },
           {
             "label": "Zhezhi",
-            "dmg": 256026
+            "dmg": 255788
           },
           {
             "label": "Shorekeeper",
@@ -609,14 +613,14 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 125376
+            "dmg": 62688
           }
         ],
         "units": {
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 604055
+              "dmg": 620171
             },
             {
               "castType": "Intro",
@@ -628,13 +632,13 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14440
+              "dmg": 13965
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 197450
+              "dmg": 197212
             },
             {
               "castType": "Intro",
@@ -663,12 +667,12 @@
               "dmg": 5161
             },
             {
-              "castType": "Skill",
-              "dmg": 1330
-            },
-            {
               "castType": "Echo",
               "dmg": 4113
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1330
             },
             {
               "castType": "Heavy",
@@ -677,21 +681,21 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.616666666666666,
-          "Jinhsi": 12.4,
-          "Zhezhi": 6.933333333333334
+          "Shorekeeper": 5.066666666666666,
+          "Jinhsi": 11.383333333333333,
+          "Zhezhi": 7.233333333333333
         },
-        "duration": 23.95
+        "duration": 23.683333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 757943.3333333334
+            "dmg": 764532.3333333334
           },
           {
             "label": "Zhezhi",
-            "dmg": 262626
+            "dmg": 262818
           },
           {
             "label": "Shorekeeper",
@@ -699,14 +703,14 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 83584
+            "dmg": 62688
           }
         ],
         "units": {
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 612552.3333333334
+              "dmg": 619616.3333333334
             },
             {
               "castType": "Intro",
@@ -718,13 +722,13 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14440
+              "dmg": 13965
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 204050
+              "dmg": 204242
             },
             {
               "castType": "Intro",
@@ -753,12 +757,12 @@
               "dmg": 5161
             },
             {
-              "castType": "Skill",
-              "dmg": 1330
-            },
-            {
               "castType": "Echo",
               "dmg": 4113
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1330
             },
             {
               "castType": "Heavy",
@@ -767,25 +771,25 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.227777777777778,
-          "Jinhsi": 12.666666666666666,
-          "Zhezhi": 6.933333333333334
+          "Shorekeeper": 5.944444444444444,
+          "Jinhsi": 11.383333333333333,
+          "Zhezhi": 7.233333333333333
         },
-        "duration": 24.82777777777778
+        "duration": 24.561111111111114
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3266241
+            "dmg": 3347098
           },
           {
             "label": "Zhezhi",
-            "dmg": 1196294
+            "dmg": 1224250
           },
           {
             "label": "Shorekeeper",
-            "dmg": 144460
+            "dmg": 144446
           },
           {
             "label": "TuneBreak",
@@ -796,11 +800,11 @@
           "Jinhsi": [
             {
               "castType": "Intro",
-              "dmg": 133807
+              "dmg": 149515
             },
             {
               "castType": "Skill",
-              "dmg": 2564578
+              "dmg": 2632102
             },
             {
               "castType": "Liberation",
@@ -808,7 +812,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 72200
+              "dmg": 69825
             }
           ],
           "Zhezhi": [
@@ -818,7 +822,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 920938
+              "dmg": 934004
             },
             {
               "castType": "Skill",
@@ -830,13 +834,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 59560
+              "dmg": 74450
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 26997
+              "dmg": 26983
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Heavy",
@@ -847,19 +855,15 @@
               "dmg": 6475
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 26.15,
-          "Jinhsi": 59.13333333333333,
-          "Zhezhi": 34.71666666666667
+          "Shorekeeper": 29.65,
+          "Jinhsi": 54.43333333333333,
+          "Zhezhi": 35.916666666666664
         },
         "duration": 120
       }
@@ -868,12 +872,15 @@
       "errors": [
         "Tune Break: Not enough Tune (Needs 39.2)."
       ],
-      "warnings": []
+      "warnings": [
+        "Outro: Temporal Bender (Unison): Combo requirement not met: needs Unison.",
+        "Outro: Temporal Bender: Combo requirement not met: blocked by Unison."
+      ]
     },
     "difficulty": {
-      "stars": 1.762,
-      "peak": 1.592,
-      "reactionLoss": 0.01
+      "stars": 1.746,
+      "peak": 1.559,
+      "reactionLoss": 0.012
     }
   }
 }

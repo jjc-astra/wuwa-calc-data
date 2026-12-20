@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "2c6fc04a06dd3ab8",
+  "hash": "ccdd90e370b04741",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 57653.092682926836,
-      "firstLoopDps": 73324.02390438247,
-      "avgLoopDps": 74798.5657370518,
-      "twoMinDps": 69550.75
+      "openerDps": 57657.777777777774,
+      "firstLoopDps": 73578.16733067729,
+      "avgLoopDps": 75255.61752988047,
+      "twoMinDps": 69888.34166666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1469814
+            "dmg": 1472642
           },
           {
             "label": "Cantarella",
-            "dmg": 221124
+            "dmg": 220378
           },
           {
             "label": "Lucilla",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 653738
+              "dmg": 656566
             }
           ],
           "Cantarella": [
@@ -564,7 +564,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 174326
+              "dmg": 173580
             },
             {
               "castType": "Heavy",
@@ -592,20 +592,20 @@
         },
         "fieldTime": {
           "Phrolova": 18.883333333333333,
-          "Lucilla": 7.4,
-          "Cantarella": 7.883333333333334
+          "Lucilla": 7.25,
+          "Cantarella": 8.066666666666666
         },
-        "duration": 34.166666666666664
+        "duration": 34.2
       },
       "firstLoop": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1340330
+            "dmg": 1345231
           },
           {
             "label": "Cantarella",
-            "dmg": 228932
+            "dmg": 230410
           },
           {
             "label": "Lucilla",
@@ -624,7 +624,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 683809
+              "dmg": 688710
             },
             {
               "castType": "Skill",
@@ -638,7 +638,7 @@
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 179260
+              "dmg": 180738
             },
             {
               "castType": "Intro",
@@ -677,9 +677,9 @@
           ]
         },
         "fieldTime": {
-          "Lucilla": 7.05,
-          "Cantarella": 7.833333333333333,
-          "Phrolova": 10.216666666666667
+          "Lucilla": 6.9,
+          "Cantarella": 8.483333333333333,
+          "Phrolova": 9.716666666666667
         },
         "duration": 25.1
       },
@@ -687,11 +687,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1377315
+            "dmg": 1387335
           },
           {
             "label": "Cantarella",
-            "dmg": 228958
+            "dmg": 230410
           },
           {
             "label": "Lucilla",
@@ -710,7 +710,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 701512.3333333334
+              "dmg": 711532.3333333334
             },
             {
               "castType": "Skill",
@@ -724,7 +724,7 @@
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 179286
+              "dmg": 180738
             },
             {
               "castType": "Intro",
@@ -763,9 +763,9 @@
           ]
         },
         "fieldTime": {
-          "Lucilla": 7.05,
-          "Cantarella": 7.833333333333333,
-          "Phrolova": 10.216666666666667
+          "Lucilla": 6.8999999999999995,
+          "Cantarella": 8.483333333333333,
+          "Phrolova": 9.716666666666667
         },
         "duration": 25.099999999999998
       },
@@ -773,11 +773,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 6009126
+            "dmg": 6044111
           },
           {
             "label": "Cantarella",
-            "dmg": 973404
+            "dmg": 978930
           },
           {
             "label": "Lucilla",
@@ -804,7 +804,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 3165642
+              "dmg": 3200627
             }
           ],
           "Cantarella": [
@@ -822,11 +822,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 739603
+              "dmg": 742643
             },
             {
               "castType": "Heavy",
-              "dmg": 22088
+              "dmg": 24574
             }
           ],
           "Lucilla": [
@@ -849,9 +849,9 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 49.53333333333333,
-          "Lucilla": 35.6,
-          "Cantarella": 34.86666666666667
+          "Phrolova": 48.03333333333333,
+          "Lucilla": 34.85,
+          "Cantarella": 37.11666666666667
         },
         "duration": 120
       }
@@ -866,9 +866,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.485,
-      "peak": 1.459,
-      "reactionLoss": 0.011
+      "stars": 1.61,
+      "peak": 1.649,
+      "reactionLoss": 0.018
     }
   }
 }

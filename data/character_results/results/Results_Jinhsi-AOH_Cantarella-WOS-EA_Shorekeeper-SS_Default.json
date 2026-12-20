@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "3e0a109670135916",
+  "hash": "137fbde0c059edd6",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 41163.789893617024,
-      "firstLoopDps": 45333.54755784062,
-      "avgLoopDps": 45205.5912596401,
-      "twoMinDps": 42154.941666666666
+      "openerDps": 42836.9450101833,
+      "firstLoopDps": 47934.17209908735,
+      "avgLoopDps": 47337.627118644064,
+      "twoMinDps": 43860.225
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 658408
+            "dmg": 676972
           },
           {
             "label": "Cantarella",
-            "dmg": 298259
+            "dmg": 299464
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12484
+            "dmg": 12523
           },
           {
             "label": "TuneBreak",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 524017
+              "dmg": 543051
             },
             {
               "castType": "Liberation",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14205
+              "dmg": 13735
             }
           ],
           "Cantarella": [
@@ -556,7 +556,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 247216
+              "dmg": 248421
             },
             {
               "castType": "Skill",
@@ -574,7 +574,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6353
+              "dmg": 6392
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             },
             {
               "castType": "Heavy",
@@ -583,33 +587,29 @@
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Jinhsi": 12.083333333333334,
-          "Cantarella": 7.65
+          "Shorekeeper": 5.183333333333334,
+          "Jinhsi": 11.383333333333333,
+          "Cantarella": 7.983333333333333
         },
-        "duration": 25.066666666666666
+        "duration": 24.55
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 768664
+            "dmg": 817787
           },
           {
             "label": "Cantarella",
-            "dmg": 310637
+            "dmg": 311370
           },
           {
             "label": "Shorekeeper",
-            "dmg": 33661
+            "dmg": 33672
           },
           {
             "label": "TuneBreak",
@@ -620,7 +620,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 618857
+              "dmg": 668015
             },
             {
               "castType": "Intro",
@@ -632,13 +632,13 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14423
+              "dmg": 14388
             }
           ],
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 258962
+              "dmg": 259145
             },
             {
               "castType": "Intro",
@@ -646,7 +646,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 20121
+              "dmg": 20671
             },
             {
               "castType": "Echo",
@@ -664,15 +664,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5613
-            },
-            {
-              "castType": "Skill",
-              "dmg": 1465
+              "dmg": 5624
             },
             {
               "castType": "Echo",
               "dmg": 4113
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1465
             },
             {
               "castType": "Heavy",
@@ -681,25 +681,25 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.266666666666667,
-          "Jinhsi": 13.066666666666666,
-          "Cantarella": 7.6
+          "Shorekeeper": 5.883333333333334,
+          "Jinhsi": 11.75,
+          "Cantarella": 7.933333333333334
         },
-        "duration": 25.933333333333334
+        "duration": 25.566666666666666
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 765445.6666666666
+            "dmg": 802541.6666666666
           },
           {
             "label": "Cantarella",
-            "dmg": 310537
+            "dmg": 311370
           },
           {
             "label": "Shorekeeper",
-            "dmg": 33661
+            "dmg": 33665.666666666664
           },
           {
             "label": "TuneBreak",
@@ -710,7 +710,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 615638.6666666666
+              "dmg": 652769.6666666666
             },
             {
               "castType": "Intro",
@@ -722,13 +722,13 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14423
+              "dmg": 14388
             }
           ],
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 258862
+              "dmg": 259145
             },
             {
               "castType": "Intro",
@@ -736,7 +736,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 20121
+              "dmg": 20671
             },
             {
               "castType": "Echo",
@@ -754,15 +754,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5613
-            },
-            {
-              "castType": "Skill",
-              "dmg": 1465
+              "dmg": 5617.666666666667
             },
             {
               "castType": "Echo",
               "dmg": 4113
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1465
             },
             {
               "castType": "Heavy",
@@ -771,25 +771,25 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.811111111111111,
-          "Jinhsi": 13.522222222222224,
-          "Cantarella": 7.6000000000000005
+          "Shorekeeper": 5.316666666666666,
+          "Jinhsi": 12.316666666666668,
+          "Cantarella": 7.933333333333334
         },
-        "duration": 25.933333333333334
+        "duration": 25.566666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3327326
+            "dmg": 3468898
           },
           {
             "label": "Cantarella",
-            "dmg": 1333387
+            "dmg": 1396404
           },
           {
             "label": "Shorekeeper",
-            "dmg": 147128
+            "dmg": 147173
           },
           {
             "label": "TuneBreak",
@@ -804,7 +804,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2609947
+              "dmg": 2752129
             },
             {
               "castType": "Liberation",
@@ -812,7 +812,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 71897
+              "dmg": 71287
             }
           ],
           "Cantarella": [
@@ -822,11 +822,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1075644
+              "dmg": 1136461
             },
             {
               "castType": "Skill",
-              "dmg": 100605
+              "dmg": 102805
             },
             {
               "castType": "Echo",
@@ -840,7 +840,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 28805
+              "dmg": 28850
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Heavy",
@@ -851,19 +855,15 @@
               "dmg": 7015
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 24.35,
-          "Jinhsi": 60.65,
-          "Cantarella": 35
+          "Shorekeeper": 25.816666666666666,
+          "Jinhsi": 55.53333333333333,
+          "Cantarella": 38.65
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.754,
-      "peak": 1.605,
-      "reactionLoss": 0
+      "stars": 1.737,
+      "peak": 1.543,
+      "reactionLoss": 0.018
     }
   }
 }

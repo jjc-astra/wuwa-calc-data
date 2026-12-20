@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 70086.61107802263,
-      "firstLoopDps": 81592.13426219126,
-      "avgLoopDps": 84712.18743251998,
-      "twoMinDps": 75384.80833333333
+      "openerDps": 73068.05951642901,
+      "firstLoopDps": 83931.86640471513,
+      "avgLoopDps": 84948.53962017027,
+      "twoMinDps": 76722.05
     },
     "contribution": {
       "opener": {
@@ -519,11 +519,11 @@
           },
           {
             "label": "Phrolova",
-            "dmg": 474652
+            "dmg": 474296
           },
           {
             "label": "Chisa",
-            "dmg": 196039
+            "dmg": 199451
           },
           {
             "label": "TuneBreak",
@@ -552,25 +552,25 @@
           "Phrolova": [
             {
               "castType": "Intro",
-              "dmg": 10556
+              "dmg": 10489
             },
             {
               "castType": "Basic",
-              "dmg": 32469
+              "dmg": 32450
             },
             {
               "castType": "Skill",
-              "dmg": 223618
+              "dmg": 223460
             },
             {
               "castType": "Echo",
-              "dmg": 208009
+              "dmg": 207897
             }
           ],
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12154
+              "dmg": 12178
             },
             {
               "castType": "Skill",
@@ -578,7 +578,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 173339
+              "dmg": 176727
             },
             {
               "castType": "Echo",
@@ -587,11 +587,11 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.5,
-          "Chisa": 9.583333333333334,
+          "Yangyang Xuanling": 10.483333333333333,
+          "Chisa": 8.5,
           "Phrolova": 7.9
         },
-        "duration": 27.983333333333334
+        "duration": 26.883333333333333
       },
       "firstLoop": {
         "team": [
@@ -601,11 +601,11 @@
           },
           {
             "label": "Phrolova",
-            "dmg": 625110
+            "dmg": 612097
           },
           {
             "label": "Chisa",
-            "dmg": 206635
+            "dmg": 208481
           },
           {
             "label": "TuneBreak",
@@ -638,7 +638,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 287066
+              "dmg": 274053
             },
             {
               "castType": "Skill",
@@ -652,11 +652,11 @@
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 5985
+              "dmg": 4987
             },
             {
               "castType": "Skill",
-              "dmg": 10636
+              "dmg": 10262
             },
             {
               "castType": "Basic",
@@ -664,7 +664,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 177190
+              "dmg": 180408
             },
             {
               "castType": "Echo",
@@ -673,25 +673,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 7.9,
+          "Chisa": 7.05,
           "Phrolova": 8.116666666666667,
-          "Yangyang Xuanling": 10.3
+          "Yangyang Xuanling": 10.283333333333333
         },
-        "duration": 26.316666666666666
+        "duration": 25.45
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1241976.6666666667
+            "dmg": 1242390
           },
           {
             "label": "Phrolova",
-            "dmg": 658615
+            "dmg": 637826
           },
           {
             "label": "Chisa",
-            "dmg": 205766.66666666666
+            "dmg": 208626.33333333334
           },
           {
             "label": "TuneBreak",
@@ -702,7 +702,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Outro",
-              "dmg": 28495.666666666668
+              "dmg": 28909
             },
             {
               "castType": "Basic",
@@ -724,25 +724,25 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 284113
+              "dmg": 269543.6666666667
             },
             {
               "castType": "Skill",
-              "dmg": 339049.6666666667
+              "dmg": 333013
             },
             {
               "castType": "Basic",
-              "dmg": 35452.333333333336
+              "dmg": 35269.333333333336
             }
           ],
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 5251.333333333333
+              "dmg": 4987
             },
             {
               "castType": "Skill",
-              "dmg": 10605.333333333334
+              "dmg": 10511.333333333334
             },
             {
               "castType": "Basic",
@@ -750,7 +750,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 177190
+              "dmg": 180408
             },
             {
               "castType": "Echo",
@@ -759,25 +759,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 7.311111111111111,
+          "Chisa": 7.05,
           "Phrolova": 8.116666666666667,
-          "Yangyang Xuanling": 10.299999999999999
+          "Yangyang Xuanling": 10.283333333333333
         },
-        "duration": 25.727777777777778
+        "duration": 25.45
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 4975002
+            "dmg": 4990791
           },
           {
             "label": "Phrolova",
-            "dmg": 2759963
+            "dmg": 2889434
           },
           {
             "label": "Chisa",
-            "dmg": 1018820
+            "dmg": 1034029
           },
           {
             "label": "TuneBreak",
@@ -792,7 +792,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 110479
+              "dmg": 125028
             },
             {
               "castType": "Intro",
@@ -804,39 +804,39 @@
             },
             {
               "castType": "Outro",
-              "dmg": 114396
+              "dmg": 115636
             }
           ],
           "Phrolova": [
             {
               "castType": "Intro",
-              "dmg": 10556
+              "dmg": 10489
             },
             {
               "castType": "Basic",
-              "dmg": 176169
+              "dmg": 175370
             },
             {
               "castType": "Skill",
-              "dmg": 1408465
+              "dmg": 1616193
             },
             {
               "castType": "Echo",
-              "dmg": 1164773
+              "dmg": 1087382
             }
           ],
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 48642
+              "dmg": 48666
             },
             {
               "castType": "Skill",
-              "dmg": 49516
+              "dmg": 49234
             },
             {
               "castType": "Liberation",
-              "dmg": 882099
+              "dmg": 898359
             },
             {
               "castType": "Echo",
@@ -844,14 +844,14 @@
             },
             {
               "castType": "Intro",
-              "dmg": 20741
+              "dmg": 19948
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 41.766666666666666,
-          "Chisa": 38.53333333333333,
-          "Phrolova": 39.7
+          "Yangyang Xuanling": 43.333333333333336,
+          "Chisa": 36.7,
+          "Phrolova": 39.96666666666667
         },
         "duration": 120
       }
@@ -863,9 +863,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.858,
-      "peak": 1.83,
-      "reactionLoss": 0.004
+      "stars": 1.947,
+      "peak": 1.857,
+      "reactionLoss": 0.015
     }
   }
 }

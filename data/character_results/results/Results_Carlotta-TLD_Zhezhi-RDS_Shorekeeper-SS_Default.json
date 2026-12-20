@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "4225205517044315",
+  "hash": "916956162166c946",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 52651.02119460501,
-      "firstLoopDps": 58374.8,
-      "avgLoopDps": 58374.8,
-      "twoMinDps": 54868.475
+      "openerDps": 53024.79245283019,
+      "firstLoopDps": 58684.16,
+      "avgLoopDps": 58684.16,
+      "twoMinDps": 55117.14166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1071189
+            "dmg": 1105397
           },
           {
             "label": "Zhezhi",
-            "dmg": 213537
+            "dmg": 218192
           },
           {
             "label": "Shorekeeper",
@@ -543,6 +543,10 @@
             {
               "castType": "Basic",
               "dmg": 9178
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34208
             }
           ],
           "Zhezhi": [
@@ -552,7 +556,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 160620
+              "dmg": 166371
             },
             {
               "castType": "Skill",
@@ -564,7 +568,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14890
+              "dmg": 13794
             }
           ],
           "Shorekeeper": [
@@ -573,35 +577,35 @@
               "dmg": 6392
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Carlotta": 13.633333333333333,
-          "Shorekeeper": 5.333333333333333,
+          "Carlotta": 14.333333333333334,
+          "Shorekeeper": 5.183333333333334,
           "Zhezhi": 6.983333333333333
         },
-        "duration": 25.95
+        "duration": 26.5
       },
       "firstLoop": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1105050
+            "dmg": 1112966
           },
           {
             "label": "Zhezhi",
-            "dmg": 258638
+            "dmg": 258456
           },
           {
             "label": "Shorekeeper",
@@ -616,11 +620,7 @@
           "Carlotta": [
             {
               "castType": "Outro",
-              "dmg": 49846
-            },
-            {
-              "castType": "Echo",
-              "dmg": 24510
+              "dmg": 48064
             },
             {
               "castType": "Intro",
@@ -633,12 +633,16 @@
             {
               "castType": "Basic",
               "dmg": 9178
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34208
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 203278
+              "dmg": 204192
             },
             {
               "castType": "Intro",
@@ -654,7 +658,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14890
+              "dmg": 13794
             }
           ],
           "Shorekeeper": [
@@ -667,23 +671,23 @@
               "dmg": 5161
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Skill",
               "dmg": 1330
             },
             {
               "castType": "Heavy",
               "dmg": 805
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4113
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.35,
+          "Shorekeeper": 4.65,
           "Zhezhi": 6.983333333333333,
-          "Carlotta": 12.666666666666666
+          "Carlotta": 13.366666666666667
         },
         "duration": 25
       },
@@ -691,11 +695,11 @@
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1105050
+            "dmg": 1112966
           },
           {
             "label": "Zhezhi",
-            "dmg": 258638
+            "dmg": 258456
           },
           {
             "label": "Shorekeeper",
@@ -710,11 +714,7 @@
           "Carlotta": [
             {
               "castType": "Outro",
-              "dmg": 49846
-            },
-            {
-              "castType": "Echo",
-              "dmg": 24510
+              "dmg": 48064
             },
             {
               "castType": "Intro",
@@ -727,12 +727,16 @@
             {
               "castType": "Basic",
               "dmg": 9178
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34208
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 203278
+              "dmg": 204192
             },
             {
               "castType": "Intro",
@@ -748,7 +752,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14890
+              "dmg": 13794
             }
           ],
           "Shorekeeper": [
@@ -761,23 +765,23 @@
               "dmg": 5161
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Skill",
               "dmg": 1330
             },
             {
               "castType": "Heavy",
               "dmg": 805
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4113
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.3500000000000005,
+          "Shorekeeper": 4.6499999999999995,
           "Zhezhi": 6.983333333333333,
-          "Carlotta": 12.666666666666666
+          "Carlotta": 13.366666666666667
         },
         "duration": 25
       },
@@ -785,11 +789,11 @@
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 4907634
+            "dmg": 4939298
           },
           {
             "label": "Zhezhi",
-            "dmg": 1212287
+            "dmg": 1210463
           },
           {
             "label": "Shorekeeper",
@@ -815,12 +819,12 @@
               "dmg": 45890
             },
             {
-              "castType": "Outro",
-              "dmg": 199384
+              "castType": "Echo",
+              "dmg": 136832
             },
             {
-              "castType": "Echo",
-              "dmg": 98040
+              "castType": "Outro",
+              "dmg": 192256
             }
           ],
           "Zhezhi": [
@@ -830,7 +834,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 937930
+              "dmg": 941586
             },
             {
               "castType": "Skill",
@@ -842,13 +846,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 74450
+              "dmg": 68970
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
               "dmg": 27036
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Heavy",
@@ -859,18 +867,14 @@
               "dmg": 6475
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Carlotta": 58.35,
-          "Shorekeeper": 26.733333333333334,
+          "Carlotta": 61.3,
+          "Shorekeeper": 23.783333333333335,
           "Zhezhi": 34.916666666666664
         },
         "duration": 120
@@ -885,9 +889,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.611,
-      "peak": 1.604,
-      "reactionLoss": 0.007
+      "stars": 1.757,
+      "peak": 1.616,
+      "reactionLoss": 0.029
     }
   }
 }

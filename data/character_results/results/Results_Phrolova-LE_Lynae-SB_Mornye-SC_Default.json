@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "c4e1e44026d84f37",
+  "hash": "d493631f8c01d297",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 54785.92300098717,
-      "firstLoopDps": 73412.390438247,
-      "avgLoopDps": 73970.95617529881,
-      "twoMinDps": 66861.00833333333
+      "openerDps": 54444.01776900296,
+      "firstLoopDps": 73843.42629482072,
+      "avgLoopDps": 74399.84063745021,
+      "twoMinDps": 67024.21666666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1264432
+            "dmg": 1254208
           },
           {
             "label": "Lynae",
-            "dmg": 353594
+            "dmg": 353626
           },
           {
             "label": "Mornye",
-            "dmg": 71448
+            "dmg": 70095
           },
           {
             "label": "TuneBreak",
@@ -542,10 +542,14 @@
             },
             {
               "castType": "Echo",
-              "dmg": 368944
+              "dmg": 358720
             }
           ],
           "Lynae": [
+            {
+              "castType": "Echo",
+              "dmg": 14470
+            },
             {
               "castType": "Intro",
               "dmg": 11739
@@ -559,16 +563,12 @@
               "dmg": 14737
             },
             {
-              "castType": "Echo",
-              "dmg": 14470
-            },
-            {
               "castType": "Basic",
               "dmg": 150397
             },
             {
               "castType": "Outro",
-              "dmg": 5450
+              "dmg": 5482
             },
             {
               "castType": "TuneRupture",
@@ -598,7 +598,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4165
+              "dmg": 2812
             },
             {
               "castType": "TuneRupture",
@@ -607,9 +607,9 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 21.9,
-          "Mornye": 5.183333333333334,
-          "Lynae": 6.683333333333334
+          "Phrolova": 21.15,
+          "Mornye": 6.033333333333333,
+          "Lynae": 6.583333333333333
         },
         "duration": 33.766666666666666
       },
@@ -617,11 +617,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1227752
+            "dmg": 1237895
           },
           {
             "label": "Lynae",
-            "dmg": 394348
+            "dmg": 395024
           },
           {
             "label": "Mornye",
@@ -636,11 +636,11 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 483418
+              "dmg": 491245
             },
             {
               "castType": "Skill",
-              "dmg": 683484
+              "dmg": 685800
             },
             {
               "castType": "Basic",
@@ -648,6 +648,10 @@
             }
           ],
           "Lynae": [
+            {
+              "castType": "Echo",
+              "dmg": 19370
+            },
             {
               "castType": "Intro",
               "dmg": 15910
@@ -661,16 +665,12 @@
               "dmg": 19728
             },
             {
-              "castType": "Echo",
-              "dmg": 18758
-            },
-            {
               "castType": "Basic",
               "dmg": 161176
             },
             {
               "castType": "Outro",
-              "dmg": 6305
+              "dmg": 6369
             },
             {
               "castType": "TuneRupture",
@@ -709,9 +709,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 6.683333333333334,
-          "Phrolova": 13.233333333333333
+          "Mornye": 6.033333333333333,
+          "Lynae": 6.583333333333333,
+          "Phrolova": 12.483333333333333
         },
         "duration": 25.1
       },
@@ -719,11 +719,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1271478
+            "dmg": 1281975
           },
           {
             "label": "Lynae",
-            "dmg": 378289.3333333333
+            "dmg": 378557.3333333333
           },
           {
             "label": "Mornye",
@@ -738,11 +738,11 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 465179.3333333333
+              "dmg": 472764.3333333333
             },
             {
               "castType": "Skill",
-              "dmg": 743837.3333333334
+              "dmg": 746749.3333333334
             },
             {
               "castType": "Basic",
@@ -750,6 +750,10 @@
             }
           ],
           "Lynae": [
+            {
+              "castType": "Echo",
+              "dmg": 17330
+            },
             {
               "castType": "Intro",
               "dmg": 14236.666666666666
@@ -763,16 +767,12 @@
               "dmg": 17648
             },
             {
-              "castType": "Echo",
-              "dmg": 17126
-            },
-            {
               "castType": "Basic",
               "dmg": 157029.33333333334
             },
             {
               "castType": "Outro",
-              "dmg": 6305
+              "dmg": 6369
             },
             {
               "castType": "TuneRupture",
@@ -811,9 +811,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 6.683333333333334,
-          "Phrolova": 13.233333333333334
+          "Mornye": 6.033333333333334,
+          "Lynae": 6.583333333333333,
+          "Phrolova": 12.483333333333334
         },
         "duration": 25.099999999999998
       },
@@ -821,15 +821,15 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 5432320
+            "dmg": 5460103
           },
           {
             "label": "Lynae",
-            "dmg": 1647332
+            "dmg": 1640487
           },
           {
             "label": "Mornye",
-            "dmg": 508681
+            "dmg": 507328
           },
           {
             "label": "TuneBreak",
@@ -844,14 +844,18 @@
             },
             {
               "castType": "Skill",
-              "dmg": 3013087
+              "dmg": 3021823
             },
             {
               "castType": "Echo",
-              "dmg": 2117936
+              "dmg": 2136983
             }
           ],
           "Lynae": [
+            {
+              "castType": "Echo",
+              "dmg": 82770
+            },
             {
               "castType": "Intro",
               "dmg": 67849
@@ -865,16 +869,12 @@
               "dmg": 84289
             },
             {
-              "castType": "Echo",
-              "dmg": 82158
-            },
-            {
               "castType": "Basic",
-              "dmg": 681887
+              "dmg": 674206
             },
             {
               "castType": "Outro",
-              "dmg": 24365
+              "dmg": 24589
             },
             {
               "castType": "TuneRupture",
@@ -904,7 +904,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 24503
+              "dmg": 23150
             },
             {
               "castType": "TuneRupture",
@@ -913,9 +913,9 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 61.6,
-          "Mornye": 25.916666666666668,
-          "Lynae": 32.483333333333334
+          "Phrolova": 58.6,
+          "Mornye": 30.166666666666668,
+          "Lynae": 31.233333333333334
         },
         "duration": 120
       }
@@ -929,8 +929,8 @@
       ]
     },
     "difficulty": {
-      "stars": 1.406,
-      "peak": 1.422,
+      "stars": 1.442,
+      "peak": 1.484,
       "reactionLoss": 0
     }
   }

@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 53663.30166270784,
-      "firstLoopDps": 62517.83783783784,
-      "avgLoopDps": 62517.83783783784,
-      "twoMinDps": 59654.65
+      "openerDps": 58095.1867219917,
+      "firstLoopDps": 63200.46762589928,
+      "avgLoopDps": 63200.46762589928,
+      "twoMinDps": 60391.416666666664
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 846074
+            "dmg": 908004
           },
           {
             "label": "Brant",
@@ -524,6 +524,10 @@
           {
             "label": "Lupa",
             "dmg": 208530
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -538,7 +542,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 518690
+              "dmg": 580620
             },
             {
               "castType": "Basic",
@@ -587,17 +591,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 6.65,
+          "Lupa": 6.7,
           "Brant": 8.9,
           "Galbrena": 12.516666666666667
         },
-        "duration": 28.066666666666666
+        "duration": 28.116666666666667
       },
       "firstLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 956524
+            "dmg": 978627
           },
           {
             "label": "Brant",
@@ -619,16 +623,16 @@
               "dmg": 70623
             },
             {
-              "castType": "Echo",
-              "dmg": 558517
-            },
-            {
               "castType": "Intro",
               "dmg": 7078
             },
             {
               "castType": "Heavy",
               "dmg": 318701
+            },
+            {
+              "castType": "Echo",
+              "dmg": 580620
             },
             {
               "castType": "Basic",
@@ -677,17 +681,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 6.333333333333333,
+          "Lupa": 6.383333333333334,
           "Brant": 8.9,
           "Galbrena": 12.516666666666667
         },
-        "duration": 27.75
+        "duration": 27.8
       },
       "avgLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 956524
+            "dmg": 978627
           },
           {
             "label": "Brant",
@@ -709,16 +713,16 @@
               "dmg": 70623
             },
             {
-              "castType": "Echo",
-              "dmg": 558517
-            },
-            {
               "castType": "Intro",
               "dmg": 7078
             },
             {
               "castType": "Heavy",
               "dmg": 318701
+            },
+            {
+              "castType": "Echo",
+              "dmg": 580620
             },
             {
               "castType": "Basic",
@@ -767,17 +771,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 6.333333333333333,
+          "Lupa": 6.383333333333333,
           "Brant": 8.9,
           "Galbrena": 12.516666666666666
         },
-        "duration": 27.75
+        "duration": 27.8
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 3826096
+            "dmg": 3914508
           },
           {
             "label": "Brant",
@@ -804,7 +808,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2234068
+              "dmg": 2322480
             },
             {
               "castType": "Basic",
@@ -857,8 +861,8 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 31.983333333333334,
-          "Brant": 37.95,
+          "Lupa": 32.233333333333334,
+          "Brant": 37.7,
           "Galbrena": 50.06666666666667
         },
         "duration": 120
@@ -869,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.5,
-      "peak": 2.152,
-      "reactionLoss": 0.012
+      "stars": 2.396,
+      "peak": 2.122,
+      "reactionLoss": 0.013
     }
   }
 }

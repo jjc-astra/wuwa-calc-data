@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 59621.42084942085,
-      "firstLoopDps": 42730.90545938748,
-      "avgLoopDps": 46553.37627721013,
-      "twoMinDps": 44387.11666666667
+      "openerDps": 60469.80422866092,
+      "firstLoopDps": 48430.82556591211,
+      "avgLoopDps": 48474.54908929365,
+      "twoMinDps": 44618.175
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 10426
+            "dmg": 10596
           },
           {
             "label": "TuneBreak",
@@ -582,11 +582,11 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 3496
+              "dmg": 3645
             },
             {
               "castType": "Liberation",
-              "dmg": 4290
+              "dmg": 4311
             },
             {
               "castType": "Echo",
@@ -595,25 +595,29 @@
           ]
         },
         "fieldTime": {
-          "Lucy": 13.016666666666667,
-          "Verina": 3.183333333333333,
-          "Mortefi": 5.383333333333334
+          "Lucy": 13.166666666666666,
+          "Verina": 2.8833333333333333,
+          "Mortefi": 5.233333333333333
         },
-        "duration": 21.583333333333332
+        "duration": 21.283333333333335
       },
       "firstLoop": {
         "team": [
           {
             "label": "Lucy",
-            "dmg": 878551
+            "dmg": 942070
           },
           {
             "label": "Mortefi",
-            "dmg": 179934
+            "dmg": 184953
           },
           {
             "label": "Verina",
-            "dmg": 11212
+            "dmg": 11057
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 74305
           }
         ],
         "units": {
@@ -640,13 +644,13 @@
             },
             {
               "castType": "TuneHack",
-              "dmg": 42346
+              "dmg": 105865
             }
           ],
           "Mortefi": [
             {
               "castType": "Liberation",
-              "dmg": 105390
+              "dmg": 110409
             },
             {
               "castType": "Intro",
@@ -676,7 +680,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 2187
+              "dmg": 2032
             },
             {
               "castType": "Echo",
@@ -686,8 +690,8 @@
         },
         "fieldTime": {
           "Verina": 7.8,
-          "Mortefi": 5.383333333333334,
-          "Lucy": 11.85
+          "Mortefi": 5.233333333333333,
+          "Lucy": 12
         },
         "duration": 25.033333333333335
       },
@@ -695,19 +699,19 @@
         "team": [
           {
             "label": "Lucy",
-            "dmg": 920897
+            "dmg": 942070
           },
           {
             "label": "Mortefi",
-            "dmg": 182706
+            "dmg": 184970.33333333334
           },
           {
             "label": "Verina",
-            "dmg": 11212
+            "dmg": 11057
           },
           {
             "label": "TuneBreak",
-            "dmg": 49536.666666666664
+            "dmg": 74305
           }
         ],
         "units": {
@@ -734,13 +738,13 @@
             },
             {
               "castType": "TuneHack",
-              "dmg": 84692
+              "dmg": 105865
             }
           ],
           "Mortefi": [
             {
               "castType": "Liberation",
-              "dmg": 108162
+              "dmg": 110426.33333333333
             },
             {
               "castType": "Intro",
@@ -770,7 +774,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 2187
+              "dmg": 2032
             },
             {
               "castType": "Echo",
@@ -780,8 +784,8 @@
         },
         "fieldTime": {
           "Verina": 7.777777777777778,
-          "Mortefi": 5.383333333333333,
-          "Lucy": 11.85
+          "Mortefi": 5.233333333333333,
+          "Lucy": 12
         },
         "duration": 25.01111111111111
       },
@@ -789,15 +793,15 @@
         "team": [
           {
             "label": "Lucy",
-            "dmg": 4082635
+            "dmg": 4103182
           },
           {
             "label": "Mortefi",
-            "dmg": 891325
+            "dmg": 898955
           },
           {
             "label": "Verina",
-            "dmg": 55274
+            "dmg": 54824
           },
           {
             "label": "TuneBreak",
@@ -808,7 +812,7 @@
           "Lucy": [
             {
               "castType": "Heavy",
-              "dmg": 3160734
+              "dmg": 3181281
             },
             {
               "castType": "TuneHack",
@@ -842,7 +846,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 519460
+              "dmg": 527090
             },
             {
               "castType": "Basic",
@@ -856,11 +860,11 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 12244
+              "dmg": 11773
             },
             {
               "castType": "Liberation",
-              "dmg": 23282
+              "dmg": 23303
             },
             {
               "castType": "Echo",
@@ -873,9 +877,9 @@
           ]
         },
         "fieldTime": {
-          "Lucy": 58.8,
-          "Verina": 34.28333333333333,
-          "Mortefi": 26.916666666666668
+          "Lucy": 59.85,
+          "Verina": 33.983333333333334,
+          "Mortefi": 26.166666666666668
         },
         "duration": 120
       }
@@ -883,14 +887,14 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Arboreal Flourish: Verina has 166.4 out of the required 175 Resonance Energy (Needs 13% ER on top of the current 253% ER).",
+        "Arboreal Flourish: Verina has 166.5 out of the required 175 Resonance Energy (Needs 13% ER on top of the current 253% ER).",
         "Locked Thread 2: Combo requirement not met: needs Locked Thread 1, Locked Thread 1 (Hold) or Intro: Outdated Hallucination first, not Pulse Interference."
       ]
     },
     "difficulty": {
-      "stars": 1.462,
-      "peak": 1.324,
-      "reactionLoss": 0
+      "stars": 1.473,
+      "peak": 1.359,
+      "reactionLoss": 0.003
     }
   }
 }

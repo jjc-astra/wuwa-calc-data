@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "eab65e41ff6cfe0f",
+  "hash": "900599894a997de2",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 74141.26679462571,
-      "firstLoopDps": 94816.73306772907,
-      "avgLoopDps": 95236.38778220452,
-      "twoMinDps": 82659.775
+      "openerDps": 73381.38403990025,
+      "firstLoopDps": 95151.8326693227,
+      "avgLoopDps": 95571.48738379814,
+      "twoMinDps": 83102.83333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1391546
+            "dmg": 1421930
           },
           {
             "label": "Lynae",
-            "dmg": 379162
+            "dmg": 379127
           },
           {
             "label": "Mornye",
@@ -533,6 +533,10 @@
         "units": {
           "Hiyuki": [
             {
+              "castType": "Echo",
+              "dmg": 41785
+            },
+            {
               "castType": "Liberation",
               "dmg": 1091910
             },
@@ -545,12 +549,8 @@
               "dmg": 15507
             },
             {
-              "castType": "Echo",
-              "dmg": 41785
-            },
-            {
               "castType": "Skill",
-              "dmg": 93568
+              "dmg": 123952
             }
           ],
           "Lynae": [
@@ -572,7 +572,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6193
+              "dmg": 6158
             },
             {
               "castType": "Echo",
@@ -611,25 +611,25 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.116666666666666,
-          "Lynae": 6.533333333333333,
-          "Hiyuki": 12.4
+          "Mornye": 6.966666666666667,
+          "Lynae": 6.583333333333333,
+          "Hiyuki": 13.183333333333334
         },
-        "duration": 26.05
+        "duration": 26.733333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1791298
+            "dmg": 1796777
           },
           {
             "label": "Lynae",
-            "dmg": 391157
+            "dmg": 394459
           },
           {
             "label": "Mornye",
-            "dmg": 109682
+            "dmg": 109312
           },
           {
             "label": "TuneBreak",
@@ -639,8 +639,8 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Skill",
-              "dmg": 118473
+              "castType": "Echo",
+              "dmg": 41785
             },
             {
               "castType": "Liberation",
@@ -655,8 +655,8 @@
               "dmg": 18781
             },
             {
-              "castType": "Echo",
-              "dmg": 41785
+              "castType": "Skill",
+              "dmg": 123952
             }
           ],
           "Lynae": [
@@ -674,11 +674,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 168114
+              "dmg": 171206
             },
             {
               "castType": "Outro",
-              "dmg": 5843
+              "dmg": 6053
             },
             {
               "castType": "Echo",
@@ -696,11 +696,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 74042
+              "dmg": 73919
             },
             {
               "castType": "Basic",
-              "dmg": 4169
+              "dmg": 3922
             },
             {
               "castType": "Skill",
@@ -721,9 +721,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.516666666666667,
-          "Hiyuki": 12.4
+          "Mornye": 5.033333333333333,
+          "Lynae": 6.883333333333334,
+          "Hiyuki": 13.183333333333334
         },
         "duration": 25.1
       },
@@ -731,15 +731,15 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1801831.3333333333
+            "dmg": 1807310.3333333333
           },
           {
             "label": "Lynae",
-            "dmg": 391157
+            "dmg": 394459
           },
           {
             "label": "Mornye",
-            "dmg": 109682
+            "dmg": 109312
           },
           {
             "label": "TuneBreak",
@@ -749,8 +749,8 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Skill",
-              "dmg": 118473
+              "castType": "Echo",
+              "dmg": 41785
             },
             {
               "castType": "Liberation",
@@ -765,8 +765,8 @@
               "dmg": 18781
             },
             {
-              "castType": "Echo",
-              "dmg": 41785
+              "castType": "Skill",
+              "dmg": 123952
             }
           ],
           "Lynae": [
@@ -784,11 +784,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 168114
+              "dmg": 171206
             },
             {
               "castType": "Outro",
-              "dmg": 5843
+              "dmg": 6053
             },
             {
               "castType": "Echo",
@@ -806,11 +806,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 74042
+              "dmg": 73919
             },
             {
               "castType": "Basic",
-              "dmg": 4169
+              "dmg": 3922
             },
             {
               "castType": "Skill",
@@ -831,9 +831,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.516666666666667,
-          "Hiyuki": 12.4
+          "Mornye": 5.033333333333333,
+          "Lynae": 6.883333333333333,
+          "Hiyuki": 13.183333333333332
         },
         "duration": 25.099999999999998
       },
@@ -841,15 +841,15 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 7240751
+            "dmg": 7282225
           },
           {
             "label": "Lynae",
-            "dmg": 1833259
+            "dmg": 1846432
           },
           {
             "label": "Mornye",
-            "dmg": 494111
+            "dmg": 492631
           },
           {
             "label": "TuneBreak",
@@ -858,6 +858,10 @@
         ],
         "units": {
           "Hiyuki": [
+            {
+              "castType": "Echo",
+              "dmg": 208925
+            },
             {
               "castType": "Liberation",
               "dmg": 5760937
@@ -871,12 +875,8 @@
               "dmg": 90631
             },
             {
-              "castType": "Echo",
-              "dmg": 208925
-            },
-            {
               "castType": "Skill",
-              "dmg": 533782
+              "dmg": 575256
             }
           ],
           "Lynae": [
@@ -894,11 +894,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 838626
+              "dmg": 850994
             },
             {
               "castType": "Outro",
-              "dmg": 29565
+              "dmg": 30370
             },
             {
               "castType": "Echo",
@@ -912,7 +912,7 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 20619
+              "dmg": 19631
             },
             {
               "castType": "Heavy",
@@ -920,7 +920,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 339013
+              "dmg": 338521
             },
             {
               "castType": "Skill",
@@ -941,9 +941,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 27.85,
-          "Lynae": 36.6,
-          "Hiyuki": 55.55
+          "Mornye": 27.1,
+          "Lynae": 34.11666666666667,
+          "Hiyuki": 58.78333333333333
         },
         "duration": 120
       }
@@ -953,9 +953,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.87,
-      "peak": 2.062,
-      "reactionLoss": 0.004
+      "stars": 1.976,
+      "peak": 2.168,
+      "reactionLoss": 0.019
     }
   }
 }

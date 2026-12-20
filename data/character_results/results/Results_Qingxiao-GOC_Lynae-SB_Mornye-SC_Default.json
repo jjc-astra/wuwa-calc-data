@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 70008.0745341615,
-      "firstLoopDps": 97502.24115334207,
-      "avgLoopDps": 102812.30564784053,
-      "twoMinDps": 86504.75833333333
+      "openerDps": 70799.62311557788,
+      "firstLoopDps": 97694.3007222587,
+      "avgLoopDps": 102668.05573988057,
+      "twoMinDps": 86534.975
     },
     "contribution": {
       "opener": {
@@ -603,11 +603,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.266666666666667,
+          "Mornye": 7.116666666666666,
           "Lynae": 6.533333333333333,
-          "Qingxiao": 13.033333333333333
+          "Qingxiao": 12.883333333333333
         },
-        "duration": 26.833333333333332
+        "duration": 26.533333333333335
       },
       "firstLoop": {
         "team": [
@@ -713,11 +713,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.916666666666667,
+          "Mornye": 6.016666666666667,
           "Lynae": 6.533333333333333,
-          "Qingxiao": 12.983333333333333
+          "Qingxiao": 12.833333333333334
         },
-        "duration": 25.433333333333334
+        "duration": 25.383333333333333
       },
       "avgLoop": {
         "team": [
@@ -727,7 +727,7 @@
           },
           {
             "label": "Lynae",
-            "dmg": 354843.6666666667
+            "dmg": 354647.6666666667
           },
           {
             "label": "Mornye",
@@ -792,7 +792,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7624
+              "dmg": 7428
             }
           ],
           "Mornye": [
@@ -823,21 +823,21 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.483333333333333,
-          "Lynae": 6.566666666666666,
-          "Qingxiao": 13.033333333333333
+          "Mornye": 5.333333333333333,
+          "Lynae": 6.8999999999999995,
+          "Qingxiao": 12.883333333333333
         },
-        "duration": 25.083333333333332
+        "duration": 25.116666666666664
       },
       "twoMin": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 7588665
+            "dmg": 7592879
           },
           {
             "label": "Lynae",
-            "dmg": 1705441
+            "dmg": 1704853
           },
           {
             "label": "Mornye",
@@ -860,7 +860,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 104884
+              "dmg": 109098
             },
             {
               "castType": "Heavy",
@@ -902,7 +902,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 36594
+              "dmg": 36006
             }
           ],
           "Mornye": [
@@ -933,9 +933,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 29.633333333333333,
-          "Lynae": 32.766666666666666,
-          "Qingxiao": 57.6
+          "Mornye": 29.133333333333333,
+          "Lynae": 33.766666666666666,
+          "Qingxiao": 57.1
         },
         "duration": 120
       }
@@ -947,9 +947,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.203,
-      "peak": 1.075,
-      "reactionLoss": 0.012
+      "stars": 1.259,
+      "peak": 1.178,
+      "reactionLoss": 0.011
     }
   }
 }

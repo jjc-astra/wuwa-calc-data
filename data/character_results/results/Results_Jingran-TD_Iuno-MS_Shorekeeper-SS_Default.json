@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e693bf2a3697cf9d",
+  "hash": "fea33797748908a1",
   "build": "default",
   "rotationType": "default",
   "author": "アント・クラッシャー",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 88064.33312460865,
-      "firstLoopDps": 94359.09502262443,
-      "avgLoopDps": 94359.09502262445,
-      "twoMinDps": 89687
+      "openerDps": 88668.5516372796,
+      "firstLoopDps": 94988.4655396619,
+      "avgLoopDps": 94988.46553966189,
+      "twoMinDps": 90049.825
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1757167
+            "dmg": 1759949
           },
           {
             "label": "Iuno",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1616868
+              "dmg": 1617250
             },
             {
               "castType": "Basic",
@@ -550,7 +550,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 36697
+              "dmg": 39097
             }
           ],
           "Iuno": [
@@ -577,31 +577,31 @@
               "dmg": 7214
             },
             {
+              "castType": "Echo",
+              "dmg": 3761
+            },
+            {
               "castType": "Heavy",
               "dmg": 1636
             },
             {
               "castType": "Skill",
               "dmg": 1215
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3761
             }
           ]
         },
         "fieldTime": {
           "Shorekeeper": 5.666666666666667,
-          "Iuno": 7.7,
+          "Iuno": 7.55,
           "Jingran": 13.25
         },
-        "duration": 26.616666666666667
+        "duration": 26.466666666666665
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1820405
+            "dmg": 1822384
           },
           {
             "label": "Iuno",
@@ -623,16 +623,12 @@
               "dmg": 59822
             },
             {
-              "castType": "Echo",
-              "dmg": 37583
-            },
-            {
               "castType": "Intro",
               "dmg": 23366
             },
             {
               "castType": "Heavy",
-              "dmg": 1619398
+              "dmg": 1619863
             },
             {
               "castType": "Basic",
@@ -641,6 +637,10 @@
             {
               "castType": "Skill",
               "dmg": 68025
+            },
+            {
+              "castType": "Echo",
+              "dmg": 39097
             }
           ],
           "Iuno": [
@@ -671,12 +671,12 @@
               "dmg": 4715
             },
             {
-              "castType": "Skill",
-              "dmg": 1400
-            },
-            {
               "castType": "Echo",
               "dmg": 4326
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1400
             },
             {
               "castType": "Heavy",
@@ -686,16 +686,16 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.833333333333333,
-          "Iuno": 7.7,
+          "Iuno": 7.55,
           "Jingran": 13.25
         },
-        "duration": 25.783333333333335
+        "duration": 25.633333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1820405
+            "dmg": 1822384
           },
           {
             "label": "Iuno",
@@ -717,16 +717,12 @@
               "dmg": 59822
             },
             {
-              "castType": "Echo",
-              "dmg": 37583
-            },
-            {
               "castType": "Intro",
               "dmg": 23366
             },
             {
               "castType": "Heavy",
-              "dmg": 1619398
+              "dmg": 1619863
             },
             {
               "castType": "Basic",
@@ -735,6 +731,10 @@
             {
               "castType": "Skill",
               "dmg": 68025
+            },
+            {
+              "castType": "Echo",
+              "dmg": 39097
             }
           ],
           "Iuno": [
@@ -765,12 +765,12 @@
               "dmg": 4715
             },
             {
-              "castType": "Skill",
-              "dmg": 1400
-            },
-            {
               "castType": "Echo",
               "dmg": 4326
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1400
             },
             {
               "castType": "Heavy",
@@ -780,16 +780,16 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.833333333333333,
-          "Iuno": 7.7,
+          "Iuno": 7.55,
           "Jingran": 13.25
         },
-        "duration": 25.78333333333333
+        "duration": 25.633333333333336
       },
       "twoMin": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 7725680
+            "dmg": 7769219
           },
           {
             "label": "Iuno",
@@ -812,7 +812,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 6886075
+              "dmg": 6923558
             },
             {
               "castType": "Basic",
@@ -824,7 +824,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 150332
+              "dmg": 156388
             },
             {
               "castType": "Outro",
@@ -855,16 +855,16 @@
               "dmg": 26074
             },
             {
+              "castType": "Echo",
+              "dmg": 21065
+            },
+            {
               "castType": "Heavy",
               "dmg": 5016
             },
             {
               "castType": "Skill",
               "dmg": 6815
-            },
-            {
-              "castType": "Echo",
-              "dmg": 21065
             },
             {
               "castType": "Liberation",
@@ -874,8 +874,8 @@
         },
         "fieldTime": {
           "Shorekeeper": 25,
-          "Iuno": 38.5,
-          "Jingran": 56.5
+          "Iuno": 37.75,
+          "Jingran": 57.25
         },
         "duration": 120
       }
@@ -885,9 +885,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.542,
-      "peak": 1.591,
-      "reactionLoss": 0.027
+      "stars": 1.556,
+      "peak": 1.622,
+      "reactionLoss": 0.029
     }
   }
 }

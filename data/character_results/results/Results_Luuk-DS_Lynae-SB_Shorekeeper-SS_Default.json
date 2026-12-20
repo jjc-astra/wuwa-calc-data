@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "657707fce9d990ad",
+  "hash": "e961b2a32c3cf5b2",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 63683.201581027664,
-      "firstLoopDps": 74473.8,
-      "avgLoopDps": 77112.76,
-      "twoMinDps": 69187.975
+      "openerDps": 63614.564234990314,
+      "firstLoopDps": 74860.08,
+      "avgLoopDps": 77493.44,
+      "twoMinDps": 70253.50833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1239743
+            "dmg": 1270911
           },
           {
             "label": "Lynae",
-            "dmg": 264693
+            "dmg": 264656
           },
           {
             "label": "Shorekeeper",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 9114
+              "dmg": 40282
             },
             {
               "castType": "Intro",
@@ -564,7 +564,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6737
+              "dmg": 6700
             },
             {
               "castType": "Echo",
@@ -577,39 +577,39 @@
               "dmg": 6586
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Luuk": 13.433333333333334,
-          "Shorekeeper": 5.333333333333333,
-          "Lynae": 6.533333333333333
+          "Luuk": 14.05,
+          "Shorekeeper": 5.183333333333334,
+          "Lynae": 6.583333333333333
         },
-        "duration": 25.3
+        "duration": 25.816666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1417362
+            "dmg": 1427027
           },
           {
             "label": "Lynae",
-            "dmg": 305274
+            "dmg": 305316
           },
           {
             "label": "Shorekeeper",
-            "dmg": 45177
+            "dmg": 45127
           },
           {
             "label": "TuneBreak",
@@ -620,11 +620,7 @@
           "Luuk": [
             {
               "castType": "Outro",
-              "dmg": 54807
-            },
-            {
-              "castType": "Skill",
-              "dmg": 21250
+              "dmg": 52808
             },
             {
               "castType": "Intro",
@@ -632,7 +628,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1310771
+              "dmg": 1310753
+            },
+            {
+              "castType": "Skill",
+              "dmg": 32932
             }
           ],
           "Lynae": [
@@ -654,7 +654,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7476
+              "dmg": 7518
             },
             {
               "castType": "Echo",
@@ -668,7 +668,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 7068
+              "dmg": 7018
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5631
             },
             {
               "castType": "Skill",
@@ -677,17 +681,13 @@
             {
               "castType": "Heavy",
               "dmg": 1105
-            },
-            {
-              "castType": "Echo",
-              "dmg": 5631
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.45,
-          "Lynae": 6.633333333333334,
-          "Luuk": 12.916666666666666
+          "Shorekeeper": 5.033333333333333,
+          "Lynae": 6.583333333333333,
+          "Luuk": 13.383333333333333
         },
         "duration": 25
       },
@@ -695,15 +695,15 @@
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1469567
+            "dmg": 1479090.6666666667
           },
           {
             "label": "Lynae",
-            "dmg": 319043
+            "dmg": 319086.3333333333
           },
           {
             "label": "Shorekeeper",
-            "dmg": 45177
+            "dmg": 45127
           },
           {
             "label": "TuneBreak",
@@ -714,11 +714,7 @@
           "Luuk": [
             {
               "castType": "Outro",
-              "dmg": 57909
-            },
-            {
-              "castType": "Skill",
-              "dmg": 22452.333333333332
+              "dmg": 55797
             },
             {
               "castType": "Intro",
@@ -726,7 +722,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1357581.6666666667
+              "dmg": 1357561.6666666667
+            },
+            {
+              "castType": "Skill",
+              "dmg": 34108
             }
           ],
           "Lynae": [
@@ -748,7 +748,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7654.666666666667
+              "dmg": 7698
             },
             {
               "castType": "Echo",
@@ -762,7 +762,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 7068
+              "dmg": 7018
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5631
             },
             {
               "castType": "Skill",
@@ -771,17 +775,13 @@
             {
               "castType": "Heavy",
               "dmg": 1105
-            },
-            {
-              "castType": "Echo",
-              "dmg": 5631
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.45,
-          "Lynae": 6.733333333333333,
-          "Luuk": 12.816666666666668
+          "Shorekeeper": 5.033333333333333,
+          "Lynae": 6.683333333333334,
+          "Luuk": 13.283333333333333
         },
         "duration": 25
       },
@@ -789,15 +789,15 @@
         "team": [
           {
             "label": "Luuk",
-            "dmg": 6087307
+            "dmg": 6215234
           },
           {
             "label": "Lynae",
-            "dmg": 1551665
+            "dmg": 1551802
           },
           {
             "label": "Shorekeeper",
-            "dmg": 193425
+            "dmg": 193225
           },
           {
             "label": "TuneBreak",
@@ -808,11 +808,11 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 5602536
+              "dmg": 5696544
             },
             {
               "castType": "Skill",
-              "dmg": 100126
+              "dmg": 142606
             },
             {
               "castType": "Intro",
@@ -820,7 +820,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 234738
+              "dmg": 226177
             }
           ],
           "Lynae": [
@@ -842,7 +842,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 37357
+              "dmg": 37494
             },
             {
               "castType": "Echo",
@@ -852,7 +852,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 34858
+              "dmg": 34658
+            },
+            {
+              "castType": "Echo",
+              "dmg": 26100
             },
             {
               "castType": "Heavy",
@@ -863,19 +867,15 @@
               "dmg": 8435
             },
             {
-              "castType": "Echo",
-              "dmg": 26100
-            },
-            {
               "castType": "Liberation",
               "dmg": 118212
             }
           ]
         },
         "fieldTime": {
-          "Luuk": 59.2,
-          "Shorekeeper": 27.133333333333333,
-          "Lynae": 33.666666666666664
+          "Luuk": 61.166666666666664,
+          "Shorekeeper": 25.316666666666666,
+          "Lynae": 33.516666666666666
         },
         "duration": 120
       }
@@ -892,9 +892,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.689,
-      "peak": 1.555,
-      "reactionLoss": 0.008
+      "stars": 1.787,
+      "peak": 1.759,
+      "reactionLoss": 0.016
     }
   }
 }

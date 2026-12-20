@@ -505,7 +505,7 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 62711.87620889748,
+      "openerDps": 65749.12280701754,
       "firstLoopDps": 72216.01620526671,
       "avgLoopDps": 71754.29591609015,
       "twoMinDps": 67262.25833333333
@@ -524,6 +524,10 @@
           {
             "label": "Shorekeeper",
             "dmg": 12644
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -561,25 +565,25 @@
               "dmg": 6198
             },
             {
+              "castType": "Echo",
+              "dmg": 3761
+            },
+            {
               "castType": "Heavy",
               "dmg": 1470
             },
             {
               "castType": "Skill",
               "dmg": 1215
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3761
             }
           ]
         },
         "fieldTime": {
           "Galbrena": 14.566666666666666,
-          "Shorekeeper": 5.3,
-          "Qiuyuan": 5.983333333333333
+          "Shorekeeper": 5.2,
+          "Qiuyuan": 5.883333333333334
         },
-        "duration": 25.85
+        "duration": 25.65
       },
       "firstLoop": {
         "team": [
@@ -643,12 +647,12 @@
               "dmg": 3782
             },
             {
-              "castType": "Heavy",
-              "dmg": 875
-            },
-            {
               "castType": "Echo",
               "dmg": 6190
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 875
             },
             {
               "castType": "Skill",
@@ -657,8 +661,8 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.65,
-          "Qiuyuan": 5.983333333333333,
+          "Shorekeeper": 4.75,
+          "Qiuyuan": 5.883333333333334,
           "Galbrena": 14.05
         },
         "duration": 24.683333333333334
@@ -725,12 +729,12 @@
               "dmg": 3782
             },
             {
-              "castType": "Heavy",
-              "dmg": 875
-            },
-            {
               "castType": "Echo",
               "dmg": 6190
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 875
             },
             {
               "castType": "Skill",
@@ -739,8 +743,8 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.861111111111112,
-          "Qiuyuan": 5.983333333333333,
+          "Shorekeeper": 4.961111111111111,
+          "Qiuyuan": 5.883333333333333,
           "Galbrena": 14.049999999999999
         },
         "duration": 24.894444444444446
@@ -803,6 +807,10 @@
               "dmg": 21326
             },
             {
+              "castType": "Echo",
+              "dmg": 28521
+            },
+            {
               "castType": "Heavy",
               "dmg": 4970
             },
@@ -811,19 +819,15 @@
               "dmg": 6995
             },
             {
-              "castType": "Echo",
-              "dmg": 28521
-            },
-            {
               "castType": "Liberation",
               "dmg": 128928
             }
           ]
         },
         "fieldTime": {
-          "Galbrena": 65.23333333333333,
-          "Shorekeeper": 24.85,
-          "Qiuyuan": 29.916666666666668
+          "Galbrena": 65.43333333333334,
+          "Shorekeeper": 25.15,
+          "Qiuyuan": 29.416666666666668
         },
         "duration": 120
       }
@@ -833,8 +837,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.224,
-      "peak": 1.981,
+      "stars": 2.157,
+      "peak": 1.994,
       "reactionLoss": 0.009
     }
   }

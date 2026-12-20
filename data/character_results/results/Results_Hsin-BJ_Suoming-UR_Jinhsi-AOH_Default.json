@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 53594.93372606775,
-      "firstLoopDps": 149057.27002967361,
-      "avgLoopDps": 81346.89311859444,
-      "twoMinDps": 77438.11666666667
+      "openerDps": 54335.175504107545,
+      "firstLoopDps": 153147.25609756098,
+      "avgLoopDps": 82815.75089392133,
+      "twoMinDps": 79440.04166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 453257
+            "dmg": 452650
           },
           {
             "label": "Suoming",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Jinhsi",
-            "dmg": 165094
+            "dmg": 165249
           },
           {
             "label": "TuneBreak",
@@ -541,12 +541,12 @@
               "dmg": 47075
             },
             {
-              "castType": "Liberation",
-              "dmg": 5879
-            },
-            {
               "castType": "Outro",
               "dmg": 5800
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 5272
             }
           ],
           "Suoming": [
@@ -569,12 +569,12 @@
               "dmg": 15491
             },
             {
-              "castType": "Skill",
-              "dmg": 80493
-            },
-            {
               "castType": "Echo",
               "dmg": 8800
+            },
+            {
+              "castType": "Skill",
+              "dmg": 80648
             },
             {
               "castType": "Liberation",
@@ -584,10 +584,10 @@
         },
         "fieldTime": {
           "Jinhsi": 6.2,
-          "Suoming": 10.65,
-          "Hsin": 5.783333333333333
+          "Suoming": 10.483333333333333,
+          "Hsin": 5.633333333333334
         },
-        "duration": 22.633333333333333
+        "duration": 22.316666666666666
       },
       "firstLoop": {
         "team": [
@@ -615,9 +615,9 @@
           "Jinhsi": []
         },
         "fieldTime": {
-          "Hsin": 5.616666666666666
+          "Hsin": 5.466666666666667
         },
-        "duration": 5.616666666666666
+        "duration": 5.466666666666667
       },
       "avgLoop": {
         "team": [
@@ -631,7 +631,7 @@
           },
           {
             "label": "Jinhsi",
-            "dmg": 249595.66666666666
+            "dmg": 250318
           },
           {
             "label": "TuneBreak",
@@ -678,7 +678,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 204881
+              "dmg": 205603.33333333334
             },
             {
               "castType": "Echo",
@@ -691,25 +691,25 @@
           ]
         },
         "fieldTime": {
-          "Hsin": 7.6000000000000005,
-          "Jinhsi": 4.272222222222222,
-          "Suoming": 7.1
+          "Hsin": 7.3999999999999995,
+          "Jinhsi": 4.2555555555555555,
+          "Suoming": 6.988888888888889
         },
-        "duration": 18.97222222222222
+        "duration": 18.644444444444446
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 5271162
+            "dmg": 5308889
           },
           {
             "label": "Suoming",
-            "dmg": 2189437
+            "dmg": 2299024
           },
           {
             "label": "Jinhsi",
-            "dmg": 1558655
+            "dmg": 1651572
           },
           {
             "label": "TuneBreak",
@@ -720,29 +720,29 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 4738544
+              "dmg": 4774953
             },
             {
               "castType": "Basic",
               "dmg": 415236
             },
             {
-              "castType": "Liberation",
-              "dmg": 70982
-            },
-            {
               "castType": "Outro",
               "dmg": 46400
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 72300
             }
           ],
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 1717235
+              "dmg": 1755205
             },
             {
               "castType": "Liberation",
-              "dmg": 366842
+              "dmg": 438459
             },
             {
               "castType": "Echo",
@@ -755,16 +755,16 @@
               "dmg": 15491
             },
             {
-              "castType": "Skill",
-              "dmg": 1290762
-            },
-            {
               "castType": "Echo",
               "dmg": 58412
             },
             {
+              "castType": "Skill",
+              "dmg": 1298683
+            },
+            {
               "castType": "Liberation",
-              "dmg": 145306
+              "dmg": 230302
             },
             {
               "castType": "Intro",
@@ -773,9 +773,9 @@
           ]
         },
         "fieldTime": {
-          "Jinhsi": 31.8,
-          "Suoming": 42.6,
-          "Hsin": 45.6
+          "Jinhsi": 31.733333333333334,
+          "Suoming": 43.4,
+          "Hsin": 44.86666666666667
         },
         "duration": 120
       }
@@ -785,9 +785,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.541,
-      "peak": 1.441,
-      "reactionLoss": 0.026
+      "stars": 1.544,
+      "peak": 1.443,
+      "reactionLoss": 0.038
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "ac0be7765bdc5cdf",
+  "hash": "eaeda1ada5c40a43",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 67505.7897971727,
-      "firstLoopDps": 72596.54901960785,
-      "avgLoopDps": 72596.54901960785,
-      "twoMinDps": 70046.46666666666
+      "openerDps": 68308.05970149253,
+      "firstLoopDps": 73540.30443414957,
+      "avgLoopDps": 73540.30443414957,
+      "twoMinDps": 70536.65833333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1209470
+            "dmg": 1209593
           },
           {
             "label": "Rebecca",
-            "dmg": 545793
+            "dmg": 545794
           },
           {
             "label": "Shorekeeper",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1102297
+              "dmg": 1102420
             },
             {
               "castType": "Basic",
@@ -572,7 +572,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 12399
+              "dmg": 12400
             },
             {
               "castType": "TuneHack",
@@ -585,35 +585,35 @@
               "dmg": 6450
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Rebecca": 8.866666666666667,
-          "Jingran": 12.916666666666666
+          "Shorekeeper": 5.183333333333334,
+          "Rebecca": 8.716666666666667,
+          "Jingran": 12.9
         },
-        "duration": 27.116666666666667
+        "duration": 26.8
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1210167
+            "dmg": 1210955
           },
           {
             "label": "Rebecca",
-            "dmg": 543754
+            "dmg": 543744
           },
           {
             "label": "Shorekeeper",
@@ -640,7 +640,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1043064
+              "dmg": 1043852
             },
             {
               "castType": "Basic",
@@ -670,7 +670,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 12559
+              "dmg": 12549
             },
             {
               "castType": "TuneHack",
@@ -683,6 +683,10 @@
               "dmg": 21585
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Basic",
               "dmg": 6290
             },
@@ -691,31 +695,27 @@
               "dmg": 1630
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 985
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Rebecca": 8,
-          "Jingran": 12.916666666666666
+          "Shorekeeper": 4.433333333333334,
+          "Rebecca": 7.85,
+          "Jingran": 12.9
         },
-        "duration": 25.5
+        "duration": 25.183333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1210167
+            "dmg": 1210955
           },
           {
             "label": "Rebecca",
-            "dmg": 543754
+            "dmg": 543744
           },
           {
             "label": "Shorekeeper",
@@ -742,7 +742,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1043064
+              "dmg": 1043852
             },
             {
               "castType": "Basic",
@@ -772,7 +772,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 12559
+              "dmg": 12549
             },
             {
               "castType": "TuneHack",
@@ -785,6 +785,10 @@
               "dmg": 21585
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Basic",
               "dmg": 6290
             },
@@ -793,31 +797,27 @@
               "dmg": 1630
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 985
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Rebecca": 8,
-          "Jingran": 12.916666666666666
+          "Shorekeeper": 4.433333333333334,
+          "Rebecca": 7.8500000000000005,
+          "Jingran": 12.9
         },
-        "duration": 25.5
+        "duration": 25.183333333333334
       },
       "twoMin": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 5229405
+            "dmg": 5286666
           },
           {
             "label": "Rebecca",
-            "dmg": 2711738
+            "dmg": 2713300
           },
           {
             "label": "Shorekeeper",
@@ -840,7 +840,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 4502478
+              "dmg": 4559739
             },
             {
               "castType": "Basic",
@@ -874,7 +874,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 53564
+              "dmg": 55126
             },
             {
               "castType": "TuneHack",
@@ -887,6 +887,10 @@
               "dmg": 31610
             },
             {
+              "castType": "Echo",
+              "dmg": 20028
+            },
+            {
               "castType": "Heavy",
               "dmg": 5340
             },
@@ -895,19 +899,15 @@
               "dmg": 7675
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 23.666666666666668,
-          "Rebecca": 40.86666666666667,
-          "Jingran": 55.46666666666667
+          "Shorekeeper": 22.916666666666668,
+          "Rebecca": 40.11666666666667,
+          "Jingran": 56.96666666666667
         },
         "duration": 120
       }
@@ -917,9 +917,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.755,
-      "peak": 1.651,
-      "reactionLoss": 0.028
+      "stars": 1.71,
+      "peak": 1.674,
+      "reactionLoss": 0.015
     }
   }
 }

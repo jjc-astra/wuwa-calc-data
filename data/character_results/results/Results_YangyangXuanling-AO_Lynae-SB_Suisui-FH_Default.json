@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "a2c2ce0ed0f7f98c",
+  "hash": "b0332d1fed0f4cac",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 80820.92245989305,
-      "firstLoopDps": 89501.48,
-      "avgLoopDps": 89550.94414893616,
-      "twoMinDps": 78629.08333333333
+      "openerDps": 83887.64404609475,
+      "firstLoopDps": 91662.34592445329,
+      "avgLoopDps": 91862.56138022563,
+      "twoMinDps": 80579.05833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1475546
+            "dmg": 1644356
           },
           {
             "label": "Lynae",
-            "dmg": 395061
+            "dmg": 394991
           },
           {
             "label": "Suisui",
@@ -538,7 +538,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 1378834
+              "dmg": 1547644
             },
             {
               "castType": "Intro",
@@ -572,7 +572,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6624
+              "dmg": 6554
             },
             {
               "castType": "Echo",
@@ -599,21 +599,21 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.25,
+          "Yangyang Xuanling": 11.3,
           "Suisui": 8.15,
-          "Lynae": 6.533333333333333
+          "Lynae": 6.583333333333333
         },
-        "duration": 24.933333333333334
+        "duration": 26.033333333333335
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1646361
+            "dmg": 1714168
           },
           {
             "label": "Lynae",
-            "dmg": 419394
+            "dmg": 419358
           },
           {
             "label": "Suisui",
@@ -635,10 +635,6 @@
               "dmg": 37534
             },
             {
-              "castType": "Heavy",
-              "dmg": 1480944
-            },
-            {
               "castType": "Intro",
               "dmg": 15412
             },
@@ -649,108 +645,10 @@
             {
               "castType": "Echo",
               "dmg": 37562
-            }
-          ],
-          "Lynae": [
-            {
-              "castType": "Intro",
-              "dmg": 16010
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 62310
-            },
-            {
-              "castType": "Skill",
-              "dmg": 19847
-            },
-            {
-              "castType": "Basic",
-              "dmg": 183180
-            },
-            {
-              "castType": "Outro",
-              "dmg": 6696
-            },
-            {
-              "castType": "Echo",
-              "dmg": 17320
-            },
-            {
-              "castType": "TuneRupture",
-              "dmg": 114031
-            }
-          ],
-          "Suisui": [
-            {
-              "castType": "Intro",
-              "dmg": 55167
-            },
-            {
-              "castType": "Skill",
-              "dmg": 2752
-            },
-            {
-              "castType": "Basic",
-              "dmg": 10807
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4576
-            }
-          ]
-        },
-        "fieldTime": {
-          "Suisui": 8.416666666666666,
-          "Lynae": 6.633333333333334,
-          "Yangyang Xuanling": 9.95
-        },
-        "duration": 25
-      },
-      "avgLoop": {
-        "team": [
-          {
-            "label": "Yangyang Xuanling",
-            "dmg": 1651308.6666666667
-          },
-          {
-            "label": "Lynae",
-            "dmg": 419346
-          },
-          {
-            "label": "Suisui",
-            "dmg": 73302
-          },
-          {
-            "label": "System",
-            "dmg": 10245
-          },
-          {
-            "label": "TuneBreak",
-            "dmg": 90542
-          }
-        ],
-        "units": {
-          "Yangyang Xuanling": [
-            {
-              "castType": "Outro",
-              "dmg": 37534
             },
             {
               "castType": "Heavy",
-              "dmg": 1485891.6666666667
-            },
-            {
-              "castType": "Intro",
-              "dmg": 15412
-            },
-            {
-              "castType": "Basic",
-              "dmg": 74909
-            },
-            {
-              "castType": "Echo",
-              "dmg": 37562
+              "dmg": 1548751
             }
           ],
           "Lynae": [
@@ -776,7 +674,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 17308
+              "dmg": 17320
             },
             {
               "castType": "TuneRupture",
@@ -793,31 +691,133 @@
               "dmg": 2752
             },
             {
-              "castType": "Basic",
-              "dmg": 10807
-            },
-            {
               "castType": "Echo",
               "dmg": 4576
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10807
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 8.383333333333333,
-          "Lynae": 6.733333333333333,
-          "Yangyang Xuanling": 9.950000000000001
+          "Suisui": 7.316666666666666,
+          "Lynae": 6.683333333333334,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 25.066666666666666
+        "duration": 25.15
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Yangyang Xuanling",
+            "dmg": 1713909
+          },
+          {
+            "label": "Lynae",
+            "dmg": 419283.3333333333
+          },
+          {
+            "label": "Suisui",
+            "dmg": 73302
+          },
+          {
+            "label": "System",
+            "dmg": 10245
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 90542
+          }
+        ],
+        "units": {
+          "Yangyang Xuanling": [
+            {
+              "castType": "Outro",
+              "dmg": 37534
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15412
+            },
+            {
+              "castType": "Basic",
+              "dmg": 74909
+            },
+            {
+              "castType": "Echo",
+              "dmg": 37562
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1548492
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Intro",
+              "dmg": 16010
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 62310
+            },
+            {
+              "castType": "Skill",
+              "dmg": 19847
+            },
+            {
+              "castType": "Basic",
+              "dmg": 183147.33333333334
+            },
+            {
+              "castType": "Outro",
+              "dmg": 6624
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17314
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 114031
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 55167
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2752
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4576
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10807
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 7.183333333333334,
+          "Lynae": 6.783333333333334,
+          "Yangyang Xuanling": 11.15
+        },
+        "duration": 25.116666666666664
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 6732449
+            "dmg": 6966722
           },
           {
             "label": "Lynae",
-            "dmg": 1958318
+            "dmg": 1958042
           },
           {
             "label": "Suisui",
@@ -836,7 +836,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 5988769
+              "dmg": 6223042
             },
             {
               "castType": "Intro",
@@ -870,15 +870,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 905283
+              "dmg": 905185
             },
             {
               "castType": "Outro",
-              "dmg": 33192
+              "dmg": 32978
             },
             {
               "castType": "Echo",
-              "dmg": 86222
+              "dmg": 86258
             },
             {
               "castType": "TuneRupture",
@@ -905,9 +905,9 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 44.81666666666667,
-          "Suisui": 41.516666666666666,
-          "Lynae": 33.666666666666664
+          "Yangyang Xuanling": 49.416666666666664,
+          "Suisui": 36.666666666666664,
+          "Lynae": 33.916666666666664
         },
         "duration": 120
       }
@@ -917,9 +917,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.282,
-      "peak": 1.261,
-      "reactionLoss": 0.002
+      "stars": 1.293,
+      "peak": 1.237,
+      "reactionLoss": 0
     }
   }
 }

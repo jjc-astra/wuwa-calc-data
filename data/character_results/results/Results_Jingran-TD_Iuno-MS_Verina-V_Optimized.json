@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "9c7dd2a687d51ff2",
+  "hash": "6cd6ef82d677dad9",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 82878.87640449438,
-      "firstLoopDps": 86058.54043392504,
-      "avgLoopDps": 86058.54043392505,
-      "twoMinDps": 83677.43333333333
+      "openerDps": 84475.27272727272,
+      "firstLoopDps": 87265.08,
+      "avgLoopDps": 87265.08,
+      "twoMinDps": 84546.76666666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1476945
+            "dmg": 1477599
           },
           {
             "label": "Iuno",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 12142
+            "dmg": 12322
           },
           {
             "label": "TuneBreak",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1368749
+              "dmg": 1369403
             },
             {
               "castType": "Basic",
@@ -559,12 +559,12 @@
               "dmg": 9749
             },
             {
-              "castType": "Skill",
-              "dmg": 27088
-            },
-            {
               "castType": "Echo",
               "dmg": 19107
+            },
+            {
+              "castType": "Skill",
+              "dmg": 27088
             },
             {
               "castType": "Liberation",
@@ -578,7 +578,7 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 4217
+              "dmg": 4397
             },
             {
               "castType": "Liberation",
@@ -591,11 +591,11 @@
           ]
         },
         "fieldTime": {
-          "Verina": 3.183333333333333,
-          "Iuno": 9.116666666666667,
-          "Jingran": 12.916666666666666
+          "Verina": 2.8833333333333333,
+          "Iuno": 8.966666666666667,
+          "Jingran": 12.9
         },
-        "duration": 25.216666666666665
+        "duration": 24.75
       },
       "firstLoop": {
         "team": [
@@ -609,7 +609,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 13476
+            "dmg": 13519
           },
           {
             "label": "TuneBreak",
@@ -668,7 +668,7 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 5043
+              "dmg": 5086
             },
             {
               "castType": "Liberation",
@@ -681,11 +681,11 @@
           ]
         },
         "fieldTime": {
-          "Iuno": 9.25,
-          "Verina": 3.183333333333333,
-          "Jingran": 12.916666666666666
+          "Iuno": 9.216666666666667,
+          "Verina": 2.8833333333333333,
+          "Jingran": 12.9
         },
-        "duration": 25.35
+        "duration": 25
       },
       "avgLoop": {
         "team": [
@@ -699,7 +699,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 13476
+            "dmg": 13519
           },
           {
             "label": "TuneBreak",
@@ -758,7 +758,7 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 5043
+              "dmg": 5086
             },
             {
               "castType": "Liberation",
@@ -771,17 +771,17 @@
           ]
         },
         "fieldTime": {
-          "Iuno": 9.25,
-          "Verina": 3.1833333333333336,
-          "Jingran": 12.916666666666666
+          "Iuno": 9.216666666666667,
+          "Verina": 2.8833333333333333,
+          "Jingran": 12.9
         },
-        "duration": 25.349999999999998
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 6908700
+            "dmg": 7012668
           },
           {
             "label": "Iuno",
@@ -789,7 +789,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 66046
+            "dmg": 66398
           },
           {
             "label": "TuneBreak",
@@ -808,7 +808,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 6194245
+              "dmg": 6269355
             },
             {
               "castType": "Basic",
@@ -816,7 +816,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 232068
+              "dmg": 260926
             },
             {
               "castType": "Outro",
@@ -829,12 +829,12 @@
               "dmg": 88509
             },
             {
-              "castType": "Skill",
-              "dmg": 109320
-            },
-            {
               "castType": "Echo",
               "dmg": 113207
+            },
+            {
+              "castType": "Skill",
+              "dmg": 109320
             },
             {
               "castType": "Liberation",
@@ -848,7 +848,7 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 24389
+              "dmg": 24741
             },
             {
               "castType": "Liberation",
@@ -861,9 +861,9 @@
           ]
         },
         "fieldTime": {
-          "Verina": 15.916666666666666,
-          "Iuno": 46.11666666666667,
-          "Jingran": 57.96666666666667
+          "Verina": 14.416666666666666,
+          "Iuno": 45.833333333333336,
+          "Jingran": 59.75
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.918,
-      "peak": 1.665,
-      "reactionLoss": 0.036
+      "stars": 1.92,
+      "peak": 1.704,
+      "reactionLoss": 0.027
     }
   }
 }

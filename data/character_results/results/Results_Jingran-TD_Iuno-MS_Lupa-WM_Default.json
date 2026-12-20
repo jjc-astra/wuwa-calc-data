@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "8d051dc3ce4f32e3",
+  "hash": "0b95b6cd60980d43",
   "build": "default",
   "rotationType": "default",
   "author": "Arti",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 80699.49700598803,
-      "firstLoopDps": 84651.12826603325,
-      "avgLoopDps": 84651.12826603325,
-      "twoMinDps": 80486.90833333334
+      "openerDps": 82004.08459214502,
+      "firstLoopDps": 85458.5140802876,
+      "avgLoopDps": 85458.5140802876,
+      "twoMinDps": 81652.50833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1633512
+            "dmg": 1635852
           },
           {
             "label": "Iuno",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Lupa",
-            "dmg": 165843
+            "dmg": 179313
           },
           {
             "label": "TuneBreak",
@@ -550,7 +550,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 35787
+              "dmg": 38127
             }
           ],
           "Iuno": [
@@ -574,7 +574,7 @@
           "Lupa": [
             {
               "castType": "Echo",
-              "dmg": 11861
+              "dmg": 25331
             },
             {
               "castType": "Skill",
@@ -595,17 +595,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 7.35,
-          "Iuno": 7.7,
+          "Lupa": 7.25,
+          "Iuno": 7.55,
           "Jingran": 12.783333333333333
         },
-        "duration": 27.833333333333332
+        "duration": 27.583333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1702129
+            "dmg": 1703425
           },
           {
             "label": "Iuno",
@@ -627,10 +627,6 @@
               "dmg": 67573
             },
             {
-              "castType": "Echo",
-              "dmg": 36831
-            },
-            {
               "castType": "Intro",
               "dmg": 21672
             },
@@ -645,6 +641,10 @@
             {
               "castType": "Skill",
               "dmg": 63988
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38127
             }
           ],
           "Iuno": [
@@ -667,10 +667,6 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 13470
-            },
-            {
               "castType": "Liberation",
               "dmg": 161568
             },
@@ -685,21 +681,25 @@
             {
               "castType": "Heavy",
               "dmg": 14644
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13470
             }
           ]
         },
         "fieldTime": {
-          "Lupa": 7.716666666666667,
-          "Iuno": 7.566666666666666,
+          "Lupa": 7.616666666666666,
+          "Iuno": 7.416666666666667,
           "Jingran": 12.783333333333333
         },
-        "duration": 28.066666666666666
+        "duration": 27.816666666666666
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 1702129
+            "dmg": 1703425
           },
           {
             "label": "Iuno",
@@ -721,10 +721,6 @@
               "dmg": 67573
             },
             {
-              "castType": "Echo",
-              "dmg": 36831
-            },
-            {
               "castType": "Intro",
               "dmg": 21672
             },
@@ -739,6 +735,10 @@
             {
               "castType": "Skill",
               "dmg": 63988
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38127
             }
           ],
           "Iuno": [
@@ -761,10 +761,6 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 13470
-            },
-            {
               "castType": "Liberation",
               "dmg": 161568
             },
@@ -779,29 +775,33 @@
             {
               "castType": "Heavy",
               "dmg": 14644
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13470
             }
           ]
         },
         "fieldTime": {
-          "Lupa": 7.716666666666666,
-          "Iuno": 7.566666666666666,
+          "Lupa": 7.616666666666667,
+          "Iuno": 7.416666666666667,
           "Jingran": 12.783333333333333
         },
-        "duration": 28.066666666666666
+        "duration": 27.816666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 6808516
+            "dmg": 6813700
           },
           {
             "label": "Iuno",
-            "dmg": 1537125
+            "dmg": 1661150
           },
           {
             "label": "Lupa",
-            "dmg": 1062036
+            "dmg": 1072699
           },
           {
             "label": "TuneBreak",
@@ -828,7 +828,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 147324
+              "dmg": 152508
             },
             {
               "castType": "Outro",
@@ -838,15 +838,15 @@
           "Iuno": [
             {
               "castType": "Echo",
-              "dmg": 69792
+              "dmg": 87240
             },
             {
               "castType": "Intro",
-              "dmg": 31157
+              "dmg": 39009
             },
             {
               "castType": "Liberation",
-              "dmg": 1417224
+              "dmg": 1515949
             },
             {
               "castType": "Outro",
@@ -860,7 +860,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 120357
+              "dmg": 131020
             },
             {
               "castType": "Liberation",
@@ -877,8 +877,8 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 38.21666666666667,
-          "Iuno": 30.65,
+          "Lupa": 37.71666666666667,
+          "Iuno": 31.15,
           "Jingran": 51.13333333333333
         },
         "duration": 120
@@ -889,9 +889,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.376,
-      "peak": 1.4,
-      "reactionLoss": 0.005
+      "stars": 1.416,
+      "peak": 1.393,
+      "reactionLoss": 0.015
     }
   }
 }

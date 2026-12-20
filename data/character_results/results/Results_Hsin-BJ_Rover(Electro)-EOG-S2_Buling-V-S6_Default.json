@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 67519.1393442623,
-      "firstLoopDps": 72427.16710182767,
-      "avgLoopDps": 72528.4725848564,
-      "twoMinDps": 65401.208333333336
+      "openerDps": 68239.90284524635,
+      "firstLoopDps": 73518.36978131213,
+      "avgLoopDps": 73518.36978131213,
+      "twoMinDps": 67458.2
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1347143
+            "dmg": 1338507
           },
           {
             "label": "Rover (Electro)",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 25685
+            "dmg": 25749
           },
           {
             "label": "System",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 94383
+              "dmg": 91179
             },
             {
               "castType": "Echo",
@@ -558,7 +558,7 @@
             },
             {
               "castType": "Electro Flare",
-              "dmg": 81489
+              "dmg": 76057
             }
           ],
           "Rover (Electro)": [
@@ -589,12 +589,12 @@
               "dmg": 5000
             },
             {
-              "castType": "Skill",
-              "dmg": 1747
-            },
-            {
               "castType": "Echo",
               "dmg": 1713
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1747
             },
             {
               "castType": "Heavy",
@@ -602,22 +602,22 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 14452
+              "dmg": 14516
             }
           ]
         },
         "fieldTime": {
-          "Hsin": 11.55,
-          "Buling": 5.366666666666666,
-          "Rover (Electro)": 7.483333333333333
+          "Hsin": 11.4,
+          "Buling": 5.2,
+          "Rover (Electro)": 7.416666666666667
         },
-        "duration": 24.4
+        "duration": 24.016666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1481523
+            "dmg": 1481185
           },
           {
             "label": "Rover (Electro)",
@@ -625,7 +625,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 41564
+            "dmg": 41582
           },
           {
             "label": "System",
@@ -639,16 +639,16 @@
         "units": {
           "Hsin": [
             {
-              "castType": "Liberation",
-              "dmg": 23430
-            },
-            {
               "castType": "Outro",
               "dmg": 9454
             },
             {
               "castType": "Basic",
-              "dmg": 98331
+              "dmg": 97759
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 23664
             },
             {
               "castType": "Intro",
@@ -691,24 +691,24 @@
           ],
           "Buling": [
             {
-              "castType": "Liberation",
-              "dmg": 22281
-            },
-            {
               "castType": "Intro",
               "dmg": 2958
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 22260
             },
             {
               "castType": "Basic",
               "dmg": 7448
             },
             {
-              "castType": "Skill",
-              "dmg": 3015
-            },
-            {
               "castType": "Echo",
               "dmg": 1970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3054
             },
             {
               "castType": "Heavy",
@@ -717,17 +717,17 @@
           ]
         },
         "fieldTime": {
-          "Buling": 6.7,
-          "Rover (Electro)": 7.483333333333333,
-          "Hsin": 11.35
+          "Buling": 6.533333333333333,
+          "Rover (Electro)": 7.416666666666667,
+          "Hsin": 11.2
         },
-        "duration": 25.533333333333335
+        "duration": 25.15
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1481523
+            "dmg": 1481185
           },
           {
             "label": "Rover (Electro)",
@@ -735,11 +735,11 @@
           },
           {
             "label": "Buling",
-            "dmg": 41564
+            "dmg": 41582
           },
           {
             "label": "System",
-            "dmg": 41386.666666666664
+            "dmg": 38800
           },
           {
             "label": "TuneBreak",
@@ -749,16 +749,16 @@
         "units": {
           "Hsin": [
             {
-              "castType": "Liberation",
-              "dmg": 23430
-            },
-            {
               "castType": "Outro",
               "dmg": 9454
             },
             {
               "castType": "Basic",
-              "dmg": 98331
+              "dmg": 97759
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 23664
             },
             {
               "castType": "Intro",
@@ -801,24 +801,24 @@
           ],
           "Buling": [
             {
-              "castType": "Liberation",
-              "dmg": 22281
-            },
-            {
               "castType": "Intro",
               "dmg": 2958
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 22260
             },
             {
               "castType": "Basic",
               "dmg": 7448
             },
             {
-              "castType": "Skill",
-              "dmg": 3015
-            },
-            {
               "castType": "Echo",
               "dmg": 1970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3054
             },
             {
               "castType": "Heavy",
@@ -827,17 +827,17 @@
           ]
         },
         "fieldTime": {
-          "Buling": 6.7,
-          "Rover (Electro)": 7.483333333333333,
-          "Hsin": 11.35
+          "Buling": 6.533333333333334,
+          "Rover (Electro)": 7.416666666666667,
+          "Hsin": 11.200000000000001
         },
-        "duration": 25.53333333333333
+        "duration": 25.150000000000002
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 6148145
+            "dmg": 6394848
           },
           {
             "label": "Rover (Electro)",
@@ -845,7 +845,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 190929
+            "dmg": 191065
           },
           {
             "label": "System",
@@ -860,7 +860,7 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 4689414
+              "dmg": 4738280
             },
             {
               "castType": "Intro",
@@ -868,7 +868,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 419067
+              "dmg": 425926
             },
             {
               "castType": "Echo",
@@ -876,11 +876,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 93720
+              "dmg": 97272
             },
             {
               "castType": "Electro Flare",
-              "dmg": 660063
+              "dmg": 847489
             },
             {
               "castType": "Outro",
@@ -915,12 +915,12 @@
               "dmg": 34792
             },
             {
-              "castType": "Skill",
-              "dmg": 13807
-            },
-            {
               "castType": "Echo",
               "dmg": 9593
+            },
+            {
+              "castType": "Skill",
+              "dmg": 13963
             },
             {
               "castType": "Heavy",
@@ -928,7 +928,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 102564
+              "dmg": 102544
             },
             {
               "castType": "Intro",
@@ -937,9 +937,9 @@
           ]
         },
         "fieldTime": {
-          "Hsin": 50.416666666666664,
-          "Buling": 32.166666666666664,
-          "Rover (Electro)": 37.416666666666664
+          "Hsin": 51.583333333333336,
+          "Buling": 31.333333333333332,
+          "Rover (Electro)": 37.083333333333336
         },
         "duration": 120
       }
@@ -949,9 +949,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.508,
-      "peak": 1.308,
-      "reactionLoss": 0.038
+      "stars": 1.643,
+      "peak": 1.355,
+      "reactionLoss": 0.053
     }
   }
 }

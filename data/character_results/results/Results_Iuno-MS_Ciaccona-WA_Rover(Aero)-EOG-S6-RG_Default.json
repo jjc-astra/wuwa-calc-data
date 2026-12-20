@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "c8d6199bad27cd6c",
+  "hash": "e736f0057e4068b5",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 44930.524367674276,
-      "firstLoopDps": 54646.96,
-      "avgLoopDps": 54889.21333333333,
-      "twoMinDps": 49841.85833333333
+      "openerDps": 43007.030878859856,
+      "firstLoopDps": 54758.44,
+      "avgLoopDps": 55000.693333333336,
+      "twoMinDps": 49439.175
     },
     "contribution": {
       "opener": {
@@ -523,11 +523,11 @@
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 131806
+            "dmg": 134082
           },
           {
             "label": "System",
-            "dmg": 89027
+            "dmg": 79942
           },
           {
             "label": "TuneBreak",
@@ -541,12 +541,12 @@
               "dmg": 11182
             },
             {
-              "castType": "Skill",
-              "dmg": 31158
-            },
-            {
               "castType": "Echo",
               "dmg": 21984
+            },
+            {
+              "castType": "Skill",
+              "dmg": 31158
             },
             {
               "castType": "Liberation",
@@ -586,7 +586,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 92278
+              "dmg": 94554
             },
             {
               "castType": "Liberation",
@@ -599,25 +599,25 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 8.366666666666667,
-          "Ciaccona": 6.316666666666666,
-          "Iuno": 12.333333333333334
+          "Rover (Aero)": 9.166666666666666,
+          "Ciaccona": 6.266666666666667,
+          "Iuno": 12.633333333333333
         },
-        "duration": 27.016666666666666
+        "duration": 28.066666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Iuno",
-            "dmg": 788123
+            "dmg": 790432
           },
           {
             "label": "Ciaccona",
-            "dmg": 196478
+            "dmg": 196868
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 173533
+            "dmg": 173621
           },
           {
             "label": "System",
@@ -636,25 +636,25 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 713375
+              "dmg": 715684
             },
             {
               "castType": "Intro",
               "dmg": 11560
             },
             {
-              "castType": "Skill",
-              "dmg": 33234
-            },
-            {
               "castType": "Echo",
               "dmg": 23453
+            },
+            {
+              "castType": "Skill",
+              "dmg": 33234
             }
           ],
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 73496
+              "dmg": 73886
             },
             {
               "castType": "Intro",
@@ -684,7 +684,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 121117
+              "dmg": 121205
             },
             {
               "castType": "Liberation",
@@ -701,9 +701,9 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 5.05,
-          "Ciaccona": 7.616666666666666,
-          "Iuno": 12.333333333333334
+          "Rover (Aero)": 6.05,
+          "Ciaccona": 6.316666666666666,
+          "Iuno": 12.633333333333333
         },
         "duration": 25
       },
@@ -711,15 +711,15 @@
         "team": [
           {
             "label": "Iuno",
-            "dmg": 788123
+            "dmg": 790432
           },
           {
             "label": "Ciaccona",
-            "dmg": 196478
+            "dmg": 196868
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 173533
+            "dmg": 173621
           },
           {
             "label": "System",
@@ -738,25 +738,25 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 713375
+              "dmg": 715684
             },
             {
               "castType": "Intro",
               "dmg": 11560
             },
             {
-              "castType": "Skill",
-              "dmg": 33234
-            },
-            {
               "castType": "Echo",
               "dmg": 23453
+            },
+            {
+              "castType": "Skill",
+              "dmg": 33234
             }
           ],
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 73496
+              "dmg": 73886
             },
             {
               "castType": "Intro",
@@ -786,7 +786,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 121117
+              "dmg": 121205
             },
             {
               "castType": "Liberation",
@@ -803,9 +803,9 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 5.05,
-          "Ciaccona": 7.616666666666667,
-          "Iuno": 12.333333333333334
+          "Rover (Aero)": 6.05,
+          "Ciaccona": 6.316666666666666,
+          "Iuno": 12.633333333333333
         },
         "duration": 25
       },
@@ -813,19 +813,19 @@
         "team": [
           {
             "label": "Iuno",
-            "dmg": 3296304
+            "dmg": 3252894
           },
           {
             "label": "Ciaccona",
-            "dmg": 973932
+            "dmg": 975477
           },
           {
             "label": "Rover (Aero)",
-            "dmg": 825938
+            "dmg": 828566
           },
           {
             "label": "System",
-            "dmg": 634097
+            "dmg": 625012
           },
           {
             "label": "TuneBreak",
@@ -839,16 +839,16 @@
               "dmg": 57422
             },
             {
-              "castType": "Skill",
-              "dmg": 164094
-            },
-            {
               "castType": "Echo",
               "dmg": 115796
             },
             {
+              "castType": "Skill",
+              "dmg": 164094
+            },
+            {
               "castType": "Liberation",
-              "dmg": 2932988
+              "dmg": 2889578
             },
             {
               "castType": "Outro",
@@ -878,7 +878,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 362710
+              "dmg": 364255
             }
           ],
           "Rover (Aero)": [
@@ -888,7 +888,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 576746
+              "dmg": 579374
             },
             {
               "castType": "Liberation",
@@ -905,9 +905,9 @@
           ]
         },
         "fieldTime": {
-          "Rover (Aero)": 28.566666666666666,
-          "Ciaccona": 36.78333333333333,
-          "Iuno": 54.65
+          "Rover (Aero)": 33.36666666666667,
+          "Ciaccona": 31.533333333333335,
+          "Iuno": 55.1
         },
         "duration": 120
       }
@@ -919,9 +919,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.009,
-      "peak": 1.821,
-      "reactionLoss": 0.001
+      "stars": 2.205,
+      "peak": 1.925,
+      "reactionLoss": 0.022
     }
   }
 }

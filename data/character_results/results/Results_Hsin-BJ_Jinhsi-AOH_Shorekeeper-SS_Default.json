@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "43fc302ecf94c73f",
+  "hash": "46792a139abefdd5",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 61447.374100719426,
-      "firstLoopDps": 74147.96319018405,
-      "avgLoopDps": 73941.14110429448,
-      "twoMinDps": 68744.225
+      "openerDps": 61050.39099526066,
+      "firstLoopDps": 73397.6880733945,
+      "avgLoopDps": 73397.6880733945,
+      "twoMinDps": 68663.575
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1023953
+            "dmg": 1026089
           },
           {
             "label": "Jinhsi",
-            "dmg": 605351
+            "dmg": 612543
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12484
+            "dmg": 12470
           },
           {
             "label": "TuneBreak",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 8943
+              "dmg": 11079
             },
             {
               "castType": "Echo",
@@ -560,7 +560,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 468346
+              "dmg": 476013
             },
             {
               "castType": "Liberation",
@@ -568,13 +568,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14440
+              "dmg": 13965
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6353
+              "dmg": 6339
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             },
             {
               "castType": "Heavy",
@@ -583,29 +587,25 @@
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Jinhsi": 12.266666666666667,
-          "Hsin": 10.2
+          "Shorekeeper": 5.433333333333334,
+          "Jinhsi": 12.416666666666666,
+          "Hsin": 10.283333333333333
         },
-        "duration": 27.8
+        "duration": 28.133333333333333
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1059828
+            "dmg": 1059340
           },
           {
             "label": "Jinhsi",
-            "dmg": 849350
+            "dmg": 835572
           },
           {
             "label": "Shorekeeper",
@@ -628,7 +628,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 20545
+              "dmg": 20057
             },
             {
               "castType": "Basic",
@@ -646,7 +646,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 691462
+              "dmg": 678244
             },
             {
               "castType": "Liberation",
@@ -654,13 +654,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 16949
+              "dmg": 16389
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
               "dmg": 25338
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4828
             },
             {
               "castType": "Basic",
@@ -671,31 +675,27 @@
               "dmg": 1560
             },
             {
-              "castType": "Echo",
-              "dmg": 4828
-            },
-            {
               "castType": "Heavy",
               "dmg": 945
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Jinhsi": 12.266666666666667,
-          "Hsin": 10.316666666666666
+          "Shorekeeper": 4.433333333333334,
+          "Jinhsi": 12.416666666666666,
+          "Hsin": 10.4
         },
-        "duration": 27.166666666666668
+        "duration": 27.25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1059325.3333333333
+            "dmg": 1059340
           },
           {
             "label": "Jinhsi",
-            "dmg": 844234
+            "dmg": 835572
           },
           {
             "label": "Shorekeeper",
@@ -718,7 +718,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 20042.333333333332
+              "dmg": 20057
             },
             {
               "castType": "Basic",
@@ -736,7 +736,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 686346
+              "dmg": 678244
             },
             {
               "castType": "Liberation",
@@ -744,13 +744,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 16949
+              "dmg": 16389
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
               "dmg": 25338
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4828
             },
             {
               "castType": "Basic",
@@ -761,35 +765,31 @@
               "dmg": 1560
             },
             {
-              "castType": "Echo",
-              "dmg": 4828
-            },
-            {
               "castType": "Heavy",
               "dmg": 945
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Jinhsi": 12.266666666666666,
-          "Hsin": 10.316666666666666
+          "Shorekeeper": 4.433333333333334,
+          "Jinhsi": 12.416666666666666,
+          "Hsin": 10.4
         },
-        "duration": 27.166666666666668
+        "duration": 27.25
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 4232664
+            "dmg": 4234004
           },
           {
             "label": "Jinhsi",
-            "dmg": 3583896
+            "dmg": 3572892
           },
           {
             "label": "Shorekeeper",
-            "dmg": 166951
+            "dmg": 166937
           },
           {
             "label": "TuneBreak",
@@ -812,7 +812,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 75532
+              "dmg": 76872
             },
             {
               "castType": "Echo",
@@ -826,7 +826,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2846027
+              "dmg": 2830848
             },
             {
               "castType": "Liberation",
@@ -834,13 +834,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 68454
+              "dmg": 72629
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 30136
+              "dmg": 30122
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22888
             },
             {
               "castType": "Heavy",
@@ -851,19 +855,15 @@
               "dmg": 7395
             },
             {
-              "castType": "Echo",
-              "dmg": 22888
-            },
-            {
               "castType": "Liberation",
               "dmg": 101352
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 23.666666666666668,
-          "Jinhsi": 55.18333333333333,
-          "Hsin": 41.15
+          "Shorekeeper": 23.166666666666668,
+          "Jinhsi": 55.3,
+          "Hsin": 41.53333333333333
         },
         "duration": 120
       }
@@ -875,9 +875,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.739,
-      "peak": 1.604,
-      "reactionLoss": 0.031
+      "stars": 1.756,
+      "peak": 1.637,
+      "reactionLoss": 0.034
     }
   }
 }

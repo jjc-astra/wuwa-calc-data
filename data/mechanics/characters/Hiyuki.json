@@ -86,6 +86,10 @@
     "cancelTimings": [
       {
         "time": 40
+      },
+      {
+        "time": 26,
+        "hits": 3
       }
     ],
     "hitMults": ["4.92%", "4.92%", "4.92%", "4.92%", "4.92%", "98.37%"],
@@ -268,7 +272,6 @@
   "Hiyuki_Foreclaimed Self 1": {
     "name": "Foreclaimed Self 1",
     "category": "Forte Circuit",
-    "isSwapInDefault": true,
     "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Move.IsNextInCombo)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
@@ -298,7 +301,8 @@
   "Hiyuki_Foreclaimed Self 2": {
     "name": "Foreclaimed Self 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self)), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack)))",
+    "isSwapInDefault": true,
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self)), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Prev.Unit != @Self.Name))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -500,7 +504,8 @@
     },
     "cancelTimings": [
       {
-        "time": 35
+        "time": 35,
+        "jcc": true
       }
     ],
     "priorityTimeline": [
@@ -542,7 +547,8 @@
     },
     "cancelTimings": [
       {
-        "time": 35
+        "time": 35,
+        "jcc": true
       }
     ],
     "priorityTimeline": [
@@ -714,11 +720,13 @@
     "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
     "castTypes": ["Skill"],
     "dmgTypes": ["Glacio", "Skill"],
+    "castResources": {
+      "forte2": 75
+    },
     "hitResources": {
       "energy": [2.5, 2.5, 2.5, 2.5],
       "concerto": [0.75, 0.75, 0.75, 0.75],
-      "tune": [0.1328, 0.1328, 0.1328, 0.1328],
-      "forte2": [75, 0, 0, 0]
+      "tune": [0.1328, 0.1328, 0.1328, 0.1328]
     },
     "cancelTimings": [
       {
@@ -753,15 +761,18 @@
     "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)))",
     "castTypes": ["Skill"],
     "dmgTypes": ["Glacio", "Skill"],
+    "castResources": {
+      "forte2": 75
+    },
     "hitResources": {
       "energy": [2.06, 2.06, 2.06, 2.06, 2.06],
       "concerto": [0.73, 0.73, 0.73, 0.73, 0.73],
-      "tune": [0.1288, 0.1288, 0.1288, 0.1288, 0.1288],
-      "forte2": [75, 0, 0, 0, 0]
+      "tune": [0.1288, 0.1288, 0.1288, 0.1288, 0.1288]
     },
     "cancelTimings": [
       {
-        "time": 34
+        "time": 34,
+        "jcc": true
       }
     ],
     "hitMults": ["64.02%", "64.02%", "64.02%", "64.02%", "64.02%"],
@@ -798,7 +809,7 @@
         "inputType": "Hold"
       }
     ],
-    "priority": "@Default.DodgePriority",
+    "priority": "@Default.SkillPriority + 2",
     "comboWindow": 270,
     "actionDuration": 30,
     "swapTiming": "@Default.SwapTime"
@@ -819,6 +830,16 @@
     },
     "cancelTimings": [
       {
+        "time": 6,
+        "hits": 5,
+        "triggerRule": "OnCast[Self, @System(Jump)]",
+        "jcc": true
+      },
+      {
+        "time": 10,
+        "hits": 5
+      },
+      {
         "time": 15,
         "hits": 5
       }
@@ -831,7 +852,7 @@
     ],
     "hitMults": ["283.82%", "47.31%", "47.31%", "47.31%", "47.31%"],
     "input": "Basic",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 4",
     "comboWindow": 81,
     "actionDuration": 41,
     "swapTiming": "@Default.SwapTime",

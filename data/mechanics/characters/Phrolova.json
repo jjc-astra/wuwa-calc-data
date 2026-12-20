@@ -3,19 +3,36 @@
     "name": "Basic Attack 1",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.84, 0.84],
-      "concerto": [1.68, 1.68],
-      "tune": [0.2688, 0.2688]
+      "energy": [
+        0.84,
+        0.84
+      ],
+      "concerto": [
+        1.68,
+        1.68
+      ],
+      "tune": [
+        0.2688,
+        0.2688
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["53.45%", "53.45%"],
+    "hitMults": [
+      "53.45%",
+      "53.45%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -32,19 +49,32 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)) && (ANY(@Self.PrevAction == @Phrolova(Basic Attack 1), @Self.PrevAction == @Phrolova(Heavy Attack)) || @Prev.Unit != @Self.Name))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.5],
-      "concerto": [3],
-      "tune": [0.48]
+      "energy": [
+        1.5
+      ],
+      "concerto": [
+        3
+      ],
+      "tune": [
+        0.48
+      ]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": ["95.43%"],
+    "hitMults": [
+      "95.43%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -61,12 +91,38 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)) && (ANY(@Self.PrevAction == @Phrolova(Basic Attack 2), @Self.PrevAction == @Phrolova(Intro: Suite of Quietus), @Self.PrevAction == @Phrolova(Intro: Suite of Immortality))))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.52, 0.52, 0.52, 0.52, 0.52, 0.52],
-      "concerto": [1.03, 1.03, 1.03, 1.03, 1.03, 1.03],
-      "tune": [0.1644, 0.1644, 0.1644, 0.1644, 0.1644, 0.1644]
+      "energy": [
+        0.52,
+        0.52,
+        0.52,
+        0.52,
+        0.52,
+        0.52
+      ],
+      "concerto": [
+        1.03,
+        1.03,
+        1.03,
+        1.03,
+        1.03,
+        1.03
+      ],
+      "tune": [
+        0.1644,
+        0.1644,
+        0.1644,
+        0.1644,
+        0.1644,
+        0.1644
+      ]
     },
     "cancelTimings": [
       {
@@ -87,7 +143,14 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["32.69%", "32.69%", "32.69%", "32.69%", "32.69%", "32.69%"],
+    "hitMults": [
+      "32.69%",
+      "32.69%",
+      "32.69%",
+      "32.69%",
+      "32.69%",
+      "32.69%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -110,19 +173,32 @@
     "name": "Mid-air Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [2],
-      "concerto": [4],
-      "tune": [0.64]
+      "energy": [
+        2
+      ],
+      "concerto": [
+        4
+      ],
+      "tune": [
+        0.64
+      ]
     },
     "cancelTimings": [
       {
         "time": 48
       }
     ],
-    "hitMults": ["127.24%"],
+    "hitMults": [
+      "127.24%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -139,19 +215,36 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Maestro)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.26, 1.26],
-      "concerto": [2.51, 2.51],
-      "tune": [0.4016, 0.4016]
+      "energy": [
+        1.26,
+        1.26
+      ],
+      "concerto": [
+        2.51,
+        2.51
+      ],
+      "tune": [
+        0.4016,
+        0.4016
+      ]
     },
     "cancelTimings": [
       {
         "time": 49
       }
     ],
-    "hitMults": ["79.85%", "79.85%"],
+    "hitMults": [
+      "79.85%",
+      "79.85%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -168,14 +261,43 @@
     "name": "Scarlet Coda",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.VolatileNote >= 6 && !@Self.HasBuff(@Phrolova(Resolving Chord)) && !@Self.HasBuff(@Phrolova(Maestro)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 40
     },
     "hitResources": {
-      "energy": [0.35, 0.35, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 5.19],
-      "tune": [0.8307, 0.8307, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 0.3116, 12.4602]
+      "energy": [
+        0.35,
+        0.35,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        5.19
+      ],
+      "tune": [
+        0.8307,
+        0.8307,
+        0.3116,
+        0.3116,
+        0.3116,
+        0.3116,
+        0.3116,
+        0.3116,
+        0.3116,
+        0.3116,
+        12.4602
+      ]
     },
     "cancelTimings": [
       {
@@ -191,11 +313,23 @@
         "source": "Scarlet Coda"
       }
     ],
-    "hitMults": ["(33.01 * (1 + 0.125 * @Self.Aftersound))%", "(33.01 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(12.38 * (1 + 0.125 * @Self.Aftersound))%", "(495.10 * (1 + 0.125 * @Self.Aftersound))%"],
+    "hitMults": [
+      "(33.01 * (1 + 0.125 * @Self.Aftersound))%",
+      "(33.01 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(12.38 * (1 + 0.125 * @Self.Aftersound))%",
+      "(495.10 * (1 + 0.125 * @Self.Aftersound))%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.SkillPriority + 6",
     "comboWindow": 50,
     "actionDuration": 172,
     "cooldown": 25,
@@ -204,7 +338,17 @@
       "start": 14,
       "end": 139
     },
-    "hitFrames": [41, 59, 66, 73, 80, 87, 95, 102, 109]
+    "hitFrames": [
+      41,
+      59,
+      66,
+      73,
+      80,
+      87,
+      95,
+      102,
+      109
+    ]
   },
   "Phrolova_Resolving Chord": {
     "name": "Resolving Chord",
@@ -226,14 +370,25 @@
     "name": "Whispers in a Fleeting Dream",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Phrolova(Reincarnate)) && !@Self.HasBuff(@Phrolova(Maestro)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [6.67, 6.67],
-      "tune": [0.2132, 0.2132]
+      "energy": [
+        6.67,
+        6.67
+      ],
+      "tune": [
+        0.2132,
+        0.2132
+      ]
     },
     "cancelTimings": [
       {
@@ -251,7 +406,10 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["105.97%", "105.97%"],
+    "hitMults": [
+      "105.97%",
+      "105.97%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -274,12 +432,41 @@
     "name": "Movement of Fate and Finality",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Reincarnate)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.24, 0.24, 0.24, 0.24, 0.75, 0.75, 0.75],
-      "concerto": [0.75, 0.75, 0.75, 0.75, 2.34, 2.34, 2.34],
-      "tune": [0.0762, 0.0762, 0.0762, 0.0762, 0.2371, 0.2371, 0.2371]
+      "energy": [
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "concerto": [
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        2.34,
+        2.34,
+        2.34
+      ],
+      "tune": [
+        0.0762,
+        0.0762,
+        0.0762,
+        0.0762,
+        0.2371,
+        0.2371,
+        0.2371
+      ]
     },
     "cancelTimings": [
       {
@@ -296,7 +483,15 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["37.88%", "37.88%", "37.88%", "37.88%", "117.83%", "117.83%", "117.83%"],
+    "hitMults": [
+      "37.88%",
+      "37.88%",
+      "37.88%",
+      "37.88%",
+      "117.83%",
+      "117.83%",
+      "117.83%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -307,18 +502,50 @@
       "start": 8,
       "end": 67
     },
-    "hitFrames": [14, 20, 26, 53, 60]
+    "hitFrames": [
+      14,
+      20,
+      26,
+      53,
+      60
+    ]
   },
   "Phrolova_Murmurs in a Haunting Dream": {
     "name": "Murmurs in a Haunting Dream",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Reincarnate)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.15, 0.15, 0.15, 0.15, 0.3, 2.05],
-      "concerto": [0.5, 0.5, 0.5, 0.5, 1, 7],
-      "tune": [0.0467, 0.0467, 0.0467, 0.0467, 0.0934, 0.6536]
+      "energy": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.3,
+        2.05
+      ],
+      "concerto": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        7
+      ],
+      "tune": [
+        0.0467,
+        0.0467,
+        0.0467,
+        0.0467,
+        0.0934,
+        0.6536
+      ]
     },
     "cancelTimings": [
       {
@@ -335,7 +562,14 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["23.21%", "23.21%", "23.21%", "23.21%", "46.41%", "324.82%"],
+    "hitMults": [
+      "23.21%",
+      "23.21%",
+      "23.21%",
+      "23.21%",
+      "46.41%",
+      "324.82%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -346,7 +580,12 @@
       "start": 10,
       "end": 81
     },
-    "hitFrames": [16, 22, 28, 38]
+    "hitFrames": [
+      16,
+      22,
+      28,
+      38
+    ]
   },
   "Phrolova_Volatile Note - Strings": {
     "name": "Volatile Note - Strings",
@@ -568,7 +807,9 @@
     "name": "Waltz of Forsaken Depths",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Resolving Chord)))",
-    "castTypes": ["Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
     "castResources": {
       "concerto": 20
     },
@@ -770,12 +1011,23 @@
     "name": "Curtain Call",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) || @Self.HasBuff(@Phrolova(Resolving Chord)))",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Havoc", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Liberation"
+    ],
     "hitResources": {
-      "energy": [2.93],
-      "concerto": [5.85],
-      "tune": [0.936]
+      "energy": [
+        2.93
+      ],
+      "concerto": [
+        5.85
+      ],
+      "tune": [
+        0.936
+      ]
     },
     "cancelTimings": [
       {
@@ -851,7 +1103,9 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["465.22%"],
+    "hitMults": [
+      "465.22%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority - 1",
     "priorityTimeline": [
@@ -874,13 +1128,26 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnSwapIn[Self] IF ((@Self.HasBuff(@Phrolova(Maestro)) || @Self.HasBuff(@Phrolova(Curtain Call Ready))) && !@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Havoc", "Liberation"],
-    "hitMults": ["465.22%"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Liberation"
+    ],
+    "hitMults": [
+      "465.22%"
+    ],
     "hitResources": {
-      "energy": [2.93],
-      "concerto": [5.85],
-      "tune": [0.936]
+      "energy": [
+        2.93
+      ],
+      "concerto": [
+        5.85
+      ],
+      "tune": [
+        0.936
+      ]
     },
     "damageTimeframe": {
       "start": 42,
@@ -960,14 +1227,21 @@
     "name": "Basic Attack - Hecate 1",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": ["27.84%"],
+    "hitMults": [
+      "27.84%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority",
     "comboWindow": 15,
@@ -982,14 +1256,22 @@
     "name": "Basic Attack - Hecate 2",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
     "cancelTimings": [
       {
         "time": 22
       }
     ],
-    "hitMults": ["13.92%", "13.92%"],
+    "hitMults": [
+      "13.92%",
+      "13.92%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
@@ -1005,14 +1287,22 @@
     "name": "Enhanced Attack - Hecate: Strings",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 1 && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
     "cancelTimings": [
       {
         "time": 56
       }
     ],
-    "hitMults": ["104.38%", "243.55%"],
+    "hitMults": [
+      "104.38%",
+      "243.55%"
+    ],
     "input": "Basic",
     "priority": "@Default.SkillPriority",
     "comboOrder": 2,
@@ -1028,14 +1318,22 @@
     "name": "Enhanced Attack - Hecate: Winds",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 2 && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
     "cancelTimings": [
       {
         "time": 56
       }
     ],
-    "hitMults": ["104.38%", "243.55%"],
+    "hitMults": [
+      "104.38%",
+      "243.55%"
+    ],
     "input": "Basic",
     "priority": "@Default.SkillPriority",
     "comboOrder": 2,
@@ -1051,14 +1349,22 @@
     "name": "Enhanced Attack - Hecate: Cadenza",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Phrolova(Maestro)) && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 3 && @Self.PrevAction == @Phrolova(Basic Attack - Hecate 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
     "cancelTimings": [
       {
         "time": 56
       }
     ],
-    "hitMults": ["104.38%", "243.55%"],
+    "hitMults": [
+      "104.38%",
+      "243.55%"
+    ],
     "input": "Basic",
     "priority": "@Default.SkillPriority",
     "comboOrder": 2,
@@ -1089,9 +1395,17 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) > 0 && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 1 && (@Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) || @Self.Tracker(Phrolova_Hecate Step) > 0))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
-    "hitMults": ["104.38%", "243.55%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
+    "hitMults": [
+      "104.38%",
+      "243.55%"
+    ],
     "damageTimeframe": {
       "start": 26,
       "end": 56
@@ -1134,9 +1448,17 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) > 0 && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 2 && (@Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) || @Self.Tracker(Phrolova_Hecate Step) > 0))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
-    "hitMults": ["99.16%", "231.37%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
+    "hitMults": [
+      "99.16%",
+      "231.37%"
+    ],
     "damageTimeframe": {
       "start": 26,
       "end": 56
@@ -1179,9 +1501,17 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) > 0 && Math.floor(@Self.Tracker(Phrolova_Volatile Notes) / Math.pow(10, @Self.VolatileNote - 1)) == 3 && (@Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) || @Self.Tracker(Phrolova_Hecate Step) > 0))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
-    "hitMults": ["104.38%", "243.55%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
+    "hitMults": [
+      "104.38%",
+      "243.55%"
+    ],
     "damageTimeframe": {
       "start": 26,
       "end": 56
@@ -1224,9 +1554,16 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) <= 0 && @Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) && @Self.Tracker(Phrolova_Hecate Step) != 1)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
-    "hitMults": ["27.84%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
+    "hitMults": [
+      "27.84%"
+    ],
     "damageTimeframe": {
       "start": 10,
       "end": 10
@@ -1257,9 +1594,17 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Phrolova_Hecate Clock] IF (@Self.Tracker(Phrolova_Hecate Queue) <= 0 && @Self.Tracker(Phrolova_Hecate Clock) >= @Self.Tracker(Phrolova_Hecate Busy) && @Self.Tracker(Phrolova_Hecate Step) == 1)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
-    "hitMults": ["13.92%", "13.92%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
+    "hitMults": [
+      "13.92%",
+      "13.92%"
+    ],
     "damageTimeframe": {
       "start": 4,
       "end": 22
@@ -1291,14 +1636,25 @@
     "isSwapInDefault": true,
     "outroBuffStart": 36,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Phrolova(Maestro)))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Havoc", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [4, 6],
-      "tune": [0.4055, 0.6082]
+      "energy": [
+        4,
+        6
+      ],
+      "tune": [
+        0.4055,
+        0.6082
+      ]
     },
     "cancelTimings": [
       {
@@ -1315,7 +1671,10 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["80.61%", "120.91%"],
+    "hitMults": [
+      "80.61%",
+      "120.91%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 50,
     "actionDuration": 80,
@@ -1332,14 +1691,23 @@
     "isSwapInDefault": true,
     "outroBuffStart": 10,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Phrolova(Maestro)))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [0.96]
+      "energy": [
+        10
+      ],
+      "tune": [
+        0.96
+      ]
     },
     "cancelTimings": [
       {
@@ -1415,7 +1783,9 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["596.43%"],
+    "hitMults": [
+      "596.43%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 50,
     "actionDuration": 93,
@@ -1430,7 +1800,9 @@
     "name": "Outro: Unfinished Piece",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -1480,7 +1852,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "80%",
-        "applyTo": ["@Phrolova(Movement of Fate and Finality)", "@Phrolova(Murmurs in a Haunting Dream)"]
+        "applyTo": [
+          "@Phrolova(Movement of Fate and Finality)",
+          "@Phrolova(Murmurs in a Haunting Dream)"
+        ]
       }
     ]
   },
@@ -1541,7 +1916,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "75%",
-        "applyTo": ["@Phrolova(Scarlet Coda)"]
+        "applyTo": [
+          "@Phrolova(Scarlet Coda)"
+        ]
       }
     ]
   },
@@ -1650,7 +2027,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "80%",
-        "applyTo": ["Echo"]
+        "applyTo": [
+          "Echo"
+        ]
       }
     ]
   },
@@ -1699,7 +2078,14 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "24%",
-        "applyTo": ["@Phrolova(Enhanced Attack - Hecate: Strings)", "@Phrolova(Enhanced Attack - Hecate: Strings (Off-Field))", "@Phrolova(Enhanced Attack - Hecate: Winds)", "@Phrolova(Enhanced Attack - Hecate: Winds (Off-Field))", "@Phrolova(Enhanced Attack - Hecate: Cadenza)", "@Phrolova(Enhanced Attack - Hecate: Cadenza (Off-Field))"]
+        "applyTo": [
+          "@Phrolova(Enhanced Attack - Hecate: Strings)",
+          "@Phrolova(Enhanced Attack - Hecate: Strings (Off-Field))",
+          "@Phrolova(Enhanced Attack - Hecate: Winds)",
+          "@Phrolova(Enhanced Attack - Hecate: Winds (Off-Field))",
+          "@Phrolova(Enhanced Attack - Hecate: Cadenza)",
+          "@Phrolova(Enhanced Attack - Hecate: Cadenza (Off-Field))"
+        ]
       }
     ]
   },
@@ -1742,9 +2128,16 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "ANY(OnCast[Self, @Phrolova(Movement of Fate and Finality)], OnCast[Self, @Phrolova(Murmurs in a Haunting Dream)]) IF (@Self.Sequence >= 6)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Echo"],
-    "hitMults": ["216.42%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Echo"
+    ],
+    "hitMults": [
+      "216.42%"
+    ],
     "damageTimeframe": {
       "start": 70,
       "end": 70

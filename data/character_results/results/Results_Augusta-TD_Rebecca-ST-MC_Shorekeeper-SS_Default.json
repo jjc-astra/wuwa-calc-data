@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "2687e6f240a1e3a3",
+  "hash": "ce5594feef2f34e6",
   "build": "default",
   "rotationType": "default",
   "author": "Wind",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 64329.27981109799,
-      "firstLoopDps": 74293.16489361702,
-      "avgLoopDps": 74293.98936170213,
-      "twoMinDps": 66982.09166666666
+      "openerDps": 66124.03846153845,
+      "firstLoopDps": 74689.52,
+      "avgLoopDps": 74688.90666666666,
+      "twoMinDps": 68067.69166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1298682
+            "dmg": 1316576
           },
           {
             "label": "Rebecca",
-            "dmg": 440767
+            "dmg": 440483
           },
           {
             "label": "Shorekeeper",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1109179
+              "dmg": 1127073
             },
             {
               "castType": "Skill",
@@ -568,7 +568,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 11144
+              "dmg": 10860
             },
             {
               "castType": "TuneHack",
@@ -596,24 +596,24 @@
         },
         "fieldTime": {
           "Shorekeeper": 5.666666666666667,
-          "Rebecca": 9.333333333333334,
-          "Augusta": 13.233333333333333
+          "Rebecca": 9.183333333333334,
+          "Augusta": 12.883333333333333
         },
-        "duration": 28.233333333333334
+        "duration": 27.733333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1334703
+            "dmg": 1339734
           },
           {
             "label": "Rebecca",
-            "dmg": 416372
+            "dmg": 416243
           },
           {
             "label": "Shorekeeper",
-            "dmg": 48519
+            "dmg": 48573
           },
           {
             "label": "TuneBreak",
@@ -623,16 +623,16 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Heavy",
-              "dmg": 1140932
-            },
-            {
               "castType": "Intro",
               "dmg": 18676
             },
             {
               "castType": "Echo",
               "dmg": 41738
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1145963
             },
             {
               "castType": "Skill",
@@ -658,7 +658,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 11120
+              "dmg": 10991
             },
             {
               "castType": "TuneHack",
@@ -671,16 +671,16 @@
               "dmg": 33984
             },
             {
+              "castType": "Echo",
+              "dmg": 4890
+            },
+            {
               "castType": "Basic",
-              "dmg": 6535
+              "dmg": 6589
             },
             {
               "castType": "Skill",
               "dmg": 1935
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4890
             },
             {
               "castType": "Heavy",
@@ -690,24 +690,24 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.383333333333334,
-          "Rebecca": 7.583333333333333,
-          "Augusta": 13.1
+          "Rebecca": 7.733333333333333,
+          "Augusta": 12.883333333333333
         },
-        "duration": 25.066666666666666
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1334703
+            "dmg": 1339734
           },
           {
             "label": "Rebecca",
-            "dmg": 416372
+            "dmg": 416243
           },
           {
             "label": "Shorekeeper",
-            "dmg": 48539.666666666664
+            "dmg": 48557.666666666664
           },
           {
             "label": "TuneBreak",
@@ -717,16 +717,16 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Heavy",
-              "dmg": 1140932
-            },
-            {
               "castType": "Intro",
               "dmg": 18676
             },
             {
               "castType": "Echo",
               "dmg": 41738
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1145963
             },
             {
               "castType": "Skill",
@@ -752,7 +752,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 11120
+              "dmg": 10991
             },
             {
               "castType": "TuneHack",
@@ -765,16 +765,16 @@
               "dmg": 33984
             },
             {
+              "castType": "Echo",
+              "dmg": 4890
+            },
+            {
               "castType": "Basic",
-              "dmg": 6555.666666666667
+              "dmg": 6573.666666666667
             },
             {
               "castType": "Skill",
               "dmg": 1935
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4890
             },
             {
               "castType": "Heavy",
@@ -784,24 +784,24 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.383333333333334,
-          "Rebecca": 7.583333333333333,
-          "Augusta": 13.1
+          "Rebecca": 7.733333333333333,
+          "Augusta": 12.883333333333333
         },
-        "duration": 25.066666666666666
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 5609683
+            "dmg": 5740086
           },
           {
             "label": "Rebecca",
-            "dmg": 1969154
+            "dmg": 1968969
           },
           {
             "label": "Shorekeeper",
-            "dmg": 208262
+            "dmg": 208316
           },
           {
             "label": "TuneBreak",
@@ -820,7 +820,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 4706309
+              "dmg": 4836712
             },
             {
               "castType": "Skill",
@@ -846,7 +846,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 47913
+              "dmg": 47728
             },
             {
               "castType": "TuneHack",
@@ -856,7 +856,7 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 33645
+              "dmg": 33699
             },
             {
               "castType": "Heavy",
@@ -878,8 +878,8 @@
         },
         "fieldTime": {
           "Shorekeeper": 23.2,
-          "Rebecca": 39.666666666666664,
-          "Augusta": 57.13333333333333
+          "Rebecca": 40.11666666666667,
+          "Augusta": 56.68333333333333
         },
         "duration": 120
       }
@@ -889,9 +889,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.717,
-      "peak": 1.605,
-      "reactionLoss": 0.029
+      "stars": 1.695,
+      "peak": 1.624,
+      "reactionLoss": 0.02
     }
   }
 }

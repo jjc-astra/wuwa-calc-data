@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "2021e4b4958e6a8b",
+  "hash": "9d2e8be6f506a322",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 71621.01217168482,
-      "firstLoopDps": 81121.0843373494,
-      "avgLoopDps": 81152.93724966621,
-      "twoMinDps": 72873.41666666667
+      "openerDps": 72228.07852468769,
+      "firstLoopDps": 82487.31898238747,
+      "avgLoopDps": 82472.6679712981,
+      "twoMinDps": 75002.54166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1230047
+            "dmg": 1373386
           },
           {
             "label": "Iuno",
-            "dmg": 516919
+            "dmg": 532313
           },
           {
             "label": "Suisui",
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 3158
+            "dmg": 4675
           },
           {
             "label": "TuneBreak",
@@ -538,7 +538,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 1171491
+              "dmg": 1314830
             },
             {
               "castType": "Intro",
@@ -559,16 +559,16 @@
               "dmg": 10741
             },
             {
-              "castType": "Skill",
-              "dmg": 29885
-            },
-            {
               "castType": "Echo",
               "dmg": 21084
             },
             {
+              "castType": "Skill",
+              "dmg": 29885
+            },
+            {
               "castType": "Liberation",
-              "dmg": 448493
+              "dmg": 463887
             },
             {
               "castType": "Outro",
@@ -591,29 +591,29 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.25,
+          "Yangyang Xuanling": 11.3,
           "Suisui": 8.15,
-          "Iuno": 7.616666666666666
+          "Iuno": 8.566666666666666
         },
-        "duration": 26.016666666666666
+        "duration": 28.016666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1356060
+            "dmg": 1420932
           },
           {
             "label": "Iuno",
-            "dmg": 532950
+            "dmg": 549133
           },
           {
             "label": "Suisui",
-            "dmg": 58294
+            "dmg": 60678
           },
           {
             "label": "System",
-            "dmg": 7938
+            "dmg": 12135
           },
           {
             "label": "TuneBreak",
@@ -627,10 +627,6 @@
               "dmg": 27819
             },
             {
-              "castType": "Heavy",
-              "dmg": 1249984
-            },
-            {
               "castType": "Intro",
               "dmg": 9407
             },
@@ -641,6 +637,10 @@
             {
               "castType": "Echo",
               "dmg": 23133
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1314856
             }
           ],
           "Iuno": [
@@ -649,16 +649,16 @@
               "dmg": 11390
             },
             {
-              "castType": "Skill",
-              "dmg": 32531
-            },
-            {
               "castType": "Echo",
               "dmg": 22953
             },
             {
+              "castType": "Skill",
+              "dmg": 32531
+            },
+            {
               "castType": "Liberation",
-              "dmg": 459148
+              "dmg": 475331
             },
             {
               "castType": "Outro",
@@ -668,46 +668,46 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 48342
+              "dmg": 50048
             },
             {
               "castType": "Skill",
-              "dmg": 1513
-            },
-            {
-              "castType": "Basic",
-              "dmg": 5926
+              "dmg": 1693
             },
             {
               "castType": "Echo",
               "dmg": 2513
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6424
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 7.333333333333333,
-          "Iuno": 7.616666666666666,
-          "Yangyang Xuanling": 9.95
+          "Suisui": 5.833333333333333,
+          "Iuno": 8.566666666666666,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 24.9
+        "duration": 25.55
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1359956.3333333333
+            "dmg": 1420739
           },
           {
             "label": "Iuno",
-            "dmg": 532950
+            "dmg": 549133
           },
           {
             "label": "Suisui",
-            "dmg": 58294
+            "dmg": 60648
           },
           {
             "label": "System",
-            "dmg": 10245
+            "dmg": 11983.666666666666
           },
           {
             "label": "TuneBreak",
@@ -721,10 +721,6 @@
               "dmg": 27819
             },
             {
-              "castType": "Heavy",
-              "dmg": 1253880.3333333333
-            },
-            {
               "castType": "Intro",
               "dmg": 9407
             },
@@ -735,6 +731,10 @@
             {
               "castType": "Echo",
               "dmg": 23133
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1314663
             }
           ],
           "Iuno": [
@@ -743,16 +743,16 @@
               "dmg": 11390
             },
             {
-              "castType": "Skill",
-              "dmg": 32531
-            },
-            {
               "castType": "Echo",
               "dmg": 22953
             },
             {
+              "castType": "Skill",
+              "dmg": 32531
+            },
+            {
               "castType": "Liberation",
-              "dmg": 459148
+              "dmg": 475331
             },
             {
               "castType": "Outro",
@@ -762,46 +762,46 @@
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 48342
+              "dmg": 50048
             },
             {
               "castType": "Skill",
-              "dmg": 1513
-            },
-            {
-              "castType": "Basic",
-              "dmg": 5926
+              "dmg": 1693
             },
             {
               "castType": "Echo",
               "dmg": 2513
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6394
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 7.3999999999999995,
-          "Iuno": 7.616666666666667,
-          "Yangyang Xuanling": 9.950000000000001
+          "Suisui": 5.833333333333333,
+          "Iuno": 8.566666666666666,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 24.96666666666667
+        "duration": 25.55
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5517161
+            "dmg": 5672829
           },
           {
             "label": "Iuno",
-            "dmg": 2648719
+            "dmg": 2728845
           },
           {
             "label": "Suisui",
-            "dmg": 281719
+            "dmg": 291147
           },
           {
             "label": "System",
-            "dmg": 38519
+            "dmg": 48792
           },
           {
             "label": "TuneBreak",
@@ -812,7 +812,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 5043481
+              "dmg": 5258819
             },
             {
               "castType": "Intro",
@@ -820,11 +820,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 215765
+              "dmg": 170048
             },
             {
               "castType": "Echo",
-              "dmg": 102807
+              "dmg": 88854
             },
             {
               "castType": "Outro",
@@ -837,16 +837,16 @@
               "dmg": 56301
             },
             {
-              "castType": "Skill",
-              "dmg": 160009
-            },
-            {
               "castType": "Echo",
               "dmg": 112896
             },
             {
+              "castType": "Skill",
+              "dmg": 160009
+            },
+            {
               "castType": "Liberation",
-              "dmg": 2285085
+              "dmg": 2365211
             },
             {
               "castType": "Outro",
@@ -856,11 +856,11 @@
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 31644
+              "dmg": 33528
             },
             {
               "castType": "Skill",
-              "dmg": 44707
+              "dmg": 45427
             },
             {
               "castType": "Echo",
@@ -868,14 +868,14 @@
             },
             {
               "castType": "Intro",
-              "dmg": 193368
+              "dmg": 200192
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 44.13333333333333,
-          "Suisui": 37.78333333333333,
-          "Iuno": 38.083333333333336
+          "Yangyang Xuanling": 45.68333333333333,
+          "Suisui": 31.483333333333334,
+          "Iuno": 42.833333333333336
         },
         "duration": 120
       }
@@ -885,9 +885,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.718,
-      "peak": 1.872,
-      "reactionLoss": 0
+      "stars": 1.751,
+      "peak": 1.801,
+      "reactionLoss": 0.015
     }
   }
 }

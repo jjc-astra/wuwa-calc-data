@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "6eeb571fb5774765",
+  "hash": "9ca31b845d59db44",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 67682.8448275862,
-      "firstLoopDps": 84368.81535407015,
-      "avgLoopDps": 81034.91053677932,
-      "twoMinDps": 73378.29166666667
+      "openerDps": 69181.41089108911,
+      "firstLoopDps": 85044.30278884462,
+      "avgLoopDps": 81448.71181938911,
+      "twoMinDps": 74159.05833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1286691
+            "dmg": 1318028
           },
           {
             "label": "Lynae",
@@ -542,11 +542,11 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1078114
+              "dmg": 1104523
             },
             {
               "castType": "Skill",
-              "dmg": 150519
+              "dmg": 155447
             }
           ],
           "Lynae": [
@@ -607,21 +607,21 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.116666666666666,
-          "Lynae": 6.533333333333333,
-          "Augusta": 13.416666666666666
+          "Mornye": 6.966666666666667,
+          "Lynae": 6.583333333333333,
+          "Augusta": 13.383333333333333
         },
-        "duration": 27.066666666666666
+        "duration": 26.933333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1257183
+            "dmg": 1267142
           },
           {
             "label": "Lynae",
-            "dmg": 548080
+            "dmg": 548045
           },
           {
             "label": "Mornye",
@@ -635,16 +635,16 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Heavy",
-              "dmg": 1058558
-            },
-            {
               "castType": "Intro",
               "dmg": 19109
             },
             {
               "castType": "Echo",
               "dmg": 42631
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1068517
             },
             {
               "castType": "Skill",
@@ -674,7 +674,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6368
+              "dmg": 6333
             },
             {
               "castType": "Echo",
@@ -713,25 +713,25 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.233333333333333,
-          "Lynae": 6.533333333333333,
-          "Augusta": 13.416666666666666
+          "Mornye": 5.083333333333333,
+          "Lynae": 6.633333333333334,
+          "Augusta": 13.383333333333333
         },
-        "duration": 25.183333333333334
+        "duration": 25.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1259284.3333333333
+            "dmg": 1267142
           },
           {
             "label": "Lynae",
-            "dmg": 457242
+            "dmg": 456440.3333333333
           },
           {
             "label": "Mornye",
-            "dmg": 139706.66666666666
+            "dmg": 138985.33333333334
           },
           {
             "label": "TuneBreak",
@@ -741,16 +741,16 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Heavy",
-              "dmg": 1060659.3333333333
-            },
-            {
               "castType": "Intro",
               "dmg": 19109
             },
             {
               "castType": "Echo",
               "dmg": 42631
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1068517
             },
             {
               "castType": "Skill",
@@ -772,7 +772,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 21798
+              "dmg": 21031.333333333332
             },
             {
               "castType": "Basic",
@@ -780,7 +780,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6368
+              "dmg": 6333
             },
             {
               "castType": "Echo",
@@ -814,30 +814,30 @@
             },
             {
               "castType": "Echo",
-              "dmg": 5896
+              "dmg": 5174.666666666667
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.2,
-          "Lynae": 6.533333333333334,
-          "Augusta": 13.416666666666666
+          "Mornye": 5.05,
+          "Lynae": 6.666666666666667,
+          "Augusta": 13.383333333333333
         },
-        "duration": 25.150000000000002
+        "duration": 25.099999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 5405363
+            "dmg": 5505891
           },
           {
             "label": "Lynae",
-            "dmg": 2057604
+            "dmg": 2054014
           },
           {
             "label": "Mornye",
-            "dmg": 615248
+            "dmg": 612002
           },
           {
             "label": "TuneBreak",
@@ -856,11 +856,11 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 4465119
+              "dmg": 4560719
             },
             {
               "castType": "Skill",
-              "dmg": 635226
+              "dmg": 640154
             }
           ],
           "Lynae": [
@@ -874,7 +874,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 103476
+              "dmg": 100026
             },
             {
               "castType": "Basic",
@@ -882,7 +882,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 32855
+              "dmg": 32715
             },
             {
               "castType": "TuneRupture",
@@ -912,7 +912,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 27749
+              "dmg": 24503
             },
             {
               "castType": "TuneRupture",
@@ -925,9 +925,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 27.9,
-          "Lynae": 32.666666666666664,
-          "Augusta": 59.43333333333333
+          "Mornye": 27.15,
+          "Lynae": 33.266666666666666,
+          "Augusta": 59.583333333333336
         },
         "duration": 120
       }
@@ -941,9 +941,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.617,
-      "peak": 1.509,
-      "reactionLoss": 0.019
+      "stars": 1.85,
+      "peak": 1.738,
+      "reactionLoss": 0.032
     }
   }
 }

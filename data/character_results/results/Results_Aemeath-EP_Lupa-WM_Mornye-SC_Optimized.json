@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 67933.0985915493,
-      "firstLoopDps": 77990.37328094302,
-      "avgLoopDps": 78920.675944334,
-      "twoMinDps": 72983.99166666667
+      "openerDps": 67473.30783938814,
+      "firstLoopDps": 77837.45098039215,
+      "avgLoopDps": 78868.41059602649,
+      "twoMinDps": 72949.84166666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1345405
+            "dmg": 1341307
           },
           {
             "label": "Lupa",
@@ -534,7 +534,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 177502
+              "dmg": 173404
             },
             {
               "castType": "TuneRupture",
@@ -607,11 +607,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.266666666666667,
+          "Mornye": 7.116666666666666,
           "Lupa": 6.633333333333334,
-          "Aemeath": 12.133333333333333
+          "Aemeath": 12.4
         },
-        "duration": 26.033333333333335
+        "duration": 26.15
       },
       "firstLoop": {
         "team": [
@@ -709,11 +709,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 6.233333333333333,
-          "Lupa": 7.083333333333333,
-          "Aemeath": 12.133333333333333
+          "Mornye": 5.966666666666667,
+          "Lupa": 7.133333333333334,
+          "Aemeath": 12.4
         },
-        "duration": 25.45
+        "duration": 25.5
       },
       "avgLoop": {
         "team": [
@@ -811,17 +811,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.933333333333334,
-          "Lupa": 7.083333333333333,
-          "Aemeath": 12.133333333333333
+          "Mornye": 5.633333333333333,
+          "Lupa": 7.133333333333333,
+          "Aemeath": 12.4
         },
-        "duration": 25.150000000000002
+        "duration": 25.166666666666668
       },
       "twoMin": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 5864283
+            "dmg": 5860185
           },
           {
             "label": "Lupa",
@@ -840,7 +840,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 787478
+              "dmg": 783380
             },
             {
               "castType": "TuneRupture",
@@ -917,9 +917,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 30.85,
-          "Lupa": 34.96666666666667,
-          "Aemeath": 54.18333333333333
+          "Mornye": 29.483333333333334,
+          "Lupa": 35.166666666666664,
+          "Aemeath": 55.35
         },
         "duration": 120
       }
@@ -929,9 +929,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.39,
-      "peak": 1.467,
-      "reactionLoss": 0.004
+      "stars": 1.451,
+      "peak": 1.469,
+      "reactionLoss": 0.021
     }
   }
 }

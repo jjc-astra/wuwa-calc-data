@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "2ecbe2dc6089f4e9",
+  "hash": "fe257e88a2d6cd8d",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 63048.11320754717,
-      "firstLoopDps": 69248.40438489646,
-      "avgLoopDps": 69248.40438489648,
-      "twoMinDps": 64962.183333333334
+      "openerDps": 61948.80553952683,
+      "firstLoopDps": 68610.25423728813,
+      "avgLoopDps": 68769.40677966102,
+      "twoMinDps": 64857.73333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 976017
+            "dmg": 983145
           },
           {
             "label": "Brant",
@@ -534,7 +534,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 99364
+              "dmg": 106492
             },
             {
               "castType": "Intro",
@@ -595,17 +595,17 @@
           ]
         },
         "fieldTime": {
-          "Aemeath": 12.716666666666667,
-          "Lupa": 6.65,
+          "Aemeath": 13.283333333333333,
+          "Lupa": 6.7,
           "Brant": 8.9
         },
-        "duration": 28.266666666666666
+        "duration": 28.883333333333333
       },
       "firstLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 976944
+            "dmg": 970915
           },
           {
             "label": "Brant",
@@ -623,16 +623,16 @@
         "units": {
           "Aemeath": [
             {
-              "castType": "Basic",
-              "dmg": 100228
-            },
-            {
               "castType": "TuneRupture",
               "dmg": 227407
             },
             {
               "castType": "Intro",
               "dmg": 12597
+            },
+            {
+              "castType": "Basic",
+              "dmg": 94199
             },
             {
               "castType": "Liberation",
@@ -685,17 +685,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 6.333333333333333,
+          "Lupa": 6.383333333333334,
           "Brant": 8.9,
-          "Aemeath": 12.133333333333333
+          "Aemeath": 12.25
         },
-        "duration": 27.366666666666667
+        "duration": 27.533333333333335
       },
       "avgLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 976944
+            "dmg": 975297
           },
           {
             "label": "Brant",
@@ -713,16 +713,16 @@
         "units": {
           "Aemeath": [
             {
-              "castType": "Basic",
-              "dmg": 100228
-            },
-            {
               "castType": "TuneRupture",
               "dmg": 227407
             },
             {
               "castType": "Intro",
               "dmg": 12597
+            },
+            {
+              "castType": "Basic",
+              "dmg": 98581
             },
             {
               "castType": "Liberation",
@@ -775,21 +775,21 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 6.333333333333333,
+          "Lupa": 6.383333333333333,
           "Brant": 8.9,
-          "Aemeath": 12.133333333333333
+          "Aemeath": 12.25
         },
-        "duration": 27.366666666666664
+        "duration": 27.53333333333333
       },
       "twoMin": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 3911096
+            "dmg": 3915609
           },
           {
             "label": "Brant",
-            "dmg": 2307617
+            "dmg": 2290570
           },
           {
             "label": "Lupa",
@@ -804,7 +804,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 404295
+              "dmg": 408808
             },
             {
               "castType": "Intro",
@@ -830,7 +830,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 100640
+              "dmg": 83593
             },
             {
               "castType": "Liberation",
@@ -865,9 +865,9 @@
           ]
         },
         "fieldTime": {
-          "Aemeath": 49.11666666666667,
-          "Lupa": 31.983333333333334,
-          "Brant": 38.9
+          "Aemeath": 50.03333333333333,
+          "Lupa": 32.233333333333334,
+          "Brant": 37.733333333333334
         },
         "duration": 120
       }
@@ -877,9 +877,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.924,
-      "peak": 2.076,
-      "reactionLoss": 0.008
+      "stars": 1.885,
+      "peak": 2.08,
+      "reactionLoss": 0.011
     }
   }
 }

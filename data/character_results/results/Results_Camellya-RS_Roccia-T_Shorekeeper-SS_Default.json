@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 46674.230043997486,
-      "firstLoopDps": 51370.944372574384,
-      "avgLoopDps": 51370.944372574384,
-      "twoMinDps": 47711.74166666667
+      "openerDps": 47146.51044965168,
+      "firstLoopDps": 51918.930899608866,
+      "avgLoopDps": 51918.930899608866,
+      "twoMinDps": 48189.583333333336
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 972794
+            "dmg": 975888
           },
           {
             "label": "Roccia",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 842715
+              "dmg": 845809
             },
             {
               "castType": "Liberation",
@@ -573,31 +573,31 @@
               "dmg": 6020
             },
             {
+              "castType": "Echo",
+              "dmg": 3761
+            },
+            {
               "castType": "Heavy",
               "dmg": 1470
             },
             {
               "castType": "Skill",
               "dmg": 1215
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3761
             }
           ]
         },
         "fieldTime": {
           "Shorekeeper": 5.133333333333334,
-          "Roccia": 6.25,
-          "Camellya": 15.133333333333333
+          "Roccia": 6.15,
+          "Camellya": 15.033333333333333
         },
-        "duration": 26.516666666666666
+        "duration": 26.316666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 1029875
+            "dmg": 1033611
           },
           {
             "label": "Roccia",
@@ -620,11 +620,11 @@
             },
             {
               "castType": "Intro",
-              "dmg": 18542
+              "dmg": 19184
             },
             {
               "castType": "Basic",
-              "dmg": 846820
+              "dmg": 849914
             },
             {
               "castType": "Liberation",
@@ -659,16 +659,16 @@
               "dmg": 27915
             },
             {
+              "castType": "Echo",
+              "dmg": 4326
+            },
+            {
               "castType": "Basic",
               "dmg": 5297
             },
             {
               "castType": "Skill",
               "dmg": 1570
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4326
             },
             {
               "castType": "Heavy",
@@ -678,16 +678,16 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.383333333333334,
-          "Roccia": 6.25,
-          "Camellya": 15.133333333333333
+          "Roccia": 6.15,
+          "Camellya": 15.033333333333333
         },
-        "duration": 25.766666666666666
+        "duration": 25.566666666666666
       },
       "avgLoop": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 1029875
+            "dmg": 1033611
           },
           {
             "label": "Roccia",
@@ -710,11 +710,11 @@
             },
             {
               "castType": "Intro",
-              "dmg": 18542
+              "dmg": 19184
             },
             {
               "castType": "Basic",
-              "dmg": 846820
+              "dmg": 849914
             },
             {
               "castType": "Liberation",
@@ -749,16 +749,16 @@
               "dmg": 27915
             },
             {
+              "castType": "Echo",
+              "dmg": 4326
+            },
+            {
               "castType": "Basic",
               "dmg": 5297
             },
             {
               "castType": "Skill",
               "dmg": 1570
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4326
             },
             {
               "castType": "Heavy",
@@ -768,16 +768,16 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.383333333333334,
-          "Roccia": 6.25,
-          "Camellya": 15.133333333333333
+          "Roccia": 6.1499999999999995,
+          "Camellya": 15.033333333333333
         },
-        "duration": 25.766666666666666
+        "duration": 25.566666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 4348114
+            "dmg": 4405455
           },
           {
             "label": "Roccia",
@@ -796,11 +796,11 @@
           "Camellya": [
             {
               "castType": "Intro",
-              "dmg": 92067
+              "dmg": 94635
             },
             {
               "castType": "Basic",
-              "dmg": 3485815
+              "dmg": 3540588
             },
             {
               "castType": "Liberation",
@@ -839,16 +839,16 @@
               "dmg": 27208
             },
             {
+              "castType": "Echo",
+              "dmg": 21065
+            },
+            {
               "castType": "Heavy",
               "dmg": 5270
             },
             {
               "castType": "Skill",
               "dmg": 7495
-            },
-            {
-              "castType": "Echo",
-              "dmg": 21065
             },
             {
               "castType": "Liberation",
@@ -858,8 +858,8 @@
         },
         "fieldTime": {
           "Shorekeeper": 22.666666666666668,
-          "Roccia": 31.25,
-          "Camellya": 66.08333333333333
+          "Roccia": 30.75,
+          "Camellya": 66.58333333333333
         },
         "duration": 120
       }
@@ -869,9 +869,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.744,
-      "peak": 1.648,
-      "reactionLoss": 0.032
+      "stars": 1.825,
+      "peak": 1.681,
+      "reactionLoss": 0.034
     }
   }
 }

@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 78333.90990990991,
-      "firstLoopDps": 93392.61694058155,
-      "avgLoopDps": 90167.28662420381,
-      "twoMinDps": 82773.39166666666
+      "openerDps": 79681.09756097561,
+      "firstLoopDps": 94894.14258188826,
+      "avgLoopDps": 91757.84466019417,
+      "twoMinDps": 86317.95
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1638428
+            "dmg": 1643378
           },
           {
             "label": "Lynae",
-            "dmg": 374666
+            "dmg": 373900
           },
           {
             "label": "Mornye",
@@ -546,10 +546,14 @@
             },
             {
               "castType": "Echo",
-              "dmg": 41240
+              "dmg": 46190
             }
           ],
           "Lynae": [
+            {
+              "castType": "Echo",
+              "dmg": 15740
+            },
             {
               "castType": "Intro",
               "dmg": 11618
@@ -567,12 +571,8 @@
               "dmg": 163631
             },
             {
-              "castType": "Echo",
-              "dmg": 16541
-            },
-            {
               "castType": "Outro",
-              "dmg": 6990
+              "dmg": 7025
             },
             {
               "castType": "TuneRupture",
@@ -607,11 +607,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.316666666666666,
-          "Lynae": 6.383333333333334,
-          "Suoming": 14.05
+          "Mornye": 7.166666666666667,
+          "Lynae": 6.283333333333333,
+          "Suoming": 13.883333333333333
         },
-        "duration": 27.75
+        "duration": 27.333333333333332
       },
       "firstLoop": {
         "team": [
@@ -621,11 +621,11 @@
           },
           {
             "label": "Lynae",
-            "dmg": 542418
+            "dmg": 542453
           },
           {
             "label": "Mornye",
-            "dmg": 125373
+            "dmg": 125389
           },
           {
             "label": "TuneBreak",
@@ -678,7 +678,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6320
+              "dmg": 6355
             }
           ],
           "Mornye": [
@@ -688,7 +688,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 73411
+              "dmg": 73427
             },
             {
               "castType": "Basic",
@@ -713,25 +713,25 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.533333333333333,
-          "Lynae": 6.383333333333334,
-          "Suoming": 14.45
+          "Mornye": 5.383333333333334,
+          "Lynae": 6.283333333333333,
+          "Suoming": 14.283333333333333
         },
-        "duration": 26.366666666666667
+        "duration": 25.95
       },
       "avgLoop": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1631480.5
+            "dmg": 1633955.5
           },
           {
             "label": "Lynae",
-            "dmg": 467827.5
+            "dmg": 467862.5
           },
           {
             "label": "Mornye",
-            "dmg": 125290.33333333333
+            "dmg": 126167.5
           },
           {
             "label": "TuneBreak",
@@ -754,7 +754,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 43735.5
+              "dmg": 46210.5
             }
           ],
           "Lynae": [
@@ -784,21 +784,21 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6655
+              "dmg": 6690
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 3045
+              "dmg": 3093.5
             },
             {
               "castType": "Liberation",
-              "dmg": 80891.66666666667
+              "dmg": 81669
             },
             {
               "castType": "Basic",
-              "dmg": 3881.6666666666665
+              "dmg": 3933
             },
             {
               "castType": "Skill",
@@ -819,36 +819,36 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.533333333333334,
-          "Lynae": 6.383333333333333,
-          "Suoming": 14.25
+          "Mornye": 5.383333333333333,
+          "Lynae": 6.283333333333334,
+          "Suoming": 14.083333333333334
         },
-        "duration": 26.166666666666668
+        "duration": 25.75
       },
       "twoMin": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 6705465
+            "dmg": 6909102
           },
           {
             "label": "Lynae",
-            "dmg": 2128455
+            "dmg": 2244720
           },
           {
             "label": "Mornye",
-            "dmg": 559771
+            "dmg": 577453
           },
           {
             "label": "TuneBreak",
-            "dmg": 539116
+            "dmg": 626879
           }
         ],
         "units": {
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 5736479
+              "dmg": 5906226
             },
             {
               "castType": "Liberation",
@@ -856,14 +856,18 @@
             },
             {
               "castType": "Skill",
-              "dmg": 101768
+              "dmg": 125758
             },
             {
               "castType": "Echo",
-              "dmg": 174942
+              "dmg": 184842
             }
           ],
           "Lynae": [
+            {
+              "castType": "Echo",
+              "dmg": 93360
+            },
             {
               "castType": "Intro",
               "dmg": 69938
@@ -881,22 +885,18 @@
               "dmg": 888647
             },
             {
-              "castType": "Echo",
-              "dmg": 94161
-            },
-            {
               "castType": "Outro",
-              "dmg": 26620
+              "dmg": 33155
             },
             {
               "castType": "TuneRupture",
-              "dmg": 663186
+              "dmg": 773717
             }
           ],
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 19619
+              "dmg": 19549
             },
             {
               "castType": "Heavy",
@@ -904,7 +904,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 369489
+              "dmg": 369521
             },
             {
               "castType": "Skill",
@@ -916,18 +916,18 @@
             },
             {
               "castType": "TuneRupture",
-              "dmg": 105156
+              "dmg": 122682
             },
             {
               "castType": "Intro",
-              "dmg": 12180
+              "dmg": 12374
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 29.45,
-          "Lynae": 31.916666666666668,
-          "Suoming": 58.63333333333333
+          "Mornye": 28.7,
+          "Lynae": 31.416666666666668,
+          "Suoming": 59.88333333333333
         },
         "duration": 120
       }
@@ -937,9 +937,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.267,
-      "peak": 1.318,
-      "reactionLoss": 0.024
+      "stars": 1.416,
+      "peak": 1.358,
+      "reactionLoss": 0.056
     }
   }
 }

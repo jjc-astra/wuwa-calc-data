@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "ce609ebeb453b474",
+  "hash": "306602d1d15d0d8f",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 62386.031746031746,
-      "firstLoopDps": 80960.96,
-      "avgLoopDps": 84713.78666666667,
-      "twoMinDps": 71655.31666666667
+      "openerDps": 62758.123752495005,
+      "firstLoopDps": 79034.58227848102,
+      "avgLoopDps": 84046.83181225554,
+      "twoMinDps": 71818.775
     },
     "contribution": {
       "opener": {
@@ -519,7 +519,7 @@
           },
           {
             "label": "Lynae",
-            "dmg": 264619
+            "dmg": 264582
           },
           {
             "label": "Shorekeeper",
@@ -572,7 +572,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6663
+              "dmg": 6626
             },
             {
               "castType": "Echo",
@@ -585,35 +585,35 @@
               "dmg": 6586
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Lynae": 6.533333333333333,
-          "Qingxiao": 13.333333333333334
+          "Shorekeeper": 5.183333333333334,
+          "Lynae": 6.583333333333333,
+          "Qingxiao": 13.283333333333333
         },
-        "duration": 25.2
+        "duration": 25.05
       },
       "firstLoop": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1571615
+            "dmg": 1628877
           },
           {
             "label": "Lynae",
-            "dmg": 313200
+            "dmg": 313158
           },
           {
             "label": "Shorekeeper",
@@ -632,7 +632,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 44673
+              "dmg": 101935
             },
             {
               "castType": "Intro",
@@ -674,7 +674,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7392
+              "dmg": 7350
             },
             {
               "castType": "Echo",
@@ -691,12 +691,12 @@
               "dmg": 7068
             },
             {
-              "castType": "Skill",
-              "dmg": 1820
-            },
-            {
               "castType": "Echo",
               "dmg": 5631
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1820
             },
             {
               "castType": "Heavy",
@@ -706,20 +706,20 @@
         },
         "fieldTime": {
           "Shorekeeper": 5.133333333333334,
-          "Lynae": 6.633333333333334,
-          "Qingxiao": 13.233333333333333
+          "Lynae": 6.683333333333334,
+          "Qingxiao": 14.516666666666667
         },
-        "duration": 25
+        "duration": 26.333333333333332
       },
       "avgLoop": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 1654325.6666666667
+            "dmg": 1685189.6666666667
           },
           {
             "label": "Lynae",
-            "dmg": 324310
+            "dmg": 324398.6666666667
           },
           {
             "label": "Shorekeeper",
@@ -738,7 +738,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 46268.333333333336
+              "dmg": 77132.33333333333
             },
             {
               "castType": "Intro",
@@ -780,7 +780,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 7582.666666666667
+              "dmg": 7671.333333333333
             },
             {
               "castType": "Echo",
@@ -797,12 +797,12 @@
               "dmg": 7068
             },
             {
-              "castType": "Skill",
-              "dmg": 1820
-            },
-            {
               "castType": "Echo",
               "dmg": 5631
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1820
             },
             {
               "castType": "Heavy",
@@ -811,21 +811,21 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.133333333333334,
-          "Lynae": 6.733333333333333,
-          "Qingxiao": 13.133333333333333
+          "Shorekeeper": 4.666666666666667,
+          "Lynae": 6.616666666666667,
+          "Qingxiao": 14.283333333333333
         },
-        "duration": 25
+        "duration": 25.566666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Qingxiao",
-            "dmg": 6461737
+            "dmg": 6480903
           },
           {
             "label": "Lynae",
-            "dmg": 1567348
+            "dmg": 1567797
           },
           {
             "label": "Shorekeeper",
@@ -856,7 +856,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1956361
+              "dmg": 1930001
             },
             {
               "castType": "Outro",
@@ -864,7 +864,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 185871
+              "dmg": 231397
             }
           ],
           "Lynae": [
@@ -886,7 +886,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 37023
+              "dmg": 37472
             },
             {
               "castType": "Echo",
@@ -899,6 +899,10 @@
               "dmg": 34858
             },
             {
+              "castType": "Echo",
+              "dmg": 26100
+            },
+            {
               "castType": "Heavy",
               "dmg": 5820
             },
@@ -907,19 +911,15 @@
               "dmg": 8435
             },
             {
-              "castType": "Echo",
-              "dmg": 26100
-            },
-            {
               "castType": "Liberation",
               "dmg": 118212
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 25.866666666666667,
-          "Lynae": 33.666666666666664,
-          "Qingxiao": 60.46666666666667
+          "Shorekeeper": 23.616666666666667,
+          "Lynae": 33.016666666666666,
+          "Qingxiao": 63.36666666666667
         },
         "duration": 120
       }
@@ -931,9 +931,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.292,
-      "peak": 1.421,
-      "reactionLoss": 0.011
+      "stars": 1.374,
+      "peak": 1.643,
+      "reactionLoss": 0.003
     }
   }
 }

@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 53911.45161290323,
-      "firstLoopDps": 71304.52,
-      "avgLoopDps": 71090.56,
-      "twoMinDps": 67301
+      "openerDps": 59380.6490872211,
+      "firstLoopDps": 71654.04,
+      "avgLoopDps": 71440.08,
+      "twoMinDps": 67691.39166666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 881175
+            "dmg": 945524
           },
           {
             "label": "Lupa",
@@ -523,11 +523,15 @@
           },
           {
             "label": "Denia",
-            "dmg": 233517
+            "dmg": 230534
           },
           {
             "label": "System",
             "dmg": 16047
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -542,7 +546,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 538956
+              "dmg": 603305
             },
             {
               "castType": "Basic",
@@ -590,22 +594,22 @@
             },
             {
               "castType": "Echo",
-              "dmg": 16147
+              "dmg": 13164
             }
           ]
         },
         "fieldTime": {
-          "Denia": 4.65,
-          "Lupa": 7.633333333333334,
+          "Denia": 4.45,
+          "Lupa": 7.683333333333334,
           "Galbrena": 12.516666666666667
         },
-        "duration": 24.8
+        "duration": 24.65
       },
       "firstLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1023801
+            "dmg": 1030386
           },
           {
             "label": "Lupa",
@@ -613,7 +617,7 @@
           },
           {
             "label": "Denia",
-            "dmg": 397376
+            "dmg": 399529
           },
           {
             "label": "System",
@@ -631,16 +635,16 @@
               "dmg": 84862
             },
             {
-              "castType": "Echo",
-              "dmg": 596720
-            },
-            {
               "castType": "Intro",
               "dmg": 7416
             },
             {
               "castType": "Heavy",
               "dmg": 332783
+            },
+            {
+              "castType": "Echo",
+              "dmg": 603305
             },
             {
               "castType": "Basic",
@@ -684,17 +688,17 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 352556
+              "dmg": 354065
             },
             {
               "castType": "Echo",
-              "dmg": 19396
+              "dmg": 20040
             }
           ]
         },
         "fieldTime": {
-          "Denia": 4.85,
-          "Lupa": 7.566666666666666,
+          "Denia": 4.8,
+          "Lupa": 7.616666666666666,
           "Galbrena": 12.583333333333334
         },
         "duration": 25
@@ -703,7 +707,7 @@
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1023801
+            "dmg": 1030386
           },
           {
             "label": "Lupa",
@@ -711,7 +715,7 @@
           },
           {
             "label": "Denia",
-            "dmg": 397376
+            "dmg": 399529
           },
           {
             "label": "System",
@@ -729,16 +733,16 @@
               "dmg": 84862
             },
             {
-              "castType": "Echo",
-              "dmg": 596720
-            },
-            {
               "castType": "Intro",
               "dmg": 7416
             },
             {
               "castType": "Heavy",
               "dmg": 332783
+            },
+            {
+              "castType": "Echo",
+              "dmg": 603305
             },
             {
               "castType": "Basic",
@@ -782,17 +786,17 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 352556
+              "dmg": 354065
             },
             {
               "castType": "Echo",
-              "dmg": 19396
+              "dmg": 20040
             }
           ]
         },
         "fieldTime": {
-          "Denia": 4.8500000000000005,
-          "Lupa": 7.566666666666666,
+          "Denia": 4.8,
+          "Lupa": 7.616666666666667,
           "Galbrena": 12.583333333333334
         },
         "duration": 25
@@ -801,7 +805,7 @@
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 4613916
+            "dmg": 4655134
           },
           {
             "label": "Lupa",
@@ -809,7 +813,7 @@
           },
           {
             "label": "Denia",
-            "dmg": 1810195
+            "dmg": 1815824
           },
           {
             "label": "System",
@@ -832,7 +836,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2657571
+              "dmg": 2698789
             },
             {
               "castType": "Basic",
@@ -880,11 +884,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1594658
+              "dmg": 1600694
             },
             {
               "castType": "Echo",
-              "dmg": 93731
+              "dmg": 93324
             },
             {
               "castType": "Intro",
@@ -893,9 +897,9 @@
           ]
         },
         "fieldTime": {
-          "Denia": 24.05,
-          "Lupa": 37.9,
-          "Galbrena": 58.05
+          "Denia": 23.65,
+          "Lupa": 38.15,
+          "Galbrena": 58.2
         },
         "duration": 120
       }
@@ -905,9 +909,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.281,
-      "peak": 1.89,
-      "reactionLoss": 0.041
+      "stars": 2.199,
+      "peak": 1.743,
+      "reactionLoss": 0.039
     }
   }
 }

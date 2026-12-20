@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "1b01a641352556f7",
+  "hash": "332060682b03e552",
   "build": "default",
   "rotationType": "default",
   "author": "アント・クラッシャー",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 78998.04255319148,
-      "firstLoopDps": 90589.08366533864,
-      "avgLoopDps": 90589.08366533865,
-      "twoMinDps": 83177.225
+      "openerDps": 78129.45107398568,
+      "firstLoopDps": 90799.6015936255,
+      "avgLoopDps": 90799.6015936255,
+      "twoMinDps": 83453.88333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1630464
+            "dmg": 1647048
           },
           {
             "label": "Lynae",
-            "dmg": 369349
+            "dmg": 369318
           },
           {
             "label": "Mornye",
@@ -534,7 +534,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 116497
+              "dmg": 133081
             },
             {
               "castType": "Intro",
@@ -572,7 +572,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6074
+              "dmg": 6043
             },
             {
               "castType": "Echo",
@@ -611,17 +611,17 @@
           ]
         },
         "fieldTime": {
-          "Aemeath": 12.75,
-          "Mornye": 7.366666666666666,
-          "Lynae": 7.3
+          "Aemeath": 13.366666666666667,
+          "Mornye": 7.216666666666667,
+          "Lynae": 7.35
         },
-        "duration": 27.416666666666668
+        "duration": 27.933333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1630602
+            "dmg": 1635886
           },
           {
             "label": "Lynae",
@@ -639,12 +639,12 @@
         "units": {
           "Aemeath": [
             {
-              "castType": "Basic",
-              "dmg": 115724
-            },
-            {
               "castType": "Intro",
               "dmg": 16250
+            },
+            {
+              "castType": "Basic",
+              "dmg": 121008
             },
             {
               "castType": "TuneRupture",
@@ -721,9 +721,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.016666666666667,
-          "Lynae": 7.4,
-          "Aemeath": 10.683333333333334
+          "Mornye": 6.35,
+          "Lynae": 7.45,
+          "Aemeath": 11.3
         },
         "duration": 25.1
       },
@@ -731,7 +731,7 @@
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1630602
+            "dmg": 1635886
           },
           {
             "label": "Lynae",
@@ -749,12 +749,12 @@
         "units": {
           "Aemeath": [
             {
-              "castType": "Basic",
-              "dmg": 115724
-            },
-            {
               "castType": "Intro",
               "dmg": 16250
+            },
+            {
+              "castType": "Basic",
+              "dmg": 121008
             },
             {
               "castType": "TuneRupture",
@@ -831,9 +831,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 6.916666666666667,
-          "Lynae": 7.5,
-          "Aemeath": 10.683333333333332
+          "Mornye": 6.25,
+          "Lynae": 7.55,
+          "Aemeath": 11.299999999999999
         },
         "duration": 25.099999999999998
       },
@@ -841,11 +841,11 @@
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 6889366
+            "dmg": 6920014
           },
           {
             "label": "Lynae",
-            "dmg": 2089335
+            "dmg": 2091886
           },
           {
             "label": "Mornye",
@@ -860,7 +860,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 503093
+              "dmg": 524229
             },
             {
               "castType": "Intro",
@@ -872,7 +872,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 4840970
+              "dmg": 4850482
             },
             {
               "castType": "Echo",
@@ -898,11 +898,11 @@
             },
             {
               "castType": "Outro",
-              "dmg": 33390
+              "dmg": 33727
             },
             {
               "castType": "Echo",
-              "dmg": 88816
+              "dmg": 91030
             },
             {
               "castType": "TuneRupture",
@@ -941,9 +941,9 @@
           ]
         },
         "fieldTime": {
-          "Aemeath": 47.666666666666664,
-          "Mornye": 34.833333333333336,
-          "Lynae": 37.5
+          "Aemeath": 50.233333333333334,
+          "Mornye": 32.016666666666666,
+          "Lynae": 37.75
         },
         "duration": 120
       }
@@ -953,9 +953,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.293,
-      "peak": 1.117,
-      "reactionLoss": 0.056
+      "stars": 1.289,
+      "peak": 1.125,
+      "reactionLoss": 0.057
     }
   }
 }

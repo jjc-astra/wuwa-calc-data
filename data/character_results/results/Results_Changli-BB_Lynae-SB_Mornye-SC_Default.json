@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "a6cbc258c3aaeb58",
+  "hash": "31f80e70e450b45b",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 52355.35918626828,
-      "firstLoopDps": 53641.08,
-      "avgLoopDps": 52699.693333333336,
-      "twoMinDps": 51463.175
+      "openerDps": 52439.2231812577,
+      "firstLoopDps": 53592.36,
+      "avgLoopDps": 52872,
+      "twoMinDps": 51689.38333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Changli",
-            "dmg": 770530
+            "dmg": 815554
           },
           {
             "label": "Lynae",
@@ -551,6 +551,10 @@
             {
               "castType": "Basic",
               "dmg": 25991
+            },
+            {
+              "castType": "Echo",
+              "dmg": 45024
             }
           ],
           "Lynae": [
@@ -611,25 +615,25 @@
           ]
         },
         "fieldTime": {
-          "Changli": 12.616666666666667,
-          "Mornye": 7.066666666666666,
-          "Lynae": 6.533333333333333
+          "Changli": 13.533333333333333,
+          "Mornye": 6.916666666666667,
+          "Lynae": 6.583333333333333
         },
-        "duration": 26.216666666666665
+        "duration": 27.033333333333335
       },
       "firstLoop": {
         "team": [
           {
             "label": "Changli",
-            "dmg": 696236
+            "dmg": 697220
           },
           {
             "label": "Lynae",
-            "dmg": 394112
+            "dmg": 392992
           },
           {
             "label": "Mornye",
-            "dmg": 162916
+            "dmg": 161834
           },
           {
             "label": "TuneBreak",
@@ -638,10 +642,6 @@
         ],
         "units": {
           "Changli": [
-            {
-              "castType": "Echo",
-              "dmg": 36836
-            },
             {
               "castType": "Intro",
               "dmg": 11488
@@ -661,12 +661,16 @@
             {
               "castType": "Liberation",
               "dmg": 158338
+            },
+            {
+              "castType": "Echo",
+              "dmg": 37820
             }
           ],
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 17310
+              "dmg": 15945
             },
             {
               "castType": "Liberation",
@@ -686,7 +690,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6930
+              "dmg": 7175
             },
             {
               "castType": "Echo",
@@ -716,7 +720,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 5896
+              "dmg": 4814
             },
             {
               "castType": "TuneRupture",
@@ -725,9 +729,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 8.033333333333333,
-          "Changli": 11.783333333333333
+          "Mornye": 5.033333333333333,
+          "Lynae": 7.266666666666667,
+          "Changli": 12.7
         },
         "duration": 25
       },
@@ -735,15 +739,15 @@
         "team": [
           {
             "label": "Changli",
-            "dmg": 692306.6666666666
+            "dmg": 697220
           },
           {
             "label": "Lynae",
-            "dmg": 392292
+            "dmg": 392047
           },
           {
             "label": "Mornye",
-            "dmg": 145130.66666666666
+            "dmg": 144770
           },
           {
             "label": "TuneBreak",
@@ -752,10 +756,6 @@
         ],
         "units": {
           "Changli": [
-            {
-              "castType": "Echo",
-              "dmg": 32906.666666666664
-            },
             {
               "castType": "Intro",
               "dmg": 11488
@@ -775,12 +775,16 @@
             {
               "castType": "Liberation",
               "dmg": 158338
+            },
+            {
+              "castType": "Echo",
+              "dmg": 37820
             }
           ],
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 15490
+              "dmg": 15035
             },
             {
               "castType": "Liberation",
@@ -800,7 +804,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6930
+              "dmg": 7140
             },
             {
               "castType": "Echo",
@@ -830,7 +834,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 5174.666666666667
+              "dmg": 4814
             },
             {
               "castType": "TuneRupture",
@@ -839,9 +843,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 8.133333333333333,
-          "Changli": 11.683333333333332
+          "Mornye": 5.033333333333333,
+          "Lynae": 7.366666666666667,
+          "Changli": 12.6
         },
         "duration": 25
       },
@@ -849,15 +853,15 @@
         "team": [
           {
             "label": "Changli",
-            "dmg": 3082588
+            "dmg": 3111410
           },
           {
             "label": "Lynae",
-            "dmg": 1943254
+            "dmg": 1942659
           },
           {
             "label": "Mornye",
-            "dmg": 641968
+            "dmg": 640886
           },
           {
             "label": "TuneBreak",
@@ -888,13 +892,13 @@
             },
             {
               "castType": "Echo",
-              "dmg": 129662
+              "dmg": 158484
             }
           ],
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 73816
+              "dmg": 72451
             },
             {
               "castType": "Liberation",
@@ -910,7 +914,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 33755
+              "dmg": 34525
             },
             {
               "castType": "Echo",
@@ -940,7 +944,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 24503
+              "dmg": 23421
             },
             {
               "castType": "TuneRupture",
@@ -953,9 +957,9 @@
           ]
         },
         "fieldTime": {
-          "Changli": 52.93333333333333,
-          "Mornye": 27.8,
-          "Lynae": 39.266666666666666
+          "Changli": 56.7,
+          "Mornye": 27.05,
+          "Lynae": 36.25
         },
         "duration": 120
       }
@@ -969,9 +973,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.647,
-      "peak": 1.38,
-      "reactionLoss": 0.005
+      "stars": 1.624,
+      "peak": 1.371,
+      "reactionLoss": 0.003
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "0b140848f6006208",
+  "hash": "3259e767bee31dbb",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 52948.99308983218,
-      "firstLoopDps": 71165.29880478088,
-      "avgLoopDps": 73598.82470119522,
-      "twoMinDps": 65369.125
+      "firstLoopDps": 71329.76095617529,
+      "avgLoopDps": 73763.28685258965,
+      "twoMinDps": 65472.325
     },
     "contribution": {
       "opener": {
@@ -577,23 +577,23 @@
               "dmg": 1738
             },
             {
+              "castType": "Echo",
+              "dmg": 1981
+            },
+            {
               "castType": "Skill",
               "dmg": 1110
             },
             {
               "castType": "Heavy",
               "dmg": 43679
-            },
-            {
-              "castType": "Echo",
-              "dmg": 1981
             }
           ]
         },
         "fieldTime": {
-          "Phrolova": 19.583333333333332,
+          "Phrolova": 19.25,
           "Lily": 6.55,
-          "Lucilla": 7.633333333333334
+          "Lucilla": 7.966666666666667
         },
         "duration": 33.766666666666666
       },
@@ -605,7 +605,7 @@
           },
           {
             "label": "Lucilla",
-            "dmg": 353662
+            "dmg": 357790
           },
           {
             "label": "Lily",
@@ -650,7 +650,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 43610
+              "dmg": 47738
             }
           ],
           "Lily": [
@@ -663,23 +663,23 @@
               "dmg": 1023
             },
             {
+              "castType": "Echo",
+              "dmg": 4119
+            },
+            {
               "castType": "Skill",
               "dmg": 1706
             },
             {
               "castType": "Heavy",
               "dmg": 51915
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4119
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.45,
-          "Lucilla": 8.183333333333334,
-          "Phrolova": 10.466666666666667
+          "Lucilla": 8.166666666666666,
+          "Phrolova": 10.483333333333333
         },
         "duration": 25.1
       },
@@ -691,7 +691,7 @@
           },
           {
             "label": "Lucilla",
-            "dmg": 353662
+            "dmg": 357790
           },
           {
             "label": "Lily",
@@ -736,7 +736,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 43610
+              "dmg": 47738
             }
           ],
           "Lily": [
@@ -749,23 +749,23 @@
               "dmg": 1023
             },
             {
+              "castType": "Echo",
+              "dmg": 4119
+            },
+            {
               "castType": "Skill",
               "dmg": 1706
             },
             {
               "castType": "Heavy",
               "dmg": 52992
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4119
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.902777777777778,
-          "Lucilla": 8.158333333333333,
-          "Phrolova": 10.03888888888889
+          "Lucilla": 8.141666666666667,
+          "Phrolova": 10.055555555555555
         },
         "duration": 25.099999999999998
       },
@@ -777,7 +777,7 @@
           },
           {
             "label": "Lucilla",
-            "dmg": 1516896
+            "dmg": 1529280
           },
           {
             "label": "Lily",
@@ -822,7 +822,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 189770
+              "dmg": 202154
             }
           ],
           "Lily": [
@@ -835,23 +835,23 @@
               "dmg": 5830
             },
             {
+              "castType": "Echo",
+              "dmg": 18457
+            },
+            {
               "castType": "Skill",
               "dmg": 7934
             },
             {
               "castType": "Heavy",
               "dmg": 255647
-            },
-            {
-              "castType": "Echo",
-              "dmg": 18457
             }
           ]
         },
         "fieldTime": {
-          "Phrolova": 49.96666666666667,
+          "Phrolova": 49.68333333333333,
           "Lily": 34,
-          "Lucilla": 36.03333333333333
+          "Lucilla": 36.31666666666667
         },
         "duration": 120
       }
@@ -865,9 +865,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.456,
-      "peak": 1.492,
-      "reactionLoss": 0.004
+      "stars": 1.433,
+      "peak": 1.456,
+      "reactionLoss": 0.005
     }
   }
 }

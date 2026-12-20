@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e43036efec21679b",
+  "hash": "c1b9cc75abbd241d",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 57674.427619624475,
-      "firstLoopDps": 76196.8,
-      "avgLoopDps": 77605.79040852576,
-      "twoMinDps": 70080.325
+      "openerDps": 57906.43746295199,
+      "firstLoopDps": 76762.12,
+      "avgLoopDps": 78013.52693416094,
+      "twoMinDps": 70435.3
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1040540
+            "dmg": 1081668
           },
           {
             "label": "Lynae",
@@ -543,6 +543,10 @@
             {
               "castType": "Basic",
               "dmg": 12326
+            },
+            {
+              "castType": "Echo",
+              "dmg": 41128
             }
           ],
           "Lynae": [
@@ -603,21 +607,21 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 13.866666666666667,
-          "Mornye": 7.116666666666666,
-          "Lynae": 6.533333333333333
+          "Carlotta": 14.566666666666666,
+          "Mornye": 6.966666666666667,
+          "Lynae": 6.583333333333333
         },
-        "duration": 27.516666666666666
+        "duration": 28.116666666666667
       },
       "firstLoop": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1065305
+            "dmg": 1079368
           },
           {
             "label": "Lynae",
-            "dmg": 523530
+            "dmg": 523600
           },
           {
             "label": "Mornye",
@@ -635,12 +639,8 @@
               "dmg": 64793
             },
             {
-              "castType": "Echo",
-              "dmg": 33041
-            },
-            {
               "castType": "Intro",
-              "dmg": 31097
+              "dmg": 30557
             },
             {
               "castType": "Skill",
@@ -649,6 +649,10 @@
             {
               "castType": "Basic",
               "dmg": 12326
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47644
             }
           ],
           "Lynae": [
@@ -674,7 +678,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6930
+              "dmg": 7000
             },
             {
               "castType": "Echo",
@@ -713,9 +717,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.016666666666667,
-          "Carlotta": 12.8
+          "Mornye": 5.033333333333333,
+          "Lynae": 6.583333333333333,
+          "Carlotta": 13.383333333333333
         },
         "duration": 25
       },
@@ -723,11 +727,11 @@
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1075277
+            "dmg": 1086210.6666666667
           },
           {
             "label": "Lynae",
-            "dmg": 536966.6666666666
+            "dmg": 539269.3333333334
           },
           {
             "label": "Mornye",
@@ -745,12 +749,8 @@
               "dmg": 71635.66666666667
             },
             {
-              "castType": "Echo",
-              "dmg": 36530.333333333336
-            },
-            {
               "castType": "Intro",
-              "dmg": 30737
+              "dmg": 30557
             },
             {
               "castType": "Skill",
@@ -759,6 +759,10 @@
             {
               "castType": "Basic",
               "dmg": 12326
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47644
             }
           ],
           "Lynae": [
@@ -776,7 +780,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 189412
+              "dmg": 191668
             },
             {
               "castType": "TuneRupture",
@@ -784,7 +788,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 6930
+              "dmg": 6976.666666666667
             },
             {
               "castType": "Echo",
@@ -823,21 +827,21 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.116666666666667,
-          "Carlotta": 12.722222222222221
+          "Mornye": 5.033333333333333,
+          "Lynae": 6.655555555555555,
+          "Carlotta": 13.372222222222222
         },
-        "duration": 25.022222222222222
+        "duration": 25.061111111111114
       },
       "twoMin": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 4604650
+            "dmg": 4640304
           },
           {
             "label": "Lynae",
-            "dmg": 2426904
+            "dmg": 2433847
           },
           {
             "label": "Mornye",
@@ -856,19 +860,19 @@
             },
             {
               "castType": "Intro",
-              "dmg": 149071
+              "dmg": 148531
             },
             {
               "castType": "Basic",
               "dmg": 61630
             },
             {
-              "castType": "Outro",
-              "dmg": 289964
+              "castType": "Echo",
+              "dmg": 184060
             },
             {
-              "castType": "Echo",
-              "dmg": 147866
+              "castType": "Outro",
+              "dmg": 289964
             }
           ],
           "Lynae": [
@@ -886,7 +890,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 925791
+              "dmg": 932559
             },
             {
               "castType": "TuneRupture",
@@ -894,7 +898,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 34895
+              "dmg": 35070
             },
             {
               "castType": "Echo",
@@ -933,9 +937,9 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 57.016666666666666,
-          "Mornye": 27.85,
-          "Lynae": 35.13333333333333
+          "Carlotta": 59.65,
+          "Mornye": 27.1,
+          "Lynae": 33.25
         },
         "duration": 120
       }
@@ -947,9 +951,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.342,
-      "peak": 1.238,
-      "reactionLoss": 0.007
+      "stars": 1.532,
+      "peak": 1.3,
+      "reactionLoss": 0.022
     }
   }
 }

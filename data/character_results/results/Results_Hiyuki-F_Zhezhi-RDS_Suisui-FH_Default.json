@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 57841.5617433414,
-      "firstLoopDps": 83428.17218543046,
-      "avgLoopDps": 83428.39735099337,
-      "twoMinDps": 71018.71666666666
+      "openerDps": 57966.117216117214,
+      "firstLoopDps": 83964.56,
+      "avgLoopDps": 83964.56,
+      "twoMinDps": 71422.175
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1255620
+            "dmg": 1251420
           },
           {
             "label": "Zhezhi",
-            "dmg": 223158
+            "dmg": 217262
           },
           {
             "label": "Suisui",
@@ -537,6 +537,10 @@
               "dmg": 256565
             },
             {
+              "castType": "Echo",
+              "dmg": 40974
+            },
+            {
               "castType": "Liberation",
               "dmg": 840720
             },
@@ -545,12 +549,8 @@
               "dmg": 13022
             },
             {
-              "castType": "Echo",
-              "dmg": 40974
-            },
-            {
               "castType": "Skill",
-              "dmg": 104339
+              "dmg": 100139
             }
           ],
           "Zhezhi": [
@@ -560,7 +560,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 166275
+              "dmg": 160379
             },
             {
               "castType": "Skill",
@@ -593,19 +593,19 @@
         "fieldTime": {
           "Suisui": 8.15,
           "Zhezhi": 6.983333333333333,
-          "Hiyuki": 12.4
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.533333333333335
+        "duration": 27.3
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1651398
+            "dmg": 1649960
           },
           {
             "label": "Zhezhi",
-            "dmg": 314056
+            "dmg": 314999
           },
           {
             "label": "Suisui",
@@ -624,7 +624,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 123672
+              "dmg": 122234
+            },
+            {
+              "castType": "Echo",
+              "dmg": 40974
             },
             {
               "castType": "Liberation",
@@ -633,16 +637,12 @@
             {
               "castType": "Basic",
               "dmg": 15676
-            },
-            {
-              "castType": "Echo",
-              "dmg": 40974
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 245098
+              "dmg": 246041
             },
             {
               "castType": "Intro",
@@ -671,35 +671,35 @@
               "dmg": 2092
             },
             {
-              "castType": "Basic",
-              "dmg": 7998
-            },
-            {
               "castType": "Echo",
               "dmg": 3185
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7998
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 5.833333333333333,
-          "Zhezhi": 6.933333333333334,
-          "Hiyuki": 12.4
+          "Suisui": 5.85,
+          "Zhezhi": 6.983333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 25.166666666666668
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1651398
+            "dmg": 1649960
           },
           {
             "label": "Zhezhi",
-            "dmg": 314056
+            "dmg": 314999
           },
           {
             "label": "Suisui",
-            "dmg": 71472.66666666667
+            "dmg": 71467
           },
           {
             "label": "TuneBreak",
@@ -714,7 +714,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 123672
+              "dmg": 122234
+            },
+            {
+              "castType": "Echo",
+              "dmg": 40974
             },
             {
               "castType": "Liberation",
@@ -723,16 +727,12 @@
             {
               "castType": "Basic",
               "dmg": 15676
-            },
-            {
-              "castType": "Echo",
-              "dmg": 40974
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 245098
+              "dmg": 246041
             },
             {
               "castType": "Intro",
@@ -761,35 +761,35 @@
               "dmg": 2092
             },
             {
-              "castType": "Basic",
-              "dmg": 8003.666666666667
-            },
-            {
               "castType": "Echo",
               "dmg": 3185
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7998
             }
           ]
         },
         "fieldTime": {
-          "Suisui": 5.833333333333333,
-          "Zhezhi": 6.933333333333334,
-          "Hiyuki": 12.4
+          "Suisui": 5.8500000000000005,
+          "Zhezhi": 6.983333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 25.166666666666668
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 6511015
+            "dmg": 6548836
           },
           {
             "label": "Zhezhi",
-            "dmg": 1423489
+            "dmg": 1434100
           },
           {
             "label": "Suisui",
-            "dmg": 336990
+            "dmg": 336973
           },
           {
             "label": "TuneBreak",
@@ -803,20 +803,20 @@
               "dmg": 1320855
             },
             {
+              "castType": "Echo",
+              "dmg": 204870
+            },
+            {
               "castType": "Liberation",
-              "dmg": 4439465
+              "dmg": 4458449
             },
             {
               "castType": "Basic",
               "dmg": 75726
             },
             {
-              "castType": "Echo",
-              "dmg": 180281
-            },
-            {
               "castType": "Skill",
-              "dmg": 494688
+              "dmg": 488936
             }
           ],
           "Zhezhi": [
@@ -826,7 +826,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1090774
+              "dmg": 1101385
             },
             {
               "castType": "Skill",
@@ -844,7 +844,7 @@
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 40724
+              "dmg": 40707
             },
             {
               "castType": "Skill",
@@ -861,9 +861,9 @@
           ]
         },
         "fieldTime": {
-          "Suisui": 31.483333333333334,
-          "Zhezhi": 34.71666666666667,
-          "Hiyuki": 53.8
+          "Suisui": 31.55,
+          "Zhezhi": 34.916666666666664,
+          "Hiyuki": 53.53333333333333
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.051,
-      "peak": 2.062,
-      "reactionLoss": 0.03
+      "stars": 2.066,
+      "peak": 2.167,
+      "reactionLoss": 0.022
     }
   }
 }

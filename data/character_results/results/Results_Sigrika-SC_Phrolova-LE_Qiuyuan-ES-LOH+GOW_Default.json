@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 69079.74900171136,
-      "firstLoopDps": 77201.7239370996,
-      "avgLoopDps": 80338.4507862551,
-      "twoMinDps": 75128.725
+      "openerDps": 70773.5593220339,
+      "firstLoopDps": 77472.4488603156,
+      "avgLoopDps": 80620.17533606078,
+      "twoMinDps": 75452.175
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 1160623
+            "dmg": 1160569
           },
           {
             "label": "Phrolova",
@@ -530,11 +530,11 @@
           "Sigrika": [
             {
               "castType": "Skill",
-              "dmg": 3866
+              "dmg": 4292
             },
             {
               "castType": "Echo",
-              "dmg": 1112899
+              "dmg": 1112419
             },
             {
               "castType": "Intro",
@@ -571,11 +571,11 @@
           ]
         },
         "fieldTime": {
-          "Sigrika": 13.183333333333334,
+          "Sigrika": 12.483333333333333,
           "Phrolova": 8.666666666666666,
           "Qiuyuan": 7.366666666666666
         },
-        "duration": 29.216666666666665
+        "duration": 28.516666666666666
       },
       "firstLoop": {
         "team": [
@@ -639,9 +639,9 @@
         "fieldTime": {
           "Phrolova": 9.616666666666667,
           "Qiuyuan": 6.616666666666666,
-          "Sigrika": 12.383333333333333
+          "Sigrika": 12.283333333333333
         },
-        "duration": 28.616666666666667
+        "duration": 28.516666666666666
       },
       "avgLoop": {
         "team": [
@@ -705,19 +705,19 @@
         "fieldTime": {
           "Phrolova": 9.616666666666667,
           "Qiuyuan": 6.616666666666667,
-          "Sigrika": 12.383333333333333
+          "Sigrika": 12.283333333333333
         },
-        "duration": 28.616666666666664
+        "duration": 28.516666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 4685349
+            "dmg": 4685295
           },
           {
             "label": "Phrolova",
-            "dmg": 3385351
+            "dmg": 3424219
           },
           {
             "label": "Qiuyuan",
@@ -728,11 +728,11 @@
           "Sigrika": [
             {
               "castType": "Skill",
-              "dmg": 3866
+              "dmg": 4292
             },
             {
               "castType": "Echo",
-              "dmg": 4376287
+              "dmg": 4375807
             },
             {
               "castType": "Intro",
@@ -750,11 +750,11 @@
           "Phrolova": [
             {
               "castType": "Basic",
-              "dmg": 64549
+              "dmg": 76621
             },
             {
               "castType": "Skill",
-              "dmg": 1338700
+              "dmg": 1365496
             },
             {
               "castType": "Echo",
@@ -773,8 +773,8 @@
           ]
         },
         "fieldTime": {
-          "Sigrika": 50.333333333333336,
-          "Phrolova": 42.45,
+          "Sigrika": 49.333333333333336,
+          "Phrolova": 43.45,
           "Qiuyuan": 27.216666666666665
         },
         "duration": 120
@@ -785,9 +785,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.952,
-      "peak": 2.333,
-      "reactionLoss": 0.01
+      "stars": 1.953,
+      "peak": 2.294,
+      "reactionLoss": 0.011
     }
   }
 }

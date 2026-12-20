@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "278bee9ced0645f7",
+  "hash": "ed87a2d891edfe89",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 70642.51284980011,
-      "firstLoopDps": 94819.50372208437,
-      "avgLoopDps": 94819.50372208438,
-      "twoMinDps": 83129.24166666667
+      "openerDps": 68705.71269487751,
+      "firstLoopDps": 96166.93517935809,
+      "avgLoopDps": 96166.93517935809,
+      "twoMinDps": 83146.86666666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1626345
+            "dmg": 1622120
           },
           {
             "label": "Chisa",
-            "dmg": 311536
+            "dmg": 310768
           },
           {
             "label": "Suisui",
@@ -534,7 +534,11 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 455426
+              "dmg": 455629
+            },
+            {
+              "castType": "Echo",
+              "dmg": 49229
             },
             {
               "castType": "Liberation",
@@ -542,15 +546,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 15472
-            },
-            {
-              "castType": "Echo",
-              "dmg": 49229
+              "dmg": 15496
             },
             {
               "castType": "Skill",
-              "dmg": 110029
+              "dmg": 105577
             }
           ],
           "Chisa": [
@@ -568,7 +568,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 279011
+              "dmg": 278243
             }
           ],
           "Suisui": [
@@ -588,16 +588,16 @@
         },
         "fieldTime": {
           "Suisui": 7.25,
-          "Chisa": 9.533333333333333,
-          "Hiyuki": 12.4
+          "Chisa": 10.516666666666667,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 29.183333333333334
+        "duration": 29.933333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2053753
+            "dmg": 2053090
           },
           {
             "label": "Chisa",
@@ -620,7 +620,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 137128
+              "dmg": 136465
+            },
+            {
+              "castType": "Echo",
+              "dmg": 49713
             },
             {
               "castType": "Liberation",
@@ -629,10 +633,6 @@
             {
               "castType": "Basic",
               "dmg": 19020
-            },
-            {
-              "castType": "Echo",
-              "dmg": 49713
             }
           ],
           "Chisa": [
@@ -663,27 +663,27 @@
               "dmg": 3316
             },
             {
-              "castType": "Basic",
-              "dmg": 12363
-            },
-            {
               "castType": "Echo",
               "dmg": 4558
+            },
+            {
+              "castType": "Basic",
+              "dmg": 12363
             }
           ]
         },
         "fieldTime": {
           "Suisui": 4.933333333333334,
-          "Chisa": 9.533333333333333,
-          "Hiyuki": 12.4
+          "Chisa": 9.383333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 26.866666666666667
+        "duration": 26.483333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2053753
+            "dmg": 2053090
           },
           {
             "label": "Chisa",
@@ -706,7 +706,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 137128
+              "dmg": 136465
+            },
+            {
+              "castType": "Echo",
+              "dmg": 49713
             },
             {
               "castType": "Liberation",
@@ -715,10 +719,6 @@
             {
               "castType": "Basic",
               "dmg": 19020
-            },
-            {
-              "castType": "Echo",
-              "dmg": 49713
             }
           ],
           "Chisa": [
@@ -749,31 +749,31 @@
               "dmg": 3316
             },
             {
-              "castType": "Basic",
-              "dmg": 12363
-            },
-            {
               "castType": "Echo",
               "dmg": 4558
+            },
+            {
+              "castType": "Basic",
+              "dmg": 12363
             }
           ]
         },
         "fieldTime": {
           "Suisui": 4.933333333333334,
-          "Chisa": 9.533333333333333,
-          "Hiyuki": 12.4
+          "Chisa": 9.383333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 26.866666666666664
+        "duration": 26.483333333333334
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 7834694
+            "dmg": 7832269
           },
           {
             "label": "Chisa",
-            "dmg": 1436494
+            "dmg": 1441034
           },
           {
             "label": "Suisui",
@@ -788,7 +788,11 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 1903850
+              "dmg": 1904053
+            },
+            {
+              "castType": "Echo",
+              "dmg": 198368
             },
             {
               "castType": "Liberation",
@@ -796,15 +800,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 72532
-            },
-            {
-              "castType": "Echo",
-              "dmg": 198368
+              "dmg": 72556
             },
             {
               "castType": "Skill",
-              "dmg": 547935
+              "dmg": 545283
             }
           ],
           "Chisa": [
@@ -818,11 +818,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 55022
+              "dmg": 60330
             },
             {
               "castType": "Liberation",
-              "dmg": 1252865
+              "dmg": 1252097
             }
           ],
           "Suisui": [
@@ -846,8 +846,8 @@
         },
         "fieldTime": {
           "Suisui": 26.983333333333334,
-          "Chisa": 43.416666666666664,
-          "Hiyuki": 49.6
+          "Chisa": 44.35,
+          "Hiyuki": 48.666666666666664
         },
         "duration": 120
       }
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.248,
-      "peak": 2.402,
-      "reactionLoss": 0.017
+      "stars": 2.262,
+      "peak": 2.43,
+      "reactionLoss": 0.014
     }
   }
 }

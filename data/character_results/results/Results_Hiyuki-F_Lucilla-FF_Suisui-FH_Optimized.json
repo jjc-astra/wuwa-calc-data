@@ -1,0 +1,869 @@
+{
+  "format": 2,
+  "hash": "57e5ea85b0d79855",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "Itsuwari",
+  "team": [
+    {
+      "index": 0,
+      "character": "Hiyuki",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Frostburn",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Wishes of Quiet Snowfall",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Threnodian - Voidborne Construct",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lucilla",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Freeze Frame",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Wishes of Quiet Snowfall",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Glommoth",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 430,
+        "percentAtk": 53.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 0,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 60,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Suisui",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Firstlights Herald",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Song of Feathered Trace",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Forbidden Bastion",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "HP",
+              "value": 430
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "HP %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 5420,
+        "percentHP": 62.8,
+        "flatAtk": 430,
+        "percentAtk": 8.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 7.5,
+        "critDamage": 119,
+        "energyRegen": 78,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 30,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 42037.42639040349,
+      "firstLoopDps": 116623.28799526907,
+      "avgLoopDps": 118809.04761904763,
+      "twoMinDps": 108238.65833333334
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 307145
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 286164
+          },
+          {
+            "label": "Suisui",
+            "dmg": 49163
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Basic",
+              "dmg": 16200
+            },
+            {
+              "castType": "Echo",
+              "dmg": 14970
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 98613
+            },
+            {
+              "castType": "Skill",
+              "dmg": 73127
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 104235
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Basic",
+              "dmg": 220535
+            },
+            {
+              "castType": "Intro",
+              "dmg": 5033
+            },
+            {
+              "castType": "Skill",
+              "dmg": 41349
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19247
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 2370
+            },
+            {
+              "castType": "Skill",
+              "dmg": 40193
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2197
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 4403
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 2.95,
+          "Hiyuki": 5.5,
+          "Lucilla": 6.833333333333333
+        },
+        "duration": 15.283333333333333
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 2806503
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 336910
+          },
+          {
+            "label": "Suisui",
+            "dmg": 80732
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Liberation",
+              "dmg": 1749232
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 858556
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47303
+            },
+            {
+              "castType": "Skill",
+              "dmg": 112692
+            },
+            {
+              "castType": "Basic",
+              "dmg": 38720
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 7361
+            },
+            {
+              "castType": "Skill",
+              "dmg": 51604
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23981
+            },
+            {
+              "castType": "Basic",
+              "dmg": 253964
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 64012
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 10122
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4255
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2343
+            }
+          ]
+        },
+        "fieldTime": {
+          "Hiyuki": 18.983333333333334,
+          "Suisui": 2.566666666666667,
+          "Lucilla": 6.633333333333334
+        },
+        "duration": 28.183333333333334
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 1255952
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 169043.5
+          },
+          {
+            "label": "Suisui",
+            "dmg": 40654.5
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 31344
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Liberation",
+              "dmg": 703900
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 448588
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23651.5
+            },
+            {
+              "castType": "Skill",
+              "dmg": 58561.5
+            },
+            {
+              "castType": "Basic",
+              "dmg": 21251
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 4269
+            },
+            {
+              "castType": "Skill",
+              "dmg": 25802
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11990.5
+            },
+            {
+              "castType": "Basic",
+              "dmg": 126982
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Intro",
+              "dmg": 32006
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 5241
+            },
+            {
+              "castType": "Echo",
+              "dmg": 2127.5
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1280
+            }
+          ]
+        },
+        "fieldTime": {
+          "Hiyuki": 8,
+          "Suisui": 1.2833333333333334,
+          "Lucilla": 3.3166666666666664
+        },
+        "duration": 12.6
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 10726730
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 1637335
+          },
+          {
+            "label": "Suisui",
+            "dmg": 373822
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 250752
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Basic",
+              "dmg": 182426
+            },
+            {
+              "castType": "Echo",
+              "dmg": 204182
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 3698897
+            },
+            {
+              "castType": "Skill",
+              "dmg": 537188
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 6104037
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Basic",
+              "dmg": 1236391
+            },
+            {
+              "castType": "Intro",
+              "dmg": 38008
+            },
+            {
+              "castType": "Skill",
+              "dmg": 247765
+            },
+            {
+              "castType": "Echo",
+              "dmg": 115171
+            }
+          ],
+          "Suisui": [
+            {
+              "castType": "Basic",
+              "dmg": 2370
+            },
+            {
+              "castType": "Skill",
+              "dmg": 50216
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19217
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 45971
+            },
+            {
+              "castType": "Intro",
+              "dmg": 256048
+            }
+          ]
+        },
+        "fieldTime": {
+          "Suisui": 13.216666666666667,
+          "Hiyuki": 73.41666666666667,
+          "Lucilla": 33.36666666666667
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [],
+      "warnings": []
+    },
+    "difficulty": {
+      "stars": 3.704,
+      "peak": 3.537,
+      "reactionLoss": 0.028
+    }
+  }
+}

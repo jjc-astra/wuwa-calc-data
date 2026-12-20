@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 42850.26642984014,
-      "firstLoopDps": 50898.865153538056,
-      "avgLoopDps": 50857.89684304135,
-      "twoMinDps": 50417.833333333336
+      "openerDps": 43477.0036101083,
+      "firstLoopDps": 51891.300204220555,
+      "avgLoopDps": 51199.292906690534,
+      "twoMinDps": 50529.583333333336
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 944823
+            "dmg": 942901
           },
           {
             "label": "Sanhua",
@@ -533,12 +533,12 @@
         "units": {
           "Rebecca": [
             {
-              "castType": "Intro",
-              "dmg": 24920
-            },
-            {
               "castType": "Echo",
               "dmg": 25216
+            },
+            {
+              "castType": "Intro",
+              "dmg": 24920
             },
             {
               "castType": "Basic",
@@ -551,10 +551,6 @@
             {
               "castType": "TuneHack",
               "dmg": 140143
-            },
-            {
-              "castType": "Skill",
-              "dmg": 1922
             }
           ],
           "Sanhua": [
@@ -603,17 +599,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.366666666666666,
-          "Sanhua": 3.4,
-          "Rebecca": 17.383333333333333
+          "Mornye": 7.216666666666667,
+          "Sanhua": 3.25,
+          "Rebecca": 17.233333333333334
         },
-        "duration": 28.15
+        "duration": 27.7
       },
       "firstLoop": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 967150
+            "dmg": 966847
           },
           {
             "label": "Sanhua",
@@ -631,20 +627,20 @@
         "units": {
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 2674
-            },
-            {
               "castType": "Skill",
-              "dmg": 18213
+              "dmg": 18101
             },
             {
-              "castType": "Intro",
-              "dmg": 27140
+              "castType": "Outro",
+              "dmg": 2483
             },
             {
               "castType": "Echo",
               "dmg": 27456
+            },
+            {
+              "castType": "Intro",
+              "dmg": 27140
             },
             {
               "castType": "TuneHack",
@@ -705,17 +701,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.533333333333333,
-          "Sanhua": 3.4,
-          "Rebecca": 16.033333333333335
+          "Mornye": 5.333333333333333,
+          "Sanhua": 3.25,
+          "Rebecca": 15.9
         },
-        "duration": 24.966666666666665
+        "duration": 24.483333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 967189.3333333334
+            "dmg": 967425.6666666666
           },
           {
             "label": "Sanhua",
@@ -723,7 +719,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 78417
+            "dmg": 78463
           },
           {
             "label": "TuneBreak",
@@ -733,20 +729,20 @@
         "units": {
           "Rebecca": [
             {
-              "castType": "Outro",
-              "dmg": 2698
-            },
-            {
               "castType": "Skill",
-              "dmg": 18228.333333333332
+              "dmg": 18265.666666666668
             },
             {
-              "castType": "Intro",
-              "dmg": 27140
+              "castType": "Outro",
+              "dmg": 2897
             },
             {
               "castType": "Echo",
               "dmg": 27456
+            },
+            {
+              "castType": "Intro",
+              "dmg": 27140
             },
             {
               "castType": "TuneHack",
@@ -786,11 +782,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 60691
+              "dmg": 60725
             },
             {
               "castType": "Basic",
-              "dmg": 3680
+              "dmg": 3692
             },
             {
               "castType": "Skill",
@@ -807,17 +803,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.555555555555556,
-          "Sanhua": 3.4,
-          "Rebecca": 16.033333333333335
+          "Mornye": 5.677777777777778,
+          "Sanhua": 3.25,
+          "Rebecca": 15.9
         },
-        "duration": 24.98888888888889
+        "duration": 24.82777777777778
       },
       "twoMin": {
         "team": [
           {
             "label": "Rebecca",
-            "dmg": 4573922
+            "dmg": 4587125
           },
           {
             "label": "Sanhua",
@@ -825,7 +821,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 368307
+            "dmg": 368514
           },
           {
             "label": "TuneBreak",
@@ -835,16 +831,16 @@
         "units": {
           "Rebecca": [
             {
-              "castType": "Intro",
-              "dmg": 133480
-            },
-            {
               "castType": "Echo",
               "dmg": 135040
             },
             {
+              "castType": "Intro",
+              "dmg": 133480
+            },
+            {
               "castType": "Basic",
-              "dmg": 3498678
+              "dmg": 3510666
             },
             {
               "castType": "Heavy",
@@ -856,11 +852,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 72921
+              "dmg": 73145
             },
             {
               "castType": "Outro",
-              "dmg": 10804
+              "dmg": 11795
             }
           ],
           "Sanhua": [
@@ -888,7 +884,7 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 18482
+              "dmg": 18536
             },
             {
               "castType": "Heavy",
@@ -896,7 +892,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 285427
+              "dmg": 285580
             },
             {
               "castType": "Skill",
@@ -913,9 +909,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 29.6,
-          "Sanhua": 17,
-          "Rebecca": 73.4
+          "Mornye": 30.1,
+          "Sanhua": 16.25,
+          "Rebecca": 73.65
         },
         "duration": 120
       }
@@ -925,9 +921,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.215,
-      "peak": 1.698,
-      "reactionLoss": 0.055
+      "stars": 2.098,
+      "peak": 1.73,
+      "reactionLoss": 0.033
     }
   }
 }

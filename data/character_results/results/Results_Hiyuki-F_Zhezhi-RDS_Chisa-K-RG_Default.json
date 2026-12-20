@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "4caed54fca504a2e",
+  "hash": "4b3e67299b8b557a",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 55009.228998849256,
-      "firstLoopDps": 69502.93155663235,
-      "avgLoopDps": 69502.93155663235,
-      "twoMinDps": 63052.291666666664
+      "openerDps": 56712.767441860466,
+      "firstLoopDps": 72044.6183206107,
+      "avgLoopDps": 72952.22646310434,
+      "twoMinDps": 64106.45
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1154006
+            "dmg": 1178565
           },
           {
             "label": "Zhezhi",
-            "dmg": 166752
+            "dmg": 170969
           },
           {
             "label": "Chisa",
-            "dmg": 199578
+            "dmg": 203134
           },
           {
             "label": "TuneBreak",
@@ -532,6 +532,10 @@
         ],
         "units": {
           "Hiyuki": [
+            {
+              "castType": "Echo",
+              "dmg": 34251
+            },
             {
               "castType": "Liberation",
               "dmg": 730326
@@ -545,26 +549,22 @@
               "dmg": 12787
             },
             {
-              "castType": "Echo",
-              "dmg": 34251
-            },
-            {
               "castType": "Skill",
-              "dmg": 89089
+              "dmg": 113648
             }
           ],
           "Zhezhi": [
             {
               "castType": "Intro",
-              "dmg": 9635
+              "dmg": 9567
             },
             {
               "castType": "Basic",
-              "dmg": 125179
+              "dmg": 129504
             },
             {
               "castType": "Skill",
-              "dmg": 11166
+              "dmg": 11126
             },
             {
               "castType": "Heavy",
@@ -578,7 +578,7 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12393
+              "dmg": 12417
             },
             {
               "castType": "Skill",
@@ -586,7 +586,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 176505
+              "dmg": 180037
             },
             {
               "castType": "Echo",
@@ -595,25 +595,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 9.583333333333334,
+          "Chisa": 8.5,
           "Zhezhi": 6.983333333333333,
-          "Hiyuki": 12.4
+          "Hiyuki": 13.183333333333334
         },
-        "duration": 28.966666666666665
+        "duration": 28.666666666666668
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1424529
+            "dmg": 1403073
           },
           {
             "label": "Zhezhi",
-            "dmg": 238878
+            "dmg": 233242
           },
           {
             "label": "Chisa",
-            "dmg": 175984
+            "dmg": 178156
           },
           {
             "label": "TuneBreak",
@@ -623,8 +623,8 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Skill",
-              "dmg": 106959
+              "castType": "Echo",
+              "dmg": 34251
             },
             {
               "castType": "Liberation",
@@ -639,14 +639,14 @@
               "dmg": 15398
             },
             {
-              "castType": "Echo",
-              "dmg": 34251
+              "castType": "Skill",
+              "dmg": 85503
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 185970
+              "dmg": 182576
             },
             {
               "castType": "Intro",
@@ -662,7 +662,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 13449
+              "dmg": 11207
             }
           ],
           "Chisa": [
@@ -680,7 +680,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 150874
+              "dmg": 153046
             },
             {
               "castType": "Echo",
@@ -689,25 +689,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.133333333333333,
+          "Chisa": 7.05,
           "Zhezhi": 6.983333333333333,
-          "Hiyuki": 12.4
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.516666666666666
+        "duration": 26.2
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1424529
+            "dmg": 1419377.6666666667
           },
           {
             "label": "Zhezhi",
-            "dmg": 238878
+            "dmg": 240580
           },
           {
             "label": "Chisa",
-            "dmg": 175984
+            "dmg": 178292.66666666666
           },
           {
             "label": "TuneBreak",
@@ -717,12 +717,12 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Skill",
-              "dmg": 106959
+              "castType": "Echo",
+              "dmg": 34251
             },
             {
               "castType": "Liberation",
-              "dmg": 973354
+              "dmg": 975910
             },
             {
               "castType": "Glacio Chafe",
@@ -733,14 +733,14 @@
               "dmg": 15398
             },
             {
-              "castType": "Echo",
-              "dmg": 34251
+              "castType": "Skill",
+              "dmg": 99251.66666666667
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 185970
+              "dmg": 188419.33333333334
             },
             {
               "castType": "Intro",
@@ -756,13 +756,13 @@
             },
             {
               "castType": "Echo",
-              "dmg": 13449
+              "dmg": 12701.666666666666
             }
           ],
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 4869
+              "dmg": 5005.666666666667
             },
             {
               "castType": "Skill",
@@ -774,7 +774,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 150874
+              "dmg": 153046
             },
             {
               "castType": "Echo",
@@ -783,25 +783,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.133333333333333,
+          "Chisa": 7.05,
           "Zhezhi": 6.983333333333333,
-          "Hiyuki": 12.4
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.516666666666666
+        "duration": 26.2
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 5445463
+            "dmg": 5457321
           },
           {
             "label": "Zhezhi",
-            "dmg": 924906
+            "dmg": 1026688
           },
           {
             "label": "Chisa",
-            "dmg": 903514
+            "dmg": 916373
           },
           {
             "label": "TuneBreak",
@@ -811,8 +811,12 @@
         "units": {
           "Hiyuki": [
             {
+              "castType": "Echo",
+              "dmg": 137004
+            },
+            {
               "castType": "Liberation",
-              "dmg": 3650388
+              "dmg": 3658056
             },
             {
               "castType": "Glacio Chafe",
@@ -823,40 +827,36 @@
               "dmg": 58981
             },
             {
-              "castType": "Echo",
-              "dmg": 137004
-            },
-            {
               "castType": "Skill",
-              "dmg": 427836
+              "dmg": 432026
             }
           ],
           "Zhezhi": [
             {
               "castType": "Intro",
-              "dmg": 47750
+              "dmg": 60387
             },
             {
               "castType": "Basic",
-              "dmg": 724609
+              "dmg": 775833
             },
             {
               "castType": "Skill",
-              "dmg": 54708
+              "dmg": 69182
             },
             {
               "castType": "Heavy",
-              "dmg": 46285
+              "dmg": 58525
             },
             {
               "castType": "Echo",
-              "dmg": 51554
+              "dmg": 62761
             }
           ],
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 43233
+              "dmg": 43257
             },
             {
               "castType": "Skill",
@@ -864,7 +864,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 780001
+              "dmg": 792221
             },
             {
               "castType": "Echo",
@@ -872,14 +872,14 @@
             },
             {
               "castType": "Intro",
-              "dmg": 19476
+              "dmg": 20091
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 42.11666666666667,
-          "Zhezhi": 28.283333333333335,
-          "Hiyuki": 49.6
+          "Chisa": 36.7,
+          "Zhezhi": 33.61666666666667,
+          "Hiyuki": 49.68333333333333
         },
         "duration": 120
       }
@@ -889,8 +889,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.095,
-      "peak": 2.05,
+      "stars": 2.198,
+      "peak": 2.206,
       "reactionLoss": 0.012
     }
   }

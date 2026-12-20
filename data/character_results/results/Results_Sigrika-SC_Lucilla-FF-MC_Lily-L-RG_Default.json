@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 92483.38775510204,
-      "firstLoopDps": 95149.9001996008,
-      "avgLoopDps": 95328.94368543818,
-      "twoMinDps": 88809.475
+      "openerDps": 92837.63499658236,
+      "firstLoopDps": 95138.64271457086,
+      "avgLoopDps": 95317.66744418527,
+      "twoMinDps": 88800.075
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 1887944
+            "dmg": 1885792
           },
           {
             "label": "Lucilla",
@@ -547,10 +547,6 @@
             {
               "castType": "Echo",
               "dmg": 1816130
-            },
-            {
-              "castType": "Skill",
-              "dmg": 2152
             }
           ],
           "Lucilla": [
@@ -577,31 +573,31 @@
               "dmg": 1922
             },
             {
+              "castType": "Echo",
+              "dmg": 2029
+            },
+            {
               "castType": "Skill",
               "dmg": 1110
             },
             {
               "castType": "Heavy",
               "dmg": 34931
-            },
-            {
-              "castType": "Echo",
-              "dmg": 2029
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.15,
-          "Lucilla": 7.4,
-          "Sigrika": 10.95
+          "Lucilla": 7.25,
+          "Sigrika": 10.983333333333333
         },
-        "duration": 24.5
+        "duration": 24.383333333333333
       },
       "firstLoop": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 1950533
+            "dmg": 1950251
           },
           {
             "label": "Lucilla",
@@ -624,7 +620,7 @@
           "Sigrika": [
             {
               "castType": "Skill",
-              "dmg": 9633
+              "dmg": 9351
             },
             {
               "castType": "Outro",
@@ -675,19 +671,19 @@
               "dmg": 1706
             },
             {
-              "castType": "Heavy",
-              "dmg": 43253
-            },
-            {
               "castType": "Echo",
               "dmg": 4617
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 43253
             }
           ]
         },
         "fieldTime": {
-          "Lily": 6.65,
-          "Lucilla": 7.4,
-          "Sigrika": 11
+          "Lily": 6.766666666666667,
+          "Lucilla": 7.25,
+          "Sigrika": 11.033333333333333
         },
         "duration": 25.05
       },
@@ -695,7 +691,7 @@
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 1950533
+            "dmg": 1950251
           },
           {
             "label": "Lucilla",
@@ -718,7 +714,7 @@
           "Sigrika": [
             {
               "castType": "Skill",
-              "dmg": 9633
+              "dmg": 9351
             },
             {
               "castType": "Outro",
@@ -769,19 +765,19 @@
               "dmg": 1706
             },
             {
-              "castType": "Heavy",
-              "dmg": 43766
-            },
-            {
               "castType": "Echo",
               "dmg": 4617
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 43766
             }
           ]
         },
         "fieldTime": {
-          "Lily": 6.608333333333333,
-          "Lucilla": 7.3999999999999995,
-          "Sigrika": 11
+          "Lily": 6.7250000000000005,
+          "Lucilla": 7.25,
+          "Sigrika": 11.033333333333333
         },
         "duration": 25.008333333333336
       },
@@ -789,7 +785,7 @@
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 8607986
+            "dmg": 8606858
           },
           {
             "label": "Lucilla",
@@ -824,7 +820,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 38532
+              "dmg": 37404
             },
             {
               "castType": "Outro",
@@ -855,6 +851,10 @@
               "dmg": 6014
             },
             {
+              "castType": "Echo",
+              "dmg": 20497
+            },
+            {
               "castType": "Skill",
               "dmg": 7934
             },
@@ -863,19 +863,15 @@
               "dmg": 209995
             },
             {
-              "castType": "Echo",
-              "dmg": 20497
-            },
-            {
               "castType": "Intro",
               "dmg": 139104
             }
           ]
         },
         "fieldTime": {
-          "Lily": 32.6,
-          "Lucilla": 37,
-          "Sigrika": 50.4
+          "Lily": 33.06666666666667,
+          "Lucilla": 36.25,
+          "Sigrika": 50.68333333333333
         },
         "duration": 120
       }
@@ -885,9 +881,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.206,
-      "peak": 1.118,
-      "reactionLoss": 0
+      "stars": 1.208,
+      "peak": 1.132,
+      "reactionLoss": 0.001
     }
   }
 }

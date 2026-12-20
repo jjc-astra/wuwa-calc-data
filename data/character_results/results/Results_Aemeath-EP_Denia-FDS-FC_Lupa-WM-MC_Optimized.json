@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 78326.99175824175,
-      "firstLoopDps": 91562.4128686327,
-      "avgLoopDps": 91355.85040071238,
-      "twoMinDps": 84990.10833333334
+      "openerDps": 78945.35465924896,
+      "firstLoopDps": 90413.92455327598,
+      "avgLoopDps": 90432.08471211119,
+      "twoMinDps": 84778.38333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1329977
+            "dmg": 1324330
           },
           {
             "label": "Denia",
-            "dmg": 237367
+            "dmg": 234336
           },
           {
             "label": "Lupa",
@@ -538,7 +538,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 175864
+              "dmg": 170217
             },
             {
               "castType": "Intro",
@@ -572,7 +572,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 16429
+              "dmg": 13398
             }
           ],
           "Lupa": [
@@ -603,21 +603,21 @@
           ]
         },
         "fieldTime": {
-          "Denia": 4.65,
-          "Lupa": 6.633333333333334,
-          "Aemeath": 12.983333333333333
+          "Denia": 4.45,
+          "Lupa": 6.683333333333334,
+          "Aemeath": 12.833333333333334
         },
-        "duration": 24.266666666666666
+        "duration": 23.966666666666665
       },
       "firstLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1335201
+            "dmg": 1339167
           },
           {
             "label": "Denia",
-            "dmg": 495025
+            "dmg": 491131
           },
           {
             "label": "Lupa",
@@ -636,7 +636,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 166646
+              "dmg": 170612
             },
             {
               "castType": "Intro",
@@ -674,7 +674,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 23672
+              "dmg": 19778
             }
           ],
           "Lupa": [
@@ -702,20 +702,20 @@
         },
         "fieldTime": {
           "Denia": 5.65,
-          "Lupa": 7.083333333333333,
-          "Aemeath": 12.133333333333333
+          "Lupa": 7.133333333333334,
+          "Aemeath": 12.4
         },
-        "duration": 24.866666666666667
+        "duration": 25.183333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 1334161.3333333333
+            "dmg": 1335483.3333333333
           },
           {
             "label": "Denia",
-            "dmg": 493699.6666666667
+            "dmg": 489923
           },
           {
             "label": "Lupa",
@@ -734,7 +734,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 164001.33333333334
+              "dmg": 165323.33333333334
             },
             {
               "castType": "Intro",
@@ -764,7 +764,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 10098.666666666666
+              "dmg": 10216
             },
             {
               "castType": "Liberation",
@@ -772,7 +772,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 23672
+              "dmg": 19778
             }
           ],
           "Lupa": [
@@ -799,21 +799,21 @@
           ]
         },
         "fieldTime": {
-          "Denia": 5.738888888888888,
-          "Lupa": 7.083333333333333,
-          "Aemeath": 12.133333333333333
+          "Denia": 5.6499999999999995,
+          "Lupa": 7.133333333333333,
+          "Aemeath": 12.4
         },
-        "duration": 24.955555555555552
+        "duration": 25.183333333333334
       },
       "twoMin": {
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 5881763
+            "dmg": 5874435
           },
           {
             "label": "Denia",
-            "dmg": 2197155
+            "dmg": 2179076
           },
           {
             "label": "Lupa",
@@ -832,7 +832,7 @@
           "Aemeath": [
             {
               "castType": "Basic",
-              "dmg": 787867
+              "dmg": 780539
             },
             {
               "castType": "Intro",
@@ -858,7 +858,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 45319
+              "dmg": 45847
             },
             {
               "castType": "Liberation",
@@ -866,7 +866,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 111117
+              "dmg": 92510
             },
             {
               "castType": "Intro",
@@ -901,9 +901,9 @@
           ]
         },
         "fieldTime": {
-          "Denia": 27.65,
-          "Lupa": 34.96666666666667,
-          "Aemeath": 57.38333333333333
+          "Denia": 27.05,
+          "Lupa": 35.21666666666667,
+          "Aemeath": 57.733333333333334
         },
         "duration": 120
       }
@@ -918,9 +918,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.724,
-      "peak": 1.569,
-      "reactionLoss": 0.02
+      "stars": 1.82,
+      "peak": 1.59,
+      "reactionLoss": 0.032
     }
   }
 }

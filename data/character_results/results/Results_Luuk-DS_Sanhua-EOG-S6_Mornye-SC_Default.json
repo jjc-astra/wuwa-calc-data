@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "6a55a967d12e1740",
+  "hash": "80682ba173132c76",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 49098.46432889964,
-      "firstLoopDps": 57801.88,
-      "avgLoopDps": 57068.89333333333,
-      "twoMinDps": 52636.25833333333
+      "openerDps": 54237.959927140255,
+      "firstLoopDps": 62186.492434663,
+      "avgLoopDps": 61068.76515491693,
+      "twoMinDps": 55976.86666666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1047682
+            "dmg": 1183033
           },
           {
             "label": "Sanhua",
@@ -534,7 +534,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 999095
+              "dmg": 1134446
             },
             {
               "castType": "Skill",
@@ -591,25 +591,25 @@
           ]
         },
         "fieldTime": {
-          "Luuk": 17.05,
-          "Mornye": 7.116666666666666,
-          "Sanhua": 3.4
+          "Luuk": 17.233333333333334,
+          "Mornye": 6.966666666666667,
+          "Sanhua": 3.25
         },
-        "duration": 27.566666666666666
+        "duration": 27.45
       },
       "firstLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1175750
+            "dmg": 1238280
           },
           {
             "label": "Sanhua",
-            "dmg": 112318
+            "dmg": 111031
           },
           {
             "label": "Mornye",
-            "dmg": 88023
+            "dmg": 88719
           },
           {
             "label": "TuneBreak",
@@ -623,18 +623,18 @@
               "dmg": 50234
             },
             {
-              "castType": "Basic",
-              "dmg": 1108641
-            },
-            {
               "castType": "Intro",
               "dmg": 16875
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1171171
             }
           ],
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 6820
+              "dmg": 5533
             },
             {
               "castType": "Skill",
@@ -676,30 +676,30 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4012
+              "dmg": 4708
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Sanhua": 3.4,
-          "Luuk": 16.416666666666668
+          "Mornye": 6.033333333333333,
+          "Sanhua": 3.25,
+          "Luuk": 14.95
         },
-        "duration": 25
+        "duration": 24.233333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1170898
+            "dmg": 1255544
           },
           {
             "label": "Sanhua",
-            "dmg": 111460
+            "dmg": 111031
           },
           {
             "label": "Mornye",
-            "dmg": 75408.33333333333
+            "dmg": 75581.66666666667
           },
           {
             "label": "TuneBreak",
@@ -713,18 +713,18 @@
               "dmg": 45644
             },
             {
-              "castType": "Basic",
-              "dmg": 1108247
-            },
-            {
               "castType": "Intro",
               "dmg": 17007
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1192893
             }
           ],
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 5962
+              "dmg": 5533
             },
             {
               "castType": "Skill",
@@ -750,11 +750,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 61056.333333333336
+              "dmg": 61150.333333333336
             },
             {
               "castType": "Basic",
-              "dmg": 2982
+              "dmg": 3107.3333333333335
             },
             {
               "castType": "Skill",
@@ -766,30 +766,30 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4043.3333333333335
+              "dmg": 3997.3333333333335
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Sanhua": 3.4,
-          "Luuk": 16.416666666666668
+          "Mornye": 6.544444444444444,
+          "Sanhua": 3.25,
+          "Luuk": 14.950000000000001
         },
-        "duration": 25
+        "duration": 24.744444444444444
       },
       "twoMin": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 4993991
+            "dmg": 5395719
           },
           {
             "label": "Sanhua",
-            "dmg": 567403
+            "dmg": 566116
           },
           {
             "label": "Mornye",
-            "dmg": 347489
+            "dmg": 347921
           },
           {
             "label": "TuneBreak",
@@ -800,7 +800,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 4697029
+              "dmg": 5098757
             },
             {
               "castType": "Skill",
@@ -818,7 +818,7 @@
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 28952
+              "dmg": 27665
             },
             {
               "castType": "Skill",
@@ -840,7 +840,7 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 15426
+              "dmg": 15990
             },
             {
               "castType": "Heavy",
@@ -848,7 +848,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 279407
+              "dmg": 279830
             },
             {
               "castType": "Skill",
@@ -856,7 +856,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 19705
+              "dmg": 19150
             },
             {
               "castType": "Intro",
@@ -865,9 +865,9 @@
           ]
         },
         "fieldTime": {
-          "Luuk": 75.15,
-          "Mornye": 27.85,
-          "Sanhua": 17
+          "Luuk": 70.35,
+          "Mornye": 33.4,
+          "Sanhua": 16.25
         },
         "duration": 120
       }
@@ -886,9 +886,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.01,
-      "peak": 1.69,
-      "reactionLoss": 0
+      "stars": 2.103,
+      "peak": 1.647,
+      "reactionLoss": 0.007
     }
   }
 }

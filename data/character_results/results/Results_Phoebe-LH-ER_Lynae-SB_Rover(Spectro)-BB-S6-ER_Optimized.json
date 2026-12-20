@@ -212,10 +212,6 @@
           "mainStat": "Spectro DMG",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -230,6 +226,10 @@
             {
               "name": "Basic DMG",
               "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
             }
           ]
         },
@@ -312,13 +312,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 390,
+        "flatAtk": 430,
         "percentAtk": 83.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 18.4,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 52775.433376455374,
-      "firstLoopDps": 61685.36423841059,
-      "avgLoopDps": 61685.3642384106,
-      "twoMinDps": 60121.36666666667
+      "openerDps": 54565.6856187291,
+      "firstLoopDps": 62134.103585657365,
+      "avgLoopDps": 62107.755644090306,
+      "twoMinDps": 60484.833333333336
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 711102
+            "dmg": 710835
           },
           {
             "label": "Lynae",
-            "dmg": 328462
+            "dmg": 332112
           },
           {
             "label": "Rover (Spectro)",
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 35743
+            "dmg": 32108
           },
           {
             "label": "TuneBreak",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 9498
+              "dmg": 9231
             },
             {
               "castType": "Echo",
@@ -564,23 +564,23 @@
           "Lynae": [
             {
               "castType": "Skill",
-              "dmg": 10038
+              "dmg": 10206
             },
             {
               "castType": "Liberation",
-              "dmg": 34010
+              "dmg": 34580
             },
             {
               "castType": "Basic",
-              "dmg": 143583
+              "dmg": 145991
             },
             {
               "castType": "Intro",
-              "dmg": 10710
+              "dmg": 10890
             },
             {
               "castType": "Outro",
-              "dmg": 5324
+              "dmg": 5412
             },
             {
               "castType": "TuneRupture",
@@ -588,7 +588,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14266
+              "dmg": 14502
             }
           ],
           "Rover (Spectro)": [
@@ -615,11 +615,11 @@
           ]
         },
         "fieldTime": {
-          "Rover (Spectro)": 8.333333333333334,
-          "Lynae": 6.483333333333333,
+          "Rover (Spectro)": 8.183333333333334,
+          "Lynae": 5.783333333333333,
           "Phoebe": 10.95
         },
-        "duration": 25.766666666666666
+        "duration": 24.916666666666668
       },
       "firstLoop": {
         "team": [
@@ -629,15 +629,15 @@
           },
           {
             "label": "Lynae",
-            "dmg": 342104
+            "dmg": 344998
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 232066
+            "dmg": 233645
           },
           {
             "label": "System",
-            "dmg": 51710
+            "dmg": 54388
           },
           {
             "label": "TuneBreak",
@@ -678,23 +678,23 @@
           "Lynae": [
             {
               "castType": "Skill",
-              "dmg": 12416
+              "dmg": 12625
             },
             {
               "castType": "Liberation",
-              "dmg": 38990
+              "dmg": 39640
             },
             {
               "castType": "Basic",
-              "dmg": 148587
+              "dmg": 151082
             },
             {
               "castType": "Intro",
-              "dmg": 11990
+              "dmg": 12190
             },
             {
               "castType": "Outro",
-              "dmg": 5324
+              "dmg": 5412
             },
             {
               "castType": "TuneRupture",
@@ -702,17 +702,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14266
+              "dmg": 13518
             }
           ],
           "Rover (Spectro)": [
             {
               "castType": "Intro",
-              "dmg": 9776
+              "dmg": 10363
             },
             {
               "castType": "Skill",
-              "dmg": 93045
+              "dmg": 94037
             },
             {
               "castType": "Basic",
@@ -733,11 +733,11 @@
           ]
         },
         "fieldTime": {
-          "Rover (Spectro)": 7.733333333333333,
-          "Lynae": 6.483333333333333,
+          "Rover (Spectro)": 6.9,
+          "Lynae": 7.25,
           "Phoebe": 10.95
         },
-        "duration": 25.166666666666668
+        "duration": 25.1
       },
       "avgLoop": {
         "team": [
@@ -747,15 +747,15 @@
           },
           {
             "label": "Lynae",
-            "dmg": 342104
+            "dmg": 344998
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 232066
+            "dmg": 232983.66666666666
           },
           {
             "label": "System",
-            "dmg": 51710
+            "dmg": 54388
           },
           {
             "label": "TuneBreak",
@@ -796,23 +796,23 @@
           "Lynae": [
             {
               "castType": "Skill",
-              "dmg": 12416
+              "dmg": 12625
             },
             {
               "castType": "Liberation",
-              "dmg": 38990
+              "dmg": 39640
             },
             {
               "castType": "Basic",
-              "dmg": 148587
+              "dmg": 151082
             },
             {
               "castType": "Intro",
-              "dmg": 11990
+              "dmg": 12190
             },
             {
               "castType": "Outro",
-              "dmg": 5324
+              "dmg": 5412
             },
             {
               "castType": "TuneRupture",
@@ -820,17 +820,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 14266
+              "dmg": 13518
             }
           ],
           "Rover (Spectro)": [
             {
               "castType": "Intro",
-              "dmg": 9776
+              "dmg": 10363
             },
             {
               "castType": "Skill",
-              "dmg": 93045
+              "dmg": 93375.66666666667
             },
             {
               "castType": "Basic",
@@ -851,29 +851,29 @@
           ]
         },
         "fieldTime": {
-          "Rover (Spectro)": 7.733333333333333,
-          "Lynae": 6.483333333333333,
+          "Rover (Spectro)": 7,
+          "Lynae": 7.1499999999999995,
           "Phoebe": 10.950000000000001
         },
-        "duration": 25.166666666666668
+        "duration": 25.099999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 3725031
+            "dmg": 3738790
           },
           {
             "label": "Lynae",
-            "dmg": 1696878
+            "dmg": 1712104
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 1125041
+            "dmg": 1128381
           },
           {
             "label": "System",
-            "dmg": 228799
+            "dmg": 240090
           },
           {
             "label": "TuneBreak",
@@ -888,7 +888,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 47490
+              "dmg": 47223
             },
             {
               "castType": "Echo",
@@ -904,7 +904,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 532368
+              "dmg": 546394
             },
             {
               "castType": "Outro",
@@ -914,23 +914,23 @@
           "Lynae": [
             {
               "castType": "Skill",
-              "dmg": 59702
+              "dmg": 60706
             },
             {
               "castType": "Liberation",
-              "dmg": 189970
+              "dmg": 193140
             },
             {
               "castType": "Basic",
-              "dmg": 737931
+              "dmg": 750319
             },
             {
               "castType": "Intro",
-              "dmg": 58670
+              "dmg": 59650
             },
             {
               "castType": "Outro",
-              "dmg": 26620
+              "dmg": 27060
             },
             {
               "castType": "TuneRupture",
@@ -938,7 +938,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 71330
+              "dmg": 68574
             }
           ],
           "Rover (Spectro)": [
@@ -952,7 +952,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 455229
+              "dmg": 456221
             },
             {
               "castType": "Liberation",
@@ -964,29 +964,32 @@
             },
             {
               "castType": "Intro",
-              "dmg": 39104
+              "dmg": 41452
             }
           ]
         },
         "fieldTime": {
-          "Rover (Spectro)": 39.266666666666666,
-          "Lynae": 32.416666666666664,
-          "Phoebe": 48.31666666666667
+          "Rover (Spectro)": 36.38333333333333,
+          "Lynae": 34.18333333333333,
+          "Phoebe": 49.43333333333333
         },
         "duration": 120
       }
     },
     "issues": {
-      "errors": [],
+      "errors": [
+        "Basic Attack 2: Standard swap-in expected. Must use: Basic Attack 1."
+      ],
       "warnings": [
+        "Basic Attack 2: Combo requirement not met: needs \"Rover (Spectro)_Basic Attack 1\" first, not nothing.",
         "Basic Attack 2: Combo requirement not met: needs \"Rover (Spectro)_Basic Attack 1\" first, not Resonating Echoes.",
         "Tune Break: Tune Break prompt not available."
       ]
     },
     "difficulty": {
-      "stars": 2.224,
-      "peak": 1.703,
-      "reactionLoss": 0.028
+      "stars": 2.116,
+      "peak": 1.663,
+      "reactionLoss": 0.001
     }
   }
 }

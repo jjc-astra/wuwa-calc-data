@@ -1,0 +1,922 @@
+{
+  "format": 2,
+  "hash": "64f7c45af6cf6c04",
+  "build": "default",
+  "rotationType": "optimized",
+  "author": "Itsuwari",
+  "team": [
+    {
+      "index": 0,
+      "character": "Hiyuki",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Frostburn",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Wishes of Quiet Snowfall",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Threnodian - Voidborne Construct",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Glacio DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 390,
+        "percentAtk": 83.2,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 18.4,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 30,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 1,
+      "character": "Lynae",
+      "sequence": 0,
+      "mode": "mode1",
+      "weapon": "Spectrum Blaster",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Pact of Neonlight Leap",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Hyvatia",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "Basic DMG",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 44.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 100.80000000000001,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 17.2,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 0,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 0,
+        "physicalDmgBonus": 0
+      }
+    },
+    {
+      "index": 2,
+      "character": "Chisa",
+      "sequence": 0,
+      "mode": "None",
+      "weapon": "Kumokiri",
+      "rank": 1,
+      "layout": "4 3 3 1 1",
+      "mainSet": "Rejuvenating Glow",
+      "subSet": "",
+      "subSet2a": "",
+      "subSet2b": "",
+      "mainEcho": "Fallacy of No Return",
+      "echoes": [
+        {
+          "mainStat": "CR DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "ATK %",
+              "value": 8.6
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "Havoc DMG",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "Lib DMG",
+              "value": 8.6
+            },
+            {
+              "name": "HP %",
+              "value": 8.6
+            }
+          ]
+        },
+        {
+          "mainStat": "ER %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "mainStat": "ATK %",
+          "substats": [
+            {
+              "name": "CR DMG",
+              "value": 15
+            },
+            {
+              "name": "CR Rate",
+              "value": 7.5
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            },
+            {
+              "name": "N/A",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "echoStats": {
+        "flatHP": 4560,
+        "percentHP": 8.6,
+        "flatAtk": 350,
+        "percentAtk": 44.6,
+        "flatDef": 0,
+        "percentDef": 0,
+        "critRate": 37.5,
+        "critDamage": 119,
+        "energyRegen": 68.8,
+        "healingBonus": 0,
+        "skillDmgBonus": 0,
+        "basicDmgBonus": 0,
+        "heavyDmgBonus": 0,
+        "libDmgBonus": 17.2,
+        "spectroDmgBonus": 0,
+        "fusionDmgBonus": 0,
+        "glacioDmgBonus": 0,
+        "aeroDmgBonus": 0,
+        "electroDmgBonus": 0,
+        "havocDmgBonus": 30,
+        "physicalDmgBonus": 0
+      }
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "res": 20,
+    "hp": 3000000
+  },
+  "results": {
+    "dpsStats": {
+      "openerDps": 40507.91574279379,
+      "firstLoopDps": 104350.91591122226,
+      "avgLoopDps": 94263.19562990783,
+      "twoMinDps": 102040.7
+    },
+    "contribution": {
+      "opener": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 281700
+          },
+          {
+            "label": "Lynae",
+            "dmg": 142048
+          },
+          {
+            "label": "Chisa",
+            "dmg": 185221
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Basic",
+              "dmg": 17238
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 60730
+            },
+            {
+              "castType": "Skill",
+              "dmg": 61095
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24869
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 117768
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Liberation",
+              "dmg": 20650
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6576
+            },
+            {
+              "castType": "Intro",
+              "dmg": 7210
+            },
+            {
+              "castType": "Basic",
+              "dmg": 97573
+            },
+            {
+              "castType": "Echo",
+              "dmg": 10039
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Skill",
+              "dmg": 8951
+            },
+            {
+              "castType": "Basic",
+              "dmg": 6630
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 165484
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4156
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 2.7333333333333334,
+          "Hiyuki": 6.45,
+          "Lynae": 5.85
+        },
+        "duration": 15.033333333333333
+      },
+      "firstLoop": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 4336072
+          },
+          {
+            "label": "Lynae",
+            "dmg": 561383
+          },
+          {
+            "label": "Chisa",
+            "dmg": 461512
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 204676
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Liberation",
+              "dmg": 3257890
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 688555
+            },
+            {
+              "castType": "Echo",
+              "dmg": 83420
+            },
+            {
+              "castType": "Skill",
+              "dmg": 205295
+            },
+            {
+              "castType": "Basic",
+              "dmg": 100912
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Outro",
+              "dmg": 7588
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 235520
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 57600
+            },
+            {
+              "castType": "Skill",
+              "dmg": 17947
+            },
+            {
+              "castType": "Intro",
+              "dmg": 17140
+            },
+            {
+              "castType": "Basic",
+              "dmg": 204728
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20860
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 10280
+            },
+            {
+              "castType": "Skill",
+              "dmg": 24382
+            },
+            {
+              "castType": "Basic",
+              "dmg": 16270
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 400636
+            },
+            {
+              "castType": "Echo",
+              "dmg": 9944
+            }
+          ]
+        },
+        "fieldTime": {
+          "Hiyuki": 35.416666666666664,
+          "Chisa": 7,
+          "Lynae": 10.9
+        },
+        "duration": 53.31666666666667
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 1207301.5555555555
+          },
+          {
+            "label": "Lynae",
+            "dmg": 165235.22222222222
+          },
+          {
+            "label": "Chisa",
+            "dmg": 93109.55555555556
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 68225.33333333333
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Liberation",
+              "dmg": 884863.8888888889
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 198465.44444444444
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27806.666666666668
+            },
+            {
+              "castType": "Skill",
+              "dmg": 66456.44444444444
+            },
+            {
+              "castType": "Basic",
+              "dmg": 29709.11111111111
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Outro",
+              "dmg": 2409.3333333333335
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 78506.66666666667
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 19346.666666666668
+            },
+            {
+              "castType": "Skill",
+              "dmg": 6162.333333333333
+            },
+            {
+              "castType": "Intro",
+              "dmg": 5411.111111111111
+            },
+            {
+              "castType": "Basic",
+              "dmg": 48016.666666666664
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5382.444444444444
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Intro",
+              "dmg": 1517.7777777777778
+            },
+            {
+              "castType": "Skill",
+              "dmg": 4328.666666666667
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2402.3333333333335
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 81727.44444444444
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3133.3333333333335
+            }
+          ]
+        },
+        "fieldTime": {
+          "Hiyuki": 11.762962962962963,
+          "Chisa": 1.25,
+          "Lynae": 3.259259259259259
+        },
+        "duration": 16.272222222222222
+      },
+      "twoMin": {
+        "team": [
+          {
+            "label": "Hiyuki",
+            "dmg": 9452971
+          },
+          {
+            "label": "Lynae",
+            "dmg": 1333338
+          },
+          {
+            "label": "Chisa",
+            "dmg": 946885
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 511690
+          }
+        ],
+        "units": {
+          "Hiyuki": [
+            {
+              "castType": "Basic",
+              "dmg": 220186
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 1606479
+            },
+            {
+              "castType": "Skill",
+              "dmg": 523041
+            },
+            {
+              "castType": "Echo",
+              "dmg": 233419
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 6869846
+            }
+          ],
+          "Lynae": [
+            {
+              "castType": "Liberation",
+              "dmg": 140410
+            },
+            {
+              "castType": "Skill",
+              "dmg": 44322
+            },
+            {
+              "castType": "Intro",
+              "dmg": 41490
+            },
+            {
+              "castType": "Basic",
+              "dmg": 449557
+            },
+            {
+              "castType": "Echo",
+              "dmg": 50329
+            },
+            {
+              "castType": "Outro",
+              "dmg": 18430
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 588800
+            }
+          ],
+          "Chisa": [
+            {
+              "castType": "Skill",
+              "dmg": 47451
+            },
+            {
+              "castType": "Basic",
+              "dmg": 31035
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 828935
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24044
+            },
+            {
+              "castType": "Intro",
+              "dmg": 15420
+            }
+          ]
+        },
+        "fieldTime": {
+          "Chisa": 13.483333333333333,
+          "Hiyuki": 80.46666666666667,
+          "Lynae": 26.05
+        },
+        "duration": 120
+      }
+    },
+    "issues": {
+      "errors": [
+        "Basic Attack: Iai: Not enough Frostheart (Needs 100)."
+      ],
+      "warnings": [
+        "Iai Stance: Combo requirement not met: needs Frostheart >= 100.",
+        "Polychrome Leap 2: Combo requirement not met: needs Polychrome Leap 1 first, not Dodge."
+      ]
+    },
+    "difficulty": {
+      "stars": 4.153,
+      "peak": 3.678,
+      "reactionLoss": 0.062
+    }
+  }
+}

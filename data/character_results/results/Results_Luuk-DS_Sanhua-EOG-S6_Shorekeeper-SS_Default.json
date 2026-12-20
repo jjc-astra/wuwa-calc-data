@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e56c3ba56c9e434c",
+  "hash": "bf56fb138a36d18a",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 46887.19901719902,
-      "firstLoopDps": 53607.48,
-      "avgLoopDps": 53950.49333333333,
-      "twoMinDps": 49230.99166666667
+      "openerDps": 48867.97814207651,
+      "firstLoopDps": 57360.479041916165,
+      "avgLoopDps": 57837.84,
+      "twoMinDps": 51920.791666666664
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1082943
+            "dmg": 1152216
           },
           {
             "label": "Sanhua",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12825
+            "dmg": 12772
           },
           {
             "label": "TuneBreak",
@@ -534,7 +534,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 1037053
+              "dmg": 1106326
             },
             {
               "castType": "Skill",
@@ -570,7 +570,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6694
+              "dmg": 6641
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             },
             {
               "castType": "Heavy",
@@ -579,29 +583,25 @@
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Luuk": 17.95,
-          "Shorekeeper": 5.783333333333333,
-          "Sanhua": 3.4
+          "Luuk": 18.316666666666666,
+          "Shorekeeper": 5.883333333333334,
+          "Sanhua": 3.25
         },
-        "duration": 27.133333333333333
+        "duration": 27.45
       },
       "firstLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1130719
+            "dmg": 1228254
           },
           {
             "label": "Sanhua",
-            "dmg": 107482
+            "dmg": 106640
           },
           {
             "label": "Shorekeeper",
@@ -619,12 +619,12 @@
               "dmg": 37188
             },
             {
-              "castType": "Basic",
-              "dmg": 1075558
-            },
-            {
               "castType": "Intro",
               "dmg": 17973
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1173093
             }
           ],
           "Sanhua": [
@@ -646,13 +646,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 8418
+              "dmg": 7576
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
               "dmg": 21585
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
             },
             {
               "castType": "Basic",
@@ -663,31 +667,27 @@
               "dmg": 1330
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 805
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.966666666666667,
-          "Sanhua": 3.4,
-          "Luuk": 16.633333333333333
+          "Shorekeeper": 4.5,
+          "Sanhua": 4.75,
+          "Luuk": 15.8
         },
-        "duration": 25
+        "duration": 25.05
       },
       "avgLoop": {
         "team": [
           {
             "label": "Luuk",
-            "dmg": 1139294.3333333333
+            "dmg": 1237320
           },
           {
             "label": "Sanhua",
-            "dmg": 107482
+            "dmg": 106640
           },
           {
             "label": "Shorekeeper",
@@ -705,12 +705,12 @@
               "dmg": 37482
             },
             {
-              "castType": "Basic",
-              "dmg": 1083697.3333333333
-            },
-            {
               "castType": "Intro",
               "dmg": 18115
+            },
+            {
+              "castType": "Basic",
+              "dmg": 1181723
             }
           ],
           "Sanhua": [
@@ -732,13 +732,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 8418
+              "dmg": 7576
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
               "dmg": 21585
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
             },
             {
               "castType": "Basic",
@@ -749,19 +753,15 @@
               "dmg": 1330
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 805
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.966666666666667,
-          "Sanhua": 3.4,
-          "Luuk": 16.633333333333333
+          "Shorekeeper": 4.483333333333333,
+          "Sanhua": 4.75,
+          "Luuk": 15.766666666666666
         },
         "duration": 25
       },
@@ -769,15 +769,15 @@
         "team": [
           {
             "label": "Luuk",
-            "dmg": 4949540
+            "dmg": 5275737
           },
           {
             "label": "Sanhua",
-            "dmg": 537410
+            "dmg": 534042
           },
           {
             "label": "Shorekeeper",
-            "dmg": 144945
+            "dmg": 144892
           },
           {
             "label": "TuneBreak",
@@ -788,7 +788,7 @@
           "Luuk": [
             {
               "castType": "Basic",
-              "dmg": 4681044
+              "dmg": 5007241
             },
             {
               "castType": "Skill",
@@ -822,13 +822,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 42090
+              "dmg": 38722
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 27482
+              "dmg": 27429
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Heavy",
@@ -839,19 +843,15 @@
               "dmg": 6475
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Luuk": 77.35,
-          "Shorekeeper": 25.65,
-          "Sanhua": 17
+          "Luuk": 73.91666666666667,
+          "Shorekeeper": 23.833333333333332,
+          "Sanhua": 22.25
         },
         "duration": 120
       }
@@ -867,9 +867,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.037,
-      "peak": 1.756,
-      "reactionLoss": 0.009
+      "stars": 2.127,
+      "peak": 1.782,
+      "reactionLoss": 0
     }
   }
 }

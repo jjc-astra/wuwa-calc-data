@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 75771.94029850746,
-      "firstLoopDps": 82328.79788639366,
-      "avgLoopDps": 82968.13845129799,
-      "twoMinDps": 83507.975
+      "openerDps": 75752.87296416938,
+      "firstLoopDps": 82334.08488063661,
+      "avgLoopDps": 82699.6891651865,
+      "twoMinDps": 83161.43333333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1793232
+            "dmg": 1785167
           },
           {
             "label": "Sanhua",
@@ -534,11 +534,11 @@
           "Suoming": [
             {
               "castType": "Echo",
-              "dmg": 46515
+              "dmg": 37295
             },
             {
               "castType": "Basic",
-              "dmg": 1651858
+              "dmg": 1653013
             },
             {
               "castType": "Liberation",
@@ -585,15 +585,15 @@
         "fieldTime": {
           "Shorekeeper": 4.866666666666666,
           "Sanhua": 1.8,
-          "Suoming": 19.016666666666666
+          "Suoming": 18.916666666666668
         },
-        "duration": 25.683333333333334
+        "duration": 25.583333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1884843
+            "dmg": 1876743
           },
           {
             "label": "Sanhua",
@@ -612,11 +612,11 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 1743469
+              "dmg": 1744589
             },
             {
               "castType": "Echo",
-              "dmg": 46515
+              "dmg": 37295
             },
             {
               "castType": "Liberation",
@@ -671,15 +671,15 @@
         "fieldTime": {
           "Shorekeeper": 3.8666666666666667,
           "Sanhua": 1.9666666666666666,
-          "Suoming": 19.4
+          "Suoming": 19.3
         },
-        "duration": 25.233333333333334
+        "duration": 25.133333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1884843
+            "dmg": 1876743
           },
           {
             "label": "Sanhua",
@@ -698,11 +698,11 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 1743469
+              "dmg": 1744589
             },
             {
               "castType": "Echo",
-              "dmg": 46515
+              "dmg": 37295
             },
             {
               "castType": "Liberation",
@@ -755,17 +755,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 3.6722222222222225,
+          "Shorekeeper": 3.755555555555556,
           "Sanhua": 1.9666666666666668,
-          "Suoming": 19.400000000000002
+          "Suoming": 19.3
         },
-        "duration": 25.038888888888888
+        "duration": 25.022222222222222
       },
       "twoMin": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 9076180
+            "dmg": 9034595
           },
           {
             "label": "Sanhua",
@@ -784,11 +784,11 @@
           "Suoming": [
             {
               "castType": "Echo",
-              "dmg": 232575
+              "dmg": 186475
             },
             {
               "castType": "Basic",
-              "dmg": 8369310
+              "dmg": 8373825
             },
             {
               "castType": "Liberation",
@@ -841,9 +841,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 20.983333333333334,
+          "Shorekeeper": 21.283333333333335,
           "Sanhua": 9.666666666666666,
-          "Suoming": 89.01666666666667
+          "Suoming": 88.55
         },
         "duration": 120
       }
@@ -853,9 +853,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.424,
-      "peak": 2.516,
-      "reactionLoss": 0.005
+      "stars": 2.42,
+      "peak": 2.49,
+      "reactionLoss": 0.004
     }
   }
 }

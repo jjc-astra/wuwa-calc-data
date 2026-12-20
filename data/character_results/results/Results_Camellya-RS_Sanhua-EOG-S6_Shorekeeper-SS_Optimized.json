@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "bfb6f2482890c996",
+  "hash": "fcb95f241093f1f3",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 46542.06498194946,
-      "firstLoopDps": 48312.16,
-      "avgLoopDps": 48312.16,
-      "twoMinDps": 46626.175
+      "openerDps": 46828.644892286306,
+      "firstLoopDps": 49439.6,
+      "avgLoopDps": 49439.6,
+      "twoMinDps": 47714.25833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 900211
+            "dmg": 946522
           },
           {
             "label": "Sanhua",
-            "dmg": 98426
+            "dmg": 100876
           },
           {
             "label": "Shorekeeper",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 737320
+              "dmg": 783631
             },
             {
               "castType": "Echo",
@@ -560,7 +560,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 36701
+              "dmg": 39151
             },
             {
               "castType": "Echo",
@@ -573,35 +573,35 @@
               "dmg": 6672
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1498
             },
             {
               "castType": "Skill",
               "dmg": 1275
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.883333333333334,
+          "Shorekeeper": 4.733333333333333,
           "Sanhua": 1.8833333333333333,
-          "Camellya": 16.316666666666666
+          "Camellya": 17.366666666666667
         },
-        "duration": 23.083333333333332
+        "duration": 23.983333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Camellya",
-            "dmg": 997342
+            "dmg": 1024258
           },
           {
             "label": "Sanhua",
-            "dmg": 111948
+            "dmg": 113218
           },
           {
             "label": "Shorekeeper",
@@ -619,12 +619,12 @@
               "dmg": 58901
             },
             {
-              "castType": "Basic",
-              "dmg": 773647
-            },
-            {
               "castType": "Intro",
               "dmg": 32107
+            },
+            {
+              "castType": "Basic",
+              "dmg": 800563
             },
             {
               "castType": "Echo",
@@ -646,7 +646,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 40985
+              "dmg": 42255
             },
             {
               "castType": "Echo",
@@ -667,19 +667,19 @@
               "dmg": 5658
             },
             {
-              "castType": "Heavy",
-              "dmg": 885
-            },
-            {
               "castType": "Echo",
               "dmg": 4113
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 885
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 6.8,
-          "Sanhua": 1.2666666666666666,
-          "Camellya": 16.933333333333334
+          "Shorekeeper": 5.75,
+          "Sanhua": 1.7833333333333334,
+          "Camellya": 17.466666666666665
         },
         "duration": 25
       },
@@ -687,11 +687,11 @@
         "team": [
           {
             "label": "Camellya",
-            "dmg": 997342
+            "dmg": 1024258
           },
           {
             "label": "Sanhua",
-            "dmg": 111948
+            "dmg": 113218
           },
           {
             "label": "Shorekeeper",
@@ -709,12 +709,12 @@
               "dmg": 58901
             },
             {
-              "castType": "Basic",
-              "dmg": 773647
-            },
-            {
               "castType": "Intro",
               "dmg": 32107
+            },
+            {
+              "castType": "Basic",
+              "dmg": 800563
             },
             {
               "castType": "Echo",
@@ -736,7 +736,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 40985
+              "dmg": 42255
             },
             {
               "castType": "Echo",
@@ -757,19 +757,19 @@
               "dmg": 5658
             },
             {
-              "castType": "Heavy",
-              "dmg": 885
-            },
-            {
               "castType": "Echo",
               "dmg": 4113
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 885
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 6.8,
-          "Sanhua": 1.2666666666666666,
-          "Camellya": 16.933333333333334
+          "Shorekeeper": 5.75,
+          "Sanhua": 1.7833333333333332,
+          "Camellya": 17.466666666666665
         },
         "duration": 25
       },
@@ -777,11 +777,11 @@
         "team": [
           {
             "label": "Camellya",
-            "dmg": 4641846
+            "dmg": 4764886
           },
           {
             "label": "Sanhua",
-            "dmg": 546218
+            "dmg": 553748
           },
           {
             "label": "Shorekeeper",
@@ -800,7 +800,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 3584175
+              "dmg": 3707215
             },
             {
               "castType": "Echo",
@@ -826,7 +826,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 200641
+              "dmg": 208171
             },
             {
               "castType": "Echo",
@@ -839,6 +839,10 @@
               "dmg": 29304
             },
             {
+              "castType": "Echo",
+              "dmg": 20028
+            },
+            {
               "castType": "Heavy",
               "dmg": 5038
             },
@@ -847,19 +851,15 @@
               "dmg": 15615
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 32.083333333333336,
-          "Sanhua": 6.95,
-          "Camellya": 80.96666666666667
+          "Shorekeeper": 27.733333333333334,
+          "Sanhua": 9.016666666666667,
+          "Camellya": 83.25
         },
         "duration": 120
       }
@@ -871,9 +871,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.168,
-      "peak": 2.721,
-      "reactionLoss": 0.003
+      "stars": 2.22,
+      "peak": 2.735,
+      "reactionLoss": 0.018
     }
   }
 }

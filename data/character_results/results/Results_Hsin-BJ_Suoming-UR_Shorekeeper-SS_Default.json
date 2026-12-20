@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 100606.28463476071,
-      "firstLoopDps": 110426.02080624187,
-      "avgLoopDps": 110478.14830875977,
-      "twoMinDps": 102322.39166666666
+      "openerDps": 101469.82857142857,
+      "firstLoopDps": 111532.71653543308,
+      "avgLoopDps": 111532.71653543306,
+      "twoMinDps": 103131.05833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1978506
+            "dmg": 1979376
           },
           {
             "label": "Suoming",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 16113
+              "dmg": 16983
             },
             {
               "castType": "Outro",
@@ -555,12 +555,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 466793
-            },
-            {
               "castType": "Echo",
               "dmg": 26439
+            },
+            {
+              "castType": "Basic",
+              "dmg": 466793
             },
             {
               "castType": "Skill",
@@ -577,31 +577,31 @@
               "dmg": 6392
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Suoming": 9.166666666666666,
-          "Hsin": 11.966666666666667
+          "Shorekeeper": 5.183333333333334,
+          "Suoming": 9.016666666666667,
+          "Hsin": 12.05
         },
-        "duration": 26.466666666666665
+        "duration": 26.25
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2038536
+            "dmg": 2040880
           },
           {
             "label": "Suoming",
@@ -628,11 +628,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 30586
+              "dmg": 32522
             },
             {
               "castType": "Basic",
-              "dmg": 186550
+              "dmg": 186958
             },
             {
               "castType": "Echo",
@@ -641,12 +641,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 510333
-            },
-            {
               "castType": "Echo",
               "dmg": 33831
+            },
+            {
+              "castType": "Basic",
+              "dmg": 510333
             },
             {
               "castType": "Skill",
@@ -663,6 +663,10 @@
               "dmg": 25338
             },
             {
+              "castType": "Echo",
+              "dmg": 4828
+            },
+            {
               "castType": "Basic",
               "dmg": 6055
             },
@@ -671,27 +675,23 @@
               "dmg": 1560
             },
             {
-              "castType": "Echo",
-              "dmg": 4828
-            },
-            {
               "castType": "Heavy",
               "dmg": 945
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Suoming": 9.166666666666666,
-          "Hsin": 11.883333333333333
+          "Shorekeeper": 4.433333333333334,
+          "Suoming": 9,
+          "Hsin": 11.966666666666667
         },
-        "duration": 25.633333333333333
+        "duration": 25.4
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2038644.6666666667
+            "dmg": 2040880
           },
           {
             "label": "Suoming",
@@ -718,11 +718,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 30586
+              "dmg": 32522
             },
             {
               "castType": "Basic",
-              "dmg": 186658.66666666666
+              "dmg": 186958
             },
             {
               "castType": "Echo",
@@ -731,12 +731,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 510333
-            },
-            {
               "castType": "Echo",
               "dmg": 33831
+            },
+            {
+              "castType": "Basic",
+              "dmg": 510333
             },
             {
               "castType": "Skill",
@@ -753,6 +753,10 @@
               "dmg": 25338
             },
             {
+              "castType": "Echo",
+              "dmg": 4828
+            },
+            {
               "castType": "Basic",
               "dmg": 6055
             },
@@ -761,31 +765,27 @@
               "dmg": 1560
             },
             {
-              "castType": "Echo",
-              "dmg": 4828
-            },
-            {
               "castType": "Heavy",
               "dmg": 945
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Suoming": 9.155555555555555,
-          "Hsin": 11.883333333333333
+          "Shorekeeper": 4.433333333333334,
+          "Suoming": 9,
+          "Hsin": 11.966666666666667
         },
-        "duration": 25.62222222222222
+        "duration": 25.400000000000002
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 8793787
+            "dmg": 8802429
           },
           {
             "label": "Suoming",
-            "dmg": 3044153
+            "dmg": 3132551
           },
           {
             "label": "Shorekeeper",
@@ -804,11 +804,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 806408
+              "dmg": 807306
             },
             {
               "castType": "Liberation",
-              "dmg": 124536
+              "dmg": 132280
             },
             {
               "castType": "Outro",
@@ -821,12 +821,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 2208944
-            },
-            {
               "castType": "Echo",
               "dmg": 161763
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2297342
             },
             {
               "castType": "Skill",
@@ -843,6 +843,10 @@
               "dmg": 30612
             },
             {
+              "castType": "Echo",
+              "dmg": 22888
+            },
+            {
               "castType": "Heavy",
               "dmg": 5180
             },
@@ -851,19 +855,15 @@
               "dmg": 7395
             },
             {
-              "castType": "Echo",
-              "dmg": 22888
-            },
-            {
               "castType": "Liberation",
               "dmg": 101352
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 23.666666666666668,
-          "Suoming": 43.31666666666667,
-          "Hsin": 53.016666666666666
+          "Shorekeeper": 22.916666666666668,
+          "Suoming": 43.88333333333333,
+          "Hsin": 53.2
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.592,
-      "peak": 1.57,
-      "reactionLoss": 0.026
+      "stars": 1.618,
+      "peak": 1.599,
+      "reactionLoss": 0.033
     }
   }
 }

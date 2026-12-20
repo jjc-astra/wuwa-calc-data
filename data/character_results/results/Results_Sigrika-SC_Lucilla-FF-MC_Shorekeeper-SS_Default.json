@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "2eed8e972d286ccc",
+  "hash": "c98b68ed97e576c6",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 85564.66019417475,
-      "firstLoopDps": 81778.94599869876,
-      "avgLoopDps": 84587.67467489532,
-      "twoMinDps": 80160.2
+      "openerDps": 85001.48148148147,
+      "firstLoopDps": 86141.53538050735,
+      "avgLoopDps": 86064.93108048021,
+      "twoMinDps": 80219.80833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 1717927
+            "dmg": 1727059
           },
           {
             "label": "Lucilla",
@@ -550,10 +550,14 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2283
+              "dmg": 11415
             }
           ],
           "Lucilla": [
+            {
+              "castType": "Echo",
+              "dmg": 183715
+            },
             {
               "castType": "Intro",
               "dmg": 4350
@@ -561,10 +565,6 @@
             {
               "castType": "Skill",
               "dmg": 34089
-            },
-            {
-              "castType": "Echo",
-              "dmg": 183715
             },
             {
               "castType": "Basic",
@@ -577,121 +577,31 @@
               "dmg": 6472
             },
             {
+              "castType": "Echo",
+              "dmg": 3659
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3659
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Lucilla": 7.75,
-          "Sigrika": 10.95
+          "Shorekeeper": 5.183333333333334,
+          "Lucilla": 7.333333333333333,
+          "Sigrika": 11.783333333333333
         },
-        "duration": 24.033333333333335
+        "duration": 24.3
       },
       "firstLoop": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 1785634
-          },
-          {
-            "label": "Lucilla",
-            "dmg": 273416
-          },
-          {
-            "label": "Shorekeeper",
-            "dmg": 35503
-          },
-          {
-            "label": "System",
-            "dmg": 351
-          }
-        ],
-        "units": {
-          "Sigrika": [
-            {
-              "castType": "Skill",
-              "dmg": 18340
-            },
-            {
-              "castType": "Outro",
-              "dmg": 48084
-            },
-            {
-              "castType": "Intro",
-              "dmg": 11362
-            },
-            {
-              "castType": "Basic",
-              "dmg": 65762
-            },
-            {
-              "castType": "Echo",
-              "dmg": 1642086
-            }
-          ],
-          "Lucilla": [
-            {
-              "castType": "Intro",
-              "dmg": 4750
-            },
-            {
-              "castType": "Skill",
-              "dmg": 34089
-            },
-            {
-              "castType": "Echo",
-              "dmg": 193979
-            },
-            {
-              "castType": "Basic",
-              "dmg": 40598
-            }
-          ],
-          "Shorekeeper": [
-            {
-              "castType": "Liberation",
-              "dmg": 21585
-            },
-            {
-              "castType": "Basic",
-              "dmg": 5787
-            },
-            {
-              "castType": "Skill",
-              "dmg": 1495
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 905
-            },
-            {
-              "castType": "Echo",
-              "dmg": 5731
-            }
-          ]
-        },
-        "fieldTime": {
-          "Shorekeeper": 6.3,
-          "Lucilla": 7.2,
-          "Sigrika": 12.116666666666667
-        },
-        "duration": 25.616666666666667
-      },
-      "avgLoop": {
-        "team": [
-          {
-            "label": "Sigrika",
-            "dmg": 1781017.3333333333
+            "dmg": 1778709
           },
           {
             "label": "Lucilla",
@@ -707,15 +617,11 @@
           },
           {
             "label": "TuneBreak",
-            "dmg": 41792
+            "dmg": 62688
           }
         ],
         "units": {
           "Sigrika": [
-            {
-              "castType": "Skill",
-              "dmg": 13723.333333333334
-            },
             {
               "castType": "Outro",
               "dmg": 48084
@@ -731,6 +637,10 @@
             {
               "castType": "Echo",
               "dmg": 1642086
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11415
             }
           ],
           "Lucilla": [
@@ -761,31 +671,125 @@
               "dmg": 5787
             },
             {
+              "castType": "Echo",
+              "dmg": 5731
+            },
+            {
               "castType": "Skill",
               "dmg": 1495
             },
             {
               "castType": "Heavy",
               "dmg": 905
-            },
-            {
-              "castType": "Echo",
-              "dmg": 5731
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.888888888888889,
-          "Lucilla": 7.2,
-          "Sigrika": 12.116666666666667
+          "Shorekeeper": 5.883333333333334,
+          "Lucilla": 7.333333333333333,
+          "Sigrika": 11.75
         },
-        "duration": 25.205555555555552
+        "duration": 24.966666666666665
+      },
+      "avgLoop": {
+        "team": [
+          {
+            "label": "Sigrika",
+            "dmg": 1778709
+          },
+          {
+            "label": "Lucilla",
+            "dmg": 273416
+          },
+          {
+            "label": "Shorekeeper",
+            "dmg": 35503
+          },
+          {
+            "label": "System",
+            "dmg": 351
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 62688
+          }
+        ],
+        "units": {
+          "Sigrika": [
+            {
+              "castType": "Outro",
+              "dmg": 48084
+            },
+            {
+              "castType": "Intro",
+              "dmg": 11362
+            },
+            {
+              "castType": "Basic",
+              "dmg": 65762
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1642086
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11415
+            }
+          ],
+          "Lucilla": [
+            {
+              "castType": "Intro",
+              "dmg": 4750
+            },
+            {
+              "castType": "Skill",
+              "dmg": 34089
+            },
+            {
+              "castType": "Echo",
+              "dmg": 193979
+            },
+            {
+              "castType": "Basic",
+              "dmg": 40598
+            }
+          ],
+          "Shorekeeper": [
+            {
+              "castType": "Liberation",
+              "dmg": 21585
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5787
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5731
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1495
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 905
+            }
+          ]
+        },
+        "fieldTime": {
+          "Shorekeeper": 5.905555555555555,
+          "Lucilla": 7.333333333333333,
+          "Sigrika": 11.75
+        },
+        "duration": 24.98888888888889
       },
       "twoMin": {
         "team": [
           {
             "label": "Sigrika",
-            "dmg": 7855603
+            "dmg": 7862756
           },
           {
             "label": "Lucilla",
@@ -812,7 +816,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 322504
+              "dmg": 327450
             },
             {
               "castType": "Echo",
@@ -820,7 +824,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 43453
+              "dmg": 45660
             },
             {
               "castType": "Outro",
@@ -829,16 +833,16 @@
           ],
           "Lucilla": [
             {
+              "castType": "Echo",
+              "dmg": 959631
+            },
+            {
               "castType": "Intro",
               "dmg": 23350
             },
             {
               "castType": "Skill",
               "dmg": 170445
-            },
-            {
-              "castType": "Echo",
-              "dmg": 959631
             },
             {
               "castType": "Basic",
@@ -851,6 +855,10 @@
               "dmg": 29620
             },
             {
+              "castType": "Echo",
+              "dmg": 26583
+            },
+            {
               "castType": "Heavy",
               "dmg": 5020
             },
@@ -859,19 +867,15 @@
               "dmg": 7135
             },
             {
-              "castType": "Echo",
-              "dmg": 26583
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 28.683333333333334,
-          "Lucilla": 36.55,
-          "Sigrika": 54.766666666666666
+          "Shorekeeper": 28.816666666666666,
+          "Lucilla": 36.666666666666664,
+          "Sigrika": 54.516666666666666
         },
         "duration": 120
       }
@@ -881,8 +885,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.293,
-      "peak": 1.35,
+      "stars": 1.311,
+      "peak": 1.317,
       "reactionLoss": 0.001
     }
   }

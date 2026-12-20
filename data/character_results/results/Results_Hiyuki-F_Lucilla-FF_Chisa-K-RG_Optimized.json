@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 81851.9566526189,
-      "firstLoopDps": 98549.96341463416,
-      "avgLoopDps": 98549.96341463414,
-      "twoMinDps": 89191.89166666666
+      "openerDps": 85346.30188679245,
+      "firstLoopDps": 102881.64435946463,
+      "avgLoopDps": 102881.64435946463,
+      "twoMinDps": 92201.85833333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1733543
+            "dmg": 1730972
           },
           {
             "label": "Lucilla",
-            "dmg": 252882
+            "dmg": 247540
           },
           {
             "label": "Chisa",
-            "dmg": 206412
+            "dmg": 210067
           },
           {
             "label": "TuneBreak",
@@ -534,29 +534,29 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 790646
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 804825
-            },
-            {
-              "castType": "Basic",
-              "dmg": 14316
+              "dmg": 791365
             },
             {
               "castType": "Echo",
               "dmg": 38374
             },
             {
+              "castType": "Liberation",
+              "dmg": 804960
+            },
+            {
+              "castType": "Basic",
+              "dmg": 14328
+            },
+            {
               "castType": "Skill",
-              "dmg": 85382
+              "dmg": 81945
             }
           ],
           "Lucilla": [
             {
               "castType": "Skill",
-              "dmg": 24949
+              "dmg": 18477
             },
             {
               "castType": "Intro",
@@ -564,17 +564,17 @@
             },
             {
               "castType": "Basic",
-              "dmg": 203229
+              "dmg": 204176
             },
             {
               "castType": "Echo",
-              "dmg": 18742
+              "dmg": 18925
             }
           ],
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12393
+              "dmg": 12417
             },
             {
               "castType": "Skill",
@@ -582,34 +582,34 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 183339
+              "dmg": 186936
             },
             {
               "castType": "Echo",
-              "dmg": 3482
+              "dmg": 3516
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 8.133333333333333,
-          "Lucilla": 7.15,
-          "Hiyuki": 12.4
+          "Chisa": 7.05,
+          "Lucilla": 7.283333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.683333333333334
+        "duration": 26.5
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2053736
+            "dmg": 2056036
           },
           {
             "label": "Lucilla",
-            "dmg": 326258
+            "dmg": 317480
           },
           {
             "label": "Chisa",
-            "dmg": 240607
+            "dmg": 243741
           },
           {
             "label": "TuneBreak",
@@ -627,22 +627,22 @@
               "dmg": 815983
             },
             {
+              "castType": "Echo",
+              "dmg": 38374
+            },
+            {
               "castType": "Liberation",
-              "dmg": 1072691
+              "dmg": 1074991
             },
             {
               "castType": "Basic",
               "dmg": 17250
-            },
-            {
-              "castType": "Echo",
-              "dmg": 38374
             }
           ],
           "Lucilla": [
             {
               "castType": "Skill",
-              "dmg": 47068
+              "dmg": 38290
             },
             {
               "castType": "Intro",
@@ -668,11 +668,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 8617
+              "dmg": 8812
             },
             {
               "castType": "Liberation",
-              "dmg": 212912
+              "dmg": 215851
             },
             {
               "castType": "Echo",
@@ -681,25 +681,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 7.783333333333333,
-          "Lucilla": 7.15,
-          "Hiyuki": 12.4
+          "Chisa": 6.7,
+          "Lucilla": 7.283333333333333,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.333333333333332
+        "duration": 26.15
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 2053736
+            "dmg": 2056036
           },
           {
             "label": "Lucilla",
-            "dmg": 326258
+            "dmg": 317480
           },
           {
             "label": "Chisa",
-            "dmg": 240607
+            "dmg": 243741
           },
           {
             "label": "TuneBreak",
@@ -717,22 +717,22 @@
               "dmg": 815983
             },
             {
+              "castType": "Echo",
+              "dmg": 38374
+            },
+            {
               "castType": "Liberation",
-              "dmg": 1072691
+              "dmg": 1074991
             },
             {
               "castType": "Basic",
               "dmg": 17250
-            },
-            {
-              "castType": "Echo",
-              "dmg": 38374
             }
           ],
           "Lucilla": [
             {
               "castType": "Skill",
-              "dmg": 47068
+              "dmg": 38290
             },
             {
               "castType": "Intro",
@@ -758,11 +758,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 8617
+              "dmg": 8812
             },
             {
               "castType": "Liberation",
-              "dmg": 212912
+              "dmg": 215851
             },
             {
               "castType": "Echo",
@@ -771,25 +771,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 7.783333333333334,
-          "Lucilla": 7.1499999999999995,
-          "Hiyuki": 12.4
+          "Chisa": 6.7,
+          "Lucilla": 7.283333333333334,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.333333333333332
+        "duration": 26.150000000000002
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 7940747
+            "dmg": 8069340
           },
           {
             "label": "Lucilla",
-            "dmg": 1301048
+            "dmg": 1517460
           },
           {
             "label": "Chisa",
-            "dmg": 1168840
+            "dmg": 1185031
           },
           {
             "label": "TuneBreak",
@@ -800,19 +800,19 @@
           "Hiyuki": [
             {
               "castType": "Glacio Chafe",
-              "dmg": 3260535
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 4022898
-            },
-            {
-              "castType": "Basic",
-              "dmg": 66066
+              "dmg": 3347647
             },
             {
               "castType": "Echo",
-              "dmg": 153496
+              "dmg": 168841
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 4049022
+            },
+            {
+              "castType": "Basic",
+              "dmg": 66078
             },
             {
               "castType": "Skill",
@@ -822,7 +822,7 @@
           "Lucilla": [
             {
               "castType": "Skill",
-              "dmg": 213221
+              "dmg": 171637
             },
             {
               "castType": "Intro",
@@ -830,17 +830,17 @@
             },
             {
               "castType": "Basic",
-              "dmg": 962649
+              "dmg": 1197752
             },
             {
               "castType": "Echo",
-              "dmg": 86872
+              "dmg": 109765
             }
           ],
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 46861
+              "dmg": 47665
             },
             {
               "castType": "Skill",
@@ -848,11 +848,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1034987
+              "dmg": 1050340
             },
             {
               "castType": "Echo",
-              "dmg": 17822
+              "dmg": 17856
             },
             {
               "castType": "Intro",
@@ -861,9 +861,9 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 39.266666666666666,
-          "Lucilla": 31.133333333333333,
-          "Hiyuki": 49.6
+          "Chisa": 33.85,
+          "Lucilla": 36.416666666666664,
+          "Hiyuki": 49.733333333333334
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.935,
-      "peak": 2.083,
-      "reactionLoss": 0.014
+      "stars": 2.021,
+      "peak": 2.188,
+      "reactionLoss": 0.017
     }
   }
 }

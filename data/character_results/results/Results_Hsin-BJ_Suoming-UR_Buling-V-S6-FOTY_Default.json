@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "c9fdc68a5434e176",
+  "hash": "5fe67b779d293c1d",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 100775.68573397657,
-      "firstLoopDps": 104098.92,
-      "avgLoopDps": 104120.49333333333,
-      "twoMinDps": 96620.19166666667
+      "openerDps": 99247.64940239044,
+      "firstLoopDps": 105742.02323991798,
+      "avgLoopDps": 104681.27268653372,
+      "twoMinDps": 96782.875
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1817358
+            "dmg": 1865898
           },
           {
             "label": "Suoming",
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 19488
+            "dmg": 24972
           },
           {
             "label": "TuneBreak",
@@ -538,7 +538,7 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 1636415
+              "dmg": 1682588
             },
             {
               "castType": "Basic",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 10188
+              "dmg": 12555
             },
             {
               "castType": "Outro",
@@ -559,12 +559,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 387731
-            },
-            {
               "castType": "Echo",
               "dmg": 23991
+            },
+            {
+              "castType": "Basic",
+              "dmg": 387731
             },
             {
               "castType": "Skill",
@@ -581,12 +581,12 @@
               "dmg": 5000
             },
             {
-              "castType": "Skill",
-              "dmg": 1729
-            },
-            {
               "castType": "Echo",
               "dmg": 1713
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1729
             },
             {
               "castType": "Liberation",
@@ -595,17 +595,17 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.7,
-          "Suoming": 9.166666666666666,
-          "Hsin": 10.316666666666666
+          "Buling": 4.533333333333333,
+          "Suoming": 9.016666666666667,
+          "Hsin": 11.55
         },
-        "duration": 24.183333333333334
+        "duration": 25.1
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1875374
+            "dmg": 1856828
           },
           {
             "label": "Suoming",
@@ -613,11 +613,11 @@
           },
           {
             "label": "Buling",
-            "dmg": 39249
+            "dmg": 39149
           },
           {
             "label": "System",
-            "dmg": 32732
+            "dmg": 27248
           },
           {
             "label": "TuneBreak",
@@ -631,12 +631,12 @@
               "dmg": 15652
             },
             {
-              "castType": "Skill",
-              "dmg": 1670964
+              "castType": "Liberation",
+              "dmg": 26184
             },
             {
-              "castType": "Liberation",
-              "dmg": 24585
+              "castType": "Skill",
+              "dmg": 1650819
             },
             {
               "castType": "Basic",
@@ -649,12 +649,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 431093
-            },
-            {
               "castType": "Echo",
               "dmg": 30699
+            },
+            {
+              "castType": "Basic",
+              "dmg": 431093
             },
             {
               "castType": "Skill",
@@ -667,39 +667,39 @@
           ],
           "Buling": [
             {
-              "castType": "Intro",
-              "dmg": 3093
+              "castType": "Liberation",
+              "dmg": 24112
             },
             {
-              "castType": "Liberation",
-              "dmg": 24136
+              "castType": "Intro",
+              "dmg": 3093
             },
             {
               "castType": "Basic",
               "dmg": 6510
             },
             {
-              "castType": "Skill",
-              "dmg": 3198
-            },
-            {
               "castType": "Echo",
               "dmg": 2312
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3122
             }
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Suoming": 9.433333333333334,
-          "Hsin": 10.316666666666666
+          "Buling": 4.983333333333333,
+          "Suoming": 9,
+          "Hsin": 10.4
         },
-        "duration": 25
+        "duration": 24.383333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1875954
+            "dmg": 1870284
           },
           {
             "label": "Suoming",
@@ -711,7 +711,7 @@
           },
           {
             "label": "System",
-            "dmg": 32732.666666666668
+            "dmg": 30904.333333333332
           },
           {
             "label": "TuneBreak",
@@ -725,12 +725,12 @@
               "dmg": 15652
             },
             {
-              "castType": "Skill",
-              "dmg": 1670964
+              "castType": "Liberation",
+              "dmg": 26210
             },
             {
-              "castType": "Liberation",
-              "dmg": 25165
+              "castType": "Skill",
+              "dmg": 1664249
             },
             {
               "castType": "Basic",
@@ -743,12 +743,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 431093
-            },
-            {
               "castType": "Echo",
               "dmg": 30699
+            },
+            {
+              "castType": "Basic",
+              "dmg": 431093
             },
             {
               "castType": "Skill",
@@ -761,39 +761,39 @@
           ],
           "Buling": [
             {
-              "castType": "Intro",
-              "dmg": 3093
-            },
-            {
               "castType": "Liberation",
               "dmg": 24120
+            },
+            {
+              "castType": "Intro",
+              "dmg": 3093
             },
             {
               "castType": "Basic",
               "dmg": 6510
             },
             {
-              "castType": "Skill",
-              "dmg": 3172.6666666666665
-            },
-            {
               "castType": "Echo",
               "dmg": 2312
+            },
+            {
+              "castType": "Skill",
+              "dmg": 3172.6666666666665
             }
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Suoming": 9.433333333333334,
-          "Hsin": 10.316666666666666
+          "Buling": 4.983333333333333,
+          "Suoming": 9.411111111111111,
+          "Hsin": 10.4
         },
-        "duration": 25
+        "duration": 24.794444444444448
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 8136082
+            "dmg": 8155605
           },
           {
             "label": "Suoming",
@@ -805,7 +805,7 @@
           },
           {
             "label": "System",
-            "dmg": 150419
+            "dmg": 150418
           },
           {
             "label": "TuneBreak",
@@ -816,7 +816,7 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 7254281
+              "dmg": 7269172
             },
             {
               "castType": "Basic",
@@ -824,7 +824,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 104586
+              "dmg": 109218
             },
             {
               "castType": "Outro",
@@ -837,12 +837,12 @@
           ],
           "Suoming": [
             {
-              "castType": "Basic",
-              "dmg": 2112103
-            },
-            {
               "castType": "Echo",
               "dmg": 146787
+            },
+            {
+              "castType": "Basic",
+              "dmg": 2112103
             },
             {
               "castType": "Skill",
@@ -859,12 +859,12 @@
               "dmg": 31040
             },
             {
-              "castType": "Skill",
-              "dmg": 14407
-            },
-            {
               "castType": "Echo",
               "dmg": 10961
+            },
+            {
+              "castType": "Skill",
+              "dmg": 14407
             },
             {
               "castType": "Liberation",
@@ -877,9 +877,9 @@
           ]
         },
         "fieldTime": {
-          "Buling": 25.7,
-          "Suoming": 46.9,
-          "Hsin": 47.4
+          "Buling": 24.466666666666665,
+          "Suoming": 46.86666666666667,
+          "Hsin": 48.666666666666664
         },
         "duration": 120
       }
@@ -889,9 +889,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.506,
-      "peak": 1.684,
-      "reactionLoss": 0.012
+      "stars": 1.492,
+      "peak": 1.648,
+      "reactionLoss": 0.017
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "cd6c0e5f7bc84540",
+  "hash": "2f3a1dda038b63de",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 65257.33734939759,
-      "firstLoopDps": 77812.44155844155,
-      "avgLoopDps": 77812.96103896105,
-      "twoMinDps": 73529.775
+      "openerDps": 65652.83636363636,
+      "firstLoopDps": 78321.01960784313,
+      "avgLoopDps": 78321.54248366013,
+      "twoMinDps": 73762.94166666667
     },
     "contribution": {
       "opener": {
@@ -603,11 +603,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.116666666666666,
+          "Mornye": 6.966666666666667,
           "Lupa": 7.633333333333334,
-          "Jingran": 12.916666666666666
+          "Jingran": 12.9
         },
-        "duration": 27.666666666666668
+        "duration": 27.5
       },
       "firstLoop": {
         "team": [
@@ -705,11 +705,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
+          "Mornye": 5.033333333333333,
           "Lupa": 7.566666666666666,
-          "Jingran": 12.916666666666666
+          "Jingran": 12.9
         },
-        "duration": 25.666666666666668
+        "duration": 25.5
       },
       "avgLoop": {
         "team": [
@@ -807,17 +807,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
+          "Mornye": 5.033333333333333,
           "Lupa": 7.566666666666666,
-          "Jingran": 12.916666666666666
+          "Jingran": 12.9
         },
-        "duration": 25.666666666666668
+        "duration": 25.5
       },
       "twoMin": {
         "team": [
           {
             "label": "Jingran",
-            "dmg": 6257879
+            "dmg": 6285859
           },
           {
             "label": "Lupa",
@@ -844,11 +844,11 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 5217426
+              "dmg": 5229520
             },
             {
               "castType": "Basic",
-              "dmg": 64304
+              "dmg": 80190
             },
             {
               "castType": "Skill",
@@ -913,9 +913,9 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 27.85,
+          "Mornye": 27.1,
           "Lupa": 37.9,
-          "Jingran": 54.25
+          "Jingran": 55
         },
         "duration": 120
       }
@@ -925,9 +925,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.454,
-      "peak": 1.18,
-      "reactionLoss": 0.038
+      "stars": 1.439,
+      "peak": 1.194,
+      "reactionLoss": 0.033
     }
   }
 }

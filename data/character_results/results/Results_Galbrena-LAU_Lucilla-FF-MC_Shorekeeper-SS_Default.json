@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 61916.81177976952,
+      "openerDps": 62638.63989637305,
       "firstLoopDps": 70906.96161353285,
-      "avgLoopDps": 71590.10291219619,
-      "twoMinDps": 64334.558333333334
+      "avgLoopDps": 72063.47806920874,
+      "twoMinDps": 66891.24166666667
     },
     "contribution": {
       "opener": {
@@ -573,25 +573,25 @@
               "dmg": 6198
             },
             {
+              "castType": "Echo",
+              "dmg": 3761
+            },
+            {
               "castType": "Heavy",
               "dmg": 1470
             },
             {
               "castType": "Skill",
               "dmg": 1215
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3761
             }
           ]
         },
         "fieldTime": {
-          "Galbrena": 12.9,
-          "Shorekeeper": 5.3,
-          "Lucilla": 7.833333333333333
+          "Galbrena": 12.75,
+          "Shorekeeper": 5.2,
+          "Lucilla": 7.783333333333333
         },
-        "duration": 26.033333333333335
+        "duration": 25.733333333333334
       },
       "firstLoop": {
         "team": [
@@ -681,9 +681,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.466666666666667,
-          "Lucilla": 7.833333333333333,
-          "Galbrena": 13.316666666666666
+          "Shorekeeper": 4.666666666666667,
+          "Lucilla": 7.783333333333333,
+          "Galbrena": 13.166666666666666
         },
         "duration": 25.616666666666667
       },
@@ -775,17 +775,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.222222222222222,
-          "Lucilla": 7.833333333333333,
-          "Galbrena": 13.316666666666668
+          "Shorekeeper": 4.2555555555555555,
+          "Lucilla": 7.783333333333334,
+          "Galbrena": 13.166666666666666
         },
-        "duration": 25.37222222222222
+        "duration": 25.205555555555552
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 6114895
+            "dmg": 6421697
           },
           {
             "label": "Lucilla",
@@ -808,7 +808,7 @@
           "Galbrena": [
             {
               "castType": "Heavy",
-              "dmg": 1544497
+              "dmg": 1616925
             },
             {
               "castType": "Intro",
@@ -816,7 +816,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4266191
+              "dmg": 4500565
             },
             {
               "castType": "Basic",
@@ -851,6 +851,10 @@
               "dmg": 22646
             },
             {
+              "castType": "Echo",
+              "dmg": 25313
+            },
+            {
               "castType": "Heavy",
               "dmg": 5270
             },
@@ -859,19 +863,15 @@
               "dmg": 7495
             },
             {
-              "castType": "Echo",
-              "dmg": 25313
-            },
-            {
               "castType": "Liberation",
               "dmg": 111660
             }
           ]
         },
         "fieldTime": {
-          "Galbrena": 58.766666666666666,
-          "Shorekeeper": 22.066666666666666,
-          "Lucilla": 39.166666666666664
+          "Galbrena": 59.06666666666667,
+          "Shorekeeper": 22.016666666666666,
+          "Lucilla": 38.916666666666664
         },
         "duration": 120
       }
@@ -881,9 +881,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.04,
-      "peak": 2.049,
-      "reactionLoss": 0.019
+      "stars": 2.179,
+      "peak": 2.077,
+      "reactionLoss": 0.045
     }
   }
 }

@@ -4,12 +4,23 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.75],
-      "concerto": [1.5],
-      "tune": [0.24]
+      "energy": [
+        0.75
+      ],
+      "concerto": [
+        1.5
+      ],
+      "tune": [
+        0.24
+      ]
     },
     "cancelTimings": [
       {
@@ -24,7 +35,9 @@
         "value": 1
       }
     ],
-    "hitMults": ["59.65%"],
+    "hitMults": [
+      "59.65%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -40,12 +53,23 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && (@Self.PrevAction == @Lingyang(Basic Attack 1) || (ANY(@Self.PrevAction == @Lingyang(Ancient Arts), @Self.PrevAction == @Lingyang(Furious Punches)) && @Self.Tracker(Lingyang_Basic Stage) == 1)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1],
-      "concerto": [2],
-      "tune": [0.32]
+      "energy": [
+        1
+      ],
+      "concerto": [
+        2
+      ],
+      "tune": [
+        0.32
+      ]
     },
     "cancelTimings": [
       {
@@ -60,7 +84,9 @@
         "value": 2
       }
     ],
-    "hitMults": ["79.53%"],
+    "hitMults": [
+      "79.53%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -77,12 +103,26 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && (@Self.PrevAction == @Lingyang(Basic Attack 2) || (ANY(@Self.PrevAction == @Lingyang(Ancient Arts), @Self.PrevAction == @Lingyang(Furious Punches)) && @Self.Tracker(Lingyang_Basic Stage) == 2) || (@Self.PrevAction == @Lingyang(Furious Punches) && @Self.Tracker(Lingyang_Basic Stage) == 5)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.91, 0.91],
-      "concerto": [1.83, 1.83],
-      "tune": [0.292, 0.292]
+      "energy": [
+        0.91,
+        0.91
+      ],
+      "concerto": [
+        1.83,
+        1.83
+      ],
+      "tune": [
+        0.292,
+        0.292
+      ]
     },
     "cancelTimings": [
       {
@@ -97,7 +137,10 @@
         "value": 3
       }
     ],
-    "hitMults": ["72.87%", "72.87%"],
+    "hitMults": [
+      "72.87%",
+      "72.87%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -114,12 +157,38 @@
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && (@Self.PrevAction == @Lingyang(Basic Attack 3) || (ANY(@Self.PrevAction == @Lingyang(Ancient Arts), @Self.PrevAction == @Lingyang(Furious Punches)) && @Self.Tracker(Lingyang_Basic Stage) == 3)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.25, 0.25, 0.25, 0.25, 0.25, 0.54],
-      "concerto": [0.51, 0.51, 0.51, 0.51, 0.51, 1.09],
-      "tune": [0.0818, 0.0818, 0.0818, 0.0818, 0.0818, 0.1752]
+      "energy": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.54
+      ],
+      "concerto": [
+        0.51,
+        0.51,
+        0.51,
+        0.51,
+        0.51,
+        1.09
+      ],
+      "tune": [
+        0.0818,
+        0.0818,
+        0.0818,
+        0.0818,
+        0.0818,
+        0.1752
+      ]
     },
     "cancelTimings": [
       {
@@ -134,7 +203,14 @@
         "value": 4
       }
     ],
-    "hitMults": ["20.41%", "20.41%", "20.41%", "20.41%", "20.41%", "43.72%"],
+    "hitMults": [
+      "20.41%",
+      "20.41%",
+      "20.41%",
+      "20.41%",
+      "20.41%",
+      "43.72%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -146,18 +222,34 @@
       "start": 10,
       "end": 42
     },
-    "hitFrames": [16, 22, 28, 34]
+    "hitFrames": [
+      16,
+      22,
+      28,
+      34
+    ]
   },
   "Lingyang_Basic Attack 5": {
     "name": "Basic Attack 5",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && (@Self.PrevAction == @Lingyang(Basic Attack 4) || (ANY(@Self.PrevAction == @Lingyang(Ancient Arts), @Self.PrevAction == @Lingyang(Furious Punches)) && @Self.Tracker(Lingyang_Basic Stage) == 4)) && !@Self.HasBuff(@Lingyang(Roars Ready)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.91],
-      "concerto": [3.83],
-      "tune": [0.616]
+      "energy": [
+        1.91
+      ],
+      "concerto": [
+        3.83
+      ],
+      "tune": [
+        0.616
+      ]
     },
     "cancelTimings": [
       {
@@ -172,7 +264,9 @@
         "value": 5
       }
     ],
-    "hitMults": ["152.49%"],
+    "hitMults": [
+      "152.49%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -189,12 +283,26 @@
     "name": "Feral Roars",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && @Self.HasBuff(@Lingyang(Roars Ready)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1, 1],
-      "concerto": [2, 2],
-      "tune": [0.32, 0.32]
+      "energy": [
+        1,
+        1
+      ],
+      "concerto": [
+        2,
+        2
+      ],
+      "tune": [
+        0.32,
+        0.32
+      ]
     },
     "cancelTimings": [
       {
@@ -216,7 +324,10 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["79.53%", "79.53%"],
+    "hitMults": [
+      "79.53%",
+      "79.53%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -233,19 +344,32 @@
     "name": "Mid-air Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && !(ANY(@Self.PrevAction == @Lingyang(Heavy Attack), @Self.PrevAction == @Lingyang(Stormy Kicks))))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.51],
-      "concerto": [1],
-      "tune": [0.496]
+      "energy": [
+        0.51
+      ],
+      "concerto": [
+        1
+      ],
+      "tune": [
+        0.496
+      ]
     },
     "cancelTimings": [
       {
         "time": 28
       }
     ],
-    "hitMults": ["123.27%"],
+    "hitMults": [
+      "123.27%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.HeavyPriority",
@@ -268,19 +392,32 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && @Self.LionsSpirit < 100)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Glacio", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.83],
-      "concerto": [3.66],
-      "tune": [0.584]
+      "energy": [
+        1.83
+      ],
+      "concerto": [
+        3.66
+      ],
+      "tune": [
+        0.584
+      ]
     },
     "cancelTimings": [
       {
         "time": 22
       }
     ],
-    "hitMults": ["145.73%"],
+    "hitMults": [
+      "145.73%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -298,12 +435,26 @@
     "name": "Tail Strike",
     "category": "Forte Circuit",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Lingyang(Heavy Attack), @Self.PrevAction == @Lingyang(Stormy Kicks)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.73, 0.73],
-      "concerto": [1.46, 1.46],
-      "tune": [0.704, 0.704]
+      "energy": [
+        0.73,
+        0.73
+      ],
+      "concerto": [
+        1.46,
+        1.46
+      ],
+      "tune": [
+        0.704,
+        0.704
+      ]
     },
     "cancelTimings": [
       {
@@ -319,7 +470,10 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["174.96%", "174.96%"],
+    "hitMults": [
+      "174.96%",
+      "174.96%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.HeavyPriority",
@@ -359,19 +513,32 @@
     "name": "Ancient Arts",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && !@Self.HasBuff(@Lingyang(Punches Ready)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.66],
-      "concerto": [3.33],
-      "tune": [0.536]
+      "energy": [
+        1.66
+      ],
+      "concerto": [
+        3.33
+      ],
+      "tune": [
+        0.536
+      ]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": ["132.61%"],
+    "hitMults": [
+      "132.61%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -387,12 +554,26 @@
     "name": "Furious Punches",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Lingyang(Striding Lion)) && @Self.HasBuff(@Lingyang(Punches Ready)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.95, 0.95],
-      "concerto": [1.91, 1.91],
-      "tune": [0.308, 0.308]
+      "energy": [
+        0.95,
+        0.95
+      ],
+      "concerto": [
+        1.91,
+        1.91
+      ],
+      "tune": [
+        0.308,
+        0.308
+      ]
     },
     "cancelTimings": [
       {
@@ -409,7 +590,10 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["76.25%", "76.25%"],
+    "hitMults": [
+      "76.25%",
+      "76.25%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -460,12 +644,23 @@
     "name": "Glorious Plunge",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.LionsSpirit >= 100 || @Self.HasBuff(@Lingyang(Striding Lion)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Glacio", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [2.6],
-      "concerto": [2.6],
-      "tune": [0.696]
+      "energy": [
+        2.6
+      ],
+      "concerto": [
+        2.6
+      ],
+      "tune": [
+        0.696
+      ]
     },
     "cancelTimings": [
       {
@@ -504,7 +699,9 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["172.37%"],
+    "hitMults": [
+      "172.37%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -522,12 +719,23 @@
     "name": "Striding Lion",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.LionsSpirit >= 100 && ANY(@Self.PrevAction == @Lingyang(Intro: Lion Awakens), @Self.PrevAction == @Lingyang(Strive: Lion's Vigor)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [2.6],
-      "concerto": [2.6],
-      "tune": [0.696]
+      "energy": [
+        2.6
+      ],
+      "concerto": [
+        2.6
+      ],
+      "tune": [
+        0.696
+      ]
     },
     "cancelTimings": [
       {
@@ -566,9 +774,11 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["172.37%"],
+    "hitMults": [
+      "172.37%"
+    ],
     "input": "Basic",
-    "priority": "@Default.BasicPriority + 2",
+    "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
         "time": 36,
@@ -639,12 +849,29 @@
     "name": "Feral Gyrate 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Lingyang(Striding Lion)) && !(@Self.LionsSpirit < 10) && @Self.Tracker(Lingyang_Basic Stage) == 0)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.75, 1.75, 2.33],
-      "concerto": [1.75, 1.75, 2.33],
-      "tune": [0.2808, 0.2808, 0.3744]
+      "energy": [
+        1.75,
+        1.75,
+        2.33
+      ],
+      "concerto": [
+        1.75,
+        1.75,
+        2.33
+      ],
+      "tune": [
+        0.2808,
+        0.2808,
+        0.3744
+      ]
     },
     "cancelTimings": [
       {
@@ -667,10 +894,14 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["87.08%", "87.08%", "116.11%"],
+    "hitMults": [
+      "87.08%",
+      "87.08%",
+      "116.11%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 122,
     "actionDuration": 73,
     "swapTiming": "@Default.SwapTime",
@@ -678,18 +909,46 @@
       "start": 20,
       "end": 56
     },
-    "hitFrames": [32]
+    "hitFrames": [
+      32
+    ]
   },
   "Lingyang_Feral Gyrate 2": {
     "name": "Feral Gyrate 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Lingyang(Striding Lion)) && !(@Self.LionsSpirit < 10) && @Self.Tracker(Lingyang_Basic Stage) == 1)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.63, 0.63, 0.63, 0.63, 0.63, 0.63],
-      "concerto": [0.63, 0.63, 0.63, 0.63, 0.63, 0.63],
-      "tune": [0.1027, 0.1027, 0.1027, 0.1027, 0.1027, 0.1027]
+      "energy": [
+        0.63,
+        0.63,
+        0.63,
+        0.63,
+        0.63,
+        0.63
+      ],
+      "concerto": [
+        0.63,
+        0.63,
+        0.63,
+        0.63,
+        0.63,
+        0.63
+      ],
+      "tune": [
+        0.1027,
+        0.1027,
+        0.1027,
+        0.1027,
+        0.1027,
+        0.1027
+      ]
     },
     "cancelTimings": [
       {
@@ -712,10 +971,17 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["31.77%", "31.77%", "31.77%", "31.77%", "31.77%", "31.77%"],
+    "hitMults": [
+      "31.77%",
+      "31.77%",
+      "31.77%",
+      "31.77%",
+      "31.77%",
+      "31.77%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 240,
     "actionDuration": 72,
     "swapTiming": "@Default.SwapTime",
@@ -723,18 +989,58 @@
       "start": 12,
       "end": 56
     },
-    "hitFrames": [22, 30, 38, 46]
+    "hitFrames": [
+      22,
+      30,
+      38,
+      46
+    ]
   },
   "Lingyang_Stormy Kicks": {
     "name": "Stormy Kicks",
     "category": "Forte Circuit",
     "triggerRule": "IF ((@Self.HasBuff(@Lingyang(Striding Lion)) || @Self.HasBuff(@Lingyang(Spirit Draining))) && @Self.LionsSpirit < 10)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 3.86],
-      "concerto": [0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 3.86],
-      "tune": [0.1158, 0.1158, 0.1158, 0.1158, 0.1158, 0.1158, 0.1158, 0.1158, 0.6176]
+      "energy": [
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        3.86
+      ],
+      "concerto": [
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        3.86
+      ],
+      "tune": [
+        0.1158,
+        0.1158,
+        0.1158,
+        0.1158,
+        0.1158,
+        0.1158,
+        0.1158,
+        0.1158,
+        0.6176
+      ]
     },
     "cancelTimings": [
       {
@@ -750,11 +1056,23 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["36.03%", "36.03%", "36.03%", "36.03%", "36.03%", "36.03%", "36.03%", "36.03%", "192.15%"],
+    "hitMults": [
+      "36.03%",
+      "36.03%",
+      "36.03%",
+      "36.03%",
+      "36.03%",
+      "36.03%",
+      "36.03%",
+      "36.03%",
+      "192.15%"
+    ],
     "input": "Basic",
-    "altInputs": ["Skill"],
+    "altInputs": [
+      "Skill"
+    ],
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 2",
+    "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {
         "time": 126,
@@ -768,18 +1086,40 @@
       "start": 36,
       "end": 96
     },
-    "hitFrames": [44, 48, 54, 58, 66, 70, 76]
+    "hitFrames": [
+      44,
+      48,
+      54,
+      58,
+      66,
+      70,
+      76
+    ]
   },
   "Lingyang_Mountain Roamer": {
     "name": "Mountain Roamer",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Lingyang(Striding Lion)) && !(@Self.LionsSpirit < 10) && !@Self.HasBuff(@Lingyang(Diligent Practice)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.66, 1.66],
-      "concerto": [1.66, 1.66],
-      "tune": [0.268, 0.268]
+      "energy": [
+        1.66,
+        1.66
+      ],
+      "concerto": [
+        1.66,
+        1.66
+      ],
+      "tune": [
+        0.268,
+        0.268
+      ]
     },
     "cancelTimings": [
       {
@@ -787,7 +1127,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["82.88%", "82.88%"],
+    "hitMults": [
+      "82.88%",
+      "82.88%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -809,12 +1152,29 @@
     "name": "Mountain Roamer (Diligent Practice)",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Lingyang(Striding Lion)) && !(@Self.LionsSpirit < 10) && @Self.HasBuff(@Lingyang(Diligent Practice)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.66, 1, 1.66],
-      "concerto": [1.66, 1, 1.66],
-      "tune": [0.268, 0, 0.268]
+      "energy": [
+        1.66,
+        1,
+        1.66
+      ],
+      "concerto": [
+        1.66,
+        1,
+        1.66
+      ],
+      "tune": [
+        0.268,
+        0,
+        0.268
+      ]
     },
     "cancelTimings": [
       {
@@ -831,7 +1191,11 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["82.88%", "248.64%", "82.88%"],
+    "hitMults": [
+      "82.88%",
+      "248.64%",
+      "82.88%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -848,13 +1212,17 @@
       "start": 18,
       "end": 30
     },
-    "hitFrames": [25]
+    "hitFrames": [
+      25
+    ]
   },
   "Lingyang_Dismount": {
     "name": "Dismount",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Lingyang(Striding Lion)))",
-    "castTypes": ["Utility"],
+    "castTypes": [
+      "Utility"
+    ],
     "effects": [
       {
         "type": "buffAction",
@@ -875,14 +1243,21 @@
   "Lingyang_Strive: Lion's Vigor": {
     "name": "Strive: Lion's Vigor",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Glacio", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [16.8]
+      "tune": [
+        16.8
+      ]
     },
     "cancelTimings": [
       {
@@ -906,7 +1281,9 @@
         "value": "(@Self.HasBuff(@Lingyang(Spirit Draining)) ? 0 : 60)"
       }
     ],
-    "hitMults": ["397.62%"],
+    "hitMults": [
+      "397.62%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
@@ -933,14 +1310,25 @@
     "isSwapInDefault": true,
     "outroBuffStart": 67,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Glacio", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [5, 5],
-      "tune": [0.6188, 0.6188]
+      "energy": [
+        5,
+        5
+      ],
+      "tune": [
+        0.6188,
+        0.6188
+      ]
     },
     "cancelTimings": [
       {
@@ -954,7 +1342,10 @@
         "value": "(@Self.HasBuff(@Lingyang(Spirit Draining)) ? 0 : 40)"
       }
     ],
-    "hitMults": ["66.27%", "66.27%"],
+    "hitMults": [
+      "66.27%",
+      "66.27%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 34,
     "actionDuration": 101,
@@ -969,12 +1360,19 @@
     "name": "Outro: Frosty Marks",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
-    "dmgTypes": ["Glacio", "Outro"],
+    "castTypes": [
+      "Outro"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
-    "hitMults": ["587.94%"],
+    "hitMults": [
+      "587.94%"
+    ],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -995,7 +1393,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "50%",
-        "applyTo": ["@Lingyang(Intro: Lion Awakens)"]
+        "applyTo": [
+          "@Lingyang(Intro: Lion Awakens)"
+        ]
       }
     ]
   },
@@ -1063,9 +1463,16 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Lingyang(Strive: Lion's Vigor)] IF (@Self.Sequence >= 5)",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Glacio", "Liberation"],
-    "hitMults": ["200.00%"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Liberation"
+    ],
+    "hitMults": [
+      "200.00%"
+    ],
     "damageTimeframe": {
       "start": 150,
       "end": 150

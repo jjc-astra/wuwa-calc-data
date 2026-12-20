@@ -507,8 +507,8 @@
     "dpsStats": {
       "openerDps": 64258.33436150524,
       "firstLoopDps": 79994.13633355394,
-      "avgLoopDps": 79986.57842488418,
-      "twoMinDps": 69591.09166666666
+      "avgLoopDps": 79986.18133686301,
+      "twoMinDps": 69590.71666666666
     },
     "contribution": {
       "opener": {
@@ -651,12 +651,12 @@
               "dmg": 1077100
             },
             {
-              "castType": "Electro Flare",
-              "dmg": 201007
-            },
-            {
               "castType": "Echo",
               "dmg": 36873
+            },
+            {
+              "castType": "Electro Flare",
+              "dmg": 201007
             }
           ],
           "Rover (Electro)": [
@@ -691,12 +691,12 @@
               "dmg": 1887
             },
             {
-              "castType": "Basic",
-              "dmg": 7228
-            },
-            {
               "castType": "Echo",
               "dmg": 2874
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7228
             }
           ]
         },
@@ -719,7 +719,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 62155
+            "dmg": 62145
           },
           {
             "label": "System",
@@ -753,12 +753,12 @@
               "dmg": 1077100
             },
             {
-              "castType": "Electro Flare",
-              "dmg": 201007
-            },
-            {
               "castType": "Echo",
               "dmg": 36873
+            },
+            {
+              "castType": "Electro Flare",
+              "dmg": 201007
             }
           ],
           "Rover (Electro)": [
@@ -793,12 +793,12 @@
               "dmg": 1887
             },
             {
-              "castType": "Basic",
-              "dmg": 7228
-            },
-            {
               "castType": "Echo",
               "dmg": 2874
+            },
+            {
+              "castType": "Basic",
+              "dmg": 7218
             }
           ]
         },
@@ -821,7 +821,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 298564
+            "dmg": 298519
           },
           {
             "label": "System",
@@ -888,7 +888,7 @@
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 36466
+              "dmg": 36421
             },
             {
               "castType": "Skill",
@@ -917,8 +917,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.245,
-      "peak": 1.096,
+      "stars": 1.328,
+      "peak": 1.163,
       "reactionLoss": 0.008
     }
   }

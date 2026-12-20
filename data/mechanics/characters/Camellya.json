@@ -4,20 +4,35 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.93 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [4.31],
-      "tune": [0.296],
-      "forte1": [-6.15]
+      "energy": [
+        "(0.93 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        4.31
+      ],
+      "tune": [
+        0.296
+      ],
+      "forte1": [
+        -6.15
+      ]
     },
     "cancelTimings": [
       {
         "time": 9
       }
     ],
-    "hitMults": ["62.53%"],
+    "hitMults": [
+      "62.53%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -33,20 +48,40 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)) && @Self.PrevAction == @Camellya(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.69 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.69 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [3.208, 3.208],
-      "tune": [0.22, 0.22],
-      "forte1": [-4.57, -4.57]
+      "energy": [
+        "(0.69 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.69 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        3.208,
+        3.208
+      ],
+      "tune": [
+        0.22,
+        0.22
+      ],
+      "forte1": [
+        -4.57,
+        -4.57
+      ]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": ["46.48%", "46.48%"],
+    "hitMults": [
+      "46.48%",
+      "46.48%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -63,20 +98,45 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)) && @Self.PrevAction == @Camellya(Basic Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.75 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.75 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.75 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [3.492, 3.492, 3.492],
-      "tune": [0.24, 0.24, 0.24],
-      "forte1": [-4.98, -4.98, -4.98]
+      "energy": [
+        "(0.75 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.75 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.75 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        3.492,
+        3.492,
+        3.492
+      ],
+      "tune": [
+        0.24,
+        0.24,
+        0.24
+      ],
+      "forte1": [
+        -4.98,
+        -4.98,
+        -4.98
+      ]
     },
     "cancelTimings": [
       {
         "time": 45
       }
     ],
-    "hitMults": ["50.70%", "50.70%", "50.70%"],
+    "hitMults": [
+      "50.70%",
+      "50.70%",
+      "50.70%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -88,26 +148,63 @@
       "start": 6,
       "end": 45
     },
-    "hitFrames": [33]
+    "hitFrames": [
+      33
+    ]
   },
   "Camellya_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)) && @Self.PrevAction == @Camellya(Basic Attack 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [1.26, 1.26, 1.26, 1.26, 1.26],
-      "tune": [0.0864, 0.0864, 0.0864, 0.0864, 0.0864],
-      "forte1": [-1.8, -1.8, -1.8, -1.8, -1.8]
+      "energy": [
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26
+      ],
+      "tune": [
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864
+      ],
+      "forte1": [
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": ["24.70%", "24.70%", "24.70%", "24.70%", "24.70%"],
+    "hitMults": [
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -124,13 +221,38 @@
     "name": "Basic Attack 5",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)) && ANY(@Self.PrevAction == @Camellya(Basic Attack 4), @Self.PrevAction == @Camellya(Basic Attack 4 (Hold))))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [3.326, 3.326, 3.326, 3.326],
-      "tune": [0.228, 0.228, 0.228, 0.228],
-      "forte1": [-4.74, -4.74, -4.74, -4.74]
+      "energy": [
+        "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.72 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        3.326,
+        3.326,
+        3.326,
+        3.326
+      ],
+      "tune": [
+        0.228,
+        0.228,
+        0.228,
+        0.228
+      ],
+      "forte1": [
+        -4.74,
+        -4.74,
+        -4.74,
+        -4.74
+      ]
     },
     "cancelTimings": [
       {
@@ -138,7 +260,12 @@
         "hits": 4
       }
     ],
-    "hitMults": ["48.17%", "48.17%", "48.17%", "48.17%"],
+    "hitMults": [
+      "48.17%",
+      "48.17%",
+      "48.17%",
+      "48.17%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -150,30 +277,143 @@
       "start": 3,
       "end": 83
     },
-    "hitFrames": [42, 50]
+    "hitFrames": [
+      42,
+      50
+    ]
   },
   "Camellya_Basic Attack 4 (Hold)": {
     "name": "Basic Attack 4 (Hold)",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)) && ANY(@Self.PrevAction == @Camellya(Basic Attack 3), @Self.PrevAction == @Camellya(Heavy Attack: Pruning)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26, 1.26],
-      "tune": [0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864, 0.0864],
-      "forte1": [-1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8, -1.8]
+      "energy": [
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.27 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26,
+        1.26
+      ],
+      "tune": [
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864,
+        0.0864
+      ],
+      "forte1": [
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8,
+        -1.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 144
       }
     ],
-    "hitMults": ["24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%"],
+    "hitMults": [
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%",
+      "24.70%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "priorityTimeline": [
       {
         "time": 144,
@@ -188,26 +428,65 @@
       "start": 14,
       "end": 144
     },
-    "hitFrames": [22, 30, 38, 46, 54, 61, 69, 76, 82, 88, 95, 101, 107, 113, 119, 126, 132, 138]
+    "hitFrames": [
+      22,
+      30,
+      38,
+      46,
+      54,
+      61,
+      69,
+      76,
+      82,
+      88,
+      95,
+      101,
+      107,
+      113,
+      119,
+      126,
+      132,
+      138
+    ]
   },
   "Camellya_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.83 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.83 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [3.842, 3.842],
-      "tune": [0.264, 0.264],
-      "forte1": [-5.48, -5.48]
+      "energy": [
+        "(0.83 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.83 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        3.842,
+        3.842
+      ],
+      "tune": [
+        0.264,
+        0.264
+      ],
+      "forte1": [
+        -5.48,
+        -5.48
+      ]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": ["65.61%", "65.61%"],
+    "hitMults": [
+      "65.61%",
+      "65.61%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -234,20 +513,45 @@
     "name": "Heavy Attack: Pruning",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(1.11 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(1.11 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(1.11 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [5.164, 5.164, 5.164],
-      "tune": [0.3547, 0.3547, 0.3547],
-      "forte1": [-7.36, -7.36, -7.36]
+      "energy": [
+        "(1.11 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(1.11 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(1.11 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        5.164,
+        5.164,
+        5.164
+      ],
+      "tune": [
+        0.3547,
+        0.3547,
+        0.3547
+      ],
+      "forte1": [
+        -7.36,
+        -7.36,
+        -7.36
+      ]
     },
     "cancelTimings": [
       {
         "time": 72
       }
     ],
-    "hitMults": ["88.14%", "88.14%", "88.14%"],
+    "hitMults": [
+      "88.14%",
+      "88.14%",
+      "88.14%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -259,22 +563,41 @@
       "start": 32,
       "end": 72
     },
-    "hitFrames": [43]
+    "hitFrames": [
+      43
+    ]
   },
   "Camellya_Crimson Blossom": {
     "name": "Crimson Blossom",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Camellya(Blossom Mode)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "castResources": {
       "concerto": 7
     },
     "hitResources": {
-      "energy": ["(1.59 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(1.59 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "tune": [0.508, 0.508],
-      "forte1": [-10.55, -10.55],
-      "concerto": [4.22, 4.22]
+      "energy": [
+        "(1.59 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(1.59 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "tune": [
+        0.508,
+        0.508
+      ],
+      "forte1": [
+        -10.55,
+        -10.55
+      ],
+      "concerto": [
+        4.22,
+        4.22
+      ]
     },
     "cancelTimings": [
       {
@@ -295,7 +618,10 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["113.62%", "113.62%"],
+    "hitMults": [
+      "113.62%",
+      "113.62%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
@@ -317,20 +643,35 @@
     "name": "Vining Waltz 1",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(1.43 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [6.638],
-      "tune": [0.456],
-      "forte1": [-9.47]
+      "energy": [
+        "(1.43 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        6.638
+      ],
+      "tune": [
+        0.456
+      ],
+      "forte1": [
+        -9.47
+      ]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": ["96.33%"],
+    "hitMults": [
+      "96.33%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority",
     "comboWindow": 40,
@@ -345,20 +686,40 @@
     "name": "Vining Waltz 2",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)) && @Self.PrevAction == @Camellya(Vining Waltz 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.68 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.68 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [3.146, 3.146],
-      "tune": [0.216, 0.216],
-      "forte1": [-4.49, -4.49]
+      "energy": [
+        "(0.68 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.68 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        3.146,
+        3.146
+      ],
+      "tune": [
+        0.216,
+        0.216
+      ],
+      "forte1": [
+        -4.49,
+        -4.49
+      ]
     },
     "cancelTimings": [
       {
         "time": 30
       }
     ],
-    "hitMults": ["45.63%", "45.63%"],
+    "hitMults": [
+      "45.63%",
+      "45.63%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
@@ -374,20 +735,60 @@
     "name": "Vining Waltz 3",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)) && @Self.PrevAction == @Camellya(Vining Waltz 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [1.12, 1.12, 1.12, 1.12, 1.12, 1.12],
-      "tune": [0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768],
-      "forte1": [-1.6, -1.6, -1.6, -1.6, -1.6, -1.6]
+      "energy": [
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12
+      ],
+      "tune": [
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768
+      ],
+      "forte1": [
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6
+      ]
     },
     "cancelTimings": [
       {
         "time": 58
       }
     ],
-    "hitMults": ["21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%"],
+    "hitMults": [
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
@@ -403,13 +804,34 @@
     "name": "Vining Waltz 4",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)) && ANY(@Self.PrevAction == @Camellya(Vining Waltz 3), @Self.PrevAction == @Camellya(Blazing Waltz)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(1 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(1 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(1 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [4.656, 4.656, 4.656],
-      "tune": [0.32, 0.32, 0.32],
-      "forte1": [-6.64, -6.64, -6.64]
+      "energy": [
+        "(1 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(1 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(1 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        4.656,
+        4.656,
+        4.656
+      ],
+      "tune": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "forte1": [
+        -6.64,
+        -6.64,
+        -6.64
+      ]
     },
     "cancelTimings": [
       {
@@ -417,7 +839,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["67.59%", "67.59%", "67.59%"],
+    "hitMults": [
+      "67.59%",
+      "67.59%",
+      "67.59%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
@@ -428,26 +854,133 @@
       "start": 25,
       "end": 63
     },
-    "hitFrames": [30]
+    "hitFrames": [
+      30
+    ]
   },
   "Camellya_Blazing Waltz": {
     "name": "Blazing Waltz",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)) && @Self.PrevAction == @Camellya(Vining Waltz 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12, 1.12],
-      "tune": [0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768, 0.0768],
-      "forte1": [-1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6, -1.6]
+      "energy": [
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.24 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12,
+        1.12
+      ],
+      "tune": [
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768,
+        0.0768
+      ],
+      "forte1": [
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6,
+        -1.6
+      ]
     },
     "cancelTimings": [
       {
         "time": 108
       }
     ],
-    "hitMults": ["21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%", "21.95%"],
+    "hitMults": [
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%",
+      "21.95%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "priority": "@Default.BasicPriority",
@@ -470,13 +1003,34 @@
     "name": "Vining Ronde",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": ["(0.79 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.79 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.79 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "concerto": [3.654, 3.654, 3.654],
-      "tune": [0.2507, 0.2507, 0.2507],
-      "forte1": [-5.21, -5.21, -5.21]
+      "energy": [
+        "(0.79 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.79 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.79 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "concerto": [
+        3.654,
+        3.654,
+        3.654
+      ],
+      "tune": [
+        0.2507,
+        0.2507,
+        0.2507
+      ],
+      "forte1": [
+        -5.21,
+        -5.21,
+        -5.21
+      ]
     },
     "cancelTimings": [
       {
@@ -492,7 +1046,11 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["52.95%", "52.95%", "52.95%"],
+    "hitMults": [
+      "52.95%",
+      "52.95%",
+      "52.95%"
+    ],
     "input": "Jump",
     "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
@@ -512,23 +1070,54 @@
       "start": 14,
       "end": 54
     },
-    "hitFrames": [22],
+    "hitFrames": [
+      22
+    ],
     "stanceResult": "Midair"
   },
   "Camellya_Floral Ravage": {
     "name": "Floral Ravage",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Camellya(Blossom Mode)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "castResources": {
       "concerto": 7
     },
     "hitResources": {
-      "energy": ["(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))", "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"],
-      "tune": [0.2352, 0.2352, 0.2352, 0.2352, 0.2352],
-      "forte1": [-4.89, -4.89, -4.89, -4.89, -4.89],
-      "concerto": [1.956, 1.956, 1.956, 1.956, 1.956]
+      "energy": [
+        "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))",
+        "(0.74 * (@Self.HasBuff(@Camellya(Budding Mode)) ? 0 : (@Self.CrimsonPistil > 0 ? 2.5 : 1)))"
+      ],
+      "tune": [
+        0.2352,
+        0.2352,
+        0.2352,
+        0.2352,
+        0.2352
+      ],
+      "forte1": [
+        -4.89,
+        -4.89,
+        -4.89,
+        -4.89,
+        -4.89
+      ],
+      "concerto": [
+        1.956,
+        1.956,
+        1.956,
+        1.956,
+        1.956
+      ]
     },
     "cancelTimings": [
       {
@@ -544,7 +1133,13 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["52.61%", "52.61%", "52.61%", "52.61%", "52.61%"],
+    "hitMults": [
+      "52.61%",
+      "52.61%",
+      "52.61%",
+      "52.61%",
+      "52.61%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
@@ -561,7 +1156,11 @@
       "start": 14,
       "end": 71
     },
-    "hitFrames": [24, 32, 63],
+    "hitFrames": [
+      24,
+      32,
+      63
+    ],
     "stanceResult": "Grounded"
   },
   "Camellya_Crimson Pistil": {
@@ -610,15 +1209,24 @@
     "name": "Ephemeral",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Concerto >= 100)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "castResources": {
       "concerto": -70,
       "forte1": 100
     },
     "hitResources": {
-      "energy": [12],
-      "tune": [6.08]
+      "energy": [
+        12
+      ],
+      "tune": [
+        6.08
+      ]
     },
     "cancelTimings": [
       {
@@ -655,7 +1263,24 @@
         "value": "(50 + 5 * @Self.Tracker(Camellya_Buds Consumed) + (@Self.Sequence >= 6 ? 150 : 0))%",
         "maxStacks": 1,
         "removeOnSwap": true,
-        "applyTo": ["@Camellya(Basic Attack 1)", "@Camellya(Basic Attack 2)", "@Camellya(Basic Attack 3)", "@Camellya(Basic Attack 4)", "@Camellya(Basic Attack 5)", "@Camellya(Basic Attack 4 (Hold))", "@Camellya(Mid-air Attack)", "@Camellya(Heavy Attack: Pruning)", "@Camellya(Crimson Blossom)", "@Camellya(Vining Waltz 1)", "@Camellya(Vining Waltz 2)", "@Camellya(Vining Waltz 3)", "@Camellya(Vining Waltz 4)", "@Camellya(Blazing Waltz)", "@Camellya(Vining Ronde)", "@Camellya(Floral Ravage)"]
+        "applyTo": [
+          "@Camellya(Basic Attack 1)",
+          "@Camellya(Basic Attack 2)",
+          "@Camellya(Basic Attack 3)",
+          "@Camellya(Basic Attack 4)",
+          "@Camellya(Basic Attack 5)",
+          "@Camellya(Basic Attack 4 (Hold))",
+          "@Camellya(Mid-air Attack)",
+          "@Camellya(Heavy Attack: Pruning)",
+          "@Camellya(Crimson Blossom)",
+          "@Camellya(Vining Waltz 1)",
+          "@Camellya(Vining Waltz 2)",
+          "@Camellya(Vining Waltz 3)",
+          "@Camellya(Vining Waltz 4)",
+          "@Camellya(Blazing Waltz)",
+          "@Camellya(Vining Ronde)",
+          "@Camellya(Floral Ravage)"
+        ]
       },
       {
         "type": "tracker",
@@ -686,7 +1311,9 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["1262.45%"],
+    "hitMults": [
+      "1262.45%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
@@ -758,21 +1385,30 @@
   "Camellya_Fervor Efflorescent": {
     "name": "Fervor Efflorescent",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Havoc", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [8.4]
+      "tune": [
+        8.4
+      ]
     },
     "cancelTimings": [
       {
         "time": 176
       }
     ],
-    "hitMults": ["1202.81%"],
+    "hitMults": [
+      "1202.81%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
@@ -798,15 +1434,24 @@
     "isSwapInDefault": true,
     "outroBuffStart": 36,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Havoc", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": 100
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [0.96]
+      "energy": [
+        10
+      ],
+      "tune": [
+        0.96
+      ]
     },
     "cancelTimings": [
       {
@@ -821,7 +1466,9 @@
         "value": 100
       }
     ],
-    "hitMults": ["198.81%"],
+    "hitMults": [
+      "198.81%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 31,
     "actionDuration": 77,
@@ -836,12 +1483,20 @@
     "name": "Outro: Twining",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
-    "dmgTypes": ["Havoc", "Outro"],
+    "castTypes": [
+      "Outro"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
-    "hitMults": ["329.24%", "(459.02 * (@Self.HasBuff(@Camellya(Twining)) ? 1 : 0))%"],
+    "hitMults": [
+      "329.24%",
+      "(459.02 * (@Self.HasBuff(@Camellya(Twining)) ? 1 : 0))%"
+    ],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -896,7 +1551,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "120%",
-        "applyTo": ["@Camellya(Ephemeral)", "@Camellya(Perennial)"]
+        "applyTo": [
+          "@Camellya(Ephemeral)",
+          "@Camellya(Perennial)"
+        ]
       }
     ]
   },
@@ -913,7 +1571,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "50%",
-        "applyTo": ["@Camellya(Fervor Efflorescent)"]
+        "applyTo": [
+          "@Camellya(Fervor Efflorescent)"
+        ]
       }
     ]
   },
@@ -965,7 +1625,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "303%",
-        "applyTo": ["@Camellya(Intro: Everblooming)"]
+        "applyTo": [
+          "@Camellya(Intro: Everblooming)"
+        ]
       },
       {
         "type": "buff",
@@ -974,7 +1636,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "68%",
-        "applyTo": ["@Camellya(Outro: Twining)"]
+        "applyTo": [
+          "@Camellya(Outro: Twining)"
+        ]
       }
     ]
   },
@@ -982,15 +1646,24 @@
     "name": "Perennial",
     "category": "Resonance Chain",
     "triggerRule": "IF (@Self.Sequence >= 6 && @Self.Concerto >= 100 && @Self.HasBuff(@Camellya(S6 Perennial)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "castResources": {
       "concerto": -50,
       "forte1": 50
     },
     "hitResources": {
-      "energy": [12],
-      "tune": [6.08]
+      "energy": [
+        12
+      ],
+      "tune": [
+        6.08
+      ]
     },
     "cancelTimings": [
       {
@@ -1027,7 +1700,24 @@
         "value": "(50 + 5 * @Self.Tracker(Camellya_Buds Consumed) + (@Self.Sequence >= 6 ? 150 : 0))%",
         "maxStacks": 1,
         "removeOnSwap": true,
-        "applyTo": ["@Camellya(Basic Attack 1)", "@Camellya(Basic Attack 2)", "@Camellya(Basic Attack 3)", "@Camellya(Basic Attack 4)", "@Camellya(Basic Attack 5)", "@Camellya(Basic Attack 4 (Hold))", "@Camellya(Mid-air Attack)", "@Camellya(Heavy Attack: Pruning)", "@Camellya(Crimson Blossom)", "@Camellya(Vining Waltz 1)", "@Camellya(Vining Waltz 2)", "@Camellya(Vining Waltz 3)", "@Camellya(Vining Waltz 4)", "@Camellya(Blazing Waltz)", "@Camellya(Vining Ronde)", "@Camellya(Floral Ravage)"]
+        "applyTo": [
+          "@Camellya(Basic Attack 1)",
+          "@Camellya(Basic Attack 2)",
+          "@Camellya(Basic Attack 3)",
+          "@Camellya(Basic Attack 4)",
+          "@Camellya(Basic Attack 5)",
+          "@Camellya(Basic Attack 4 (Hold))",
+          "@Camellya(Mid-air Attack)",
+          "@Camellya(Heavy Attack: Pruning)",
+          "@Camellya(Crimson Blossom)",
+          "@Camellya(Vining Waltz 1)",
+          "@Camellya(Vining Waltz 2)",
+          "@Camellya(Vining Waltz 3)",
+          "@Camellya(Vining Waltz 4)",
+          "@Camellya(Blazing Waltz)",
+          "@Camellya(Vining Ronde)",
+          "@Camellya(Floral Ravage)"
+        ]
       },
       {
         "type": "tracker",
@@ -1049,7 +1739,9 @@
         "value": "Math.min(@Self.CrimsonPistil + 50, 100)"
       }
     ],
-    "hitMults": ["1262.45%"],
+    "hitMults": [
+      "1262.45%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [

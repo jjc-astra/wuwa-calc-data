@@ -4,19 +4,36 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.44, 0.44],
-      "concerto": [0.88, 0.88],
-      "tune": [0.1396, 0.1396]
+      "energy": [
+        0.44,
+        0.44
+      ],
+      "concerto": [
+        0.88,
+        0.88
+      ],
+      "tune": [
+        0.1396,
+        0.1396
+      ]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": ["29.49%", "29.49%"],
+    "hitMults": [
+      "29.49%",
+      "29.49%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -32,19 +49,32 @@
     "name": "Mid-air Attack 1",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.91],
-      "concerto": [1.82],
-      "tune": [0.2904]
+      "energy": [
+        0.91
+      ],
+      "concerto": [
+        1.82
+      ],
+      "tune": [
+        0.2904
+      ]
     },
     "cancelTimings": [
       {
         "time": 13
       }
     ],
-    "hitMults": ["61.35%"],
+    "hitMults": [
+      "61.35%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -60,19 +90,36 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && @Self.PrevAction == @Changli(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.53, 0.53],
-      "concerto": [1.05, 1.05],
-      "tune": [0.168, 0.168]
+      "energy": [
+        0.53,
+        0.53
+      ],
+      "concerto": [
+        1.05,
+        1.05
+      ],
+      "tune": [
+        0.168,
+        0.168
+      ]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": ["35.49%", "35.49%"],
+    "hitMults": [
+      "35.49%",
+      "35.49%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -89,19 +136,36 @@
     "name": "Mid-air Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && @Self.PrevAction == @Changli(Mid-air Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.76, 0.76],
-      "concerto": [1.51, 1.51],
-      "tune": [0.2408, 0.2408]
+      "energy": [
+        0.76,
+        0.76
+      ],
+      "concerto": [
+        1.51,
+        1.51
+      ],
+      "tune": [
+        0.2408,
+        0.2408
+      ]
     },
     "cancelTimings": [
       {
         "time": 27
       }
     ],
-    "hitMults": ["50.87%", "50.87%"],
+    "hitMults": [
+      "50.87%",
+      "50.87%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -118,19 +182,40 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && ANY(@Self.PrevAction == @Changli(Basic Attack 2), @Self.PrevAction == @Changli(Mid-air Heavy Attack)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.54, 0.54, 0.54],
-      "concerto": [1.08, 1.08, 1.08],
-      "tune": [0.1726, 0.1726, 0.1726]
+      "energy": [
+        0.54,
+        0.54,
+        0.54
+      ],
+      "concerto": [
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tune": [
+        0.1726,
+        0.1726,
+        0.1726
+      ]
     },
     "cancelTimings": [
       {
         "time": 29
       }
     ],
-    "hitMults": ["36.45%", "36.45%", "36.45%"],
+    "hitMults": [
+      "36.45%",
+      "36.45%",
+      "36.45%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -142,25 +227,48 @@
       "start": 11,
       "end": 29
     },
-    "hitFrames": [21]
+    "hitFrames": [
+      21
+    ]
   },
   "Changli_Mid-air Attack 3": {
     "name": "Mid-air Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && ANY(@Self.PrevAction == @Changli(Mid-air Attack 2), @Self.PrevAction == @Changli(Heavy Attack)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.66, 0.66, 0.66],
-      "concerto": [1.31, 1.31, 1.31],
-      "tune": [0.2083, 0.2083, 0.2083]
+      "energy": [
+        0.66,
+        0.66,
+        0.66
+      ],
+      "concerto": [
+        1.31,
+        1.31,
+        1.31
+      ],
+      "tune": [
+        0.2083,
+        0.2083,
+        0.2083
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["44.00%", "44.00%", "44.00%"],
+    "hitMults": [
+      "44.00%",
+      "44.00%",
+      "44.00%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -172,18 +280,43 @@
       "start": 16,
       "end": 35
     },
-    "hitFrames": [25]
+    "hitFrames": [
+      25
+    ]
   },
   "Changli_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && @Self.PrevAction == @Changli(Basic Attack 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.75, 0.44, 0.44, 0.44, 0.44],
-      "concerto": [1.5, 0.88, 0.88, 0.88, 0.88],
-      "tune": [0.24, 0.14, 0.14, 0.14, 0.14]
+      "energy": [
+        0.75,
+        0.44,
+        0.44,
+        0.44,
+        0.44
+      ],
+      "concerto": [
+        1.5,
+        0.88,
+        0.88,
+        0.88,
+        0.88
+      ],
+      "tune": [
+        0.24,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ]
     },
     "cancelTimings": [
       {
@@ -191,7 +324,13 @@
         "hits": 5
       }
     ],
-    "hitMults": ["50.70%", "29.58%", "29.58%", "29.58%", "29.58%"],
+    "hitMults": [
+      "50.70%",
+      "29.58%",
+      "29.58%",
+      "29.58%",
+      "29.58%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -203,18 +342,45 @@
       "start": 14,
       "end": 44
     },
-    "hitFrames": [32, 36, 40]
+    "hitFrames": [
+      32,
+      36,
+      40
+    ]
   },
   "Changli_Mid-air Attack 4": {
     "name": "Mid-air Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Changli(True Sight)) && @Self.PrevAction == @Changli(Mid-air Attack 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.57, 0.33, 0.33, 0.33, 0.33],
-      "concerto": [1.13, 0.66, 0.66, 0.66, 0.66],
-      "tune": [0.18, 0.105, 0.105, 0.105, 0.105]
+      "energy": [
+        0.57,
+        0.33,
+        0.33,
+        0.33,
+        0.33
+      ],
+      "concerto": [
+        1.13,
+        0.66,
+        0.66,
+        0.66,
+        0.66
+      ],
+      "tune": [
+        0.18,
+        0.105,
+        0.105,
+        0.105,
+        0.105
+      ]
     },
     "cancelTimings": [
       {
@@ -222,7 +388,13 @@
         "hits": 5
       }
     ],
-    "hitMults": ["38.03%", "22.18%", "22.18%", "22.18%", "22.18%"],
+    "hitMults": [
+      "38.03%",
+      "22.18%",
+      "22.18%",
+      "22.18%",
+      "22.18%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -234,25 +406,54 @@
       "start": 6,
       "end": 35
     },
-    "hitFrames": [18, 24, 29]
+    "hitFrames": [
+      18,
+      24,
+      29
+    ]
   },
   "Changli_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Enflamement < 4)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [0.43, 0.43, 0.43, 0.56],
-      "concerto": [0.86, 0.86, 0.86, 1.11],
-      "tune": [0.1372, 0.1372, 0.1372, 0.1764]
+      "energy": [
+        0.43,
+        0.43,
+        0.43,
+        0.56
+      ],
+      "concerto": [
+        0.86,
+        0.86,
+        0.86,
+        1.11
+      ],
+      "tune": [
+        0.1372,
+        0.1372,
+        0.1372,
+        0.1764
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["28.99%", "28.99%", "28.99%", "37.27%"],
+    "hitMults": [
+      "28.99%",
+      "28.99%",
+      "28.99%",
+      "37.27%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -264,25 +465,41 @@
       "start": 14,
       "end": 35
     },
-    "hitFrames": [20, 26],
+    "hitFrames": [
+      20,
+      26
+    ],
     "stanceResult": "Midair"
   },
   "Changli_Mid-air Heavy Attack": {
     "name": "Mid-air Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.55],
-      "concerto": [1],
-      "tune": [0.496]
+      "energy": [
+        1.55
+      ],
+      "concerto": [
+        1
+      ],
+      "tune": [
+        0.496
+      ]
     },
     "cancelTimings": [
       {
         "time": 42
       }
     ],
-    "hitMults": ["123.27%"],
+    "hitMults": [
+      "123.27%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -305,14 +522,29 @@
   "Changli_Tripartite Flames": {
     "name": "Tripartite Flames",
     "category": "Resonance Skill",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 14
     },
     "hitResources": {
-      "energy": [1.6, 1.6, 1.6, 3.2],
-      "tune": [0.2496, 0.2496, 0.2496, 0.4992]
+      "energy": [
+        1.6,
+        1.6,
+        1.6,
+        3.2
+      ],
+      "tune": [
+        0.2496,
+        0.2496,
+        0.2496,
+        0.4992
+      ]
     },
     "cancelTimings": [
       {
@@ -333,7 +565,12 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["81.88%", "81.88%", "81.88%", "163.76%"],
+    "hitMults": [
+      "81.88%",
+      "81.88%",
+      "81.88%",
+      "163.76%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
@@ -354,7 +591,10 @@
       "start": 10,
       "end": 74
     },
-    "hitFrames": [18, 27],
+    "hitFrames": [
+      18,
+      27
+    ],
     "stanceResult": "Grounded",
     "maxCharges": 2
   },
@@ -378,15 +618,35 @@
     "name": "True Sight: Conquest",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Changli(True Sight)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 7
     },
     "hitResources": {
-      "energy": [0.81, 0.81, 1.13, 1.29],
-      "tune": [0.1797, 0.1797, 0.2516, 0.2875],
-      "forte1": [1, 0, 0, 0]
+      "energy": [
+        0.81,
+        0.81,
+        1.13,
+        1.29
+      ],
+      "tune": [
+        0.1797,
+        0.1797,
+        0.2516,
+        0.2875
+      ],
+      "forte1": [
+        1,
+        0,
+        0,
+        0
+      ]
     },
     "cancelTimings": [
       {
@@ -408,10 +668,15 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["58.95%", "58.95%", "82.52%", "94.31%"],
+    "hitMults": [
+      "58.95%",
+      "58.95%",
+      "82.52%",
+      "94.31%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 50,
     "actionDuration": 73,
     "swapTiming": "@Default.SwapTime",
@@ -419,21 +684,38 @@
       "start": 26,
       "end": 68
     },
-    "hitFrames": [51, 60]
+    "hitFrames": [
+      51,
+      60
+    ]
   },
   "Changli_True Sight: Charge": {
     "name": "True Sight: Charge",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Changli(True Sight)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 6
     },
     "hitResources": {
-      "energy": [1.03, 1.54],
-      "tune": [0.1741, 0.2612],
-      "forte1": [1, 0]
+      "energy": [
+        1.03,
+        1.54
+      ],
+      "tune": [
+        0.1741,
+        0.2612
+      ],
+      "forte1": [
+        1,
+        0
+      ]
     },
     "cancelTimings": [
       {
@@ -455,9 +737,14 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["72.68%", "109.02%"],
+    "hitMults": [
+      "72.68%",
+      "109.02%"
+    ],
     "input": "Jump",
-    "altInputs": ["Basic"],
+    "altInputs": [
+      "Basic"
+    ],
     "priority": "@Default.BasicPriority + 1",
     "comboWindow": 52,
     "actionDuration": 40,
@@ -481,33 +768,62 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Fusion DMG Bonus",
         "value": "(5 * @Self.Tracker(Changli_Enflamement Held))%",
-        "applyTo": ["@Changli(True Sight: Conquest)", "@Changli(True Sight: Charge)"]
+        "applyTo": [
+          "@Changli(True Sight: Conquest)",
+          "@Changli(True Sight: Charge)"
+        ]
       }
     ]
   },
   "Changli_Flaming Sacrifice": {
     "name": "Flaming Sacrifice",
     "category": "Forte Circuit",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": -4
     },
     "hitResources": {
-      "energy": [0.4, 0.4, 0.4, 0.4, 0.4, 4.61],
-      "tune": [0.1869, 0.1869, 0.1869, 0.1869, 0.1869, 2.1796]
+      "energy": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        4.61
+      ],
+      "tune": [
+        0.1869,
+        0.1869,
+        0.1869,
+        0.1869,
+        0.1869,
+        2.1796
+      ]
     },
     "cancelTimings": [
       {
         "time": 52
       }
     ],
-    "hitMults": ["39.25%", "39.25%", "39.25%", "39.25%", "39.25%", "457.85%"],
+    "hitMults": [
+      "39.25%",
+      "39.25%",
+      "39.25%",
+      "39.25%",
+      "39.25%",
+      "457.85%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.SkillPriority + 2",
     "comboWindow": 32,
     "actionDuration": 76,
     "swapTiming": "@Default.SwapTime",
@@ -515,20 +831,32 @@
       "start": 9,
       "end": 52
     },
-    "hitFrames": [15, 21, 27, 33]
+    "hitFrames": [
+      15,
+      21,
+      27,
+      33
+    ]
   },
   "Changli_Radiance of Fealty": {
     "name": "Radiance of Fealty",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Fusion", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20,
       "forte1": 4
     },
     "hitResources": {
-      "tune": [10.08]
+      "tune": [
+        10.08
+      ]
     },
     "effects": [
       {
@@ -540,7 +868,9 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["1212.75%"],
+    "hitMults": [
+      "1212.75%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 107,
@@ -607,7 +937,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Fusion DMG Bonus",
         "value": "20%",
-        "applyTo": ["@Changli(Flaming Sacrifice)", "@Changli(Radiance of Fealty)"]
+        "applyTo": [
+          "@Changli(Flaming Sacrifice)",
+          "@Changli(Radiance of Fealty)"
+        ]
       },
       {
         "type": "buff",
@@ -616,7 +949,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Ignore DEF",
         "value": "15%",
-        "applyTo": ["@Changli(Flaming Sacrifice)", "@Changli(Radiance of Fealty)"]
+        "applyTo": [
+          "@Changli(Flaming Sacrifice)",
+          "@Changli(Radiance of Fealty)"
+        ]
       }
     ]
   },
@@ -626,14 +962,31 @@
     "isSwapInDefault": true,
     "outroBuffStart": 12,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Fusion", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [3, 1.75, 1.75, 1.75, 1.75],
-      "tune": [0.1791, 0.1045, 0.1045, 0.1045, 0.1045]
+      "energy": [
+        3,
+        1.75,
+        1.75,
+        1.75,
+        1.75
+      ],
+      "tune": [
+        0.1791,
+        0.1045,
+        0.1045,
+        0.1045,
+        0.1045
+      ]
     },
     "cancelTimings": [
       {
@@ -641,7 +994,13 @@
         "hits": 5
       }
     ],
-    "hitMults": ["44.50%", "25.96%", "25.96%", "25.96%", "25.96%"],
+    "hitMults": [
+      "44.50%",
+      "25.96%",
+      "25.96%",
+      "25.96%",
+      "25.96%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 72,
     "actionDuration": 45,
@@ -651,14 +1010,20 @@
       "start": 6,
       "end": 35
     },
-    "hitFrames": [18, 24, 29],
+    "hitFrames": [
+      18,
+      24,
+      29
+    ],
     "stanceResult": "Midair"
   },
   "Changli_Outro: Strategy of Duality": {
     "name": "Outro: Strategy of Duality",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -702,7 +1067,12 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "10%",
-        "applyTo": ["@Changli(Tripartite Flames)", "@Changli(True Sight: Conquest)", "@Changli(True Sight: Charge)", "@Changli(Flaming Sacrifice)"]
+        "applyTo": [
+          "@Changli(Tripartite Flames)",
+          "@Changli(True Sight: Conquest)",
+          "@Changli(True Sight: Charge)",
+          "@Changli(Flaming Sacrifice)"
+        ]
       }
     ]
   },
@@ -771,7 +1141,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "50%",
-        "applyTo": ["@Changli(Flaming Sacrifice)"]
+        "applyTo": [
+          "@Changli(Flaming Sacrifice)"
+        ]
       },
       {
         "type": "buff",
@@ -780,7 +1152,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "50%",
-        "applyTo": ["@Changli(Flaming Sacrifice)"]
+        "applyTo": [
+          "@Changli(Flaming Sacrifice)"
+        ]
       }
     ]
   },
@@ -797,7 +1171,13 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Ignore DEF",
         "value": "40%",
-        "applyTo": ["@Changli(Tripartite Flames)", "@Changli(True Sight: Conquest)", "@Changli(True Sight: Charge)", "@Changli(Flaming Sacrifice)", "@Changli(Radiance of Fealty)"]
+        "applyTo": [
+          "@Changli(Tripartite Flames)",
+          "@Changli(True Sight: Conquest)",
+          "@Changli(True Sight: Charge)",
+          "@Changli(Flaming Sacrifice)",
+          "@Changli(Radiance of Fealty)"
+        ]
       }
     ]
   }

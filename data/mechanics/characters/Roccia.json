@@ -4,20 +4,35 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.09],
-      "concerto": [3.47],
-      "tune": [0.3464],
-      "forte1": [19]
+      "energy": [
+        1.09
+      ],
+      "concerto": [
+        3.47
+      ],
+      "tune": [
+        0.3464
+      ],
+      "forte1": [
+        19
+      ]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": ["73.18%"],
+    "hitMults": [
+      "73.18%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -33,20 +48,45 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Roccia(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.57, 0.57, 0.57],
-      "concerto": [1.81, 1.81, 1.81],
-      "tune": [0.1806, 0.1806, 0.1806],
-      "forte1": [11, 11, 11]
+      "energy": [
+        0.57,
+        0.57,
+        0.57
+      ],
+      "concerto": [
+        1.81,
+        1.81,
+        1.81
+      ],
+      "tune": [
+        0.1806,
+        0.1806,
+        0.1806
+      ],
+      "forte1": [
+        11,
+        11,
+        11
+      ]
     },
     "cancelTimings": [
       {
         "time": 18
       }
     ],
-    "hitMults": ["38.14%", "38.14%", "38.14%"],
+    "hitMults": [
+      "38.14%",
+      "38.14%",
+      "38.14%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -58,26 +98,53 @@
       "start": 11,
       "end": 18
     },
-    "hitFrames": [14]
+    "hitFrames": [
+      14
+    ]
   },
   "Roccia_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Roccia(Basic Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.5, 0.5, 1.5],
-      "concerto": [1.6, 1.6, 4.8],
-      "tune": [0.16, 0.16, 0.48],
-      "forte1": [10, 10, 29]
+      "energy": [
+        0.5,
+        0.5,
+        1.5
+      ],
+      "concerto": [
+        1.6,
+        1.6,
+        4.8
+      ],
+      "tune": [
+        0.16,
+        0.16,
+        0.48
+      ],
+      "forte1": [
+        10,
+        10,
+        29
+      ]
     },
     "cancelTimings": [
       {
         "time": 43
       }
     ],
-    "hitMults": ["33.80%", "33.80%", "101.40%"],
+    "hitMults": [
+      "33.80%",
+      "33.80%",
+      "101.40%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -89,26 +156,48 @@
       "start": 9,
       "end": 43
     },
-    "hitFrames": [22]
+    "hitFrames": [
+      22
+    ]
   },
   "Roccia_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Roccia(Basic Attack 3), @Self.PrevAction == @Roccia(Intro: Pero Help)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.55, 1.55],
-      "concerto": [4.94, 4.94],
-      "tune": [0.4932, 0.4932],
-      "forte1": [50, 50]
+      "energy": [
+        1.55,
+        1.55
+      ],
+      "concerto": [
+        4.94,
+        4.94
+      ],
+      "tune": [
+        0.4932,
+        0.4932
+      ],
+      "forte1": [
+        50,
+        50
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["104.19%", "104.19%"],
+    "hitMults": [
+      "104.19%",
+      "104.19%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -125,20 +214,35 @@
     "name": "Mid-air Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.Imagination < 100)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.55],
-      "concerto": [4.96],
-      "tune": [0.496],
-      "forte1": [38]
+      "energy": [
+        1.55
+      ],
+      "concerto": [
+        4.96
+      ],
+      "tune": [
+        0.496
+      ],
+      "forte1": [
+        38
+      ]
     },
     "cancelTimings": [
       {
         "time": 36
       }
     ],
-    "hitMults": ["104.78%"],
+    "hitMults": [
+      "104.78%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -154,7 +258,9 @@
   "Roccia_Heavy Attack (Charge)": {
     "name": "Heavy Attack (Charge)",
     "category": "Basic Attack",
-    "castTypes": ["Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
     "cancelTimings": [
       {
         "time": 12
@@ -172,14 +278,16 @@
     "name": "Heavy Attack (Keep Charging)",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Roccia(Heavy Attack (Charge)), @Self.PrevAction == @Roccia(Heavy Attack (Keep Charging))) && @Self.Imagination < 300)",
-    "castTypes": ["Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
     "castResources": {
       "forte1": 19
     },
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboWindow": 5,
     "actionDuration": 12,
     "swapTiming": "@Default.SwapTime"
@@ -188,20 +296,35 @@
     "name": "Heavy Attack (Launch)",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Roccia(Heavy Attack (Charge)), @Self.PrevAction == @Roccia(Heavy Attack (Keep Charging))) && @Self.Imagination >= 100)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [2.5],
-      "concerto": [8],
-      "tune": [0.8],
-      "forte1": [100]
+      "energy": [
+        2.5
+      ],
+      "concerto": [
+        8
+      ],
+      "tune": [
+        0.8
+      ],
+      "forte1": [
+        100
+      ]
     },
     "cancelTimings": [
       {
         "time": 18
       }
     ],
-    "hitMults": ["168.99%"],
+    "hitMults": [
+      "168.99%"
+    ],
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Grounded",
@@ -224,20 +347,35 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Roccia(Heavy Attack (Charge)), @Self.PrevAction == @Roccia(Heavy Attack (Keep Charging))) && @Self.Imagination < 100)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [2.5],
-      "concerto": [8],
-      "tune": [0.8],
-      "forte1": [100]
+      "energy": [
+        2.5
+      ],
+      "concerto": [
+        8
+      ],
+      "tune": [
+        0.8
+      ],
+      "forte1": [
+        100
+      ]
     },
     "cancelTimings": [
       {
         "time": 25
       }
     ],
-    "hitMults": ["168.99%"],
+    "hitMults": [
+      "168.99%"
+    ],
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Grounded",
@@ -253,22 +391,54 @@
   "Roccia_Acrobatic Trick": {
     "name": "Acrobatic Trick",
     "category": "Resonance Skill",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 20,
       "forte1": 100
     },
     "hitResources": {
-      "energy": [1.75, 1.75, 1.75, 1.75, 1.75, 1.75, 1.75, 1.75],
-      "tune": [0.1374, 0.1374, 0.1374, 0.1374, 0.1374, 0.1374, 0.1374, 0.1374]
+      "energy": [
+        1.75,
+        1.75,
+        1.75,
+        1.75,
+        1.75,
+        1.75,
+        1.75,
+        1.75
+      ],
+      "tune": [
+        0.1374,
+        0.1374,
+        0.1374,
+        0.1374,
+        0.1374,
+        0.1374,
+        0.1374,
+        0.1374
+      ]
     },
     "cancelTimings": [
       {
         "time": 77
       }
     ],
-    "hitMults": ["61.47%", "61.47%", "61.47%", "61.47%", "61.47%", "61.47%", "61.47%", "61.47%"],
+    "hitMults": [
+      "61.47%",
+      "61.47%",
+      "61.47%",
+      "61.47%",
+      "61.47%",
+      "61.47%",
+      "61.47%",
+      "61.47%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority",
     "comboWindow": 101,
@@ -279,7 +449,14 @@
       "start": 23,
       "end": 77
     },
-    "hitFrames": [31, 38, 46, 54, 62, 70],
+    "hitFrames": [
+      31,
+      38,
+      46,
+      54,
+      62,
+      70
+    ],
     "stanceChanges": [
       {
         "stance": "Midair",
@@ -291,25 +468,38 @@
     "name": "Real Fantasy 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Imagination >= 200)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [8],
-      "concerto": [10],
-      "tune": [0.72]
+      "energy": [
+        8
+      ],
+      "concerto": [
+        10
+      ],
+      "tune": [
+        0.72
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["322.08%"],
+    "hitMults": [
+      "322.08%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "comboWindow": 114,
     "actionDuration": 63,
     "swapTiming": "@Default.SwapTime",
@@ -332,25 +522,38 @@
     "name": "Real Fantasy 1 (Landing)",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Imagination < 200)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [8],
-      "concerto": [10],
-      "tune": [0.72]
+      "energy": [
+        8
+      ],
+      "concerto": [
+        10
+      ],
+      "tune": [
+        0.72
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["322.08%"],
+    "hitMults": [
+      "322.08%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
         "time": 39,
@@ -375,25 +578,38 @@
     "name": "Real Fantasy 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Imagination >= 200 && @Self.PrevAction == @Roccia(Real Fantasy 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [8],
-      "concerto": [16],
-      "tune": [0.76]
+      "energy": [
+        8
+      ],
+      "concerto": [
+        16
+      ],
+      "tune": [
+        0.76
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["339.97%"],
+    "hitMults": [
+      "339.97%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "comboOrder": 1,
     "comboWindow": 114,
     "actionDuration": 63,
@@ -417,25 +633,38 @@
     "name": "Real Fantasy 2 (Landing)",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Imagination < 200 && @Self.PrevAction == @Roccia(Real Fantasy 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [8],
-      "concerto": [16],
-      "tune": [0.76]
+      "energy": [
+        8
+      ],
+      "concerto": [
+        16
+      ],
+      "tune": [
+        0.76
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["339.97%"],
+    "hitMults": [
+      "339.97%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
         "time": 39,
@@ -461,25 +690,38 @@
     "name": "Real Fantasy 3",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.PrevAction == @Roccia(Real Fantasy 2) && !@Self.HasBuff(@Roccia(S6 Golden Wings)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [8],
-      "concerto": [25],
-      "tune": [0.8]
+      "energy": [
+        8
+      ],
+      "concerto": [
+        25
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["357.86%"],
+    "hitMults": [
+      "357.86%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
         "time": 43,
@@ -505,25 +747,38 @@
     "name": "Real Fantasy 3 (Relaunch)",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.PrevAction == @Roccia(Real Fantasy 2) && @Self.HasBuff(@Roccia(S6 Golden Wings)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "forte1": -100
     },
     "hitResources": {
-      "energy": [8],
-      "concerto": [25],
-      "tune": [0.8]
+      "energy": [
+        8
+      ],
+      "concerto": [
+        25
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["357.86%"],
+    "hitMults": [
+      "357.86%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "comboOrder": 2,
     "comboWindow": 114,
     "actionDuration": 66,
@@ -547,21 +802,32 @@
     "name": "Reality Recreation",
     "category": "Resonance Chain",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Roccia(Real Fantasy 3 (Relaunch)), @Self.PrevAction == @Roccia(Reality Recreation)) && @Self.HasBuff(@Roccia(S6 Golden Wings)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.2],
-      "tune": [0.8]
+      "energy": [
+        1.2
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["357.86%"],
+    "hitMults": [
+      "357.86%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 3",
+    "priority": "@Default.SkillPriority + 5",
     "comboOrder": 3,
     "comboWindow": 114,
     "actionDuration": 68,
@@ -585,21 +851,32 @@
     "name": "Reality Recreation (Landing)",
     "category": "Resonance Chain",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Roccia(Real Fantasy 3 (Relaunch)), @Self.PrevAction == @Roccia(Reality Recreation)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.2],
-      "tune": [0.8]
+      "energy": [
+        1.2
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["357.86%"],
+    "hitMults": [
+      "357.86%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 2",
+    "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {
         "time": 43,
@@ -642,14 +919,23 @@
   "Roccia_Commedia Improvviso!": {
     "name": "Commedia Improvviso!",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Havoc", "Heavy"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Heavy"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [3.2, 3.2, 3.2]
+      "tune": [
+        3.2,
+        3.2,
+        3.2
+      ]
     },
     "effects": [
       {
@@ -663,7 +949,11 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["278.34%", "278.34%", "278.34%"],
+    "hitMults": [
+      "278.34%",
+      "278.34%",
+      "278.34%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
@@ -683,22 +973,33 @@
     "isSwapInDefault": true,
     "outroBuffStart": 48,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Havoc", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": 100
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [1.0824]
+      "energy": [
+        10
+      ],
+      "tune": [
+        1.0824
+      ]
     },
     "cancelTimings": [
       {
         "time": 52
       }
     ],
-    "hitMults": ["168.99%"],
+    "hitMults": [
+      "168.99%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 30,
     "actionDuration": 68,
@@ -713,7 +1014,9 @@
     "name": "Outro: Applause Please!",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -841,7 +1144,16 @@
         "stat": "Multiplicative Mult",
         "value": "60%",
         "maxStacks": 1,
-        "applyTo": ["@Roccia(Real Fantasy 1)", "@Roccia(Real Fantasy 2)", "@Roccia(Real Fantasy 3)", "@Roccia(Real Fantasy 1 (Landing))", "@Roccia(Real Fantasy 2 (Landing))", "@Roccia(Real Fantasy 3 (Relaunch))", "@Roccia(Reality Recreation)", "@Roccia(Reality Recreation (Landing))"]
+        "applyTo": [
+          "@Roccia(Real Fantasy 1)",
+          "@Roccia(Real Fantasy 2)",
+          "@Roccia(Real Fantasy 3)",
+          "@Roccia(Real Fantasy 1 (Landing))",
+          "@Roccia(Real Fantasy 2 (Landing))",
+          "@Roccia(Real Fantasy 3 (Relaunch))",
+          "@Roccia(Reality Recreation)",
+          "@Roccia(Reality Recreation (Landing))"
+        ]
       }
     ]
   },
@@ -858,7 +1170,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "80%",
-        "applyTo": ["@Roccia(Heavy Attack)", "@Roccia(Heavy Attack (Launch))"]
+        "applyTo": [
+          "@Roccia(Heavy Attack)",
+          "@Roccia(Heavy Attack (Launch))"
+        ]
       },
       {
         "type": "buff",
@@ -867,7 +1182,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "20%",
-        "applyTo": ["@Roccia(Commedia Improvviso!)"]
+        "applyTo": [
+          "@Roccia(Commedia Improvviso!)"
+        ]
       }
     ]
   },
@@ -886,7 +1203,16 @@
         "stat": "Ignore DEF",
         "value": "60%",
         "maxStacks": 1,
-        "applyTo": ["@Roccia(Real Fantasy 1)", "@Roccia(Real Fantasy 2)", "@Roccia(Real Fantasy 3)", "@Roccia(Real Fantasy 1 (Landing))", "@Roccia(Real Fantasy 2 (Landing))", "@Roccia(Real Fantasy 3 (Relaunch))", "@Roccia(Reality Recreation)", "@Roccia(Reality Recreation (Landing))"]
+        "applyTo": [
+          "@Roccia(Real Fantasy 1)",
+          "@Roccia(Real Fantasy 2)",
+          "@Roccia(Real Fantasy 3)",
+          "@Roccia(Real Fantasy 1 (Landing))",
+          "@Roccia(Real Fantasy 2 (Landing))",
+          "@Roccia(Real Fantasy 3 (Relaunch))",
+          "@Roccia(Reality Recreation)",
+          "@Roccia(Reality Recreation (Landing))"
+        ]
       }
     ]
   }

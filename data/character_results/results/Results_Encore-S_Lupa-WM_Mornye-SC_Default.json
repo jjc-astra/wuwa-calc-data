@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 35981.922841396205,
-      "firstLoopDps": 48448.46254927727,
-      "avgLoopDps": 48448.46254927727,
-      "twoMinDps": 45000.09166666667
+      "openerDps": 36724.049999999996,
+      "firstLoopDps": 49164.94652406417,
+      "avgLoopDps": 49077.46441281139,
+      "twoMinDps": 45619.808333333334
     },
     "contribution": {
       "opener": {
@@ -547,12 +547,12 @@
           ],
           "Lupa": [
             {
-              "castType": "Intro",
-              "dmg": 9825
-            },
-            {
               "castType": "Echo",
               "dmg": 20634
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9825
             },
             {
               "castType": "Skill",
@@ -595,17 +595,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.266666666666667,
-          "Lupa": 8.3,
-          "Encore": 11.65
+          "Mornye": 7.116666666666666,
+          "Lupa": 8.2,
+          "Encore": 11.35
         },
-        "duration": 27.216666666666665
+        "duration": 26.666666666666668
       },
       "firstLoop": {
         "team": [
           {
             "label": "Encore",
-            "dmg": 681275
+            "dmg": 678145
           },
           {
             "label": "Lupa",
@@ -628,7 +628,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 37330
+              "dmg": 34200
             },
             {
               "castType": "Intro",
@@ -693,17 +693,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.483333333333333,
-          "Lupa": 8.233333333333333,
-          "Encore": 11.65
+          "Mornye": 5.45,
+          "Lupa": 8.133333333333333,
+          "Encore": 11.35
         },
-        "duration": 25.366666666666667
+        "duration": 24.933333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Encore",
-            "dmg": 681275
+            "dmg": 678145
           },
           {
             "label": "Lupa",
@@ -726,7 +726,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 37330
+              "dmg": 34200
             },
             {
               "castType": "Intro",
@@ -791,17 +791,17 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.483333333333333,
-          "Lupa": 8.233333333333333,
-          "Encore": 11.65
+          "Mornye": 5.4944444444444445,
+          "Lupa": 8.133333333333333,
+          "Encore": 11.35
         },
-        "duration": 25.366666666666664
+        "duration": 24.977777777777778
       },
       "twoMin": {
         "team": [
           {
             "label": "Encore",
-            "dmg": 2803834
+            "dmg": 2878200
           },
           {
             "label": "Lupa",
@@ -824,7 +824,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 2029147
+              "dmg": 2116033
             },
             {
               "castType": "Skill",
@@ -836,17 +836,17 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 149320
+              "dmg": 136800
             }
           ],
           "Lupa": [
             {
-              "castType": "Intro",
-              "dmg": 9825
-            },
-            {
               "castType": "Echo",
               "dmg": 104542
+            },
+            {
+              "castType": "Intro",
+              "dmg": 9825
             },
             {
               "castType": "Skill",
@@ -893,21 +893,23 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 29.2,
-          "Lupa": 41.233333333333334,
-          "Encore": 49.56666666666667
+          "Mornye": 29.116666666666667,
+          "Lupa": 40.733333333333334,
+          "Encore": 50.15
         },
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Cloudy Frenzy: Combo requirement not met: blocked by Cosmos Rave."
+      ]
     },
     "difficulty": {
-      "stars": 1.291,
-      "peak": 1.133,
-      "reactionLoss": 0.012
+      "stars": 1.375,
+      "peak": 1.256,
+      "reactionLoss": 0.013
     }
   }
 }

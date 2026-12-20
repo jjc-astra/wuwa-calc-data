@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "66210772777751a7",
+  "hash": "1f5218f4353e5d2b",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -237,16 +237,16 @@
           "mainStat": "Aero DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
             {
               "name": "CR DMG",
               "value": 15
-            },
-            {
-              "name": "ATK",
-              "value": 40
             },
             {
               "name": "HP %",
@@ -312,13 +312,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 390,
+        "flatAtk": 350,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 18.4,
+        "energyRegen": 27.599999999999998,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 49375.291214215205,
-      "firstLoopDps": 63625.099601593625,
-      "avgLoopDps": 64740.50464807437,
-      "twoMinDps": 60665.10833333333
+      "openerDps": 49268.97334649556,
+      "firstLoopDps": 63503.66533864541,
+      "avgLoopDps": 64639.24302788845,
+      "twoMinDps": 60643.64166666667
     },
     "contribution": {
       "opener": {
@@ -519,11 +519,11 @@
           },
           {
             "label": "Qiuyuan",
-            "dmg": 218225
+            "dmg": 214707
           },
           {
             "label": "Shorekeeper",
-            "dmg": 11676
+            "dmg": 11604
           },
           {
             "label": "TuneBreak",
@@ -548,11 +548,11 @@
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 148770
+              "dmg": 146374
             },
             {
               "castType": "Echo",
-              "dmg": 69455
+              "dmg": 68333
             }
           ],
           "Shorekeeper": [
@@ -561,12 +561,12 @@
               "dmg": 2710
             },
             {
-              "castType": "Basic",
-              "dmg": 4515
-            },
-            {
               "castType": "Echo",
               "dmg": 3576
+            },
+            {
+              "castType": "Basic",
+              "dmg": 4443
             },
             {
               "castType": "Heavy",
@@ -575,8 +575,8 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 21.866666666666667,
-          "Shorekeeper": 4.65,
+          "Phrolova": 21.766666666666666,
+          "Shorekeeper": 4.75,
           "Qiuyuan": 7.25
         },
         "duration": 33.766666666666666
@@ -585,11 +585,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1273056
+            "dmg": 1273035
           },
           {
             "label": "Qiuyuan",
-            "dmg": 221741
+            "dmg": 218714
           },
           {
             "label": "Shorekeeper",
@@ -604,7 +604,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 598703
+              "dmg": 598682
             },
             {
               "castType": "Skill",
@@ -618,17 +618,21 @@
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 151695
+              "dmg": 149799
             },
             {
               "castType": "Echo",
-              "dmg": 70046
+              "dmg": 68915
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
               "dmg": 25902
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5896
             },
             {
               "castType": "Basic",
@@ -639,19 +643,15 @@
               "dmg": 1375
             },
             {
-              "castType": "Echo",
-              "dmg": 5896
-            },
-            {
               "castType": "Heavy",
               "dmg": 1015
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Qiuyuan": 7.216666666666667,
-          "Phrolova": 13.3
+          "Shorekeeper": 4.433333333333334,
+          "Qiuyuan": 7.516666666666667,
+          "Phrolova": 13.15
         },
         "duration": 25.1
       },
@@ -659,11 +659,11 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1301052.6666666667
+            "dmg": 1301752.3333333333
           },
           {
             "label": "Qiuyuan",
-            "dmg": 221741
+            "dmg": 218499.66666666666
           },
           {
             "label": "Shorekeeper",
@@ -678,7 +678,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 614409.6666666666
+              "dmg": 615109.3333333334
             },
             {
               "castType": "Skill",
@@ -692,17 +692,21 @@
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 151695
+              "dmg": 149584.66666666666
             },
             {
               "castType": "Echo",
-              "dmg": 70046
+              "dmg": 68915
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Liberation",
               "dmg": 25902
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5896
             },
             {
               "castType": "Basic",
@@ -713,19 +717,15 @@
               "dmg": 1375
             },
             {
-              "castType": "Echo",
-              "dmg": 5896
-            },
-            {
               "castType": "Heavy",
               "dmg": 1015
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Qiuyuan": 7.205555555555556,
-          "Phrolova": 13.31111111111111
+          "Shorekeeper": 4.433333333333334,
+          "Qiuyuan": 7.383333333333333,
+          "Phrolova": 13.283333333333333
         },
         "duration": 25.099999999999998
       },
@@ -733,15 +733,15 @@
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 5722276
+            "dmg": 5724367
           },
           {
             "label": "Qiuyuan",
-            "dmg": 1074773
+            "dmg": 1070178
           },
           {
             "label": "Shorekeeper",
-            "dmg": 169324
+            "dmg": 169252
           },
           {
             "label": "TuneBreak",
@@ -760,17 +760,17 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2855198
+              "dmg": 2857289
             }
           ],
           "Qiuyuan": [
             {
               "castType": "Heavy",
-              "dmg": 730722
+              "dmg": 731686
             },
             {
               "castType": "Echo",
-              "dmg": 344051
+              "dmg": 338492
             }
           ],
           "Shorekeeper": [
@@ -779,12 +779,12 @@
               "dmg": 8210
             },
             {
-              "castType": "Basic",
-              "dmg": 25411
-            },
-            {
               "castType": "Echo",
               "dmg": 27160
+            },
+            {
+              "castType": "Basic",
+              "dmg": 25339
             },
             {
               "castType": "Heavy",
@@ -797,9 +797,9 @@
           ]
         },
         "fieldTime": {
-          "Phrolova": 61.8,
-          "Shorekeeper": 22.983333333333334,
-          "Qiuyuan": 35.21666666666667
+          "Phrolova": 61.61666666666667,
+          "Shorekeeper": 22.483333333333334,
+          "Qiuyuan": 35.9
         },
         "duration": 120
       }
@@ -812,9 +812,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.688,
-      "peak": 1.799,
-      "reactionLoss": 0.001
+      "stars": 1.711,
+      "peak": 1.778,
+      "reactionLoss": 0.005
     }
   }
 }

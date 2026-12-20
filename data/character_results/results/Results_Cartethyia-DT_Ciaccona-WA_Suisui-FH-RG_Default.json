@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 58143.66308648954,
-      "firstLoopDps": 68056.0049170252,
-      "avgLoopDps": 69459.61893054702,
-      "twoMinDps": 64132.01666666667
+      "openerDps": 59554.212910532275,
+      "firstLoopDps": 66069.42118226601,
+      "avgLoopDps": 68884.48275862068,
+      "twoMinDps": 64064.10833333333
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1297393
+            "dmg": 1274682
           },
           {
             "label": "Ciaccona",
-            "dmg": 253583
+            "dmg": 254083
           },
           {
             "label": "Suisui",
@@ -527,7 +527,11 @@
           },
           {
             "label": "System",
-            "dmg": 114750
+            "dmg": 110208
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -546,7 +550,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 90844
+              "dmg": 68133
             },
             {
               "castType": "Skill",
@@ -580,7 +584,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 94531
+              "dmg": 95031
             }
           ],
           "Suisui": [
@@ -600,10 +604,10 @@
         },
         "fieldTime": {
           "Suisui": 8.15,
-          "Ciaccona": 6.316666666666666,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 15.016666666666667
         },
-        "duration": 29.483333333333334
+        "duration": 29.433333333333334
       },
       "firstLoop": {
         "team": [
@@ -613,19 +617,19 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 296194
+            "dmg": 295624
           },
           {
             "label": "Suisui",
-            "dmg": 58432
+            "dmg": 58471
           },
           {
             "label": "System",
-            "dmg": 163144
+            "dmg": 171865
           },
           {
             "label": "TuneBreak",
-            "dmg": 128051
+            "dmg": 62688
           }
         ],
         "units": {
@@ -658,7 +662,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 111420
+              "dmg": 110850
             },
             {
               "castType": "Intro",
@@ -691,21 +695,21 @@
               "dmg": 1637
             },
             {
-              "castType": "Basic",
-              "dmg": 5848
-            },
-            {
               "castType": "Echo",
               "dmg": 2435
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5887
             }
           ]
         },
         "fieldTime": {
           "Suisui": 5.833333333333333,
-          "Ciaccona": 6.316666666666666,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 14.966666666666667
         },
-        "duration": 27.116666666666667
+        "duration": 27.066666666666666
       },
       "avgLoop": {
         "team": [
@@ -715,19 +719,19 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 296574
+            "dmg": 296375.6666666667
           },
           {
             "label": "Suisui",
-            "dmg": 58432
+            "dmg": 58471
           },
           {
             "label": "System",
-            "dmg": 178591.33333333334
+            "dmg": 181498.33333333334
           },
           {
             "label": "TuneBreak",
-            "dmg": 84475.66666666667
+            "dmg": 62688
           }
         ],
         "units": {
@@ -760,7 +764,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 111800
+              "dmg": 111601.66666666667
             },
             {
               "castType": "Intro",
@@ -793,39 +797,39 @@
               "dmg": 1637
             },
             {
-              "castType": "Basic",
-              "dmg": 5848
-            },
-            {
               "castType": "Echo",
               "dmg": 2435
+            },
+            {
+              "castType": "Basic",
+              "dmg": 5887
             }
           ]
         },
         "fieldTime": {
           "Suisui": 5.833333333333333,
-          "Ciaccona": 6.316666666666666,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 14.966666666666667
         },
-        "duration": 27.116666666666664
+        "duration": 27.066666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 5192428
+            "dmg": 5169717
           },
           {
             "label": "Ciaccona",
-            "dmg": 1206934
+            "dmg": 1217103
           },
           {
             "label": "Suisui",
-            "dmg": 282271
+            "dmg": 282485
           },
           {
             "label": "System",
-            "dmg": 698094
+            "dmg": 702273
           },
           {
             "label": "TuneBreak",
@@ -848,7 +852,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 363376
+              "dmg": 340665
             },
             {
               "castType": "Skill",
@@ -866,7 +870,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 327842
+              "dmg": 338106
             },
             {
               "castType": "Skill",
@@ -882,13 +886,13 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 432155
+              "dmg": 432060
             }
           ],
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 31332
+              "dmg": 31546
             },
             {
               "castType": "Skill",
@@ -919,9 +923,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.707,
-      "peak": 1.632,
-      "reactionLoss": 0.008
+      "stars": 1.761,
+      "peak": 1.829,
+      "reactionLoss": 0.005
     }
   }
 }

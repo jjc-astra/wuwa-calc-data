@@ -4,19 +4,32 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1],
-      "concerto": [1.99],
-      "tune": [0.3184]
+      "energy": [
+        1
+      ],
+      "concerto": [
+        1.99
+      ],
+      "tune": [
+        0.3184
+      ]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": ["29.53%"],
+    "hitMults": [
+      "29.53%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -32,19 +45,32 @@
     "name": "Chamuel's Star 1",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1],
-      "concerto": [1.99],
-      "tune": [0.3184]
+      "energy": [
+        1
+      ],
+      "concerto": [
+        1.99
+      ],
+      "tune": [
+        0.3184
+      ]
     },
     "cancelTimings": [
       {
         "time": 18
       }
     ],
-    "hitMults": ["59.35%"],
+    "hitMults": [
+      "59.35%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -60,19 +86,36 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Phoebe(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.6, 0.74],
-      "concerto": [1.2, 1.47],
-      "tune": [0.192, 0.2347]
+      "energy": [
+        0.6,
+        0.74
+      ],
+      "concerto": [
+        1.2,
+        1.47
+      ],
+      "tune": [
+        0.192,
+        0.2347
+      ]
     },
     "cancelTimings": [
       {
         "time": 26
       }
     ],
-    "hitMults": ["22.37%", "27.34%"],
+    "hitMults": [
+      "22.37%",
+      "27.34%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -89,12 +132,26 @@
     "name": "Chamuel's Star 2",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)) && @Self.PrevAction == @Phoebe(Chamuel's Star 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.67, 0.67],
-      "concerto": [1.34, 1.34],
-      "tune": [0.2134, 0.2134]
+      "energy": [
+        0.67,
+        0.67
+      ],
+      "concerto": [
+        1.34,
+        1.34
+      ],
+      "tune": [
+        0.2134,
+        0.2134
+      ]
     },
     "cancelTimings": [
       {
@@ -102,7 +159,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["39.77%", "39.77%"],
+    "hitMults": [
+      "39.77%",
+      "39.77%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -119,12 +179,44 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Phoebe(Basic Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.37],
-      "concerto": [0.73, 0.73, 0.73, 0.73, 0.73, 0.73, 0.73, 0.73],
-      "tune": [0.1164, 0.1164, 0.1164, 0.1164, 0.1164, 0.1164, 0.1164, 0.1164]
+      "energy": [
+        0.37,
+        0.37,
+        0.37,
+        0.37,
+        0.37,
+        0.37,
+        0.37,
+        0.37
+      ],
+      "concerto": [
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73
+      ],
+      "tune": [
+        0.1164,
+        0.1164,
+        0.1164,
+        0.1164,
+        0.1164,
+        0.1164,
+        0.1164,
+        0.1164
+      ]
     },
     "cancelTimings": [
       {
@@ -132,7 +224,16 @@
         "hits": 8
       }
     ],
-    "hitMults": ["14.24%", "14.24%", "14.24%", "14.24%", "14.24%", "14.24%", "14.24%", "14.24%"],
+    "hitMults": [
+      "14.24%",
+      "14.24%",
+      "14.24%",
+      "14.24%",
+      "14.24%",
+      "14.24%",
+      "14.24%",
+      "14.24%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -149,12 +250,38 @@
     "name": "Chamuel's Star 3",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)) && @Self.PrevAction == @Phoebe(Chamuel's Star 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.49, 0.49, 0.49, 0.49, 0.49, 0.49],
-      "concerto": [0.97, 0.97, 0.97, 0.97, 0.97, 0.97],
-      "tune": [0.1552, 0.1552, 0.1552, 0.1552, 0.1552, 0.1552]
+      "energy": [
+        0.49,
+        0.49,
+        0.49,
+        0.49,
+        0.49,
+        0.49
+      ],
+      "concerto": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tune": [
+        0.1552,
+        0.1552,
+        0.1552,
+        0.1552,
+        0.1552,
+        0.1552
+      ]
     },
     "cancelTimings": [
       {
@@ -162,7 +289,14 @@
         "hits": 6
       }
     ],
-    "hitMults": ["28.93%", "28.93%", "28.93%", "28.93%", "28.93%", "28.93%"],
+    "hitMults": [
+      "28.93%",
+      "28.93%",
+      "28.93%",
+      "28.93%",
+      "28.93%",
+      "28.93%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -178,19 +312,36 @@
   "Phoebe_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.5, 1.5],
-      "concerto": [3, 3],
-      "tune": [0.48, 0.48]
+      "energy": [
+        1.5,
+        1.5
+      ],
+      "concerto": [
+        3,
+        3
+      ],
+      "tune": [
+        0.48,
+        0.48
+      ]
     },
     "cancelTimings": [
       {
         "time": 62
       }
     ],
-    "hitMults": ["46.23%", "46.23%"],
+    "hitMults": [
+      "46.23%",
+      "46.23%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -212,12 +363,32 @@
   "Phoebe_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [0.7, 0.7, 0.7, 0.7],
-      "concerto": [1.39, 1.39, 1.39, 1.39],
-      "tune": [0.2218, 0.2218, 0.2218, 0.2218]
+      "energy": [
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "concerto": [
+        1.39,
+        1.39,
+        1.39,
+        1.39
+      ],
+      "tune": [
+        0.2218,
+        0.2218,
+        0.2218,
+        0.2218
+      ]
     },
     "cancelTimings": [
       {
@@ -225,7 +396,12 @@
         "hits": 4
       }
     ],
-    "hitMults": ["41.35%", "41.35%", "41.35%", "41.35%"],
+    "hitMults": [
+      "41.35%",
+      "41.35%",
+      "41.35%",
+      "41.35%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -258,9 +434,17 @@
     "category": "Resonance Skill",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Phoebe_Refracted Holy Light Trigger]",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
-    "hitMults": ["14.92%", "14.92%"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
+    "hitMults": [
+      "14.92%",
+      "14.92%"
+    ],
     "damageTimeframe": {
       "start": 6,
       "end": 18
@@ -269,12 +453,26 @@
   "Phoebe_To Where Light Shines": {
     "name": "To Where Light Shines",
     "category": "Resonance Skill",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.57, 0.57],
-      "concerto": [1.14, 1.14],
-      "tune": [0.336, 0.336]
+      "energy": [
+        0.57,
+        0.57
+      ],
+      "concerto": [
+        1.14,
+        1.14
+      ],
+      "tune": [
+        0.336,
+        0.336
+      ]
     },
     "cancelTimings": [
       {
@@ -300,7 +498,10 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["62.63%", "62.63%"],
+    "hitMults": [
+      "62.63%",
+      "62.63%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
@@ -317,12 +518,26 @@
     "name": "To Where Light Shines (Teleport)",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Phoebe(Ring of Mirrors)) && @Self.HasBuff(@Phoebe(Teleport)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.57, 0.57],
-      "concerto": [1.14, 1.14],
-      "tune": [0.336, 0.336]
+      "energy": [
+        0.57,
+        0.57
+      ],
+      "concerto": [
+        1.14,
+        1.14
+      ],
+      "tune": [
+        0.336,
+        0.336
+      ]
     },
     "cancelTimings": [
       {
@@ -339,7 +554,10 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["62.63%", "62.63%"],
+    "hitMults": [
+      "62.63%",
+      "62.63%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -399,16 +617,25 @@
     "name": "Absolution Litany",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.DivineVoice <= 0)",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "castResources": {
       "concerto": 10,
       "forte2": 60,
       "forte1": -120
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [3.2872]
+      "energy": [
+        10
+      ],
+      "tune": [
+        3.2872
+      ]
     },
     "cancelTimings": [
       {
@@ -447,7 +674,9 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["638.19%"],
+    "hitMults": [
+      "638.19%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -464,16 +693,25 @@
     "name": "Utter Confession",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.DivineVoice <= 0)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 40,
       "forte2": 60,
       "forte1": -120
     },
     "hitResources": {
-      "energy": [18],
-      "tune": [2.472]
+      "energy": [
+        18
+      ],
+      "tune": [
+        2.472
+      ]
     },
     "cancelTimings": [
       {
@@ -498,11 +736,13 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["187.88%"],
+    "hitMults": [
+      "187.88%"
+    ],
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 0,
     "actionDuration": 66,
     "swapTiming": "@Default.SwapTime",
@@ -515,15 +755,32 @@
     "name": "Heavy Attack: Starflash",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Phoebe(Starflash Ready)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "castResources": {
       "forte2": "(@Self.HasBuff(@Phoebe(Absolution)) ? -15 : -30)"
     },
     "hitResources": {
-      "energy": [1.53, 1.53, 1.53],
-      "concerto": [1.38, 1.38, 1.38],
-      "tune": [0.6467, 0.6467, 0.6467]
+      "energy": [
+        1.53,
+        1.53,
+        1.53
+      ],
+      "concerto": [
+        1.38,
+        1.38,
+        1.38
+      ],
+      "tune": [
+        0.6467,
+        0.6467,
+        0.6467
+      ]
     },
     "cancelTimings": [
       {
@@ -540,7 +797,11 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["82.69%", "82.69%", "82.69%"],
+    "hitMults": [
+      "82.69%",
+      "82.69%",
+      "82.69%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -606,7 +867,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "256%",
-        "applyTo": ["@Phoebe(Heavy Attack: Starflash)"]
+        "applyTo": [
+          "@Phoebe(Heavy Attack: Starflash)"
+        ]
       }
     ]
   },
@@ -629,16 +892,25 @@
   "Phoebe_Dawn of Enlightenment": {
     "name": "Dawn of Enlightenment",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Spectro", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [4.8]
+      "tune": [
+        4.8
+      ]
     },
-    "hitMults": ["401.60%"],
+    "hitMults": [
+      "401.60%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
@@ -666,7 +938,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "(@Self.HasBuff(@Phoebe(Absolution)) ? (@Self.Sequence >= 1 ? 480 : 255) : 90)%",
-        "applyTo": ["@Phoebe(Dawn of Enlightenment)"]
+        "applyTo": [
+          "@Phoebe(Dawn of Enlightenment)"
+        ]
       }
     ]
   },
@@ -696,21 +970,32 @@
     "isSwapInDefault": true,
     "outroBuffStart": 53,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Spectro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [0.8]
+      "energy": [
+        10
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 45
       }
     ],
-    "hitMults": ["198.81%"],
+    "hitMults": [
+      "198.81%"
+    ],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -731,12 +1016,26 @@
     "name": "Outro: Attentive Heart",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
-    "dmgTypes": ["Spectro", "Outro"],
+    "castTypes": [
+      "Outro"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
-    "hitMults": ["66.06%", "66.06%", "66.06%", "66.06%", "66.06%", "66.06%", "66.06%", "66.06%"],
+    "hitMults": [
+      "66.06%",
+      "66.06%",
+      "66.06%",
+      "66.06%",
+      "66.06%",
+      "66.06%",
+      "66.06%",
+      "66.06%"
+    ],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -757,7 +1056,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "255%",
-        "applyTo": ["@Phoebe(Outro: Attentive Heart)"]
+        "applyTo": [
+          "@Phoebe(Outro: Attentive Heart)"
+        ]
       }
     ]
   },
@@ -786,7 +1087,9 @@
         "stat": "Spectro Frazzle DMG Amp",
         "value": "(@Self.Sequence >= 2 ? 220 : 100)%",
         "maxStacks": 1,
-        "applyTo": ["Spectro Frazzle"]
+        "applyTo": [
+          "Spectro Frazzle"
+        ]
       }
     ]
   },
@@ -850,7 +1153,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "120%",
-        "applyTo": ["@Phoebe(Outro: Attentive Heart)"]
+        "applyTo": [
+          "@Phoebe(Outro: Attentive Heart)"
+        ]
       }
     ]
   },
@@ -867,7 +1172,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "(@Self.HasBuff(@Phoebe(Absolution)) ? 91 : 249)%",
-        "applyTo": ["@Phoebe(Heavy Attack: Starflash)", "@Phoebe(Starflash (Ring of Mirrors))"]
+        "applyTo": [
+          "@Phoebe(Heavy Attack: Starflash)",
+          "@Phoebe(Starflash (Ring of Mirrors))"
+        ]
       }
     ]
   },
@@ -930,8 +1238,15 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Phoebe(To Where Light Shines)] IF (@Self.Sequence >= 6 && (@Self.HasBuff(@Phoebe(Absolution)) || @Self.HasBuff(@Phoebe(Confession))))",
-    "dmgTypes": ["Spectro", "Heavy"],
-    "hitMults": ["82.69%", "82.69%", "82.69%"],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
+    "hitMults": [
+      "82.69%",
+      "82.69%",
+      "82.69%"
+    ],
     "damageTimeframe": {
       "start": 28,
       "end": 40

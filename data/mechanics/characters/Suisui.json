@@ -416,13 +416,16 @@
     },
     "cancelTimings": [
       {
+        "time": 14,
+        "hits": 10
+      },
+      {
         "time": 82
       }
     ],
     "hitMults": ["11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "119.29%"],
     "input": "Basic",
     "inputType": "Hold",
-    "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
     "comboWindow": 32,
     "actionDuration": 97,
@@ -567,7 +570,6 @@
       "start": 60,
       "end": 60
     },
-    "stanceResult": "Midair",
     "shareCooldownWith": "Awakening Spring (Sky Over Water)"
   },
   "Suisui_Intro: Tinkling Jade": {
@@ -619,8 +621,7 @@
     "damageTimeframe": {
       "start": 60,
       "end": 60
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Suisui_Awakening Spring (Sky Over Water)": {
     "name": "Awakening Spring (Sky Over Water)",
@@ -680,7 +681,6 @@
       "start": 60,
       "end": 60
     },
-    "stanceResult": "Midair",
     "shareCooldownWith": "Awakening Spring"
   },
   "Suisui_Intro: Tinkling Jade (Sky Over Water)": {
@@ -744,8 +744,7 @@
     "damageTimeframe": {
       "start": 60,
       "end": 60
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Suisui_Tinkling Jade (Glacio Chafe)": {
     "name": "Tinkling Jade (Glacio Chafe)",
@@ -923,7 +922,7 @@
         "name": "Suisui_Reflecting Shadows",
         "label": "Reflecting Shadows",
         "target": "@Team",
-        "duration": 6.2,
+        "duration": 6,
         "maxStacks": 1
       },
       {
@@ -1045,7 +1044,7 @@
         "name": "Suisui_Reflecting Shadows",
         "label": "Reflecting Shadows",
         "target": "@Team",
-        "duration": 6.2,
+        "duration": 6,
         "maxStacks": 1
       },
       {
@@ -1262,7 +1261,7 @@
         "name": "Suisui_Reflecting Shadows",
         "label": "Reflecting Shadows",
         "target": "@Team",
-        "duration": 12.05,
+        "duration": 12,
         "maxStacks": 1
       }
     ]

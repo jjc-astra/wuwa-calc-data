@@ -4,13 +4,30 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.75, 0.75],
-      "concerto": [2.4, 2.4],
-      "tune": [0.24, 0.24],
-      "forte1": [5, 5]
+      "energy": [
+        0.75,
+        0.75
+      ],
+      "concerto": [
+        2.4,
+        2.4
+      ],
+      "tune": [
+        0.24,
+        0.24
+      ],
+      "forte1": [
+        5,
+        5
+      ]
     },
     "cancelTimings": [
       {
@@ -18,7 +35,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["41.76%", "41.76%"],
+    "hitMults": [
+      "41.76%",
+      "41.76%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -34,13 +54,42 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Zhezhi(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.37, 0.37, 0.37, 0.37, 0.37],
-      "concerto": [1.19, 1.19, 1.19, 1.19, 1.19],
-      "tune": [0.1181, 0.1181, 0.1181, 0.1181, 0.1181],
-      "forte1": [3, 3, 3, 3, 3]
+      "energy": [
+        0.37,
+        0.37,
+        0.37,
+        0.37,
+        0.37
+      ],
+      "concerto": [
+        1.19,
+        1.19,
+        1.19,
+        1.19,
+        1.19
+      ],
+      "tune": [
+        0.1181,
+        0.1181,
+        0.1181,
+        0.1181,
+        0.1181
+      ],
+      "forte1": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
     },
     "cancelTimings": [
       {
@@ -48,7 +97,13 @@
         "hits": 5
       }
     ],
-    "hitMults": ["20.55%", "20.55%", "20.55%", "20.55%", "20.55%"],
+    "hitMults": [
+      "20.55%",
+      "20.55%",
+      "20.55%",
+      "20.55%",
+      "20.55%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -65,13 +120,26 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Zhezhi(Basic Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [2.4],
-      "concerto": [7.68],
-      "tune": [0.768],
-      "forte1": [25]
+      "energy": [
+        2.4
+      ],
+      "concerto": [
+        7.68
+      ],
+      "tune": [
+        0.768
+      ],
+      "forte1": [
+        25
+      ]
     },
     "cancelTimings": [
       {
@@ -79,7 +147,9 @@
         "hits": 1
       }
     ],
-    "hitMults": ["133.61%"],
+    "hitMults": [
+      "133.61%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -95,13 +165,42 @@
   "Zhezhi_Mid-air Attack 1": {
     "name": "Mid-air Attack 1",
     "category": "Basic Attack",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.37, 0.37, 0.37, 0.37, 0.37],
-      "concerto": [1.19, 1.19, 1.19, 1.19, 1.19],
-      "tune": [0.1181, 0.1181, 0.1181, 0.1181, 0.1181],
-      "forte1": [2, 2, 2, 2, 2]
+      "energy": [
+        0.37,
+        0.37,
+        0.37,
+        0.37,
+        0.37
+      ],
+      "concerto": [
+        1.19,
+        1.19,
+        1.19,
+        1.19,
+        1.19
+      ],
+      "tune": [
+        0.1181,
+        0.1181,
+        0.1181,
+        0.1181,
+        0.1181
+      ],
+      "forte1": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
     },
     "cancelTimings": [
       {
@@ -109,7 +208,13 @@
         "hits": 5
       }
     ],
-    "hitMults": ["24.95%", "24.95%", "24.95%", "24.95%", "24.95%"],
+    "hitMults": [
+      "24.95%",
+      "24.95%",
+      "24.95%",
+      "24.95%",
+      "24.95%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 1",
@@ -131,13 +236,26 @@
     "name": "Mid-air Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Zhezhi(Mid-air Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.55],
-      "concerto": [4.96],
-      "tune": [0.496],
-      "forte1": [15]
+      "energy": [
+        1.55
+      ],
+      "concerto": [
+        4.96
+      ],
+      "tune": [
+        0.496
+      ],
+      "forte1": [
+        15
+      ]
     },
     "cancelTimings": [
       {
@@ -145,7 +263,9 @@
         "hits": 1
       }
     ],
-    "hitMults": ["104.78%"],
+    "hitMults": [
+      "104.78%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 1",
@@ -168,13 +288,26 @@
   "Zhezhi_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Glacio", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.67],
-      "concerto": [5.34],
-      "tune": [0.5336],
-      "forte1": [15]
+      "energy": [
+        1.67
+      ],
+      "concerto": [
+        5.34
+      ],
+      "tune": [
+        0.5336
+      ],
+      "forte1": [
+        15
+      ]
     },
     "cancelTimings": [
       {
@@ -182,7 +315,9 @@
         "hits": 1
       }
     ],
-    "hitMults": ["112.72%"],
+    "hitMults": [
+      "112.72%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -199,14 +334,27 @@
     "name": "Manifestation",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Zhezhi(Phantasmic Imprint - Left)) && !@Self.HasBuff(@Zhezhi(Phantasmic Imprint - Right)) && !@Self.HasBuff(@Zhezhi(Phantasmic Imprint - Middle)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 8
     },
     "hitResources": {
-      "energy": [2.64, 2.64, 2.64],
-      "tune": [0.1769, 0.1769, 0.1769]
+      "energy": [
+        2.64,
+        2.64,
+        2.64
+      ],
+      "tune": [
+        0.1769,
+        0.1769,
+        0.1769
+      ]
     },
     "cancelTimings": [
       {
@@ -214,7 +362,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["98.42%", "98.42%", "98.42%"],
+    "hitMults": [
+      "98.42%",
+      "98.42%",
+      "98.42%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -237,14 +389,27 @@
   "Zhezhi_Manifestation (Mid-air)": {
     "name": "Manifestation (Mid-air)",
     "category": "Resonance Skill",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 8
     },
     "hitResources": {
-      "energy": [2.64, 2.64, 2.64],
-      "tune": [0.1769, 0.1769, 0.1769]
+      "energy": [
+        2.64,
+        2.64,
+        2.64
+      ],
+      "tune": [
+        0.1769,
+        0.1769,
+        0.1769
+      ]
     },
     "cancelTimings": [
       {
@@ -252,7 +417,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["98.42%", "98.42%", "98.42%"],
+    "hitMults": [
+      "98.42%",
+      "98.42%",
+      "98.42%"
+    ],
     "input": "Skill",
     "inputType": "Hold",
     "priority": "@Default.SkillPriority + 1",
@@ -306,12 +475,29 @@
     "name": "Conjuration",
     "category": "Forte Circuit",
     "triggerRule": "IF (ANY(@Self.PrevAction == @Zhezhi(Basic Attack 3), @Self.PrevAction == @Zhezhi(Manifestation), @Self.PrevAction == @Zhezhi(Stroke of Genius), @Self.PrevAction == @Zhezhi(Creation's Zenith)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Glacio", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [0.7, 0.7, 0.7],
-      "concerto": [2.23, 2.23, 2.23],
-      "tune": [0.2227, 0.2227, 0.2227]
+      "energy": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "concerto": [
+        2.23,
+        2.23,
+        2.23
+      ],
+      "tune": [
+        0.2227,
+        0.2227,
+        0.2227
+      ]
     },
     "cancelTimings": [
       {
@@ -319,10 +505,16 @@
         "hits": 3
       }
     ],
-    "hitMults": ["83.01%", "83.01%", "83.01%"],
+    "hitMults": [
+      "83.01%",
+      "83.01%",
+      "83.01%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
-    "altInputs": ["Basic"],
+    "altInputs": [
+      "Basic"
+    ],
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority + 1",
     "priorityTimeline": [
@@ -342,12 +534,29 @@
   "Zhezhi_Conjuration (Mid-air)": {
     "name": "Conjuration (Mid-air)",
     "category": "Forte Circuit",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Glacio", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [0.7, 0.7, 0.7],
-      "concerto": [2.23, 2.23, 2.23],
-      "tune": [0.2227, 0.2227, 0.2227]
+      "energy": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "concerto": [
+        2.23,
+        2.23,
+        2.23
+      ],
+      "tune": [
+        0.2227,
+        0.2227,
+        0.2227
+      ]
     },
     "cancelTimings": [
       {
@@ -355,7 +564,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["83.01%", "83.01%", "83.01%"],
+    "hitMults": [
+      "83.01%",
+      "83.01%",
+      "83.01%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -399,14 +612,23 @@
     "name": "Stroke of Genius",
     "category": "Forte Circuit",
     "triggerRule": "IF ((@Self.HasBuff(@Zhezhi(Phantasmic Imprint - Left)) || @Self.HasBuff(@Zhezhi(Phantasmic Imprint - Right)) || @Self.HasBuff(@Zhezhi(Phantasmic Imprint - Middle))) && @Self.BuffStacks(@Zhezhi(Painter)) < 2)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "castResources": {
       "concerto": 13
     },
     "hitResources": {
-      "energy": [7],
-      "tune": [0.7464]
+      "energy": [
+        7
+      ],
+      "tune": [
+        0.7464
+      ]
     },
     "cancelTimings": [
       {
@@ -434,9 +656,11 @@
         "maxStacks": 3
       }
     ],
-    "hitMults": ["298.22%"],
+    "hitMults": [
+      "298.22%"
+    ],
     "input": "Skill",
-    "priority": "@Default.SkillPriority + 2",
+    "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
         "time": 0,
@@ -464,14 +688,27 @@
     "name": "Creation's Zenith",
     "category": "Forte Circuit",
     "triggerRule": "IF ((@Self.HasBuff(@Zhezhi(Phantasmic Imprint - Left)) || @Self.HasBuff(@Zhezhi(Phantasmic Imprint - Right)) || @Self.HasBuff(@Zhezhi(Phantasmic Imprint - Middle))) && @Self.BuffStacks(@Zhezhi(Painter)) >= 2)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Basic"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
     "castResources": {
       "concerto": 13
     },
     "hitResources": {
-      "energy": [2.34, 2.34, 2.34],
-      "tune": [0.3467, 0.3467, 0.3467]
+      "energy": [
+        2.34,
+        2.34,
+        2.34
+      ],
+      "tune": [
+        0.3467,
+        0.3467,
+        0.3467
+      ]
     },
     "cancelTimings": [
       {
@@ -508,9 +745,13 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["119.29%", "119.29%", "119.29%"],
+    "hitMults": [
+      "119.29%",
+      "119.29%",
+      "119.29%"
+    ],
     "input": "Skill",
-    "priority": "@Default.SkillPriority + 3",
+    "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {
         "time": 0,
@@ -533,7 +774,9 @@
       "start": 56,
       "end": 79
     },
-    "hitFrames": [68]
+    "hitFrames": [
+      68
+    ]
   },
   "Zhezhi_Phantasmic Imprint - Left (Used)": {
     "name": "Phantasmic Imprint - Left (Used)",
@@ -640,21 +883,33 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Zhezhi_Inklit Spirit Cue]",
-    "castTypes": ["Coordinated"],
-    "dmgTypes": ["Glacio", "Basic", "Coordinated"],
-    "hitMults": ["65.21%"],
+    "castTypes": [
+      "Coordinated"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic",
+      "Coordinated"
+    ],
+    "hitMults": [
+      "65.21%"
+    ],
     "damageTimeframe": {
       "start": 37,
       "end": 37
     },
     "hitResources": {
-      "tune": [0.4572]
+      "tune": [
+        0.4572
+      ]
     }
   },
   "Zhezhi_Living Canvas": {
     "name": "Living Canvas",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
@@ -696,15 +951,28 @@
     "isSwapInDefault": true,
     "outroBuffStart": 60,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Glacio", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": 45
     },
     "hitResources": {
-      "energy": [3.34, 3.34, 3.34],
-      "tune": [0.3467, 0.3467, 0.3467]
+      "energy": [
+        3.34,
+        3.34,
+        3.34
+      ],
+      "tune": [
+        0.3467,
+        0.3467,
+        0.3467
+      ]
     },
     "cancelTimings": [
       {
@@ -712,7 +980,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["86.16%", "86.16%", "86.16%"],
+    "hitMults": [
+      "86.16%",
+      "86.16%",
+      "86.16%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 0,
     "actionDuration": 80,
@@ -727,7 +999,9 @@
     "name": "Outro: Carve and Draw",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -852,9 +1126,17 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Zhezhi_Inklit Spirit Cue] IF (@Self.Sequence >= 5 && @Self.Tracker(Zhezhi_Inklit Spirit Count) - Math.floor(@Self.Tracker(Zhezhi_Inklit Spirit Count) / 3) * 3 == 0)",
-    "castTypes": ["Coordinated"],
-    "dmgTypes": ["Glacio", "Basic", "Coordinated"],
-    "hitMults": ["91.30%"],
+    "castTypes": [
+      "Coordinated"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic",
+      "Coordinated"
+    ],
+    "hitMults": [
+      "91.30%"
+    ],
     "damageTimeframe": {
       "start": 37,
       "end": 37
@@ -865,9 +1147,16 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "ANY(OnCast[Self, @Zhezhi(Stroke of Genius)], OnCast[Self, @Zhezhi(Creation's Zenith)]) IF (@Self.Sequence >= 6)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Glacio", "Basic"],
-    "hitMults": ["357.86%"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Glacio",
+      "Basic"
+    ],
+    "hitMults": [
+      "357.86%"
+    ],
     "damageTimeframe": {
       "start": 52,
       "end": 52

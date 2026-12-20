@@ -687,7 +687,7 @@
     "input": "Basic",
     "altInputs": ["Skill"],
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
         "time": 55,
@@ -745,7 +745,7 @@
     "input": "Basic",
     "altInputs": ["Skill"],
     "stanceReq": "Midair",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
         "time": 75,
@@ -1029,7 +1029,7 @@
     "hitMults": ["8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "8.38%", "10.05%", "10.05%", "10.05%", "10.05%", "10.05%", "10.05%", "10.05%", "10.05%", "10.05%", "10.05%"],
     "input": "Basic",
     "stanceReq": "Grounded",
-    "priority": "@Default.BasicPriority + 1",
+    "priority": "@Default.SkillPriority + 6",
     "priorityTimeline": [
       {
         "time": 157,
@@ -1090,7 +1090,8 @@
     "comboWindow": 37,
     "actionDuration": 76,
     "swapTiming": 62,
-    "motionStop": 66,
+    "motionStop": 62,
+    "motionStopStart": 4,
     "damageTimeframe": {
       "start": 44,
       "end": 98

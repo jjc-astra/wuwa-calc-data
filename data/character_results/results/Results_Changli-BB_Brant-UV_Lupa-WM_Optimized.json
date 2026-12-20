@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "58b74ace649100ec",
+  "hash": "b161a47ee6ecd18f",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 65038.04214819851,
-      "firstLoopDps": 56357.89349112426,
-      "avgLoopDps": 58528.168783285546,
-      "twoMinDps": 57968.88333333333
+      "openerDps": 64182.87968441814,
+      "firstLoopDps": 57617.82287822878,
+      "avgLoopDps": 59129.47565543072,
+      "twoMinDps": 58299.65
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Changli",
-            "dmg": 733053
+            "dmg": 765573
           },
           {
             "label": "Brant",
@@ -547,6 +547,10 @@
             {
               "castType": "Heavy",
               "dmg": 8490
+            },
+            {
+              "castType": "Echo",
+              "dmg": 32520
             }
           ],
           "Brant": [
@@ -591,17 +595,17 @@
           ]
         },
         "fieldTime": {
-          "Changli": 9.366666666666667,
-          "Lupa": 6.95,
-          "Brant": 8.2
+          "Changli": 10.283333333333333,
+          "Lupa": 7,
+          "Brant": 8.066666666666666
         },
-        "duration": 24.516666666666666
+        "duration": 25.35
       },
       "firstLoop": {
         "team": [
           {
             "label": "Changli",
-            "dmg": 624791
+            "dmg": 598820
           },
           {
             "label": "Brant",
@@ -618,10 +622,6 @@
         ],
         "units": {
           "Changli": [
-            {
-              "castType": "Echo",
-              "dmg": 25971
-            },
             {
               "castType": "Intro",
               "dmg": 9706
@@ -685,17 +685,17 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 5.816666666666666,
-          "Brant": 10.466666666666667,
-          "Changli": 11.883333333333333
+          "Lupa": 5.866666666666666,
+          "Brant": 9.5,
+          "Changli": 11.733333333333333
         },
-        "duration": 28.166666666666668
+        "duration": 27.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Changli",
-            "dmg": 624791
+            "dmg": 616134
           },
           {
             "label": "Brant",
@@ -712,10 +712,6 @@
         ],
         "units": {
           "Changli": [
-            {
-              "castType": "Echo",
-              "dmg": 25971
-            },
             {
               "castType": "Intro",
               "dmg": 9706
@@ -735,6 +731,10 @@
             {
               "castType": "Liberation",
               "dmg": 115471
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17314
             }
           ],
           "Brant": [
@@ -779,21 +779,21 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 5.816666666666666,
-          "Brant": 9.422222222222222,
-          "Changli": 11.883333333333333
+          "Lupa": 5.866666666666667,
+          "Brant": 9.1,
+          "Changli": 11.733333333333334
         },
-        "duration": 27.12222222222222
+        "duration": 26.7
       },
       "twoMin": {
         "team": [
           {
             "label": "Changli",
-            "dmg": 2633397
+            "dmg": 2639946
           },
           {
             "label": "Brant",
-            "dmg": 2638931
+            "dmg": 2672074
           },
           {
             "label": "Lupa",
@@ -824,7 +824,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 103884
+              "dmg": 110433
             },
             {
               "castType": "Basic",
@@ -834,7 +834,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 2142866
+              "dmg": 2176009
             },
             {
               "castType": "Intro",
@@ -873,9 +873,9 @@
           ]
         },
         "fieldTime": {
-          "Changli": 45.016666666666666,
-          "Lupa": 30.216666666666665,
-          "Brant": 44.766666666666666
+          "Changli": 45.483333333333334,
+          "Lupa": 30.466666666666665,
+          "Brant": 44.05
         },
         "duration": 120
       }
@@ -887,9 +887,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.352,
-      "peak": 2.173,
-      "reactionLoss": 0.006
+      "stars": 2.322,
+      "peak": 2.135,
+      "reactionLoss": 0.013
     }
   }
 }

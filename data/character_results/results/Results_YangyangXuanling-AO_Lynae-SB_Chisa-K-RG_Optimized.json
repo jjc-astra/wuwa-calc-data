@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "69d03c32abc38a03",
+  "hash": "c9e5301bb4c3cdff",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -376,10 +376,6 @@
           "mainStat": "Havoc DMG",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "CR DMG",
               "value": 15
             },
@@ -394,6 +390,10 @@
             {
               "name": "Lib DMG",
               "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
             }
           ]
         },
@@ -476,13 +476,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 390,
+        "flatAtk": 430,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 18.4,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 77096.87541199736,
-      "firstLoopDps": 88442.6,
-      "avgLoopDps": 88460.47872340425,
-      "twoMinDps": 78567.80833333333
+      "openerDps": 84575.09881422925,
+      "firstLoopDps": 91465.52683896621,
+      "avgLoopDps": 91568.34771068349,
+      "twoMinDps": 82505.125
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1323075
+            "dmg": 1500443
           },
           {
             "label": "Lynae",
-            "dmg": 327814
+            "dmg": 326334
           },
           {
             "label": "Chisa",
-            "dmg": 196039
+            "dmg": 210635
           },
           {
             "label": "TuneBreak",
@@ -534,11 +534,11 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 1201620
+              "dmg": 1379954
             },
             {
               "castType": "Intro",
-              "dmg": 12645
+              "dmg": 11679
             },
             {
               "castType": "Basic",
@@ -556,15 +556,15 @@
             },
             {
               "castType": "Intro",
-              "dmg": 10139
+              "dmg": 10040
             },
             {
               "castType": "Liberation",
-              "dmg": 40000
+              "dmg": 39580
             },
             {
               "castType": "Basic",
-              "dmg": 131938
+              "dmg": 130977
             },
             {
               "castType": "Outro",
@@ -582,34 +582,34 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12154
+              "dmg": 12417
             },
             {
               "castType": "Skill",
-              "dmg": 7064
+              "dmg": 7198
             },
             {
               "castType": "Liberation",
-              "dmg": 173339
+              "dmg": 186864
             },
             {
               "castType": "Echo",
-              "dmg": 3482
+              "dmg": 4156
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.25,
-          "Chisa": 8.583333333333334,
-          "Lynae": 6.45
+          "Yangyang Xuanling": 11.3,
+          "Chisa": 7.5,
+          "Lynae": 6.5
         },
-        "duration": 25.283333333333335
+        "duration": 25.3
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1454478
+            "dmg": 1534393
           },
           {
             "label": "Lynae",
@@ -617,7 +617,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 310264
+            "dmg": 319642
           },
           {
             "label": "TuneBreak",
@@ -631,10 +631,6 @@
               "dmg": 36971
             },
             {
-              "castType": "Heavy",
-              "dmg": 1296052
-            },
-            {
               "castType": "Intro",
               "dmg": 12645
             },
@@ -645,6 +641,10 @@
             {
               "castType": "Echo",
               "dmg": 34873
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1375967
             }
           ],
           "Lynae": [
@@ -680,19 +680,19 @@
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 6161
+              "dmg": 7522
             },
             {
               "castType": "Skill",
-              "dmg": 12733
+              "dmg": 13373
             },
             {
               "castType": "Basic",
-              "dmg": 9753
+              "dmg": 11910
             },
             {
               "castType": "Liberation",
-              "dmg": 276645
+              "dmg": 281865
             },
             {
               "castType": "Echo",
@@ -701,25 +701,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.5,
-          "Lynae": 6.55,
-          "Yangyang Xuanling": 9.95
+          "Chisa": 7.4,
+          "Lynae": 6.6,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 25
+        "duration": 25.15
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1459505.3333333333
+            "dmg": 1535071.6666666667
           },
           {
             "label": "Lynae",
-            "dmg": 343694
+            "dmg": 343675.3333333333
           },
           {
             "label": "Chisa",
-            "dmg": 311872
+            "dmg": 318806.6666666667
           },
           {
             "label": "TuneBreak",
@@ -733,10 +733,6 @@
               "dmg": 36971
             },
             {
-              "castType": "Heavy",
-              "dmg": 1301079.3333333333
-            },
-            {
               "castType": "Intro",
               "dmg": 12645
             },
@@ -747,6 +743,10 @@
             {
               "castType": "Echo",
               "dmg": 34873
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1376645.6666666667
             }
           ],
           "Lynae": [
@@ -768,7 +768,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 5248.666666666667
+              "dmg": 5230
             },
             {
               "castType": "Echo",
@@ -782,19 +782,19 @@
           "Chisa": [
             {
               "castType": "Intro",
-              "dmg": 6161
+              "dmg": 6686.666666666667
             },
             {
               "castType": "Skill",
-              "dmg": 13041
+              "dmg": 13373
             },
             {
               "castType": "Basic",
-              "dmg": 11053
+              "dmg": 11910
             },
             {
               "castType": "Liberation",
-              "dmg": 276645
+              "dmg": 281865
             },
             {
               "castType": "Echo",
@@ -803,25 +803,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.466666666666667,
-          "Lynae": 6.6499999999999995,
-          "Yangyang Xuanling": 9.950000000000001
+          "Chisa": 7.266666666666667,
+          "Lynae": 6.7,
+          "Yangyang Xuanling": 11.15
         },
-        "duration": 25.066666666666666
+        "duration": 25.116666666666664
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5989896
+            "dmg": 6422797
           },
           {
             "label": "Lynae",
-            "dmg": 1584558
+            "dmg": 1583022
           },
           {
             "label": "Chisa",
-            "dmg": 1444331
+            "dmg": 1485444
           },
           {
             "label": "TuneBreak",
@@ -832,11 +832,11 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 5247045
+              "dmg": 5674758
             },
             {
               "castType": "Intro",
-              "dmg": 63225
+              "dmg": 62259
             },
             {
               "castType": "Basic",
@@ -844,7 +844,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 162057
+              "dmg": 168211
             },
             {
               "castType": "Outro",
@@ -858,19 +858,19 @@
             },
             {
               "castType": "Intro",
-              "dmg": 57459
+              "dmg": 57360
             },
             {
               "castType": "Liberation",
-              "dmg": 224240
+              "dmg": 223820
             },
             {
               "castType": "Basic",
-              "dmg": 679450
+              "dmg": 678489
             },
             {
               "castType": "Outro",
-              "dmg": 26206
+              "dmg": 26150
             },
             {
               "castType": "Echo",
@@ -884,30 +884,30 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 57016
+              "dmg": 60057
             },
             {
               "castType": "Skill",
-              "dmg": 59382
+              "dmg": 60690
             },
             {
               "castType": "Liberation",
-              "dmg": 1279919
+              "dmg": 1314324
             },
             {
               "castType": "Echo",
-              "dmg": 23370
+              "dmg": 24044
             },
             {
               "castType": "Intro",
-              "dmg": 24644
+              "dmg": 26329
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 44.46666666666667,
-          "Chisa": 42.28333333333333,
-          "Lynae": 33.25
+          "Yangyang Xuanling": 50.15,
+          "Chisa": 36.45,
+          "Lynae": 33.4
         },
         "duration": 120
       }
@@ -917,9 +917,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.686,
-      "peak": 1.813,
-      "reactionLoss": 0.001
+      "stars": 1.842,
+      "peak": 1.978,
+      "reactionLoss": 0.018
     }
   }
 }

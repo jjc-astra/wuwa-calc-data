@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 109278.38961038961,
-      "firstLoopDps": 117721.48727984344,
-      "avgLoopDps": 118191.06090373282,
-      "twoMinDps": 109133.49166666667
+      "openerDps": 111195.94183740913,
+      "firstLoopDps": 119795.45816733067,
+      "avgLoopDps": 120041.69660678641,
+      "twoMinDps": 110091.71666666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2024560
+            "dmg": 2023739
           },
           {
             "label": "Suoming",
@@ -541,12 +541,12 @@
               "dmg": 155810
             },
             {
-              "castType": "Liberation",
-              "dmg": 15997
-            },
-            {
               "castType": "Outro",
               "dmg": 9818
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 15176
             },
             {
               "castType": "Echo",
@@ -577,27 +577,27 @@
               "dmg": 1110
             },
             {
-              "castType": "Heavy",
-              "dmg": 34831
-            },
-            {
               "castType": "Echo",
               "dmg": 1929
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 34831
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.05,
-          "Suoming": 8.5,
-          "Hsin": 11.116666666666667
+          "Suoming": 8.35,
+          "Hsin": 10.816666666666666
         },
-        "duration": 25.666666666666668
+        "duration": 25.216666666666665
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2102308
+            "dmg": 2101390
           },
           {
             "label": "Suoming",
@@ -624,7 +624,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 31438
+              "dmg": 30520
             },
             {
               "castType": "Basic",
@@ -655,6 +655,10 @@
               "dmg": 40340
             },
             {
+              "castType": "Echo",
+              "dmg": 3209
+            },
+            {
               "castType": "Basic",
               "dmg": 1705
             },
@@ -665,25 +669,21 @@
             {
               "castType": "Heavy",
               "dmg": 48596
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3209
             }
           ]
         },
         "fieldTime": {
           "Lily": 5.983333333333333,
-          "Suoming": 8.5,
-          "Hsin": 11.066666666666666
+          "Suoming": 8.35,
+          "Hsin": 10.766666666666667
         },
-        "duration": 25.55
+        "duration": 25.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 2102308
+            "dmg": 2101390
           },
           {
             "label": "Suoming",
@@ -710,7 +710,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 31438
+              "dmg": 30520
             },
             {
               "castType": "Basic",
@@ -741,6 +741,10 @@
               "dmg": 40340
             },
             {
+              "castType": "Echo",
+              "dmg": 3209
+            },
+            {
               "castType": "Basic",
               "dmg": 1705
             },
@@ -751,29 +755,25 @@
             {
               "castType": "Heavy",
               "dmg": 48774.5
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3209
             }
           ]
         },
         "fieldTime": {
-          "Lily": 5.883333333333333,
-          "Suoming": 8.5,
-          "Hsin": 11.066666666666668
+          "Lily": 5.933333333333334,
+          "Suoming": 8.35,
+          "Hsin": 10.766666666666666
         },
-        "duration": 25.45
+        "duration": 25.05
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 9060182
+            "dmg": 9055689
           },
           {
             "label": "Suoming",
-            "dmg": 3340013
+            "dmg": 3459493
           },
           {
             "label": "Lily",
@@ -795,12 +795,12 @@
               "dmg": 709086
             },
             {
-              "castType": "Liberation",
-              "dmg": 131037
-            },
-            {
               "castType": "Outro",
               "dmg": 85290
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 126544
             },
             {
               "castType": "Echo",
@@ -814,7 +814,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 2458338
+              "dmg": 2577818
             },
             {
               "castType": "Liberation",
@@ -831,12 +831,12 @@
               "dmg": 7930
             },
             {
-              "castType": "Heavy",
-              "dmg": 229929
-            },
-            {
               "castType": "Echo",
               "dmg": 14765
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 229929
             },
             {
               "castType": "Intro",
@@ -845,9 +845,9 @@
           ]
         },
         "fieldTime": {
-          "Lily": 29.583333333333332,
-          "Suoming": 40.31666666666667,
-          "Hsin": 50.1
+          "Lily": 29.783333333333335,
+          "Suoming": 41.46666666666667,
+          "Hsin": 48.75
         },
         "duration": 120
       }
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.447,
-      "peak": 1.496,
-      "reactionLoss": 0.007
+      "stars": 1.455,
+      "peak": 1.506,
+      "reactionLoss": 0.011
     }
   }
 }

@@ -4,19 +4,32 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.24],
-      "concerto": [2.48],
-      "tune": [0.396]
+      "energy": [
+        1.24
+      ],
+      "concerto": [
+        2.48
+      ],
+      "tune": [
+        0.396
+      ]
     },
     "cancelTimings": [
       {
         "time": 17
       }
     ],
-    "hitMults": ["66.47%"],
+    "hitMults": [
+      "66.47%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -32,19 +45,44 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)) && @Self.PrevAction == @Jinhsi(Basic Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.73, 0.37, 0.37, 0.37],
-      "concerto": [1.46, 0.73, 0.73, 0.73],
-      "tune": [0.2324, 0.1162, 0.1162, 0.1162]
+      "energy": [
+        0.73,
+        0.37,
+        0.37,
+        0.37
+      ],
+      "concerto": [
+        1.46,
+        0.73,
+        0.73,
+        0.73
+      ],
+      "tune": [
+        0.2324,
+        0.1162,
+        0.1162,
+        0.1162
+      ]
     },
     "cancelTimings": [
       {
         "time": 42
       }
     ],
-    "hitMults": ["38.99%", "19.50%", "19.50%", "19.50%"],
+    "hitMults": [
+      "38.99%",
+      "19.50%",
+      "19.50%",
+      "19.50%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -56,25 +94,69 @@
       "start": 14,
       "end": 42
     },
-    "hitFrames": [27, 34]
+    "hitFrames": [
+      27,
+      34
+    ]
   },
   "Jinhsi_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)) && @Self.PrevAction == @Jinhsi(Basic Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.6],
-      "concerto": [0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 1.19],
-      "tune": [0.0635, 0.0635, 0.0635, 0.0635, 0.0635, 0.0635, 0.0635, 0.1904]
+      "energy": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.6
+      ],
+      "concerto": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        1.19
+      ],
+      "tune": [
+        0.0635,
+        0.0635,
+        0.0635,
+        0.0635,
+        0.0635,
+        0.0635,
+        0.0635,
+        0.1904
+      ]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": ["10.65%", "10.65%", "10.65%", "10.65%", "10.65%", "10.65%", "10.65%", "31.94%"],
+    "hitMults": [
+      "10.65%",
+      "10.65%",
+      "10.65%",
+      "10.65%",
+      "10.65%",
+      "10.65%",
+      "10.65%",
+      "31.94%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -86,25 +168,49 @@
       "start": 15,
       "end": 39
     },
-    "hitFrames": [18, 21, 24, 27, 30, 33]
+    "hitFrames": [
+      18,
+      21,
+      24,
+      27,
+      30,
+      33
+    ]
   },
   "Jinhsi_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)) && @Self.PrevAction == @Jinhsi(Basic Attack 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.18, 1.77],
-      "concerto": [2.36, 3.53],
-      "tune": [0.376, 0.564]
+      "energy": [
+        1.18,
+        1.77
+      ],
+      "concerto": [
+        2.36,
+        3.53
+      ],
+      "tune": [
+        0.376,
+        0.564
+      ]
     },
     "cancelTimings": [
       {
         "time": 33
       }
     ],
-    "hitMults": ["63.09%", "94.63%"],
+    "hitMults": [
+      "63.09%",
+      "94.63%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -121,19 +227,40 @@
     "name": "Mid-air Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.06, 0.11, 0.37],
-      "concerto": [0.1, 0.2, 0.7],
-      "tune": [0.0496, 0.0992, 0.3472]
+      "energy": [
+        0.06,
+        0.11,
+        0.37
+      ],
+      "concerto": [
+        0.1,
+        0.2,
+        0.7
+      ],
+      "tune": [
+        0.0496,
+        0.0992,
+        0.3472
+      ]
     },
     "cancelTimings": [
       {
         "time": 52
       }
     ],
-    "hitMults": ["12.33%", "24.66%", "86.29%"],
+    "hitMults": [
+      "12.33%",
+      "24.66%",
+      "86.29%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -150,26 +277,65 @@
       "start": 7,
       "end": 52
     },
-    "hitFrames": [38],
+    "hitFrames": [
+      38
+    ],
     "stanceResult": "Grounded"
   },
   "Jinhsi_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [0.4, 0.4, 0.4, 0.4, 0.4, 0.6, 1.4],
-      "concerto": [0.8, 0.8, 0.8, 0.8, 0.8, 1.2, 2.8],
-      "tune": [0.128, 0.128, 0.128, 0.128, 0.128, 0.192, 0.448]
+      "energy": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.6,
+        1.4
+      ],
+      "concerto": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        1.2,
+        2.8
+      ],
+      "tune": [
+        0.128,
+        0.128,
+        0.128,
+        0.128,
+        0.128,
+        0.192,
+        0.448
+      ]
     },
     "cancelTimings": [
       {
         "time": 90
       }
     ],
-    "hitMults": ["23.86%", "23.86%", "23.86%", "23.86%", "23.86%", "35.79%", "83.51%"],
+    "hitMults": [
+      "23.86%",
+      "23.86%",
+      "23.86%",
+      "23.86%",
+      "23.86%",
+      "35.79%",
+      "83.51%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -181,25 +347,60 @@
       "start": 15,
       "end": 90
     },
-    "hitFrames": [22, 29, 37, 44, 75]
+    "hitFrames": [
+      22,
+      29,
+      37,
+      44,
+      75
+    ]
   },
   "Jinhsi_Trailing Lights of Eons": {
     "name": "Trailing Lights of Eons",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Jinhsi(Incarnation)) && !@Self.HasBuff(@Jinhsi(Ordination Glow)) && !@Self.HasBuff(@Jinhsi(Overflowing Radiance)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.28, 0.28, 0.28, 0.28, 1.09],
-      "concerto": [0.55, 0.55, 0.55, 0.55, 2.18],
-      "tune": [0.087, 0.087, 0.087, 0.087, 0.348]
+      "energy": [
+        0.28,
+        0.28,
+        0.28,
+        0.28,
+        1.09
+      ],
+      "concerto": [
+        0.55,
+        0.55,
+        0.55,
+        0.55,
+        2.18
+      ],
+      "tune": [
+        0.087,
+        0.087,
+        0.087,
+        0.087,
+        0.348
+      ]
     },
     "cancelTimings": [
       {
         "time": 42
       }
     ],
-    "hitMults": ["19.46%", "19.46%", "19.46%", "19.46%", "77.84%"],
+    "hitMults": [
+      "19.46%",
+      "19.46%",
+      "19.46%",
+      "19.46%",
+      "77.84%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -211,7 +412,11 @@
       "start": 11,
       "end": 42
     },
-    "hitFrames": [16, 21, 26]
+    "hitFrames": [
+      16,
+      21,
+      26
+    ]
   },
   "Jinhsi_Overflowing Radiance (Ready)": {
     "name": "Overflowing Radiance (Ready)",
@@ -234,14 +439,39 @@
     "name": "Overflowing Radiance",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Overflowing Radiance)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 4
     },
     "hitResources": {
-      "energy": [0.07, 0.07, 0.07, 0.07, 0.19, 0.19, 0.19, 0.19, 0.25],
-      "tune": [0.0199, 0.0199, 0.0199, 0.0199, 0.0596, 0.0596, 0.0596, 0.0596, 0.0794]
+      "energy": [
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.19,
+        0.19,
+        0.19,
+        0.19,
+        0.25
+      ],
+      "tune": [
+        0.0199,
+        0.0199,
+        0.0199,
+        0.0199,
+        0.0596,
+        0.0596,
+        0.0596,
+        0.0596,
+        0.0794
+      ]
     },
     "cancelTimings": [
       {
@@ -271,7 +501,17 @@
         "value": 0
       }
     ],
-    "hitMults": ["9.87%", "9.87%", "9.87%", "9.87%", "29.59%", "29.59%", "29.59%", "29.59%", "39.45%"],
+    "hitMults": [
+      "9.87%",
+      "9.87%",
+      "9.87%",
+      "9.87%",
+      "29.59%",
+      "29.59%",
+      "29.59%",
+      "29.59%",
+      "39.45%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 29,
@@ -282,18 +522,37 @@
       "start": 11,
       "end": 74
     },
-    "hitFrames": [16, 21, 26, 33, 41, 49, 56]
+    "hitFrames": [
+      16,
+      21,
+      26,
+      33,
+      41,
+      49,
+      56
+    ]
   },
   "Jinhsi_Incarnation - Basic Attack 1": {
     "name": "Incarnation - Basic Attack 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Incarnation)) && @Self.Tracker(Jinhsi_Incarnation Stage) == 0)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.24],
-      "concerto": [1.24],
-      "tune": [0.396]
+      "energy": [
+        1.24
+      ],
+      "concerto": [
+        1.24
+      ],
+      "tune": [
+        0.396
+      ]
     },
     "cancelTimings": [
       {
@@ -309,7 +568,9 @@
         "value": 1
       }
     ],
-    "hitMults": ["88.62%"],
+    "hitMults": [
+      "88.62%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
     "comboWindow": 27,
@@ -324,12 +585,29 @@
     "name": "Incarnation - Basic Attack 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Incarnation)) && @Self.Tracker(Jinhsi_Incarnation Stage) == 1)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.09, 0.37, 0.37],
-      "concerto": [1.09, 0.37, 0.37],
-      "tune": [0.3485, 0.1162, 0.1162]
+      "energy": [
+        1.09,
+        0.37,
+        0.37
+      ],
+      "concerto": [
+        1.09,
+        0.37,
+        0.37
+      ],
+      "tune": [
+        0.3485,
+        0.1162,
+        0.1162
+      ]
     },
     "cancelTimings": [
       {
@@ -345,7 +623,11 @@
         "value": 2
       }
     ],
-    "hitMults": ["77.97%", "25.99%", "25.99%"],
+    "hitMults": [
+      "77.97%",
+      "25.99%",
+      "25.99%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
     "comboWindow": 35,
@@ -355,18 +637,34 @@
       "start": 16,
       "end": 29
     },
-    "hitFrames": [25]
+    "hitFrames": [
+      25
+    ]
   },
   "Jinhsi_Incarnation - Basic Attack 3": {
     "name": "Incarnation - Basic Attack 3",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Incarnation)) && @Self.Tracker(Jinhsi_Incarnation Stage) == 2)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.39, 0.93],
-      "concerto": [1.39, 0.93],
-      "tune": [0.4445, 0.2964]
+      "energy": [
+        1.39,
+        0.93
+      ],
+      "concerto": [
+        1.39,
+        0.93
+      ],
+      "tune": [
+        0.4445,
+        0.2964
+      ]
     },
     "cancelTimings": [
       {
@@ -381,7 +679,10 @@
         "value": 3
       }
     ],
-    "hitMults": ["99.44%", "66.30%"],
+    "hitMults": [
+      "99.44%",
+      "66.30%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
     "comboWindow": 46,
@@ -396,12 +697,41 @@
     "name": "Incarnation - Basic Attack 4",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Incarnation)) && @Self.Tracker(Jinhsi_Incarnation Stage) == 3)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.27, 0.27, 0.27, 0.27, 0.27, 0.27, 1.05],
-      "concerto": [0.27, 0.27, 0.27, 0.27, 0.27, 0.27, 1.05],
-      "tune": [0.0835, 0.0835, 0.0835, 0.0835, 0.0835, 0.0835, 0.3338]
+      "energy": [
+        0.27,
+        0.27,
+        0.27,
+        0.27,
+        0.27,
+        0.27,
+        1.05
+      ],
+      "concerto": [
+        0.27,
+        0.27,
+        0.27,
+        0.27,
+        0.27,
+        0.27,
+        1.05
+      ],
+      "tune": [
+        0.0835,
+        0.0835,
+        0.0835,
+        0.0835,
+        0.0835,
+        0.0835,
+        0.3338
+      ]
     },
     "cancelTimings": [
       {
@@ -417,7 +747,15 @@
         "value": 4
       }
     ],
-    "hitMults": ["18.67%", "18.67%", "18.67%", "18.67%", "18.67%", "18.67%", "74.67%"],
+    "hitMults": [
+      "18.67%",
+      "18.67%",
+      "18.67%",
+      "18.67%",
+      "18.67%",
+      "18.67%",
+      "74.67%"
+    ],
     "input": "Basic",
     "priority": "@Default.BasicPriority + 1",
     "comboWindow": 62,
@@ -427,7 +765,13 @@
       "start": 0,
       "end": 71
     },
-    "hitFrames": [9, 18, 27, 36, 45]
+    "hitFrames": [
+      9,
+      18,
+      27,
+      36,
+      45
+    ]
   },
   "Jinhsi_Ordination Glow": {
     "name": "Ordination Glow",
@@ -456,21 +800,41 @@
     "name": "Crescent Divinity",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Incarnation)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 8
     },
     "hitResources": {
-      "energy": [0.64, 0.48, 0.48, 1.59],
-      "tune": [0.2028, 0.1521, 0.1521, 0.5068]
+      "energy": [
+        0.64,
+        0.48,
+        0.48,
+        1.59
+      ],
+      "tune": [
+        0.2028,
+        0.1521,
+        0.1521,
+        0.5068
+      ]
     },
     "cancelTimings": [
       {
         "time": 71
       }
     ],
-    "hitMults": ["100.76%", "75.57%", "75.57%", "251.90%"],
+    "hitMults": [
+      "100.76%",
+      "75.57%",
+      "75.57%",
+      "251.90%"
+    ],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 0,
@@ -481,29 +845,51 @@
       "start": 20,
       "end": 71
     },
-    "hitFrames": [53, 60]
+    "hitFrames": [
+      53,
+      60
+    ]
   },
   "Jinhsi_Incarnation - Heavy Attack": {
     "name": "Incarnation - Heavy Attack",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Incarnation)) || @Self.HasBuff(@Jinhsi(Ordination Glow)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Spectro", "Basic"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.6, 1.4],
-      "concerto": [0.6, 1.4],
-      "tune": [0.192, 0.448]
+      "energy": [
+        0.6,
+        1.4
+      ],
+      "concerto": [
+        0.6,
+        1.4
+      ],
+      "tune": [
+        0.192,
+        0.448
+      ]
     },
     "cancelTimings": [
       {
         "time": 48
       }
     ],
-    "hitMults": ["47.72%", "111.34%"],
+    "hitMults": [
+      "47.72%",
+      "111.34%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
-    "altInputs": ["Basic"],
-    "priority": "@Default.HeavyPriority + 1",
+    "altInputs": [
+      "Basic"
+    ],
+    "priority": "@Default.BasicPriority + 1",
     "priorityTimeline": [
       {
         "time": 0,
@@ -526,14 +912,35 @@
     "name": "Illuminous Epiphany",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Jinhsi(Ordination Glow)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 20
     },
     "hitResources": {
-      "energy": [0.33, 0.33, 0.33, 0.33, 0.33, 0.33, 5.67],
-      "tune": [0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 4.2002]
+      "energy": [
+        0.33,
+        0.33,
+        0.33,
+        0.33,
+        0.33,
+        0.33,
+        5.67
+      ],
+      "tune": [
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        4.2002
+      ]
     },
     "effects": [
       {
@@ -568,9 +975,17 @@
         "value": "ALL"
       }
     ],
-    "hitMults": ["19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "(347.92 + 44.54 * @Self.Tracker(Jinhsi_Incandescence Spent))%"],
+    "hitMults": [
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "19.89%",
+      "(347.92 + 44.54 * @Self.Tracker(Jinhsi_Incandescence Spent))%"
+    ],
     "input": "Skill",
-    "priority": "@Default.SkillPriority + 3",
+    "priority": "@Default.LibPriority + 3",
     "comboWindow": 30,
     "actionDuration": 174,
     "freezeTime": 132,
@@ -580,7 +995,13 @@
       "start": 87,
       "end": 128
     },
-    "hitFrames": [93, 99, 105, 111, 117]
+    "hitFrames": [
+      93,
+      99,
+      105,
+      111,
+      117
+    ]
   },
   "Jinhsi_Unison": {
     "name": "Unison",
@@ -830,16 +1251,27 @@
   "Jinhsi_Purge of Light": {
     "name": "Purge of Light",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Spectro", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -150,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [2.52, 5.88]
+      "tune": [
+        2.52,
+        5.88
+      ]
     },
-    "hitMults": ["499.81%", "1166.22%"],
+    "hitMults": [
+      "499.81%",
+      "1166.22%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
@@ -865,21 +1297,32 @@
     "isSwapInDefault": true,
     "outroBuffStart": 42,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Spectro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [0.8]
+      "energy": [
+        10
+      ],
+      "tune": [
+        0.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 49
       }
     ],
-    "hitMults": ["159.05%"],
+    "hitMults": [
+      "159.05%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 30,
     "actionDuration": 60,
@@ -894,7 +1337,9 @@
     "name": "Outro: Temporal Bender",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100 && !@Self.HasBuff(Unison))",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -915,7 +1360,9 @@
     "name": "Outro: Temporal Bender (Unison)",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.HasBuff(Unison))",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "effects": [
       {
         "type": "buff",
@@ -972,7 +1419,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "50%",
-        "applyTo": ["@Jinhsi(Intro: Loong's Halo)"]
+        "applyTo": [
+          "@Jinhsi(Intro: Loong's Halo)"
+        ]
       }
     ]
   },
@@ -1005,7 +1454,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "(20 * @Self.Tracker(Jinhsi_Heralds Spent))%",
-        "applyTo": ["@Jinhsi(Illuminous Epiphany)"]
+        "applyTo": [
+          "@Jinhsi(Illuminous Epiphany)"
+        ]
       }
     ]
   },
@@ -1071,7 +1522,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "120%",
-        "applyTo": ["@Jinhsi(Purge of Light)"]
+        "applyTo": [
+          "@Jinhsi(Purge of Light)"
+        ]
       }
     ]
   },
@@ -1088,7 +1541,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "45%",
-        "applyTo": ["@Jinhsi(Illuminous Epiphany)"]
+        "applyTo": [
+          "@Jinhsi(Illuminous Epiphany)"
+        ]
       }
     ]
   }

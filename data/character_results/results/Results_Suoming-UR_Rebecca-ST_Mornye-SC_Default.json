@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 73276.59347181009,
-      "firstLoopDps": 90007.20779220779,
-      "avgLoopDps": 85636.73376623377,
-      "twoMinDps": 79911.35
+      "openerDps": 73928.76646706587,
+      "firstLoopDps": 90887.2131147541,
+      "avgLoopDps": 86473.1213114754,
+      "twoMinDps": 81428.80833333333
     },
     "contribution": {
       "opener": {
@@ -519,7 +519,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 530517
+            "dmg": 530350
           },
           {
             "label": "Mornye",
@@ -564,7 +564,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 9758
+              "dmg": 9591
             },
             {
               "castType": "TuneHack",
@@ -591,11 +591,11 @@
           ]
         },
         "fieldTime": {
-          "Rebecca": 8.216666666666667,
+          "Rebecca": 8.066666666666666,
           "Mornye": 7.066666666666666,
-          "Suoming": 12.8
+          "Suoming": 12.7
         },
-        "duration": 28.083333333333332
+        "duration": 27.833333333333332
       },
       "firstLoop": {
         "team": [
@@ -605,7 +605,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 662459
+            "dmg": 662324
           },
           {
             "label": "Mornye",
@@ -654,7 +654,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 9662
+              "dmg": 9527
             }
           ],
           "Mornye": [
@@ -682,10 +682,10 @@
         },
         "fieldTime": {
           "Mornye": 5.283333333333333,
-          "Rebecca": 7.583333333333333,
-          "Suoming": 12.8
+          "Rebecca": 7.433333333333334,
+          "Suoming": 12.7
         },
-        "duration": 25.666666666666668
+        "duration": 25.416666666666668
       },
       "avgLoop": {
         "team": [
@@ -695,7 +695,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 597812
+            "dmg": 597661
           },
           {
             "label": "Mornye",
@@ -744,7 +744,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 9710
+              "dmg": 9559
             }
           ],
           "Mornye": [
@@ -772,20 +772,20 @@
         },
         "fieldTime": {
           "Mornye": 5.283333333333333,
-          "Rebecca": 7.583333333333333,
-          "Suoming": 12.799999999999999
+          "Rebecca": 7.433333333333334,
+          "Suoming": 12.700000000000001
         },
-        "duration": 25.666666666666668
+        "duration": 25.416666666666668
       },
       "twoMin": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 5933407
+            "dmg": 6042792
           },
           {
             "label": "Rebecca",
-            "dmg": 2840970
+            "dmg": 2913680
           },
           {
             "label": "Mornye",
@@ -800,7 +800,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 5173537
+              "dmg": 5282922
             },
             {
               "castType": "Liberation",
@@ -814,7 +814,7 @@
           "Rebecca": [
             {
               "castType": "Basic",
-              "dmg": 1532196
+              "dmg": 1604268
             },
             {
               "castType": "Intro",
@@ -830,7 +830,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 39875
+              "dmg": 40513
             },
             {
               "castType": "TuneHack",
@@ -861,9 +861,9 @@
           ]
         },
         "fieldTime": {
-          "Rebecca": 38.55,
+          "Rebecca": 37.8,
           "Mornye": 28.2,
-          "Suoming": 53.25
+          "Suoming": 54
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.332,
-      "peak": 1.036,
-      "reactionLoss": 0.047
+      "stars": 1.341,
+      "peak": 1.059,
+      "reactionLoss": 0.049
     }
   }
 }

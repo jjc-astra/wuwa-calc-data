@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "e5c939f348cdc6cd",
+  "hash": "4624ef6abc4af77c",
   "build": "default",
   "rotationType": "default",
   "author": "Astrais",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 77366.0245398773,
-      "firstLoopDps": 85261.1584553928,
-      "avgLoopDps": 85261.15845539281,
-      "twoMinDps": 81289.15
+      "openerDps": 78650.3671437461,
+      "firstLoopDps": 85376.68,
+      "avgLoopDps": 85376.68,
+      "twoMinDps": 82243.46666666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 1500229
+            "dmg": 1504925
           },
           {
             "label": "Rebecca",
-            "dmg": 525813
+            "dmg": 525859
           },
           {
             "label": "Shorekeeper",
@@ -534,7 +534,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 1339300
+              "dmg": 1343996
             },
             {
               "castType": "Liberation",
@@ -564,7 +564,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10868
+              "dmg": 10914
             },
             {
               "castType": "TuneHack",
@@ -591,11 +591,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.166666666666667,
-          "Rebecca": 8.583333333333334,
-          "Suoming": 13.416666666666666
+          "Shorekeeper": 4.916666666666667,
+          "Rebecca": 8.433333333333334,
+          "Suoming": 13.433333333333334
         },
-        "duration": 27.166666666666668
+        "duration": 26.783333333333335
       },
       "firstLoop": {
         "team": [
@@ -605,7 +605,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 526978
+            "dmg": 527024
           },
           {
             "label": "Shorekeeper",
@@ -650,7 +650,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10868
+              "dmg": 10914
             },
             {
               "castType": "TuneHack",
@@ -681,11 +681,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.033333333333333,
-          "Rebecca": 7.583333333333333,
-          "Suoming": 13.416666666666666
+          "Shorekeeper": 4.133333333333334,
+          "Rebecca": 7.433333333333334,
+          "Suoming": 13.433333333333334
         },
-        "duration": 25.033333333333335
+        "duration": 25
       },
       "avgLoop": {
         "team": [
@@ -695,7 +695,7 @@
           },
           {
             "label": "Rebecca",
-            "dmg": 526978
+            "dmg": 527024
           },
           {
             "label": "Shorekeeper",
@@ -740,7 +740,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10868
+              "dmg": 10914
             },
             {
               "castType": "TuneHack",
@@ -771,21 +771,21 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.033333333333333,
-          "Rebecca": 7.583333333333333,
-          "Suoming": 13.416666666666666
+          "Shorekeeper": 4.133333333333334,
+          "Rebecca": 7.433333333333334,
+          "Suoming": 13.433333333333332
         },
-        "duration": 25.03333333333333
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 6665500
+            "dmg": 6779188
           },
           {
             "label": "Rebecca",
-            "dmg": 2628127
+            "dmg": 2628957
           },
           {
             "label": "Shorekeeper",
@@ -800,7 +800,7 @@
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 5860855
+              "dmg": 5974543
             },
             {
               "castType": "Liberation",
@@ -830,7 +830,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 48742
+              "dmg": 49572
             },
             {
               "castType": "TuneHack",
@@ -861,9 +861,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 21.3,
-          "Rebecca": 38.916666666666664,
-          "Suoming": 59.78333333333333
+          "Shorekeeper": 21.45,
+          "Rebecca": 38.166666666666664,
+          "Suoming": 60.38333333333333
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.675,
-      "peak": 1.788,
-      "reactionLoss": 0.042
+      "stars": 1.534,
+      "peak": 1.519,
+      "reactionLoss": 0.037
     }
   }
 }

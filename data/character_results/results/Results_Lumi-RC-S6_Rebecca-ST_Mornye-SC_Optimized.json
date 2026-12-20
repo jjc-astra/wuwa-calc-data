@@ -46,6 +46,10 @@
           "mainStat": "Electro DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -56,10 +60,6 @@
             {
               "name": "ATK %",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             },
             {
               "name": "Basic DMG",
@@ -146,13 +146,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 0,
-        "flatAtk": 430,
+        "flatAtk": 390,
         "percentAtk": 53.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 9.2,
+        "energyRegen": 18.4,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 41499.71326164875,
-      "firstLoopDps": 54562.83669486012,
-      "avgLoopDps": 51124.29682436811,
-      "twoMinDps": 50308.38333333333
+      "openerDps": 41052.1875,
+      "firstLoopDps": 55276.37086092715,
+      "avgLoopDps": 51637.26315789474,
+      "twoMinDps": 50782.958333333336
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 442245
+            "dmg": 422814
           },
           {
             "label": "Rebecca",
-            "dmg": 565854
+            "dmg": 565957
           },
           {
             "label": "Mornye",
@@ -534,37 +534,37 @@
           "Lumi": [
             {
               "castType": "Echo",
-              "dmg": 14178
+              "dmg": 13903
             },
             {
               "castType": "Liberation",
-              "dmg": 75431
+              "dmg": 74315
             },
             {
               "castType": "Heavy",
-              "dmg": 9318
+              "dmg": 9180
             },
             {
               "castType": "Skill",
-              "dmg": 12778
+              "dmg": 12589
             },
             {
               "castType": "Basic",
-              "dmg": 316938
+              "dmg": 299414
             },
             {
               "castType": "Intro",
-              "dmg": 13602
+              "dmg": 13413
             }
           ],
           "Rebecca": [
             {
-              "castType": "Intro",
-              "dmg": 20021
-            },
-            {
               "castType": "Echo",
               "dmg": 20256
+            },
+            {
+              "castType": "Intro",
+              "dmg": 20021
             },
             {
               "castType": "Basic",
@@ -584,7 +584,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10780
+              "dmg": 10883
             }
           ],
           "Mornye": [
@@ -611,21 +611,21 @@
           ]
         },
         "fieldTime": {
-          "Lumi": 14.9,
-          "Mornye": 7.366666666666666,
-          "Rebecca": 5.633333333333334
+          "Lumi": 15.033333333333333,
+          "Mornye": 7.216666666666667,
+          "Rebecca": 5.483333333333333
         },
-        "duration": 27.9
+        "duration": 27.733333333333334
       },
       "firstLoop": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 487760
+            "dmg": 481118
           },
           {
             "label": "Rebecca",
-            "dmg": 707506
+            "dmg": 707552
           },
           {
             "label": "Mornye",
@@ -640,27 +640,27 @@
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 339512
+              "dmg": 334924
             },
             {
               "castType": "Echo",
-              "dmg": 30483
+              "dmg": 30061
             },
             {
               "castType": "Liberation",
-              "dmg": 80564
+              "dmg": 79448
             },
             {
               "castType": "Heavy",
-              "dmg": 9952
+              "dmg": 9814
             },
             {
               "castType": "Skill",
-              "dmg": 13647
+              "dmg": 13458
             },
             {
               "castType": "Intro",
-              "dmg": 13602
+              "dmg": 13413
             }
           ],
           "Rebecca": [
@@ -669,12 +669,12 @@
               "dmg": 269533
             },
             {
-              "castType": "Intro",
-              "dmg": 21409
-            },
-            {
               "castType": "Echo",
               "dmg": 21648
+            },
+            {
+              "castType": "Intro",
+              "dmg": 21409
             },
             {
               "castType": "Basic",
@@ -690,7 +690,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10775
+              "dmg": 10821
             }
           ],
           "Mornye": [
@@ -721,25 +721,25 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.533333333333333,
-          "Rebecca": 5.883333333333334,
-          "Lumi": 14.2
+          "Mornye": 5.383333333333334,
+          "Rebecca": 5.733333333333333,
+          "Lumi": 14.05
         },
-        "duration": 25.616666666666667
+        "duration": 25.166666666666668
       },
       "avgLoop": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 487760
+            "dmg": 481118
           },
           {
             "label": "Rebecca",
-            "dmg": 642813.5
+            "dmg": 642836.5
           },
           {
             "label": "Mornye",
-            "dmg": 70822.5
+            "dmg": 70839
           },
           {
             "label": "TuneBreak",
@@ -750,27 +750,27 @@
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 339512
+              "dmg": 334924
             },
             {
               "castType": "Echo",
-              "dmg": 30483
+              "dmg": 30061
             },
             {
               "castType": "Liberation",
-              "dmg": 80564
+              "dmg": 79448
             },
             {
               "castType": "Heavy",
-              "dmg": 9952
+              "dmg": 9814
             },
             {
               "castType": "Skill",
-              "dmg": 13647
+              "dmg": 13458
             },
             {
               "castType": "Intro",
-              "dmg": 13602
+              "dmg": 13413
             }
           ],
           "Rebecca": [
@@ -779,12 +779,12 @@
               "dmg": 204838
             },
             {
-              "castType": "Intro",
-              "dmg": 21409
-            },
-            {
               "castType": "Echo",
               "dmg": 21648
+            },
+            {
+              "castType": "Intro",
+              "dmg": 21409
             },
             {
               "castType": "Basic",
@@ -800,7 +800,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 10777.5
+              "dmg": 10800.5
             }
           ],
           "Mornye": [
@@ -814,7 +814,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 3449.5
+              "dmg": 3466
             },
             {
               "castType": "Skill",
@@ -831,25 +831,25 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 5.508333333333333,
-          "Rebecca": 5.758333333333333,
-          "Lumi": 14.450000000000001
+          "Mornye": 5.358333333333333,
+          "Rebecca": 5.675,
+          "Lumi": 14.299999999999999
         },
-        "duration": 25.71666666666667
+        "duration": 25.333333333333332
       },
       "twoMin": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 2108168
+            "dmg": 2079412
           },
           {
             "label": "Rebecca",
-            "dmg": 3042403
+            "dmg": 3128042
           },
           {
             "label": "Mornye",
-            "dmg": 337976
+            "dmg": 338042
           },
           {
             "label": "TuneBreak",
@@ -860,41 +860,41 @@
           "Lumi": [
             {
               "castType": "Echo",
-              "dmg": 136110
+              "dmg": 134147
             },
             {
               "castType": "Liberation",
-              "dmg": 397687
+              "dmg": 392107
             },
             {
               "castType": "Heavy",
-              "dmg": 49126
+              "dmg": 48436
             },
             {
               "castType": "Skill",
-              "dmg": 67366
+              "dmg": 66421
             },
             {
               "castType": "Basic",
-              "dmg": 1403471
+              "dmg": 1371236
             },
             {
               "castType": "Intro",
-              "dmg": 54408
+              "dmg": 67065
             }
           ],
           "Rebecca": [
-            {
-              "castType": "Intro",
-              "dmg": 105657
-            },
             {
               "castType": "Echo",
               "dmg": 106848
             },
             {
+              "castType": "Intro",
+              "dmg": 105657
+            },
+            {
               "castType": "Basic",
-              "dmg": 1626981
+              "dmg": 1710906
             },
             {
               "castType": "Heavy",
@@ -910,13 +910,13 @@
             },
             {
               "castType": "Outro",
-              "dmg": 43110
+              "dmg": 44824
             }
           ],
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 17560
+              "dmg": 17626
             },
             {
               "castType": "Heavy",
@@ -941,9 +941,9 @@
           ]
         },
         "fieldTime": {
-          "Lumi": 61.95,
-          "Mornye": 29.4,
-          "Rebecca": 28.65
+          "Lumi": 63.166666666666664,
+          "Mornye": 28.65,
+          "Rebecca": 28.183333333333334
         },
         "duration": 120
       }
@@ -953,9 +953,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.536,
-      "peak": 2.375,
-      "reactionLoss": 0.042
+      "stars": 2.565,
+      "peak": 2.379,
+      "reactionLoss": 0.044
     }
   }
 }

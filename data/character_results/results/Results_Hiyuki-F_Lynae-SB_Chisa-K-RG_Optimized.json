@@ -505,25 +505,25 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 77071.23936816525,
-      "firstLoopDps": 95008.65230769232,
-      "avgLoopDps": 95008.6523076923,
-      "twoMinDps": 84908.575
+      "openerDps": 81014.63694267516,
+      "firstLoopDps": 99979.87088444158,
+      "avgLoopDps": 99255.42930923175,
+      "twoMinDps": 87169.21666666666
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1484591
+            "dmg": 1480576
           },
           {
             "label": "Lynae",
-            "dmg": 327814
+            "dmg": 326334
           },
           {
             "label": "Chisa",
-            "dmg": 199578
+            "dmg": 210635
           },
           {
             "label": "TuneBreak",
@@ -533,8 +533,12 @@
         "units": {
           "Hiyuki": [
             {
+              "castType": "Echo",
+              "dmg": 42690
+            },
+            {
               "castType": "Liberation",
-              "dmg": 1043424
+              "dmg": 1043232
             },
             {
               "castType": "Glacio Chafe",
@@ -545,12 +549,8 @@
               "dmg": 15938
             },
             {
-              "castType": "Echo",
-              "dmg": 42690
-            },
-            {
               "castType": "Skill",
-              "dmg": 94986
+              "dmg": 91163
             }
           ],
           "Lynae": [
@@ -560,15 +560,15 @@
             },
             {
               "castType": "Intro",
-              "dmg": 10139
+              "dmg": 10040
             },
             {
               "castType": "Liberation",
-              "dmg": 40000
+              "dmg": 39580
             },
             {
               "castType": "Basic",
-              "dmg": 131938
+              "dmg": 130977
             },
             {
               "castType": "Outro",
@@ -586,7 +586,7 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 12393
+              "dmg": 12417
             },
             {
               "castType": "Skill",
@@ -594,26 +594,26 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 176505
+              "dmg": 186864
             },
             {
               "castType": "Echo",
-              "dmg": 3482
+              "dmg": 4156
             }
           ]
         },
         "fieldTime": {
-          "Chisa": 8.583333333333334,
-          "Lynae": 6.45,
-          "Hiyuki": 12.4
+          "Chisa": 7.5,
+          "Lynae": 6.5,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.433333333333334
+        "duration": 26.166666666666668
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1863498
+            "dmg": 1867739
           },
           {
             "label": "Lynae",
@@ -621,7 +621,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 263330
+            "dmg": 267085
           },
           {
             "label": "TuneBreak",
@@ -632,11 +632,15 @@
           "Hiyuki": [
             {
               "castType": "Skill",
-              "dmg": 116546
+              "dmg": 115803
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42690
             },
             {
               "castType": "Liberation",
-              "dmg": 1390508
+              "dmg": 1395492
             },
             {
               "castType": "Glacio Chafe",
@@ -645,10 +649,6 @@
             {
               "castType": "Basic",
               "dmg": 19187
-            },
-            {
-              "castType": "Echo",
-              "dmg": 42690
             }
           ],
           "Lynae": [
@@ -692,11 +692,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 9682
+              "dmg": 9923
             },
             {
               "castType": "Liberation",
-              "dmg": 231264
+              "dmg": 234778
             },
             {
               "castType": "Echo",
@@ -705,17 +705,17 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.233333333333333,
-          "Lynae": 6.45,
-          "Hiyuki": 12.4
+          "Chisa": 7.15,
+          "Lynae": 6.5,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.083333333333332
+        "duration": 25.816666666666666
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 1863498
+            "dmg": 1849036.3333333333
           },
           {
             "label": "Lynae",
@@ -723,7 +723,7 @@
           },
           {
             "label": "Chisa",
-            "dmg": 263330
+            "dmg": 267085
           },
           {
             "label": "TuneBreak",
@@ -734,23 +734,23 @@
           "Hiyuki": [
             {
               "castType": "Skill",
-              "dmg": 116546
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 1390508
-            },
-            {
-              "castType": "Glacio Chafe",
-              "dmg": 294567
-            },
-            {
-              "castType": "Basic",
-              "dmg": 19187
+              "dmg": 115803
             },
             {
               "castType": "Echo",
               "dmg": 42690
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 1395492
+            },
+            {
+              "castType": "Glacio Chafe",
+              "dmg": 275864.3333333333
+            },
+            {
+              "castType": "Basic",
+              "dmg": 19187
             }
           ],
           "Lynae": [
@@ -794,11 +794,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 9682
+              "dmg": 9923
             },
             {
               "castType": "Liberation",
-              "dmg": 231264
+              "dmg": 234778
             },
             {
               "castType": "Echo",
@@ -807,25 +807,25 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 8.233333333333333,
-          "Lynae": 6.45,
-          "Hiyuki": 12.4
+          "Chisa": 7.1499999999999995,
+          "Lynae": 6.5,
+          "Hiyuki": 12.166666666666666
         },
-        "duration": 27.083333333333332
+        "duration": 25.816666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 7096645
+            "dmg": 7202623
           },
           {
             "label": "Lynae",
-            "dmg": 1430134
+            "dmg": 1569356
           },
           {
             "label": "Chisa",
-            "dmg": 1252898
+            "dmg": 1278975
           },
           {
             "label": "TuneBreak",
@@ -835,24 +835,24 @@
         "units": {
           "Hiyuki": [
             {
+              "castType": "Echo",
+              "dmg": 213450
+            },
+            {
               "castType": "Liberation",
-              "dmg": 5214948
+              "dmg": 5290075
             },
             {
               "castType": "Glacio Chafe",
-              "dmg": 1171254
+              "dmg": 1143200
             },
             {
               "castType": "Basic",
-              "dmg": 73499
-            },
-            {
-              "castType": "Echo",
-              "dmg": 170760
+              "dmg": 92686
             },
             {
               "castType": "Skill",
-              "dmg": 466184
+              "dmg": 463212
             }
           ],
           "Lynae": [
@@ -862,19 +862,19 @@
             },
             {
               "castType": "Intro",
-              "dmg": 57459
+              "dmg": 57360
             },
             {
               "castType": "Liberation",
-              "dmg": 224240
+              "dmg": 223820
             },
             {
               "castType": "Basic",
-              "dmg": 542572
+              "dmg": 678489
             },
             {
               "castType": "Outro",
-              "dmg": 21032
+              "dmg": 24856
             },
             {
               "castType": "Echo",
@@ -888,7 +888,7 @@
           "Chisa": [
             {
               "castType": "Basic",
-              "dmg": 51121
+              "dmg": 52109
             },
             {
               "castType": "Skill",
@@ -896,11 +896,11 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1101561
+              "dmg": 1125976
             },
             {
               "castType": "Echo",
-              "dmg": 23370
+              "dmg": 24044
             },
             {
               "castType": "Intro",
@@ -909,9 +909,9 @@
           ]
         },
         "fieldTime": {
-          "Chisa": 41.516666666666666,
-          "Lynae": 28.883333333333333,
-          "Hiyuki": 49.6
+          "Chisa": 36.1,
+          "Lynae": 32.5,
+          "Hiyuki": 51.4
         },
         "duration": 120
       }
@@ -921,9 +921,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.038,
-      "peak": 2.081,
-      "reactionLoss": 0.01
+      "stars": 2.165,
+      "peak": 2.184,
+      "reactionLoss": 0.018
     }
   }
 }

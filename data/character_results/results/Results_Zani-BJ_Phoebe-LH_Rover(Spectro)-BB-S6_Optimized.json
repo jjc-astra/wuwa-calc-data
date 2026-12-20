@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 41288.0407523511,
-      "firstLoopDps": 60089.26330150068,
-      "avgLoopDps": 69328.34160873882,
-      "twoMinDps": 62409.458333333336
+      "openerDps": 42053.433782712134,
+      "firstLoopDps": 61046.270718232045,
+      "avgLoopDps": 70136.65333333334,
+      "twoMinDps": 63621.11666666667
     },
     "contribution": {
       "opener": {
@@ -520,6 +520,10 @@
           {
             "label": "Phoebe",
             "dmg": 98510
+          },
+          {
+            "label": "Rover (Spectro)",
+            "dmg": 5764
           }
         ],
         "units": {
@@ -579,19 +583,24 @@
               "dmg": 6085
             }
           ],
-          "Rover (Spectro)": []
+          "Rover (Spectro)": [
+            {
+              "castType": "Echo",
+              "dmg": 5764
+            }
+          ]
         },
         "fieldTime": {
-          "Phoebe": 7.883333333333334,
-          "Zani": 13.383333333333333
+          "Phoebe": 7.733333333333333,
+          "Zani": 13.283333333333333
         },
-        "duration": 21.266666666666666
+        "duration": 21.016666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Zani",
-            "dmg": 1172936
+            "dmg": 1178005
           },
           {
             "label": "Phoebe",
@@ -618,11 +627,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 14410
+              "dmg": 15415
             },
             {
               "castType": "Heavy",
-              "dmg": 778999
+              "dmg": 783063
             },
             {
               "castType": "Liberation",
@@ -669,10 +678,6 @@
           ],
           "Rover (Spectro)": [
             {
-              "castType": "Echo",
-              "dmg": 5764
-            },
-            {
               "castType": "Intro",
               "dmg": 6209
             },
@@ -683,21 +688,25 @@
             {
               "castType": "Skill",
               "dmg": 19032
+            },
+            {
+              "castType": "Echo",
+              "dmg": 5764
             }
           ]
         },
         "fieldTime": {
           "Rover (Spectro)": 1.4,
-          "Zani": 15.1,
-          "Phoebe": 7.933333333333334
+          "Zani": 14.95,
+          "Phoebe": 7.783333333333333
         },
-        "duration": 24.433333333333334
+        "duration": 24.133333333333333
       },
       "avgLoop": {
         "team": [
           {
             "label": "Zani",
-            "dmg": 1444398.5
+            "dmg": 1453434.5
           },
           {
             "label": "Phoebe",
@@ -705,7 +714,7 @@
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 78423.5
+            "dmg": 77462.83333333333
           },
           {
             "label": "TuneBreak",
@@ -720,7 +729,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1015309
+              "dmg": 1024345
             },
             {
               "castType": "Spectro Frazzle",
@@ -775,10 +784,6 @@
           ],
           "Rover (Spectro)": [
             {
-              "castType": "Echo",
-              "dmg": 5764
-            },
-            {
               "castType": "Intro",
               "dmg": 6645
             },
@@ -789,21 +794,25 @@
             {
               "castType": "Skill",
               "dmg": 21367.5
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4803.333333333333
             }
           ]
         },
         "fieldTime": {
-          "Rover (Spectro)": 1.4000000000000001,
-          "Zani": 15.733333333333334,
-          "Phoebe": 8.041666666666666
+          "Rover (Spectro)": 1.325,
+          "Zani": 15.658333333333333,
+          "Phoebe": 8.016666666666667
         },
-        "duration": 25.175
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Zani",
-            "dmg": 6191301
+            "dmg": 6330936
           },
           {
             "label": "Phoebe",
@@ -811,7 +820,7 @@
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 309248
+            "dmg": 315012
           },
           {
             "label": "TuneBreak",
@@ -834,7 +843,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 48673
+              "dmg": 49678
             },
             {
               "castType": "Echo",
@@ -846,7 +855,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 4349603
+              "dmg": 4488233
             },
             {
               "castType": "Other",
@@ -882,7 +891,7 @@
           "Rover (Spectro)": [
             {
               "castType": "Echo",
-              "dmg": 23056
+              "dmg": 28820
             },
             {
               "castType": "Intro",
@@ -899,9 +908,9 @@
           ]
         },
         "fieldTime": {
-          "Phoebe": 39.833333333333336,
-          "Zani": 74.56666666666666,
-          "Rover (Spectro)": 5.6
+          "Phoebe": 39.43333333333333,
+          "Zani": 75.26666666666667,
+          "Rover (Spectro)": 5.3
         },
         "duration": 120
       }
@@ -914,9 +923,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.889,
-      "peak": 1.766,
-      "reactionLoss": 0.022
+      "stars": 1.893,
+      "peak": 1.781,
+      "reactionLoss": 0.027
     }
   }
 }

@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 58638.85496183206,
-      "firstLoopDps": 66457.73824650572,
-      "avgLoopDps": 66223.02531645569,
-      "twoMinDps": 60773.51666666667
+      "openerDps": 62160.22857142857,
+      "firstLoopDps": 66762.11794546607,
+      "avgLoopDps": 66526.69614655717,
+      "twoMinDps": 61131.808333333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1251358
+            "dmg": 1281363
           },
           {
             "label": "Qiuyuan",
@@ -524,6 +524,10 @@
           {
             "label": "Lily",
             "dmg": 39944
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -538,7 +542,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 1030037
+              "dmg": 1060042
             },
             {
               "castType": "Basic",
@@ -561,31 +565,31 @@
               "dmg": 1922
             },
             {
+              "castType": "Echo",
+              "dmg": 1981
+            },
+            {
               "castType": "Skill",
               "dmg": 1110
             },
             {
               "castType": "Heavy",
               "dmg": 34931
-            },
-            {
-              "castType": "Echo",
-              "dmg": 1981
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.15,
-          "Qiuyuan": 5.333333333333333,
+          "Qiuyuan": 5.383333333333334,
           "Galbrena": 14.716666666666667
         },
-        "duration": 26.2
+        "duration": 26.25
       },
       "firstLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1324093
+            "dmg": 1335416
           },
           {
             "label": "Qiuyuan",
@@ -607,16 +611,16 @@
               "dmg": 54053
             },
             {
-              "castType": "Echo",
-              "dmg": 1048719
-            },
-            {
               "castType": "Intro",
               "dmg": 5582
             },
             {
               "castType": "Heavy",
               "dmg": 213775
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1060042
             },
             {
               "castType": "Basic",
@@ -639,6 +643,10 @@
               "dmg": 37430
             },
             {
+              "castType": "Echo",
+              "dmg": 4575
+            },
+            {
               "castType": "Basic",
               "dmg": 935
             },
@@ -649,25 +657,21 @@
             {
               "castType": "Heavy",
               "dmg": 45868
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4575
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.183333333333334,
-          "Qiuyuan": 5.333333333333333,
+          "Qiuyuan": 5.383333333333334,
           "Galbrena": 14.716666666666667
         },
-        "duration": 26.233333333333334
+        "duration": 26.283333333333335
       },
       "avgLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1324093
+            "dmg": 1335416
           },
           {
             "label": "Qiuyuan",
@@ -689,16 +693,16 @@
               "dmg": 54053
             },
             {
-              "castType": "Echo",
-              "dmg": 1048719
-            },
-            {
               "castType": "Intro",
               "dmg": 5582
             },
             {
               "castType": "Heavy",
               "dmg": 213775
+            },
+            {
+              "castType": "Echo",
+              "dmg": 1060042
             },
             {
               "castType": "Basic",
@@ -721,6 +725,10 @@
               "dmg": 37430
             },
             {
+              "castType": "Echo",
+              "dmg": 4575
+            },
+            {
               "castType": "Basic",
               "dmg": 935
             },
@@ -731,25 +739,21 @@
             {
               "castType": "Heavy",
               "dmg": 46333
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4575
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.283333333333334,
-          "Qiuyuan": 5.333333333333333,
+          "Qiuyuan": 5.383333333333333,
           "Galbrena": 14.716666666666667
         },
-        "duration": 26.333333333333332
+        "duration": 26.383333333333336
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 5328722
+            "dmg": 5371717
           },
           {
             "label": "Qiuyuan",
@@ -772,11 +776,11 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 881868
+              "dmg": 879571
             },
             {
               "castType": "Echo",
-              "dmg": 4194876
+              "dmg": 4240168
             },
             {
               "castType": "Basic",
@@ -803,16 +807,16 @@
               "dmg": 5662
             },
             {
+              "castType": "Echo",
+              "dmg": 20281
+            },
+            {
               "castType": "Skill",
               "dmg": 7342
             },
             {
               "castType": "Heavy",
               "dmg": 220263
-            },
-            {
-              "castType": "Echo",
-              "dmg": 20281
             },
             {
               "castType": "Intro",
@@ -822,8 +826,8 @@
         },
         "fieldTime": {
           "Lily": 31.283333333333335,
-          "Qiuyuan": 26.666666666666668,
-          "Galbrena": 62.05
+          "Qiuyuan": 26.916666666666668,
+          "Galbrena": 61.8
         },
         "duration": 120
       }
@@ -836,9 +840,9 @@
       ]
     },
     "difficulty": {
-      "stars": 2.196,
-      "peak": 1.949,
-      "reactionLoss": 0.01
+      "stars": 2.153,
+      "peak": 1.939,
+      "reactionLoss": 0.013
     }
   }
 }

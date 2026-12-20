@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "60be438c55707ec0",
+  "hash": "f2e5a7c23d9cbc3a",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 50289.544554455446,
-      "firstLoopDps": 53490.930693069306,
-      "avgLoopDps": 53858.15282392027,
-      "twoMinDps": 50408.1
+      "openerDps": 50036.53179190752,
+      "firstLoopDps": 54101.63599182004,
+      "avgLoopDps": 54050.73203492277,
+      "twoMinDps": 50403.2
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 979735
+            "dmg": 1003868
           },
           {
             "label": "Zhezhi",
-            "dmg": 175608
+            "dmg": 180112
           },
           {
             "label": "Buling",
@@ -538,7 +538,7 @@
           "Carlotta": [
             {
               "castType": "Skill",
-              "dmg": 954761
+              "dmg": 952067
             },
             {
               "castType": "Intro",
@@ -547,6 +547,10 @@
             {
               "castType": "Basic",
               "dmg": 7219
+            },
+            {
+              "castType": "Echo",
+              "dmg": 26827
             }
           ],
           "Zhezhi": [
@@ -556,7 +560,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 131156
+              "dmg": 135660
             },
             {
               "castType": "Skill",
@@ -577,12 +581,12 @@
               "dmg": 5000
             },
             {
-              "castType": "Skill",
-              "dmg": 1747
-            },
-            {
               "castType": "Echo",
               "dmg": 1713
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1747
             },
             {
               "castType": "Liberation",
@@ -591,25 +595,25 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 13.566666666666666,
-          "Buling": 4.7,
+          "Carlotta": 14.433333333333334,
+          "Buling": 4.533333333333333,
           "Zhezhi": 6.983333333333333
         },
-        "duration": 25.25
+        "duration": 25.95
       },
       "firstLoop": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1007799
+            "dmg": 983843
           },
           {
             "label": "Zhezhi",
-            "dmg": 216115
+            "dmg": 212274
           },
           {
             "label": "Buling",
-            "dmg": 30175
+            "dmg": 30111
           },
           {
             "label": "System",
@@ -627,12 +631,8 @@
               "dmg": 44815
             },
             {
-              "castType": "Echo",
-              "dmg": 22853
-            },
-            {
               "castType": "Intro",
-              "dmg": 17279
+              "dmg": 16176
             },
             {
               "castType": "Skill",
@@ -646,7 +646,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 169410
+              "dmg": 165569
             },
             {
               "castType": "Intro",
@@ -679,31 +679,31 @@
               "dmg": 4917
             },
             {
-              "castType": "Skill",
-              "dmg": 2470
-            },
-            {
               "castType": "Echo",
               "dmg": 1970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2406
             }
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Zhezhi": 7.15,
-          "Carlotta": 12.85
+          "Buling": 4.983333333333333,
+          "Zhezhi": 6.933333333333334,
+          "Carlotta": 12.533333333333333
         },
-        "duration": 25.25
+        "duration": 24.45
       },
       "avgLoop": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 1008116.3333333334
+            "dmg": 999813.6666666666
           },
           {
             "label": "Zhezhi",
-            "dmg": 216115
+            "dmg": 214834.66666666666
           },
           {
             "label": "Buling",
@@ -725,12 +725,8 @@
               "dmg": 44815
             },
             {
-              "castType": "Echo",
-              "dmg": 22853
-            },
-            {
               "castType": "Intro",
-              "dmg": 17596.333333333332
+              "dmg": 16911.333333333332
             },
             {
               "castType": "Skill",
@@ -739,12 +735,16 @@
             {
               "castType": "Basic",
               "dmg": 7219
+            },
+            {
+              "castType": "Echo",
+              "dmg": 15235.333333333334
             }
           ],
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 169410
+              "dmg": 168129.66666666666
             },
             {
               "castType": "Intro",
@@ -777,31 +777,31 @@
               "dmg": 4917
             },
             {
-              "castType": "Skill",
-              "dmg": 2448.6666666666665
-            },
-            {
               "castType": "Echo",
               "dmg": 1970
+            },
+            {
+              "castType": "Skill",
+              "dmg": 2448.6666666666665
             }
           ]
         },
         "fieldTime": {
-          "Buling": 5.25,
-          "Zhezhi": 7.0055555555555555,
-          "Carlotta": 12.827777777777778
+          "Buling": 4.983333333333333,
+          "Zhezhi": 7.3,
+          "Carlotta": 12.533333333333333
         },
-        "duration": 25.083333333333332
+        "duration": 24.816666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 4497566
+            "dmg": 4496315
           },
           {
             "label": "Zhezhi",
-            "dmg": 1011970
+            "dmg": 1012633
           },
           {
             "label": "Buling",
@@ -820,23 +820,23 @@
           "Carlotta": [
             {
               "castType": "Skill",
-              "dmg": 4102500
+              "dmg": 4099806
             },
             {
               "castType": "Intro",
-              "dmg": 88299
+              "dmg": 85768
             },
             {
               "castType": "Basic",
               "dmg": 36095
             },
             {
-              "castType": "Outro",
-              "dmg": 179260
+              "castType": "Echo",
+              "dmg": 95386
             },
             {
-              "castType": "Echo",
-              "dmg": 91412
+              "castType": "Outro",
+              "dmg": 179260
             }
           ],
           "Zhezhi": [
@@ -846,7 +846,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 780698
+              "dmg": 781361
             },
             {
               "castType": "Skill",
@@ -867,12 +867,12 @@
               "dmg": 24668
             },
             {
-              "castType": "Skill",
-              "dmg": 11531
-            },
-            {
               "castType": "Echo",
               "dmg": 9593
+            },
+            {
+              "castType": "Skill",
+              "dmg": 11531
             },
             {
               "castType": "Liberation",
@@ -885,9 +885,9 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 59.36666666666667,
-          "Buling": 25.7,
-          "Zhezhi": 34.93333333333333
+          "Carlotta": 59.166666666666664,
+          "Buling": 24.466666666666665,
+          "Zhezhi": 36.36666666666667
         },
         "duration": 120
       }
@@ -897,9 +897,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.864,
-      "peak": 1.915,
-      "reactionLoss": 0.019
+      "stars": 1.912,
+      "peak": 1.883,
+      "reactionLoss": 0.005
     }
   }
 }

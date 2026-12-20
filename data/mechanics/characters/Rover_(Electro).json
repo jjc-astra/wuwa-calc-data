@@ -4,20 +4,35 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.92],
-      "concerto": [3.31],
-      "tune": [0.2936],
-      "forte1": [6.12]
+      "energy": [
+        0.92
+      ],
+      "concerto": [
+        3.31
+      ],
+      "tune": [
+        0.2936
+      ],
+      "forte1": [
+        6.12
+      ]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": ["51.08%"],
+    "hitMults": [
+      "51.08%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -33,20 +48,40 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Electro)_Basic Attack 1\", @Self.PrevAction == \"Rover (Electro)_Riposte Strike\"))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.47, 0.71],
-      "concerto": [1.69, 2.53],
-      "tune": [0.1495, 0.2242],
-      "forte1": [3.12, 4.68]
+      "energy": [
+        0.47,
+        0.71
+      ],
+      "concerto": [
+        1.69,
+        2.53
+      ],
+      "tune": [
+        0.1495,
+        0.2242
+      ],
+      "forte1": [
+        3.12,
+        4.68
+      ]
     },
     "cancelTimings": [
       {
         "time": 24
       }
     ],
-    "hitMults": ["26.00%", "39.00%"],
+    "hitMults": [
+      "26.00%",
+      "39.00%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -63,13 +98,50 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == \"Rover (Electro)_Basic Attack 2\")",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24],
-      "concerto": [0.86, 0.86, 0.86, 0.86, 0.86, 0.86, 0.86],
-      "tune": [0.0763, 0.0763, 0.0763, 0.0763, 0.0763, 0.0763, 0.0763],
-      "forte1": [1.59, 1.59, 1.59, 1.59, 1.59, 1.59, 1.59]
+      "energy": [
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24
+      ],
+      "concerto": [
+        0.86,
+        0.86,
+        0.86,
+        0.86,
+        0.86,
+        0.86,
+        0.86
+      ],
+      "tune": [
+        0.0763,
+        0.0763,
+        0.0763,
+        0.0763,
+        0.0763,
+        0.0763,
+        0.0763
+      ],
+      "forte1": [
+        1.59,
+        1.59,
+        1.59,
+        1.59,
+        1.59,
+        1.59,
+        1.59
+      ]
     },
     "cancelTimings": [
       {
@@ -77,7 +149,15 @@
         "hits": 7
       }
     ],
-    "hitMults": ["13.27%", "13.27%", "13.27%", "13.27%", "13.27%", "13.27%", "13.27%"],
+    "hitMults": [
+      "13.27%",
+      "13.27%",
+      "13.27%",
+      "13.27%",
+      "13.27%",
+      "13.27%",
+      "13.27%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -94,20 +174,40 @@
     "name": "Basic Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Electro)_Basic Attack 3\", @Self.PrevAction == \"Rover (Electro)_Overshock\", @Self.PrevAction == \"Rover (Electro)_Overshock (Hold)\"))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.31, 1.97],
-      "concerto": [4.71, 7.07],
-      "tune": [0.4186, 0.6279],
-      "forte1": [8.73, 13.09]
+      "energy": [
+        1.31,
+        1.97
+      ],
+      "concerto": [
+        4.71,
+        7.07
+      ],
+      "tune": [
+        0.4186,
+        0.6279
+      ],
+      "forte1": [
+        8.73,
+        13.09
+      ]
     },
     "cancelTimings": [
       {
         "time": 67
       }
     ],
-    "hitMults": ["72.82%", "109.22%"],
+    "hitMults": [
+      "72.82%",
+      "109.22%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -124,20 +224,40 @@
     "name": "Repel",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.PrevAction == \"Rover (Electro)_Thunderclap\")",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.01, 1.52],
-      "concerto": [3.63, 5.45],
-      "tune": [0.3226, 0.4839],
-      "forte1": [6.72, 10.08]
+      "energy": [
+        1.01,
+        1.52
+      ],
+      "concerto": [
+        3.63,
+        5.45
+      ],
+      "tune": [
+        0.3226,
+        0.4839
+      ],
+      "forte1": [
+        6.72,
+        10.08
+      ]
     },
     "cancelTimings": [
       {
         "time": 49
       }
     ],
-    "hitMults": ["56.12%", "84.17%"],
+    "hitMults": [
+      "56.12%",
+      "84.17%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -153,20 +273,35 @@
   "Rover (Electro)_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.89],
-      "concerto": [6.79],
-      "tune": [0.6032],
-      "forte1": [12.57]
+      "energy": [
+        1.89
+      ],
+      "concerto": [
+        6.79
+      ],
+      "tune": [
+        0.6032
+      ],
+      "forte1": [
+        12.57
+      ]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": ["104.94%"],
+    "hitMults": [
+      "104.94%"
+    ],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -182,7 +317,9 @@
   "Rover (Electro)_Parry Stance": {
     "name": "Parry Stance",
     "category": "Basic Attack",
-    "castTypes": ["Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -195,20 +332,35 @@
     "name": "Riposte Strike",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == \"Rover (Electro)_Parry Stance\")",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Electro", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.01],
-      "concerto": [3.62],
-      "tune": [0.3216],
-      "forte1": [6.7]
+      "energy": [
+        1.01
+      ],
+      "concerto": [
+        3.62
+      ],
+      "tune": [
+        0.3216
+      ],
+      "forte1": [
+        6.7
+      ]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": ["55.95%"],
+    "hitMults": [
+      "55.95%"
+    ],
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Grounded",
@@ -226,15 +378,35 @@
     "name": "Thunderclap",
     "category": "Resonance Skill",
     "triggerRule": "IF (!(@Self.ElectricSurge >= 120) && !@Self.HasBuff(Rover Electro_Apex Resonance))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [5.67, 5.67],
-      "concerto": [4.9, 4.9],
-      "tune": [0.2134, 0.2134],
-      "forte1": [4.45, 4.45]
+      "energy": [
+        5.67,
+        5.67
+      ],
+      "concerto": [
+        4.9,
+        4.9
+      ],
+      "tune": [
+        0.2134,
+        0.2134
+      ],
+      "forte1": [
+        4.45,
+        4.45
+      ]
     },
-    "hitMults": ["100.20%", "100.20%"],
+    "hitMults": [
+      "100.20%",
+      "100.20%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -251,15 +423,50 @@
     "name": "Overshock",
     "category": "Forte Circuit",
     "triggerRule": "IF (!@Self.HasBuff(Rover Electro_Apex Resonance))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "castResources": {
       "forte1": -120
     },
     "hitResources": {
-      "energy": [0.87, 0.87, 0.87, 0.87, 0.87, 0.87, 0.87, 4.53, 4.53],
-      "concerto": [1.05, 1.05, 1.05, 1.05, 1.05, 1.05, 1.05, 5.49, 5.49],
-      "tune": [0.3123, 0.3123, 0.3123, 0.3123, 0.3123, 0.3123, 0.3123, 1.6392, 1.6392]
+      "energy": [
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        4.53,
+        4.53
+      ],
+      "concerto": [
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        5.49,
+        5.49
+      ],
+      "tune": [
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        1.6392,
+        1.6392
+      ]
     },
     "effects": [
       {
@@ -273,9 +480,19 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": ["80.72%", "80.72%", "80.72%", "80.72%", "80.72%", "80.72%", "80.72%", "423.77%", "423.77%"],
+    "hitMults": [
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "423.77%",
+      "423.77%"
+    ],
     "input": "Skill",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.IntroPriority + 1",
     "comboWindow": 36,
     "actionDuration": 122,
     "cooldown": 25,
@@ -285,7 +502,15 @@
       "start": 22,
       "end": 114
     },
-    "hitFrames": [28, 34, 40, 46, 52, 58, 104],
+    "hitFrames": [
+      28,
+      34,
+      40,
+      46,
+      52,
+      58,
+      104
+    ],
     "stanceResult": "Grounded",
     "shareCooldownWith": "Overshock (Hold)"
   },
@@ -293,17 +518,52 @@
     "name": "Overshock (Hold)",
     "category": "Forte Circuit",
     "triggerRule": "IF (!@Self.HasBuff(Rover Electro_Apex Resonance))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
     "castResources": {
       "concerto": -60,
       "forte2": 100,
       "forte1": -120
     },
     "hitResources": {
-      "energy": [0.87, 0.87, 0.87, 0.87, 0.87, 0.87, 0.87, 4.53, 4.53],
-      "concerto": [1.05, 1.05, 1.05, 1.05, 1.05, 1.05, 1.05, 5.49, 5.49],
-      "tune": [0.3123, 0.3123, 0.3123, 0.3123, 0.3123, 0.3123, 0.3123, 1.6392, 1.6392]
+      "energy": [
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        0.87,
+        4.53,
+        4.53
+      ],
+      "concerto": [
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        1.05,
+        5.49,
+        5.49
+      ],
+      "tune": [
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        0.3123,
+        1.6392,
+        1.6392
+      ]
     },
     "effects": [
       {
@@ -324,10 +584,20 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": ["80.72%", "80.72%", "80.72%", "80.72%", "80.72%", "80.72%", "80.72%", "423.77%", "423.77%"],
+    "hitMults": [
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "80.72%",
+      "423.77%",
+      "423.77%"
+    ],
     "input": "Skill",
     "inputType": "Hold",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.IntroPriority + 1",
     "comboWindow": 36,
     "actionDuration": 122,
     "cooldown": 25,
@@ -337,7 +607,15 @@
       "start": 22,
       "end": 114
     },
-    "hitFrames": [28, 34, 40, 46, 52, 58, 104],
+    "hitFrames": [
+      28,
+      34,
+      40,
+      46,
+      52,
+      58,
+      104
+    ],
     "stanceResult": "Grounded",
     "shareCooldownWith": "Overshock"
   },
@@ -523,23 +801,38 @@
     "name": "Thrum of All Sounds: Spectro 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Move.IsNextInCombo)",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.9],
-      "concerto": [3.23],
-      "tune": [0.716],
-      "forte2": [3.94]
+      "energy": [
+        0.9
+      ],
+      "concerto": [
+        3.23
+      ],
+      "tune": [
+        0.716
+      ],
+      "forte2": [
+        3.94
+      ]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": ["99.12%"],
+    "hitMults": [
+      "99.12%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboWindow": 34,
     "actionDuration": 21,
     "swapTiming": "@Default.SwapTime",
@@ -552,13 +845,34 @@
     "name": "Thrum of All Sounds: Spectro 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Spectro 1\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.55, 0.55, 0.73],
-      "concerto": [1.97, 1.97, 2.63],
-      "tune": [0.4374, 0.4374, 0.5832],
-      "forte2": [2.41, 2.41, 3.21]
+      "energy": [
+        0.55,
+        0.55,
+        0.73
+      ],
+      "concerto": [
+        1.97,
+        1.97,
+        2.63
+      ],
+      "tune": [
+        0.4374,
+        0.4374,
+        0.5832
+      ],
+      "forte2": [
+        2.41,
+        2.41,
+        3.21
+      ]
     },
     "cancelTimings": [
       {
@@ -566,10 +880,14 @@
         "hits": 3
       }
     ],
-    "hitMults": ["49.06%", "49.06%", "65.41%"],
+    "hitMults": [
+      "49.06%",
+      "49.06%",
+      "65.41%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.HeavyPriority + 1",
     "priorityTimeline": [
       {
         "time": 43,
@@ -584,29 +902,51 @@
       "start": 14,
       "end": 64
     },
-    "hitFrames": [35]
+    "hitFrames": [
+      35
+    ]
   },
   "Rover (Electro)_Thrum of All Sounds: Spectro 3": {
     "name": "Thrum of All Sounds: Spectro 3",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Spectro 2\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Spectro", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Spectro",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.87, 1.3],
-      "concerto": [3.11, 4.66],
-      "tune": [0.6902, 1.0352],
-      "forte2": [3.8, 5.7]
+      "energy": [
+        0.87,
+        1.3
+      ],
+      "concerto": [
+        3.11,
+        4.66
+      ],
+      "tune": [
+        0.6902,
+        1.0352
+      ],
+      "forte2": [
+        3.8,
+        5.7
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["102.06%", "153.08%"],
+    "hitMults": [
+      "102.06%",
+      "153.08%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 2,
     "comboWindow": 53,
     "actionDuration": 42,
@@ -620,23 +960,53 @@
     "name": "Thrum of All Sounds: Havoc 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Spectro 3\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.2, 0.2, 0.2, 1.4],
-      "concerto": [0.72, 0.72, 0.72, 5.02],
-      "tune": [0.1592, 0.1592, 0.1592, 1.1144],
-      "forte2": [0.88, 0.88, 0.88, 6.14]
+      "energy": [
+        0.2,
+        0.2,
+        0.2,
+        1.4
+      ],
+      "concerto": [
+        0.72,
+        0.72,
+        0.72,
+        5.02
+      ],
+      "tune": [
+        0.1592,
+        0.1592,
+        0.1592,
+        1.1144
+      ],
+      "forte2": [
+        0.88,
+        0.88,
+        0.88,
+        6.14
+      ]
     },
     "cancelTimings": [
       {
         "time": 40
       }
     ],
-    "hitMults": ["14.98%", "14.98%", "14.98%", "104.82%"],
+    "hitMults": [
+      "14.98%",
+      "14.98%",
+      "14.98%",
+      "104.82%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 3,
     "comboWindow": 34,
     "actionDuration": 47,
@@ -645,29 +1015,67 @@
       "start": 15,
       "end": 40
     },
-    "hitFrames": [21, 27]
+    "hitFrames": [
+      21,
+      27
+    ]
   },
   "Rover (Electro)_Thrum of All Sounds: Havoc 2": {
     "name": "Thrum of All Sounds: Havoc 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Havoc 1\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.22, 0.22, 0.22, 0.22, 1.31],
-      "concerto": [0.79, 0.79, 0.79, 0.79, 4.7],
-      "tune": [0.1738, 0.1738, 0.1738, 0.1738, 1.0428],
-      "forte2": [0.96, 0.96, 0.96, 0.96, 5.74]
+      "energy": [
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        1.31
+      ],
+      "concerto": [
+        0.79,
+        0.79,
+        0.79,
+        0.79,
+        4.7
+      ],
+      "tune": [
+        0.1738,
+        0.1738,
+        0.1738,
+        0.1738,
+        1.0428
+      ],
+      "forte2": [
+        0.96,
+        0.96,
+        0.96,
+        0.96,
+        5.74
+      ]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": ["13.83%", "13.83%", "13.83%", "13.83%", "82.98%"],
+    "hitMults": [
+      "13.83%",
+      "13.83%",
+      "13.83%",
+      "13.83%",
+      "82.98%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 4,
     "comboWindow": 78,
     "actionDuration": 49,
@@ -676,19 +1084,56 @@
       "start": 6,
       "end": 21
     },
-    "hitFrames": [10, 13, 17]
+    "hitFrames": [
+      10,
+      13,
+      17
+    ]
   },
   "Rover (Electro)_Thrum of All Sounds: Havoc 3": {
     "name": "Thrum of All Sounds: Havoc 3",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Havoc 2\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.87, 0.87, 0.29, 0.29, 0.29, 0.29],
-      "concerto": [3.12, 3.12, 1.04, 1.04, 1.04, 1.04],
-      "tune": [0.6913, 0.6913, 0.2305, 0.2305, 0.2305, 0.2305],
-      "forte2": [3.81, 3.81, 1.27, 1.27, 1.27, 1.27]
+      "energy": [
+        0.87,
+        0.87,
+        0.29,
+        0.29,
+        0.29,
+        0.29
+      ],
+      "concerto": [
+        3.12,
+        3.12,
+        1.04,
+        1.04,
+        1.04,
+        1.04
+      ],
+      "tune": [
+        0.6913,
+        0.6913,
+        0.2305,
+        0.2305,
+        0.2305,
+        0.2305
+      ],
+      "forte2": [
+        3.81,
+        3.81,
+        1.27,
+        1.27,
+        1.27,
+        1.27
+      ]
     },
     "cancelTimings": [
       {
@@ -696,10 +1141,17 @@
         "hits": 6
       }
     ],
-    "hitMults": ["62.51%", "62.51%", "20.84%", "20.84%", "20.84%", "20.84%"],
+    "hitMults": [
+      "62.51%",
+      "62.51%",
+      "20.84%",
+      "20.84%",
+      "20.84%",
+      "20.84%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 5,
     "comboWindow": 34,
     "actionDuration": 68,
@@ -708,29 +1160,74 @@
       "start": 8,
       "end": 76
     },
-    "hitFrames": [49, 67, 70, 73]
+    "hitFrames": [
+      49,
+      67,
+      70,
+      73
+    ]
   },
   "Rover (Electro)_Thrum of All Sounds: Silencing Blade": {
     "name": "Thrum of All Sounds: Silencing Blade",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && ANY(@Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Havoc 3\", @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Aero Plunging Attack\"))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Aero", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Aero",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.46, 0.46, 0.46, 0.46, 0.46, 2.29],
-      "concerto": [1.65, 1.65, 1.65, 1.65, 1.65, 8.23],
-      "tune": [0.3657, 0.3657, 0.3657, 0.3657, 0.3657, 1.8283],
-      "forte2": [2.02, 2.02, 2.02, 2.02, 2.02, 10.06]
+      "energy": [
+        0.46,
+        0.46,
+        0.46,
+        0.46,
+        0.46,
+        2.29
+      ],
+      "concerto": [
+        1.65,
+        1.65,
+        1.65,
+        1.65,
+        1.65,
+        8.23
+      ],
+      "tune": [
+        0.3657,
+        0.3657,
+        0.3657,
+        0.3657,
+        0.3657,
+        1.8283
+      ],
+      "forte2": [
+        2.02,
+        2.02,
+        2.02,
+        2.02,
+        2.02,
+        10.06
+      ]
     },
     "cancelTimings": [
       {
         "time": 77
       }
     ],
-    "hitMults": ["47.07%", "47.07%", "47.07%", "47.07%", "47.07%", "235.33%"],
+    "hitMults": [
+      "47.07%",
+      "47.07%",
+      "47.07%",
+      "47.07%",
+      "47.07%",
+      "235.33%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 6,
     "comboWindow": 21,
     "actionDuration": 102,
@@ -739,29 +1236,49 @@
       "start": 6,
       "end": 77
     },
-    "hitFrames": [11, 17, 22, 27]
+    "hitFrames": [
+      11,
+      17,
+      22,
+      27
+    ]
   },
   "Rover (Electro)_Thrum of All Sounds: Havoc Mid-air Attack 1": {
     "name": "Thrum of All Sounds: Havoc Mid-air Attack 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.59],
-      "concerto": [2.1],
-      "tune": [0.466],
-      "forte2": [2.56]
+      "energy": [
+        0.59
+      ],
+      "concerto": [
+        2.1
+      ],
+      "tune": [
+        0.466
+      ],
+      "forte2": [
+        2.56
+      ]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": ["50.63%"],
+    "hitMults": [
+      "50.63%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboWindow": 32,
     "actionDuration": 14,
     "swapTiming": "@Default.SwapTime",
@@ -774,23 +1291,38 @@
     "name": "Thrum of All Sounds: Havoc Mid-air Attack 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Havoc Mid-air Attack 1\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.67],
-      "concerto": [2.41],
-      "tune": [0.534],
-      "forte2": [2.94]
+      "energy": [
+        0.67
+      ],
+      "concerto": [
+        2.41
+      ],
+      "tune": [
+        0.534
+      ],
+      "forte2": [
+        2.94
+      ]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": ["63.82%"],
+    "hitMults": [
+      "63.82%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "priorityTimeline": [
       {
         "time": 16,
@@ -810,23 +1342,48 @@
     "name": "Thrum of All Sounds: Havoc Mid-air Attack 3",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Havoc Mid-air Attack 2\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Havoc",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.68, 0.68, 0.7],
-      "concerto": [2.43, 2.43, 2.51],
-      "tune": [0.5395, 0.5395, 0.5558],
-      "forte2": [2.97, 2.97, 3.06]
+      "energy": [
+        0.68,
+        0.68,
+        0.7
+      ],
+      "concerto": [
+        2.43,
+        2.43,
+        2.51
+      ],
+      "tune": [
+        0.5395,
+        0.5395,
+        0.5558
+      ],
+      "forte2": [
+        2.97,
+        2.97,
+        3.06
+      ]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": ["91.51%", "91.51%", "94.28%"],
+    "hitMults": [
+      "91.51%",
+      "91.51%",
+      "94.28%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 2,
     "comboWindow": 33,
     "actionDuration": 48,
@@ -835,29 +1392,46 @@
       "start": 9,
       "end": 34
     },
-    "hitFrames": [19]
+    "hitFrames": [
+      19
+    ]
   },
   "Rover (Electro)_Thrum of All Sounds: Aero Mid-air Attack 1": {
     "name": "Thrum of All Sounds: Aero Mid-air Attack 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Havoc Mid-air Attack 3\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Aero", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Aero",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.81],
-      "concerto": [2.89],
-      "tune": [0.6412],
-      "forte2": [3.53]
+      "energy": [
+        0.81
+      ],
+      "concerto": [
+        2.89
+      ],
+      "tune": [
+        0.6412
+      ],
+      "forte2": [
+        3.53
+      ]
     },
     "cancelTimings": [
       {
         "time": 11
       }
     ],
-    "hitMults": ["84.61%"],
+    "hitMults": [
+      "84.61%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 3,
     "comboWindow": 60,
     "actionDuration": 19,
@@ -871,23 +1445,38 @@
     "name": "Thrum of All Sounds: Aero Mid-air Attack 2",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance) && @Self.PrevAction == \"Rover (Electro)_Thrum of All Sounds: Aero Mid-air Attack 1\")",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Aero", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Aero",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [0.89],
-      "concerto": [3.19],
-      "tune": [0.7072],
-      "forte2": [3.89]
+      "energy": [
+        0.89
+      ],
+      "concerto": [
+        3.19
+      ],
+      "tune": [
+        0.7072
+      ],
+      "forte2": [
+        3.89
+      ]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": ["97.41%"],
+    "hitMults": [
+      "97.41%"
+    ],
     "input": "Skill",
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.BasicPriority + 1",
     "comboOrder": 4,
     "comboWindow": 60,
     "actionDuration": 21,
@@ -901,24 +1490,39 @@
     "name": "Thrum of All Sounds: Aero",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Aero", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Aero",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [1.28],
-      "concerto": [4.59],
-      "tune": [1.02],
-      "forte2": [5.61]
+      "energy": [
+        1.28
+      ],
+      "concerto": [
+        4.59
+      ],
+      "tune": [
+        1.02
+      ],
+      "forte2": [
+        5.61
+      ]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": ["158.09%"],
+    "hitMults": [
+      "158.09%"
+    ],
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 2",
+    "priority": "@Default.BasicPriority + 2",
     "comboWindow": 51,
     "actionDuration": 28,
     "swapTiming": "@Default.SwapTime",
@@ -932,24 +1536,39 @@
     "name": "Thrum of All Sounds: Aero Plunging Attack",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(Rover Electro_Apex Resonance))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Aero", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Aero",
+      "Skill"
+    ],
     "hitResources": {
-      "energy": [2.08],
-      "concerto": [7.48],
-      "tune": [1.6613],
-      "forte2": [9.14]
+      "energy": [
+        2.08
+      ],
+      "concerto": [
+        7.48
+      ],
+      "tune": [
+        1.6613
+      ],
+      "forte2": [
+        9.14
+      ]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": ["282.48%"],
+    "hitMults": [
+      "282.48%"
+    ],
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Midair",
-    "priority": "@Default.SkillPriority + 2",
+    "priority": "@Default.BasicPriority + 2",
     "comboWindow": 12,
     "actionDuration": 50,
     "swapTiming": "@Default.SwapTime",
@@ -964,7 +1583,9 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "ANY(OnCast[Self, @Rover (Electro)(Thrum of All Sounds: Aero Mid-air Attack 1)], OnCast[Self, @Rover (Electro)(Thrum of All Sounds: Aero Mid-air Attack 2)])",
-    "castTypes": ["Heal"],
+    "castTypes": [
+      "Heal"
+    ],
     "effects": [
       {
         "type": "tracker",
@@ -993,9 +1614,16 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Rover (Electro)_Thunder Bane Trigger]",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Electro", "Skill"],
-    "hitMults": ["39.77%"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Skill"
+    ],
+    "hitMults": [
+      "39.77%"
+    ],
     "damageTimeframe": {
       "start": 2,
       "end": 2
@@ -1004,21 +1632,30 @@
   "Rover (Electro)_Ultimate Tactics": {
     "name": "Ultimate Tactics",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
-    "dmgTypes": ["Electro", "Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [5.76]
+      "tune": [
+        5.76
+      ]
     },
     "cancelTimings": [
       {
         "time": 190
       }
     ],
-    "hitMults": ["1192.86%"],
+    "hitMults": [
+      "1192.86%"
+    ],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
@@ -1039,23 +1676,48 @@
     "isSwapInDefault": true,
     "outroBuffStart": 70,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Electro", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Electro",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [0.6, 0.6, 1.8],
-      "concerto": [2.16, 2.16, 6.48],
-      "tune": [0.192, 0.192, 0.576],
-      "forte1": [10.6, 10.6, 31.8]
+      "energy": [
+        0.6,
+        0.6,
+        1.8
+      ],
+      "concerto": [
+        2.16,
+        2.16,
+        6.48
+      ],
+      "tune": [
+        0.192,
+        0.192,
+        0.576
+      ],
+      "forte1": [
+        10.6,
+        10.6,
+        31.8
+      ]
     },
     "cancelTimings": [
       {
         "time": 68
       }
     ],
-    "hitMults": ["33.41%", "33.41%", "100.21%"],
+    "hitMults": [
+      "33.41%",
+      "33.41%",
+      "100.21%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 80,
     "actionDuration": 72,
@@ -1065,13 +1727,17 @@
       "start": 44,
       "end": 68
     },
-    "hitFrames": [50]
+    "hitFrames": [
+      50
+    ]
   },
   "Rover (Electro)_Outro: Rumbling Thunders": {
     "name": "Outro: Rumbling Thunders",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
+    "castTypes": [
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
@@ -1211,7 +1877,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "20%",
-        "applyTo": ["@Rover (Electro)(Overshock)", "@Rover (Electro)(Overshock (Hold))"]
+        "applyTo": [
+          "@Rover (Electro)(Overshock)",
+          "@Rover (Electro)(Overshock (Hold))"
+        ]
       }
     ]
   },
@@ -1228,7 +1897,9 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "20%",
-        "applyTo": ["@Rover (Electro)(Ultimate Tactics)"]
+        "applyTo": [
+          "@Rover (Electro)(Ultimate Tactics)"
+        ]
       }
     ]
   },
@@ -1262,7 +1933,23 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "20%",
-        "applyTo": ["@Rover (Electro)(Thrum of All Sounds: Spectro 1)", "@Rover (Electro)(Thrum of All Sounds: Spectro 2)", "@Rover (Electro)(Thrum of All Sounds: Spectro 3)", "@Rover (Electro)(Thrum of All Sounds: Havoc 1)", "@Rover (Electro)(Thrum of All Sounds: Havoc 2)", "@Rover (Electro)(Thrum of All Sounds: Havoc 3)", "@Rover (Electro)(Thrum of All Sounds: Silencing Blade)", "@Rover (Electro)(Thrum of All Sounds: Havoc Mid-air Attack 1)", "@Rover (Electro)(Thrum of All Sounds: Havoc Mid-air Attack 2)", "@Rover (Electro)(Thrum of All Sounds: Havoc Mid-air Attack 3)", "@Rover (Electro)(Thrum of All Sounds: Aero Mid-air Attack 1)", "@Rover (Electro)(Thrum of All Sounds: Aero Mid-air Attack 2)", "@Rover (Electro)(Thrum of All Sounds: Aero)", "@Rover (Electro)(Thrum of All Sounds: Aero Plunging Attack)", "@Rover (Electro)(Thunder Bane)"]
+        "applyTo": [
+          "@Rover (Electro)(Thrum of All Sounds: Spectro 1)",
+          "@Rover (Electro)(Thrum of All Sounds: Spectro 2)",
+          "@Rover (Electro)(Thrum of All Sounds: Spectro 3)",
+          "@Rover (Electro)(Thrum of All Sounds: Havoc 1)",
+          "@Rover (Electro)(Thrum of All Sounds: Havoc 2)",
+          "@Rover (Electro)(Thrum of All Sounds: Havoc 3)",
+          "@Rover (Electro)(Thrum of All Sounds: Silencing Blade)",
+          "@Rover (Electro)(Thrum of All Sounds: Havoc Mid-air Attack 1)",
+          "@Rover (Electro)(Thrum of All Sounds: Havoc Mid-air Attack 2)",
+          "@Rover (Electro)(Thrum of All Sounds: Havoc Mid-air Attack 3)",
+          "@Rover (Electro)(Thrum of All Sounds: Aero Mid-air Attack 1)",
+          "@Rover (Electro)(Thrum of All Sounds: Aero Mid-air Attack 2)",
+          "@Rover (Electro)(Thrum of All Sounds: Aero)",
+          "@Rover (Electro)(Thrum of All Sounds: Aero Plunging Attack)",
+          "@Rover (Electro)(Thunder Bane)"
+        ]
       }
     ]
   }

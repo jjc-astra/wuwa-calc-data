@@ -4,20 +4,35 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.7],
-      "concerto": [1.4],
-      "tune": [0.336],
-      "forte1": [3]
+      "energy": [
+        0.7
+      ],
+      "concerto": [
+        1.4
+      ],
+      "tune": [
+        0.336
+      ],
+      "forte1": [
+        3
+      ]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": ["55.66%"],
+    "hitMults": [
+      "55.66%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -33,20 +48,40 @@
     "name": "Cosmos: Frolicking 1",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)) && @Move.IsNextInCombo)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.66, 0.66],
-      "concerto": [1.33, 1.33],
-      "tune": [0.3198, 0.3198],
-      "forte1": [4, 4]
+      "energy": [
+        0.66,
+        0.66
+      ],
+      "concerto": [
+        1.33,
+        1.33
+      ],
+      "tune": [
+        0.3198,
+        0.3198
+      ],
+      "forte1": [
+        4,
+        4
+      ]
     },
     "cancelTimings": [
       {
         "time": 22
       }
     ],
-    "hitMults": ["90.18%", "90.18%"],
+    "hitMults": [
+      "90.18%",
+      "90.18%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -62,20 +97,35 @@
     "name": "Wooly Attack 2",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Wooly Attack 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.83],
-      "concerto": [1.66],
-      "tune": [0.3996],
-      "forte1": [5]
+      "energy": [
+        0.83
+      ],
+      "concerto": [
+        1.66
+      ],
+      "tune": [
+        0.3996
+      ],
+      "forte1": [
+        5
+      ]
     },
     "cancelTimings": [
       {
         "time": 11
       }
     ],
-    "hitMults": ["66.20%"],
+    "hitMults": [
+      "66.20%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -92,20 +142,45 @@
     "name": "Cosmos: Frolicking 2",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Cosmos: Frolicking 1))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.41, 0.41, 0.41],
-      "concerto": [0.83, 0.83, 0.83],
-      "tune": [0.2, 0.2, 0.2],
-      "forte1": [4, 4, 4]
+      "energy": [
+        0.41,
+        0.41,
+        0.41
+      ],
+      "concerto": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "tune": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "forte1": [
+        4,
+        4,
+        4
+      ]
     },
     "cancelTimings": [
       {
         "time": 37
       }
     ],
-    "hitMults": ["56.40%", "56.40%", "56.40%"],
+    "hitMults": [
+      "56.40%",
+      "56.40%",
+      "56.40%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -117,19 +192,38 @@
       "start": 11,
       "end": 37
     },
-    "hitFrames": [23]
+    "hitFrames": [
+      23
+    ]
   },
   "Encore_Wooly Attack 3": {
     "name": "Wooly Attack 3",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Wooly Attack 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.83, 0.83],
-      "concerto": [1.66, 1.66],
-      "tune": [0.4002, 0.4002],
-      "forte1": [3, 3]
+      "energy": [
+        0.83,
+        0.83
+      ],
+      "concerto": [
+        1.66,
+        1.66
+      ],
+      "tune": [
+        0.4002,
+        0.4002
+      ],
+      "forte1": [
+        3,
+        3
+      ]
     },
     "cancelTimings": [
       {
@@ -137,7 +231,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["66.30%", "66.30%"],
+    "hitMults": [
+      "66.30%",
+      "66.30%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -154,20 +251,50 @@
     "name": "Cosmos: Frolicking 3",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Cosmos: Frolicking 2))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.48, 0.48, 0.48, 0.48],
-      "concerto": [0.97, 0.97, 0.97, 0.97],
-      "tune": [0.234, 0.234, 0.234, 0.234],
-      "forte1": [4, 4, 4, 4]
+      "energy": [
+        0.48,
+        0.48,
+        0.48,
+        0.48
+      ],
+      "concerto": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tune": [
+        0.234,
+        0.234,
+        0.234,
+        0.234
+      ],
+      "forte1": [
+        4,
+        4,
+        4,
+        4
+      ]
     },
     "cancelTimings": [
       {
         "time": 43
       }
     ],
-    "hitMults": ["65.99%", "65.99%", "65.99%", "65.99%"],
+    "hitMults": [
+      "65.99%",
+      "65.99%",
+      "65.99%",
+      "65.99%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -179,21 +306,54 @@
       "start": 14,
       "end": 43
     },
-    "hitFrames": [24, 34]
+    "hitFrames": [
+      24,
+      34
+    ]
   },
   "Encore_Wooly Attack 4": {
     "name": "Wooly Attack 4",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Wooly Attack 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.48, 0.48, 0.48, 0.48],
-      "concerto": [0.96, 0.96, 0.96, 0.96],
-      "tune": [0.231, 0.231, 0.231, 0.231],
-      "forte1": [1, 1, 1, 1]
+      "energy": [
+        0.48,
+        0.48,
+        0.48,
+        0.48
+      ],
+      "concerto": [
+        0.96,
+        0.96,
+        0.96,
+        0.96
+      ],
+      "tune": [
+        0.231,
+        0.231,
+        0.231,
+        0.231
+      ],
+      "forte1": [
+        1,
+        1,
+        1,
+        1
+      ]
     },
-    "hitMults": ["38.27%", "38.27%", "38.27%", "38.27%"],
+    "hitMults": [
+      "38.27%",
+      "38.27%",
+      "38.27%",
+      "38.27%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -210,13 +370,34 @@
     "name": "Cosmos: Frolicking 4",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Cosmos: Frolicking 3))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [1.43, 1.43, 1.43],
-      "concerto": [2.86, 2.86, 2.86],
-      "tune": [0.688, 0.688, 0.688],
-      "forte1": [9, 9, 9]
+      "energy": [
+        1.43,
+        1.43,
+        1.43
+      ],
+      "concerto": [
+        2.86,
+        2.86,
+        2.86
+      ],
+      "tune": [
+        0.688,
+        0.688,
+        0.688
+      ],
+      "forte1": [
+        9,
+        9,
+        9
+      ]
     },
     "cancelTimings": [
       {
@@ -224,7 +405,11 @@
         "hits": 3
       }
     ],
-    "hitMults": ["194.01%", "194.01%", "194.01%"],
+    "hitMults": [
+      "194.01%",
+      "194.01%",
+      "194.01%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -236,19 +421,38 @@
       "start": 10,
       "end": 98
     },
-    "hitFrames": [50]
+    "hitFrames": [
+      50
+    ]
   },
   "Encore_Wooly Attack (Swap-In)": {
     "name": "Wooly Attack (Swap-In)",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Prev.Name != @Self.Name)",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [0.83, 0.83],
-      "concerto": [1.66, 1.66],
-      "tune": [0.4002, 0.4002],
-      "forte1": [3, 3]
+      "energy": [
+        0.83,
+        0.83
+      ],
+      "concerto": [
+        1.66,
+        1.66
+      ],
+      "tune": [
+        0.4002,
+        0.4002
+      ],
+      "forte1": [
+        3,
+        3
+      ]
     },
     "cancelTimings": [
       {
@@ -256,7 +460,10 @@
         "hits": 2
       }
     ],
-    "hitMults": ["66.30%", "66.30%"],
+    "hitMults": [
+      "66.30%",
+      "66.30%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -272,13 +479,26 @@
     "name": "Wooly Strike",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Wooly Attack 4))",
-    "castTypes": ["Basic"],
-    "dmgTypes": ["Fusion", "Basic"],
+    "castTypes": [
+      "Basic"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Basic"
+    ],
     "hitResources": {
-      "energy": [3],
-      "concerto": [6],
-      "tune": [1.44],
-      "forte1": [25]
+      "energy": [
+        3
+      ],
+      "concerto": [
+        6
+      ],
+      "tune": [
+        1.44
+      ],
+      "forte1": [
+        25
+      ]
     },
     "cancelTimings": [
       {
@@ -286,7 +506,9 @@
         "hits": 1
       }
     ],
-    "hitMults": ["238.57%"],
+    "hitMults": [
+      "238.57%"
+    ],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -303,20 +525,35 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && !(@Self.Mayhem >= 100))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [2.35],
-      "concerto": [4.7],
-      "tune": [1.1292],
-      "forte1": [5]
+      "energy": [
+        2.35
+      ],
+      "concerto": [
+        4.7
+      ],
+      "tune": [
+        1.1292
+      ],
+      "forte1": [
+        5
+      ]
     },
     "cancelTimings": [
       {
         "time": 24
       }
     ],
-    "hitMults": ["187.08%"],
+    "hitMults": [
+      "187.08%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -333,20 +570,35 @@
     "name": "Cosmos: Heavy Attack",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)) && !(@Self.Mayhem >= 100))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Heavy"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Heavy"
+    ],
     "hitResources": {
-      "energy": [1.6],
-      "concerto": [3.21],
-      "tune": [0.7716],
-      "forte1": [9]
+      "energy": [
+        1.6
+      ],
+      "concerto": [
+        3.21
+      ],
+      "tune": [
+        0.7716
+      ],
+      "forte1": [
+        9
+      ]
     },
     "cancelTimings": [
       {
         "time": 17
       }
     ],
-    "hitMults": ["217.58%"],
+    "hitMults": [
+      "217.58%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -363,22 +615,63 @@
     "name": "Flaming Woolies",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 15
     },
     "hitResources": {
-      "energy": [1.91, 1.91, 1.91, 1.91, 1.91, 1.91, 1.91, 1.91],
-      "tune": [0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32],
-      "forte1": [4, 4, 4, 4, 4, 4, 4, 4]
+      "energy": [
+        1.91,
+        1.91,
+        1.91,
+        1.91,
+        1.91,
+        1.91,
+        1.91,
+        1.91
+      ],
+      "tune": [
+        0.32,
+        0.32,
+        0.32,
+        0.32,
+        0.32,
+        0.32,
+        0.32,
+        0.32
+      ],
+      "forte1": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
     },
     "cancelTimings": [
       {
         "time": 105
       }
     ],
-    "hitMults": ["76.61%", "76.61%", "76.61%", "76.61%", "76.61%", "76.61%", "76.61%", "76.61%"],
+    "hitMults": [
+      "76.61%",
+      "76.61%",
+      "76.61%",
+      "76.61%",
+      "76.61%",
+      "76.61%",
+      "76.61%",
+      "76.61%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -390,32 +683,54 @@
       "start": 30,
       "end": 105
     },
-    "hitFrames": [42, 52, 63, 72, 83, 95]
+    "hitFrames": [
+      42,
+      52,
+      63,
+      72,
+      83,
+      95
+    ]
   },
   "Encore_Energetic Welcome": {
     "name": "Energetic Welcome",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)) && @Self.PrevAction == @Encore(Flaming Woolies))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 5
     },
     "hitResources": {
-      "energy": [0.75],
-      "concerto": [1.51],
-      "tune": [0.9072],
-      "forte1": [30]
+      "energy": [
+        0.75
+      ],
+      "concerto": [
+        1.51
+      ],
+      "tune": [
+        0.9072
+      ],
+      "forte1": [
+        30
+      ]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": ["339.16%"],
+    "hitMults": [
+      "339.16%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority + 1",
+    "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
         "time": 47,
@@ -435,23 +750,53 @@
     "name": "Cosmos: Rampage",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Fusion", "Skill"],
+    "castTypes": [
+      "Skill"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Skill"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [1.64, 1.64, 1.64, 1.64],
-      "concerto": [2, 2, 2, 2],
-      "tune": [0.1542, 0.1542, 0.1542, 0.1542],
-      "forte1": [7, 7, 7, 7]
+      "energy": [
+        1.64,
+        1.64,
+        1.64,
+        1.64
+      ],
+      "concerto": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tune": [
+        0.1542,
+        0.1542,
+        0.1542,
+        0.1542
+      ],
+      "forte1": [
+        7,
+        7,
+        7,
+        7
+      ]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": ["63.32%", "63.32%", "63.32%", "63.32%"],
+    "hitMults": [
+      "63.32%",
+      "63.32%",
+      "63.32%",
+      "63.32%"
+    ],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -468,15 +813,24 @@
     "name": "Cloudy Frenzy",
     "category": "Forte Circuit",
     "triggerRule": "IF (!@Self.HasBuff(@Encore(Cosmos Rave)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Liberation"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Liberation"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": -100
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [4.032]
+      "energy": [
+        10
+      ],
+      "tune": [
+        4.032
+      ]
     },
     "cancelTimings": [
       {
@@ -484,11 +838,13 @@
         "hits": 1
       }
     ],
-    "hitMults": ["334.00%"],
+    "hitMults": [
+      "334.00%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.SkillPriority + 5",
     "comboWindow": 0,
     "actionDuration": 202,
     "swapTiming": "@Default.SwapTime",
@@ -501,25 +857,46 @@
     "name": "Cosmos Rupture",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Encore(Cosmos Rave)))",
-    "castTypes": ["Heavy"],
-    "dmgTypes": ["Fusion", "Liberation"],
+    "castTypes": [
+      "Heavy"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Liberation"
+    ],
     "castResources": {
       "concerto": 10,
       "forte1": -100
     },
     "hitResources": {
-      "tune": [0.2803, 0.2803, 0.2803, 0.2803, 0.2803, 0.2803, 2.9891]
+      "tune": [
+        0.2803,
+        0.2803,
+        0.2803,
+        0.2803,
+        0.2803,
+        0.2803,
+        2.9891
+      ]
     },
     "cancelTimings": [
       {
         "time": 203
       }
     ],
-    "hitMults": ["46.42%", "46.42%", "46.42%", "46.42%", "46.42%", "46.42%", "495.21%"],
+    "hitMults": [
+      "46.42%",
+      "46.42%",
+      "46.42%",
+      "46.42%",
+      "46.42%",
+      "46.42%",
+      "495.21%"
+    ],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
-    "priority": "@Default.HeavyPriority + 1",
+    "priority": "@Default.LibPriority + 1",
     "comboWindow": 0,
     "actionDuration": 239,
     "swapTiming": "@Default.SwapTime",
@@ -527,12 +904,20 @@
       "start": 42,
       "end": 203
     },
-    "hitFrames": [72, 102, 132, 162, 192]
+    "hitFrames": [
+      72,
+      102,
+      132,
+      162,
+      192
+    ]
   },
   "Encore_Cosmos Rave": {
     "name": "Cosmos Rave",
     "category": "Resonance Liberation",
-    "castTypes": ["Liberation"],
+    "castTypes": [
+      "Liberation"
+    ],
     "castResources": {
       "energy": -125,
       "concerto": 20
@@ -599,22 +984,35 @@
     "isSwapInDefault": true,
     "outroBuffStart": 60,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": ["Intro"],
-    "dmgTypes": ["Fusion", "Intro"],
+    "castTypes": [
+      "Intro"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Intro"
+    ],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [10],
-      "tune": [1.5132],
-      "forte1": [40]
+      "energy": [
+        10
+      ],
+      "tune": [
+        1.5132
+      ],
+      "forte1": [
+        40
+      ]
     },
     "cancelTimings": [
       {
         "time": 60
       }
     ],
-    "hitMults": ["198.81%"],
+    "hitMults": [
+      "198.81%"
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 24,
     "actionDuration": 80,
@@ -629,12 +1027,22 @@
     "name": "Outro: Thermal Field",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": ["Outro"],
-    "dmgTypes": ["Fusion", "Outro"],
+    "castTypes": [
+      "Outro"
+    ],
+    "dmgTypes": [
+      "Fusion",
+      "Outro"
+    ],
     "castResources": {
       "concerto": -100
     },
-    "hitMults": ["176.76%", "176.76%", "176.76%", "176.76%"],
+    "hitMults": [
+      "176.76%",
+      "176.76%",
+      "176.76%",
+      "176.76%"
+    ],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -687,7 +1095,10 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "40%",
-        "applyTo": ["@Encore(Cloudy Frenzy)", "@Encore(Cosmos Rupture)"]
+        "applyTo": [
+          "@Encore(Cloudy Frenzy)",
+          "@Encore(Cosmos Rupture)"
+        ]
       }
     ]
   },

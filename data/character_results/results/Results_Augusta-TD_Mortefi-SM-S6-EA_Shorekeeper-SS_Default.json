@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "8c80dec5ca0aec06",
+  "hash": "a8f1d4b4c7893065",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 67442.7143821742,
-      "firstLoopDps": 68323.94422310757,
-      "avgLoopDps": 68509.1744340879,
-      "twoMinDps": 63837.89166666667
+      "openerDps": 68536.26774847871,
+      "firstLoopDps": 68993.12,
+      "avgLoopDps": 68993.12,
+      "twoMinDps": 64626.225
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1374032
+            "dmg": 1393170
           },
           {
             "label": "Mortefi",
-            "dmg": 215432
+            "dmg": 221002
           },
           {
             "label": "Shorekeeper",
@@ -538,7 +538,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 34633
+              "dmg": 53771
             },
             {
               "castType": "Heavy",
@@ -560,7 +560,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 141188
+              "dmg": 146758
             },
             {
               "castType": "Basic",
@@ -577,39 +577,39 @@
               "dmg": 6428
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Mortefi": 5.383333333333334,
-          "Augusta": 13.966666666666667
+          "Shorekeeper": 5.183333333333334,
+          "Mortefi": 5.233333333333333,
+          "Augusta": 14.233333333333333
         },
-        "duration": 24.683333333333334
+        "duration": 24.65
       },
       "firstLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1398538
+            "dmg": 1403066
           },
           {
             "label": "Mortefi",
-            "dmg": 216284
+            "dmg": 221854
           },
           {
             "label": "Shorekeeper",
-            "dmg": 37421
+            "dmg": 37220
           },
           {
             "label": "TuneBreak",
@@ -619,12 +619,12 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Echo",
-              "dmg": 50440
-            },
-            {
               "castType": "Intro",
               "dmg": 17002
+            },
+            {
+              "castType": "Echo",
+              "dmg": 54968
             },
             {
               "castType": "Heavy",
@@ -646,7 +646,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 141188
+              "dmg": 146758
             },
             {
               "castType": "Basic",
@@ -664,11 +664,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 6102
+              "dmg": 6051
             },
             {
               "castType": "Skill",
-              "dmg": 1655
+              "dmg": 1505
             },
             {
               "castType": "Heavy",
@@ -681,25 +681,25 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.75,
-          "Mortefi": 5.383333333333334,
-          "Augusta": 13.966666666666667
+          "Shorekeeper": 5.533333333333333,
+          "Mortefi": 5.233333333333333,
+          "Augusta": 14.233333333333333
         },
-        "duration": 25.1
+        "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1398620
+            "dmg": 1403066
           },
           {
             "label": "Mortefi",
-            "dmg": 216284
+            "dmg": 221854
           },
           {
             "label": "Shorekeeper",
-            "dmg": 37421
+            "dmg": 37220
           },
           {
             "label": "TuneBreak",
@@ -709,12 +709,12 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Echo",
-              "dmg": 50522
-            },
-            {
               "castType": "Intro",
               "dmg": 17002
+            },
+            {
+              "castType": "Echo",
+              "dmg": 54968
             },
             {
               "castType": "Heavy",
@@ -736,7 +736,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 141188
+              "dmg": 146758
             },
             {
               "castType": "Basic",
@@ -754,11 +754,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 6102
+              "dmg": 6051
             },
             {
               "castType": "Skill",
-              "dmg": 1655
+              "dmg": 1505
             },
             {
               "castType": "Heavy",
@@ -771,25 +771,25 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.683333333333334,
-          "Mortefi": 5.383333333333333,
-          "Augusta": 13.966666666666667
+          "Shorekeeper": 5.533333333333334,
+          "Mortefi": 5.233333333333333,
+          "Augusta": 14.233333333333334
         },
-        "duration": 25.03333333333333
+        "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 6205090
+            "dmg": 6272837
           },
           {
             "label": "Mortefi",
-            "dmg": 1042462
+            "dmg": 1070119
           },
           {
             "label": "Shorekeeper",
-            "dmg": 162243
+            "dmg": 161439
           },
           {
             "label": "TuneBreak",
@@ -804,7 +804,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 236762
+              "dmg": 254505
             },
             {
               "castType": "Heavy",
@@ -812,7 +812,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 518710
+              "dmg": 568714
             }
           ],
           "Mortefi": [
@@ -826,7 +826,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 667834
+              "dmg": 695491
             },
             {
               "castType": "Basic",
@@ -840,7 +840,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 30836
+              "dmg": 30632
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20996
             },
             {
               "castType": "Heavy",
@@ -848,11 +852,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 7775
-            },
-            {
-              "castType": "Echo",
-              "dmg": 20996
+              "dmg": 7175
             },
             {
               "castType": "Liberation",
@@ -861,9 +861,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 28.033333333333335,
-          "Mortefi": 26.916666666666668,
-          "Augusta": 65.05
+          "Shorekeeper": 27.316666666666666,
+          "Mortefi": 26.166666666666668,
+          "Augusta": 66.51666666666667
         },
         "duration": 120
       }
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.851,
-      "peak": 1.736,
-      "reactionLoss": 0.004
+      "stars": 1.991,
+      "peak": 1.922,
+      "reactionLoss": 0.007
     }
   }
 }

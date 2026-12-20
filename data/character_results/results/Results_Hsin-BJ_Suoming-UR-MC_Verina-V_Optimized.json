@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "966c58a5d74f0b71",
+  "hash": "ff1936a982245bd0",
   "build": "default",
   "rotationType": "optimized",
   "author": "アント・クラッシャー",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 100227.33475479744,
-      "firstLoopDps": 98082.16110019646,
-      "avgLoopDps": 99248.86679920477,
-      "twoMinDps": 93445.8
+      "openerDps": 100381.55136268343,
+      "firstLoopDps": 101861.39917695473,
+      "avgLoopDps": 100526.56796769852,
+      "twoMinDps": 94077.825
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1821150
+            "dmg": 1864650
           },
           {
             "label": "Suoming",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 18907
+            "dmg": 19176
           },
           {
             "label": "TuneBreak",
@@ -534,19 +534,19 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 1604292
+              "dmg": 1648523
             },
             {
               "castType": "Basic",
               "dmg": 147685
             },
             {
-              "castType": "Liberation",
-              "dmg": 15955
-            },
-            {
               "castType": "Outro",
               "dmg": 8794
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 15224
             },
             {
               "castType": "Echo",
@@ -570,7 +570,7 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 5391
+              "dmg": 5618
             },
             {
               "castType": "Skill",
@@ -578,7 +578,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 6510
+              "dmg": 6552
             },
             {
               "castType": "Echo",
@@ -587,17 +587,17 @@
           ]
         },
         "fieldTime": {
-          "Hsin": 11.2,
-          "Verina": 3.5833333333333335,
-          "Suoming": 8.666666666666666
+          "Hsin": 12.05,
+          "Verina": 3.283333333333333,
+          "Suoming": 8.516666666666667
         },
-        "duration": 23.45
+        "duration": 23.85
       },
       "firstLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1879021
+            "dmg": 1857950
           },
           {
             "label": "Suoming",
@@ -605,7 +605,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 20954
+            "dmg": 21066
           },
           {
             "label": "TuneBreak",
@@ -616,7 +616,7 @@
           "Hsin": [
             {
               "castType": "Liberation",
-              "dmg": 28149
+              "dmg": 28899
             },
             {
               "castType": "Outro",
@@ -624,11 +624,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 1638726
+              "dmg": 1617139
             },
             {
               "castType": "Basic",
-              "dmg": 150722
+              "dmg": 150488
             },
             {
               "castType": "Echo",
@@ -656,11 +656,11 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 6437
+              "dmg": 6489
             },
             {
               "castType": "Skill",
-              "dmg": 3580
+              "dmg": 3640
             },
             {
               "castType": "Liberation",
@@ -673,17 +673,17 @@
           ]
         },
         "fieldTime": {
-          "Suoming": 10.333333333333334,
-          "Verina": 3.6666666666666665,
-          "Hsin": 11.45
+          "Suoming": 9.866666666666667,
+          "Verina": 3.283333333333333,
+          "Hsin": 11.15
         },
-        "duration": 25.45
+        "duration": 24.3
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 1878899
+            "dmg": 1872392
           },
           {
             "label": "Suoming",
@@ -691,7 +691,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 20994
+            "dmg": 21100
           },
           {
             "label": "TuneBreak",
@@ -702,7 +702,7 @@
           "Hsin": [
             {
               "castType": "Liberation",
-              "dmg": 28027
+              "dmg": 28949.666666666668
             },
             {
               "castType": "Outro",
@@ -710,11 +710,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 1638726
+              "dmg": 1631530.3333333333
             },
             {
               "castType": "Basic",
-              "dmg": 150722
+              "dmg": 150488
             },
             {
               "castType": "Echo",
@@ -742,15 +742,15 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 6437
+              "dmg": 6489
             },
             {
               "castType": "Skill",
-              "dmg": 3620
+              "dmg": 3520
             },
             {
               "castType": "Liberation",
-              "dmg": 7017
+              "dmg": 7171
             },
             {
               "castType": "Echo",
@@ -759,17 +759,17 @@
           ]
         },
         "fieldTime": {
-          "Suoming": 10.088888888888889,
-          "Verina": 3.611111111111111,
-          "Hsin": 11.450000000000001
+          "Suoming": 9.866666666666667,
+          "Verina": 3.75,
+          "Hsin": 11.15
         },
-        "duration": 25.150000000000002
+        "duration": 24.766666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 8294939
+            "dmg": 8370092
           },
           {
             "label": "Suoming",
@@ -777,7 +777,7 @@
           },
           {
             "label": "Verina",
-            "dmg": 102903
+            "dmg": 103593
           },
           {
             "label": "TuneBreak",
@@ -788,19 +788,19 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 7251946
+              "dmg": 7318457
             },
             {
               "castType": "Basic",
-              "dmg": 667885
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 120618
+              "dmg": 671635
             },
             {
               "castType": "Outro",
               "dmg": 76794
+            },
+            {
+              "castType": "Liberation",
+              "dmg": 125510
             },
             {
               "castType": "Echo",
@@ -828,15 +828,15 @@
           "Verina": [
             {
               "castType": "Basic",
-              "dmg": 31139
+              "dmg": 31574
             },
             {
               "castType": "Skill",
-              "dmg": 17586
+              "dmg": 17106
             },
             {
               "castType": "Liberation",
-              "dmg": 34578
+              "dmg": 35313
             },
             {
               "castType": "Echo",
@@ -845,9 +845,9 @@
           ]
         },
         "fieldTime": {
-          "Hsin": 53.1,
-          "Verina": 18,
-          "Suoming": 48.9
+          "Hsin": 53.5,
+          "Verina": 18.516666666666666,
+          "Suoming": 47.983333333333334
         },
         "duration": 120
       }
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.752,
-      "peak": 1.685,
-      "reactionLoss": 0.026
+      "stars": 1.713,
+      "peak": 1.673,
+      "reactionLoss": 0.017
     }
   }
 }

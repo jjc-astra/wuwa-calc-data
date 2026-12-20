@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "d57a9b2cbe8b5ffa",
+  "hash": "8024ddd496e45173",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -187,6 +187,10 @@
           "mainStat": "CR DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -201,10 +205,6 @@
             {
               "name": "Basic DMG",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
@@ -212,6 +212,10 @@
           "mainStat": "Spectro DMG",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR Rate",
               "value": 7.5
             },
@@ -226,16 +230,16 @@
             {
               "name": "Basic DMG",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
         {
-          "mainStat": "ER %",
+          "mainStat": "ATK %",
           "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
             {
               "name": "CR Rate",
               "value": 7.5
@@ -247,10 +251,6 @@
             {
               "name": "HP %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -312,13 +312,13 @@
       "echoStats": {
         "flatHP": 4560,
         "percentHP": 8.6,
-        "flatAtk": 430,
-        "percentAtk": 53.2,
+        "flatAtk": 350,
+        "percentAtk": 83.2,
         "flatDef": 0,
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 32,
+        "energyRegen": 27.599999999999998,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 17.2,
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 56212.22294232016,
-      "firstLoopDps": 52560.03913894325,
-      "avgLoopDps": 59529.91419141914,
-      "twoMinDps": 58202.225
+      "openerDps": 58559.51066499373,
+      "firstLoopDps": 64082.0731707317,
+      "avgLoopDps": 64717.593582887705,
+      "twoMinDps": 60135.65
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 928548
+            "dmg": 1017129
           },
           {
             "label": "Lynae",
-            "dmg": 356371
+            "dmg": 377930
           },
           {
             "label": "Mornye",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 554524
+              "dmg": 643105
             },
             {
               "castType": "Basic",
@@ -552,27 +552,27 @@
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 11739
+              "dmg": 12766
             },
             {
               "castType": "Liberation",
-              "dmg": 46270
+              "dmg": 50340
             },
             {
               "castType": "Skill",
-              "dmg": 14737
+              "dmg": 16033
             },
             {
               "castType": "Basic",
-              "dmg": 150397
+              "dmg": 163631
             },
             {
               "castType": "Outro",
-              "dmg": 5859
+              "dmg": 6305
             },
             {
               "castType": "Echo",
-              "dmg": 16838
+              "dmg": 18324
             },
             {
               "castType": "TuneRupture",
@@ -607,25 +607,29 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 7.116666666666666,
-          "Lynae": 6.533333333333333,
-          "Galbrena": 12.066666666666666
+          "Mornye": 6.966666666666667,
+          "Lynae": 6.583333333333333,
+          "Galbrena": 13.016666666666667
         },
-        "duration": 25.716666666666665
+        "duration": 26.566666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 998609
+            "dmg": 986951
           },
           {
             "label": "Lynae",
-            "dmg": 253963
+            "dmg": 390097
           },
           {
             "label": "Mornye",
-            "dmg": 90337
+            "dmg": 107863
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 91508
           }
         ],
         "units": {
@@ -633,10 +637,6 @@
             {
               "castType": "Outro",
               "dmg": 76884
-            },
-            {
-              "castType": "Echo",
-              "dmg": 593625
             },
             {
               "castType": "Intro",
@@ -647,6 +647,10 @@
               "dmg": 318752
             },
             {
+              "castType": "Echo",
+              "dmg": 581967
+            },
+            {
               "castType": "Basic",
               "dmg": 1556
             }
@@ -654,27 +658,31 @@
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 13400
+              "dmg": 14580
             },
             {
               "castType": "Liberation",
-              "dmg": 52150
+              "dmg": 56740
             },
             {
               "castType": "Skill",
-              "dmg": 16608
+              "dmg": 18072
             },
             {
               "castType": "Basic",
-              "dmg": 152157
+              "dmg": 168584
             },
             {
               "castType": "Outro",
-              "dmg": 5258
+              "dmg": 5930
             },
             {
               "castType": "Echo",
-              "dmg": 14390
+              "dmg": 15660
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 110531
             }
           ],
           "Mornye": [
@@ -701,44 +709,44 @@
             {
               "castType": "Echo",
               "dmg": 4814
+            },
+            {
+              "castType": "TuneRupture",
+              "dmg": 17526
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.85,
+          "Mornye": 5.033333333333333,
+          "Lynae": 7.05,
           "Galbrena": 12.516666666666667
         },
-        "duration": 25.55
+        "duration": 24.6
       },
       "avgLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 983876.3333333334
+            "dmg": 994959
           },
           {
             "label": "Lynae",
-            "dmg": 343653
+            "dmg": 405754.6666666667
           },
           {
             "label": "Mornye",
-            "dmg": 114595.66666666667
+            "dmg": 121403.66666666667
           },
           {
             "label": "TuneBreak",
-            "dmg": 61005.333333333336
+            "dmg": 91508
           }
         ],
         "units": {
           "Galbrena": [
             {
               "castType": "Outro",
-              "dmg": 76884
-            },
-            {
-              "castType": "Echo",
-              "dmg": 578892.3333333334
+              "dmg": 84892
             },
             {
               "castType": "Intro",
@@ -749,6 +757,10 @@
               "dmg": 318752
             },
             {
+              "castType": "Echo",
+              "dmg": 581967
+            },
+            {
               "castType": "Basic",
               "dmg": 1556
             }
@@ -756,45 +768,45 @@
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 15073.333333333334
+              "dmg": 16400
             },
             {
               "castType": "Liberation",
-              "dmg": 58676.666666666664
+              "dmg": 63840
             },
             {
               "castType": "Skill",
-              "dmg": 18688
+              "dmg": 20332.666666666668
             },
             {
               "castType": "Basic",
-              "dmg": 157815.66666666666
+              "dmg": 173096
             },
             {
               "castType": "Outro",
-              "dmg": 5322
+              "dmg": 5895
             },
             {
               "castType": "Echo",
-              "dmg": 14390
+              "dmg": 15660
             },
             {
               "castType": "TuneRupture",
-              "dmg": 73687.33333333333
+              "dmg": 110531
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 2781
+              "dmg": 3197.6666666666665
             },
             {
               "castType": "Liberation",
-              "dmg": 84101.66666666667
+              "dmg": 84429.66666666667
             },
             {
               "castType": "Basic",
-              "dmg": 3910
+              "dmg": 4131.333333333333
             },
             {
               "castType": "Skill",
@@ -810,30 +822,30 @@
             },
             {
               "castType": "TuneRupture",
-              "dmg": 11684
+              "dmg": 17526
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 5.183333333333334,
-          "Lynae": 7.55,
+          "Mornye": 5.266666666666667,
+          "Lynae": 7.1499999999999995,
           "Galbrena": 12.516666666666666
         },
-        "duration": 25.25
+        "duration": 24.933333333333334
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 4299932
+            "dmg": 4408029
           },
           {
             "label": "Lynae",
-            "dmg": 1778627
+            "dmg": 1898194
           },
           {
             "label": "Mornye",
-            "dmg": 543421
+            "dmg": 547768
           },
           {
             "label": "TuneBreak",
@@ -848,11 +860,11 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1420542
+              "dmg": 1430741
             },
             {
               "castType": "Echo",
-              "dmg": 2526109
+              "dmg": 2587971
             },
             {
               "castType": "Basic",
@@ -860,33 +872,33 @@
             },
             {
               "castType": "Outro",
-              "dmg": 307536
+              "dmg": 343572
             }
           ],
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 72869
+              "dmg": 79276
             },
             {
               "castType": "Liberation",
-              "dmg": 284240
+              "dmg": 309250
             },
             {
               "castType": "Skill",
-              "dmg": 90529
+              "dmg": 98494
             },
             {
               "castType": "Basic",
-              "dmg": 787288
+              "dmg": 858271
             },
             {
               "castType": "Outro",
-              "dmg": 27179
+              "dmg": 29815
             },
             {
               "castType": "Echo",
-              "dmg": 74398
+              "dmg": 80964
             },
             {
               "castType": "TuneRupture",
@@ -896,7 +908,7 @@
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 19743
+              "dmg": 20739
             },
             {
               "castType": "Heavy",
@@ -904,7 +916,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 384589
+              "dmg": 386065
             },
             {
               "castType": "Skill",
@@ -920,14 +932,14 @@
             },
             {
               "castType": "Intro",
-              "dmg": 11124
+              "dmg": 12999
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 27.85,
-          "Lynae": 36.583333333333336,
-          "Galbrena": 55.56666666666667
+          "Mornye": 28,
+          "Lynae": 35.38333333333333,
+          "Galbrena": 56.61666666666667
         },
         "duration": 120
       }
@@ -937,9 +949,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.073,
-      "peak": 1.726,
-      "reactionLoss": 0.023
+      "stars": 2.007,
+      "peak": 1.714,
+      "reactionLoss": 0.027
     }
   }
 }

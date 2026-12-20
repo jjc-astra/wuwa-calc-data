@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 56608.67289719626,
-      "firstLoopDps": 62726.730769230766,
-      "avgLoopDps": 62646,
-      "twoMinDps": 58276.475
+      "openerDps": 56475.716945996275,
+      "firstLoopDps": 62491.60919540229,
+      "avgLoopDps": 62493.06513409962,
+      "twoMinDps": 57848.825
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Iuno",
-            "dmg": 1154869
+            "dmg": 1154497
           },
           {
             "label": "Ciaccona",
@@ -527,7 +527,7 @@
           },
           {
             "label": "System",
-            "dmg": 38151
+            "dmg": 40614
           },
           {
             "label": "TuneBreak",
@@ -541,16 +541,16 @@
               "dmg": 15681
             },
             {
-              "castType": "Skill",
-              "dmg": 43571
-            },
-            {
               "castType": "Echo",
               "dmg": 30742
             },
             {
+              "castType": "Skill",
+              "dmg": 43571
+            },
+            {
               "castType": "Liberation",
-              "dmg": 1064875
+              "dmg": 1064503
             }
           ],
           "Ciaccona": [
@@ -585,35 +585,35 @@
               "dmg": 6392
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Ciaccona": 6.316666666666666,
-          "Iuno": 15.1
+          "Shorekeeper": 5.183333333333334,
+          "Ciaccona": 6.266666666666667,
+          "Iuno": 15.4
         },
-        "duration": 26.75
+        "duration": 26.85
       },
       "firstLoop": {
         "team": [
           {
             "label": "Iuno",
-            "dmg": 1216249
+            "dmg": 1215877
           },
           {
             "label": "Ciaccona",
-            "dmg": 253211
+            "dmg": 253719
           },
           {
             "label": "Shorekeeper",
@@ -636,25 +636,25 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1113512
+              "dmg": 1113140
             },
             {
               "castType": "Intro",
               "dmg": 16150
             },
             {
-              "castType": "Skill",
-              "dmg": 46153
-            },
-            {
               "castType": "Echo",
               "dmg": 32566
+            },
+            {
+              "castType": "Skill",
+              "dmg": 46153
             }
           ],
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 94843
+              "dmg": 95351
             },
             {
               "castType": "Intro",
@@ -683,6 +683,10 @@
               "dmg": 21585
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Basic",
               "dmg": 5161
             },
@@ -691,31 +695,27 @@
               "dmg": 1330
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 1155
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Ciaccona": 6.316666666666666,
-          "Iuno": 15.1
+          "Shorekeeper": 4.433333333333334,
+          "Ciaccona": 6.266666666666667,
+          "Iuno": 15.4
         },
-        "duration": 26
+        "duration": 26.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Iuno",
-            "dmg": 1216249
+            "dmg": 1215877
           },
           {
             "label": "Ciaccona",
-            "dmg": 253534.33333333334
+            "dmg": 253757
           },
           {
             "label": "Shorekeeper",
@@ -723,7 +723,7 @@
           },
           {
             "label": "System",
-            "dmg": 62980.666666666664
+            "dmg": 65403
           },
           {
             "label": "TuneBreak",
@@ -738,25 +738,25 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1113512
+              "dmg": 1113140
             },
             {
               "castType": "Intro",
               "dmg": 16150
             },
             {
-              "castType": "Skill",
-              "dmg": 46153
-            },
-            {
               "castType": "Echo",
               "dmg": 32566
+            },
+            {
+              "castType": "Skill",
+              "dmg": 46153
             }
           ],
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 95166.33333333333
+              "dmg": 95389
             },
             {
               "castType": "Intro",
@@ -785,6 +785,10 @@
               "dmg": 21585
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Basic",
               "dmg": 5161
             },
@@ -793,31 +797,27 @@
               "dmg": 1330
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 1155
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Ciaccona": 6.316666666666666,
-          "Iuno": 15.1
+          "Shorekeeper": 4.433333333333334,
+          "Ciaccona": 6.266666666666667,
+          "Iuno": 15.4
         },
-        "duration": 26
+        "duration": 26.099999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Iuno",
-            "dmg": 5013198
+            "dmg": 4959177
           },
           {
             "label": "Ciaccona",
-            "dmg": 1257212
+            "dmg": 1257452
           },
           {
             "label": "Shorekeeper",
@@ -825,7 +825,7 @@
           },
           {
             "label": "System",
-            "dmg": 263428
+            "dmg": 265891
           },
           {
             "label": "TuneBreak",
@@ -839,16 +839,16 @@
               "dmg": 80281
             },
             {
-              "castType": "Skill",
-              "dmg": 228183
-            },
-            {
               "castType": "Echo",
               "dmg": 161006
             },
             {
+              "castType": "Skill",
+              "dmg": 228183
+            },
+            {
               "castType": "Liberation",
-              "dmg": 4512256
+              "dmg": 4458235
             },
             {
               "castType": "Outro",
@@ -878,13 +878,17 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 470260
+              "dmg": 470500
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
               "dmg": 27036
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Heavy",
@@ -895,19 +899,15 @@
               "dmg": 6475
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 23.666666666666668,
-          "Ciaccona": 31.583333333333332,
-          "Iuno": 64.75
+          "Shorekeeper": 22.916666666666668,
+          "Ciaccona": 31.333333333333332,
+          "Iuno": 65.75
         },
         "duration": 120
       }
@@ -919,9 +919,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.196,
-      "peak": 1.764,
-      "reactionLoss": 0.028
+      "stars": 2.259,
+      "peak": 1.952,
+      "reactionLoss": 0.024
     }
   }
 }

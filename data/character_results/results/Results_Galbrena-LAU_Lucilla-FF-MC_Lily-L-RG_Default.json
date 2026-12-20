@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 62602.82804074296,
-      "firstLoopDps": 67419.92818671453,
-      "avgLoopDps": 67197.06618962434,
-      "twoMinDps": 63036.225
+      "openerDps": 63285.354330708666,
+      "firstLoopDps": 68154.08348457351,
+      "avgLoopDps": 67926.14828209765,
+      "twoMinDps": 63395.03333333333
     },
     "contribution": {
       "opener": {
@@ -577,25 +577,25 @@
               "dmg": 1922
             },
             {
+              "castType": "Echo",
+              "dmg": 1981
+            },
+            {
               "castType": "Skill",
               "dmg": 1110
             },
             {
               "castType": "Heavy",
               "dmg": 34931
-            },
-            {
-              "castType": "Echo",
-              "dmg": 1981
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.15,
-          "Lucilla": 7.4,
-          "Galbrena": 14.266666666666667
+          "Lucilla": 7.25,
+          "Galbrena": 14.116666666666667
         },
-        "duration": 27.816666666666666
+        "duration": 27.516666666666666
       },
       "firstLoop": {
         "team": [
@@ -667,6 +667,10 @@
               "dmg": 34776
             },
             {
+              "castType": "Echo",
+              "dmg": 4119
+            },
+            {
               "castType": "Basic",
               "dmg": 1023
             },
@@ -677,19 +681,15 @@
             {
               "castType": "Heavy",
               "dmg": 43253
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4119
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.183333333333334,
-          "Lucilla": 7.4,
-          "Galbrena": 14.266666666666667
+          "Lucilla": 7.25,
+          "Galbrena": 14.116666666666667
         },
-        "duration": 27.85
+        "duration": 27.55
       },
       "avgLoop": {
         "team": [
@@ -761,6 +761,10 @@
               "dmg": 34776
             },
             {
+              "castType": "Echo",
+              "dmg": 4119
+            },
+            {
               "castType": "Basic",
               "dmg": 1023
             },
@@ -771,19 +775,15 @@
             {
               "castType": "Heavy",
               "dmg": 43766
-            },
-            {
-              "castType": "Echo",
-              "dmg": 4119
             }
           ]
         },
         "fieldTime": {
           "Lily": 6.283333333333334,
-          "Lucilla": 7.3999999999999995,
-          "Galbrena": 14.266666666666666
+          "Lucilla": 7.25,
+          "Galbrena": 14.116666666666667
         },
-        "duration": 27.95
+        "duration": 27.650000000000002
       },
       "twoMin": {
         "team": [
@@ -793,7 +793,7 @@
           },
           {
             "label": "Lucilla",
-            "dmg": 1100424
+            "dmg": 1143481
           },
           {
             "label": "Lily",
@@ -838,21 +838,25 @@
             },
             {
               "castType": "Skill",
-              "dmg": 138517
+              "dmg": 159315
             },
             {
               "castType": "Echo",
-              "dmg": 788321
+              "dmg": 802533
             },
             {
               "castType": "Basic",
-              "dmg": 151784
+              "dmg": 159831
             }
           ],
           "Lily": [
             {
               "castType": "Basic",
               "dmg": 6014
+            },
+            {
+              "castType": "Echo",
+              "dmg": 18457
             },
             {
               "castType": "Skill",
@@ -863,10 +867,6 @@
               "dmg": 209995
             },
             {
-              "castType": "Echo",
-              "dmg": 18457
-            },
-            {
               "castType": "Intro",
               "dmg": 139104
             }
@@ -874,8 +874,8 @@
         },
         "fieldTime": {
           "Lily": 31.283333333333335,
-          "Lucilla": 31.65,
-          "Galbrena": 57.06666666666667
+          "Lucilla": 32.25,
+          "Galbrena": 56.46666666666667
         },
         "duration": 120
       }
@@ -888,9 +888,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.981,
-      "peak": 1.91,
-      "reactionLoss": 0.006
+      "stars": 1.975,
+      "peak": 1.913,
+      "reactionLoss": 0.009
     }
   }
 }

@@ -502,10 +502,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 21260.830007980847,
-      "firstLoopDps": 23666.859903381643,
-      "avgLoopDps": 23468.167028199565,
-      "twoMinDps": 20149.95
+      "openerDps": 21570.704453441296,
+      "firstLoopDps": 21423.280182232345,
+      "avgLoopDps": 20116.35828220859,
+      "twoMinDps": 19443.883333333335
     },
     "contribution": {
       "opener": {
@@ -558,27 +558,27 @@
           ]
         },
         "fieldTime": {
-          "Sanhua": 3.6,
-          "Lumi": 17.283333333333335
+          "Sanhua": 3.45,
+          "Lumi": 17.133333333333333
         },
-        "duration": 20.883333333333333
+        "duration": 20.583333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 405239
+            "dmg": 385235
           },
           {
             "label": "Sanhua",
-            "dmg": 84665
+            "dmg": 85006
           }
         ],
         "units": {
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 327051
+              "dmg": 307011
             },
             {
               "castType": "Echo",
@@ -586,7 +586,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 7352
+              "dmg": 7388
             },
             {
               "castType": "Liberation",
@@ -596,7 +596,7 @@
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 3996
+              "dmg": 4337
             },
             {
               "castType": "Skill",
@@ -617,27 +617,27 @@
           ]
         },
         "fieldTime": {
-          "Sanhua": 3.6666666666666665,
-          "Lumi": 17.033333333333335
+          "Sanhua": 4.55,
+          "Lumi": 17.4
         },
-        "duration": 20.7
+        "duration": 21.95
       },
       "avgLoop": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 395649
+            "dmg": 370207
           },
           {
             "label": "Sanhua",
-            "dmg": 85187.66666666667
+            "dmg": 85205
           }
         ],
         "units": {
           "Lumi": [
             {
               "castType": "Basic",
-              "dmg": 327329.6666666667
+              "dmg": 301821
             },
             {
               "castType": "Echo",
@@ -645,7 +645,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 7470.666666666667
+              "dmg": 7537.333333333333
             },
             {
               "castType": "Liberation",
@@ -655,7 +655,7 @@
           "Sanhua": [
             {
               "castType": "Intro",
-              "dmg": 4223.333333333333
+              "dmg": 4178.333333333333
             },
             {
               "castType": "Skill",
@@ -663,33 +663,33 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 26226
+              "dmg": 27682
             },
             {
               "castType": "Heavy",
-              "dmg": 32798
+              "dmg": 31699.666666666668
             },
             {
               "castType": "Echo",
-              "dmg": 5613.333333333333
+              "dmg": 5318
             }
           ]
         },
         "fieldTime": {
-          "Sanhua": 3.4555555555555557,
-          "Lumi": 17.033333333333335
+          "Sanhua": 4.894444444444445,
+          "Lumi": 17.744444444444444
         },
-        "duration": 20.48888888888889
+        "duration": 22.63888888888889
       },
       "twoMin": {
         "team": [
           {
             "label": "Lumi",
-            "dmg": 1943213
+            "dmg": 1859450
           },
           {
             "label": "Sanhua",
-            "dmg": 412093
+            "dmg": 411128
           },
           {
             "label": "TuneBreak",
@@ -700,11 +700,11 @@
           "Lumi": [
             {
               "castType": "Intro",
-              "dmg": 35858
+              "dmg": 36140
             },
             {
               "castType": "Basic",
-              "dmg": 1616504
+              "dmg": 1532459
             },
             {
               "castType": "Liberation",
@@ -726,25 +726,25 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 128958
+              "dmg": 135510
             },
             {
               "castType": "Heavy",
-              "dmg": 158974
+              "dmg": 153159
             },
             {
               "castType": "Echo",
-              "dmg": 27919
+              "dmg": 26590
             },
             {
               "castType": "Intro",
-              "dmg": 17007
+              "dmg": 16634
             }
           ]
         },
         "fieldTime": {
-          "Sanhua": 17.316666666666666,
-          "Lumi": 85.46666666666667
+          "Sanhua": 23.2,
+          "Lumi": 88.33333333333333
         },
         "duration": 120
       }
@@ -754,8 +754,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.67,
-      "peak": 1.611,
+      "stars": 1.524,
+      "peak": 1.473,
       "reactionLoss": 0.001
     }
   }

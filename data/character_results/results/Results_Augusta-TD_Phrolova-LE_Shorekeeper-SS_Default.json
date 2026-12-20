@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 57756.64038811401,
-      "firstLoopDps": 63945.027726432534,
-      "avgLoopDps": 65265.360443622914,
-      "twoMinDps": 60101.2
+      "openerDps": 58798.18518518518,
+      "firstLoopDps": 65354.20654911839,
+      "avgLoopDps": 66743.86649874055,
+      "twoMinDps": 61018.041666666664
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 927812
+            "dmg": 927886
           },
           {
             "label": "Phrolova",
-            "dmg": 584341
+            "dmg": 584473
           },
           {
             "label": "Shorekeeper",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 88925
+              "dmg": 88999
             }
           ],
           "Phrolova": [
@@ -564,7 +564,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 266616
+              "dmg": 266748
             }
           ],
           "Shorekeeper": [
@@ -573,25 +573,25 @@
               "dmg": 6373
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
+          "Shorekeeper": 5.183333333333334,
           "Phrolova": 9.4,
-          "Augusta": 12.75
+          "Augusta": 12.416666666666666
         },
-        "duration": 27.483333333333334
+        "duration": 27
       },
       "firstLoop": {
         "team": [
@@ -605,7 +605,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 36898
+            "dmg": 36893
           },
           {
             "label": "TuneBreak",
@@ -652,7 +652,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5729
+              "dmg": 5724
             },
             {
               "castType": "Skill",
@@ -669,11 +669,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.683333333333334,
+          "Shorekeeper": 4.433333333333334,
           "Phrolova": 9.616666666666667,
-          "Augusta": 12.75
+          "Augusta": 12.416666666666666
         },
-        "duration": 27.05
+        "duration": 26.466666666666665
       },
       "avgLoop": {
         "team": [
@@ -683,11 +683,11 @@
           },
           {
             "label": "Phrolova",
-            "dmg": 717675
+            "dmg": 718739.6666666666
           },
           {
             "label": "Shorekeeper",
-            "dmg": 36898
+            "dmg": 36893
           },
           {
             "label": "TuneBreak",
@@ -716,7 +716,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 295180
+              "dmg": 296244.6666666667
             },
             {
               "castType": "Skill",
@@ -734,7 +734,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5729
+              "dmg": 5724
             },
             {
               "castType": "Skill",
@@ -751,25 +751,25 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.683333333333334,
+          "Shorekeeper": 4.433333333333334,
           "Phrolova": 9.616666666666667,
-          "Augusta": 12.75
+          "Augusta": 12.416666666666666
         },
-        "duration": 27.05
+        "duration": 26.46666666666667
       },
       "twoMin": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 3784713
+            "dmg": 3784787
           },
           {
             "label": "Phrolova",
-            "dmg": 3016583
+            "dmg": 3126550
           },
           {
             "label": "Shorekeeper",
-            "dmg": 160096
+            "dmg": 160076
           },
           {
             "label": "TuneBreak",
@@ -792,7 +792,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 360956
+              "dmg": 361030
             }
           ],
           "Phrolova": [
@@ -802,21 +802,25 @@
             },
             {
               "castType": "Basic",
-              "dmg": 204096
+              "dmg": 206483
             },
             {
               "castType": "Skill",
-              "dmg": 1578007
+              "dmg": 1682261
             },
             {
               "castType": "Echo",
-              "dmg": 1221675
+              "dmg": 1225001
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 29289
+              "dmg": 29269
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20996
             },
             {
               "castType": "Heavy",
@@ -827,19 +831,15 @@
               "dmg": 7175
             },
             {
-              "castType": "Echo",
-              "dmg": 20996
-            },
-            {
               "castType": "Liberation",
               "dmg": 97596
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 24.066666666666666,
-          "Phrolova": 44.93333333333333,
-          "Augusta": 51
+          "Shorekeeper": 22.916666666666668,
+          "Phrolova": 47.416666666666664,
+          "Augusta": 49.666666666666664
         },
         "duration": 120
       }
@@ -849,9 +849,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.973,
-      "peak": 1.739,
-      "reactionLoss": 0.017
+      "stars": 2.086,
+      "peak": 1.824,
+      "reactionLoss": 0.022
     }
   }
 }

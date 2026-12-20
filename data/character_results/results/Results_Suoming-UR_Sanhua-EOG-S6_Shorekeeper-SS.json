@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 83791.87096774194,
-      "firstLoopDps": 83983.71313672922,
-      "avgLoopDps": 83683.6375779163,
-      "twoMinDps": 79756.15
+      "openerDps": 85449.82456140351,
+      "firstLoopDps": 83648.1308411215,
+      "avgLoopDps": 83572.27656736327,
+      "twoMinDps": 81291.175
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12939
+            "dmg": 13034
           },
           {
             "label": "TuneBreak",
@@ -570,7 +570,7 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6748
+              "dmg": 6811
             },
             {
               "castType": "Skill",
@@ -578,7 +578,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1460
+              "dmg": 1492
             },
             {
               "castType": "Echo",
@@ -587,11 +587,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 6.2,
-          "Sanhua": 3.4,
-          "Suoming": 13.65
+          "Shorekeeper": 6,
+          "Sanhua": 3.25,
+          "Suoming": 13.55
         },
-        "duration": 23.25
+        "duration": 22.8
       },
       "firstLoop": {
         "team": [
@@ -605,7 +605,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 32870
+            "dmg": 32890
           },
           {
             "label": "TuneBreak",
@@ -656,7 +656,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 4777
+              "dmg": 4797
             },
             {
               "castType": "Skill",
@@ -673,11 +673,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.033333333333333,
-          "Suoming": 17.233333333333334,
-          "Sanhua": 3.6
+          "Shorekeeper": 3.8833333333333333,
+          "Suoming": 17.633333333333333,
+          "Sanhua": 3.45
         },
-        "duration": 24.866666666666667
+        "duration": 24.966666666666665
       },
       "avgLoop": {
         "team": [
@@ -691,7 +691,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 32846.666666666664
+            "dmg": 32853.333333333336
           },
           {
             "label": "TuneBreak",
@@ -742,7 +742,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 4753.666666666667
+              "dmg": 4760.333333333333
             },
             {
               "castType": "Skill",
@@ -759,17 +759,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.122222222222223,
-          "Suoming": 17.233333333333334,
-          "Sanhua": 3.6
+          "Shorekeeper": 3.9055555555555554,
+          "Suoming": 17.633333333333333,
+          "Sanhua": 3.4499999999999997
         },
-        "duration": 24.955555555555552
+        "duration": 24.98888888888889
       },
       "twoMin": {
         "team": [
           {
             "label": "Suoming",
-            "dmg": 8656070
+            "dmg": 8777470
           },
           {
             "label": "Sanhua",
@@ -777,18 +777,18 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 144314
+            "dmg": 144429
           },
           {
             "label": "TuneBreak",
-            "dmg": 250752
+            "dmg": 313440
           }
         ],
         "units": {
           "Suoming": [
             {
               "castType": "Basic",
-              "dmg": 7919505
+              "dmg": 8040905
             },
             {
               "castType": "Liberation",
@@ -828,7 +828,7 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 25751
+              "dmg": 25834
             },
             {
               "castType": "Skill",
@@ -836,7 +836,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 5180
+              "dmg": 5212
             },
             {
               "castType": "Echo",
@@ -849,9 +849,9 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 22.733333333333334,
-          "Sanhua": 17.8,
-          "Suoming": 79.46666666666667
+          "Shorekeeper": 21.633333333333333,
+          "Sanhua": 17.05,
+          "Suoming": 81.31666666666666
         },
         "duration": 120
       }
@@ -861,9 +861,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.983,
-      "peak": 2.18,
-      "reactionLoss": 0.02
+      "stars": 2.045,
+      "peak": 2.118,
+      "reactionLoss": 0.032
     }
   }
 }

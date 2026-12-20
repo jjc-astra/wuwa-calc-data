@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 53680.9125,
-      "firstLoopDps": 60323.00257731959,
-      "avgLoopDps": 60176.25000000001,
-      "twoMinDps": 57651.51666666667
+      "openerDps": 56668.14861460958,
+      "firstLoopDps": 58445.2987012987,
+      "avgLoopDps": 60103.246753246756,
+      "twoMinDps": 58237.175
     },
     "contribution": {
       "opener": {
@@ -519,7 +519,7 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 241685
+            "dmg": 242185
           },
           {
             "label": "Shorekeeper",
@@ -527,7 +527,11 @@
           },
           {
             "label": "System",
-            "dmg": 43602
+            "dmg": 46065
+          },
+          {
+            "label": "TuneBreak",
+            "dmg": 65363
           }
         ],
         "units": {
@@ -580,7 +584,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 90617
+              "dmg": 91117
             }
           ],
           "Shorekeeper": [
@@ -589,25 +593,25 @@
               "dmg": 6392
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Ciaccona": 6.316666666666666,
+          "Shorekeeper": 5.183333333333334,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 15.016666666666667
         },
-        "duration": 26.666666666666668
+        "duration": 26.466666666666665
       },
       "firstLoop": {
         "team": [
@@ -617,19 +621,19 @@
           },
           {
             "label": "Ciaccona",
-            "dmg": 285374
+            "dmg": 285391
           },
           {
             "label": "Shorekeeper",
             "dmg": 32994
           },
           {
-            "label": "TuneBreak",
-            "dmg": 128051
+            "label": "System",
+            "dmg": 65040
           },
           {
-            "label": "System",
-            "dmg": 59953
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -662,7 +666,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 107859
+              "dmg": 107876
             },
             {
               "castType": "Intro",
@@ -691,6 +695,10 @@
               "dmg": 21585
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Basic",
               "dmg": 5161
             },
@@ -699,43 +707,39 @@
               "dmg": 1330
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 805
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Ciaccona": 6.316666666666666,
+          "Shorekeeper": 4.433333333333334,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 14.966666666666667
         },
-        "duration": 25.866666666666667
+        "duration": 25.666666666666668
       },
       "avgLoop": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 1094186.3333333333
+            "dmg": 1098728.3333333333
           },
           {
             "label": "Ciaccona",
-            "dmg": 285374
+            "dmg": 285379.6666666667
           },
           {
             "label": "Shorekeeper",
             "dmg": 32994
           },
           {
-            "label": "TuneBreak",
-            "dmg": 84475.66666666667
+            "label": "System",
+            "dmg": 62860
           },
           {
-            "label": "System",
-            "dmg": 59529
+            "label": "TuneBreak",
+            "dmg": 62688
           }
         ],
         "units": {
@@ -754,7 +758,7 @@
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 31794
+              "dmg": 36336
             },
             {
               "castType": "Skill",
@@ -768,7 +772,7 @@
           "Ciaccona": [
             {
               "castType": "Liberation",
-              "dmg": 107859
+              "dmg": 107864.66666666667
             },
             {
               "castType": "Intro",
@@ -797,6 +801,10 @@
               "dmg": 21585
             },
             {
+              "castType": "Echo",
+              "dmg": 4113
+            },
+            {
               "castType": "Basic",
               "dmg": 5161
             },
@@ -805,31 +813,27 @@
               "dmg": 1330
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Heavy",
               "dmg": 805
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.583333333333333,
-          "Ciaccona": 6.316666666666666,
+          "Shorekeeper": 4.433333333333334,
+          "Ciaccona": 6.266666666666667,
           "Cartethyia": 14.966666666666667
         },
-        "duration": 25.866666666666664
+        "duration": 25.666666666666668
       },
       "twoMin": {
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 4825004
+            "dmg": 4872629
           },
           {
             "label": "Ciaccona",
-            "dmg": 1379854
+            "dmg": 1380968
           },
           {
             "label": "Shorekeeper",
@@ -837,7 +841,7 @@
           },
           {
             "label": "System",
-            "dmg": 252710
+            "dmg": 274250
           },
           {
             "label": "TuneBreak",
@@ -856,11 +860,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 3008166
+              "dmg": 3033081
             },
             {
               "castType": "Aero Erosion",
-              "dmg": 131718
+              "dmg": 154428
             },
             {
               "castType": "Skill",
@@ -894,13 +898,17 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 518726
+              "dmg": 519840
             }
           ],
           "Shorekeeper": [
             {
               "castType": "Basic",
               "dmg": 27036
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Heavy",
@@ -911,19 +919,15 @@
               "dmg": 6475
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Liberation",
               "dmg": 86340
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 23.666666666666668,
-          "Ciaccona": 31.583333333333332,
-          "Cartethyia": 64.75
+          "Shorekeeper": 22.916666666666668,
+          "Ciaccona": 31.333333333333332,
+          "Cartethyia": 65.75
         },
         "duration": 120
       }
@@ -935,8 +939,8 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.072,
-      "peak": 1.748,
+      "stars": 2.148,
+      "peak": 1.916,
       "reactionLoss": 0.037
     }
   }

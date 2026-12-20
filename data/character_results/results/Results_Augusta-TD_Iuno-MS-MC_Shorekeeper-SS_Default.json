@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "fcc4b6b3c667cc34",
+  "hash": "04771519ba5fe561",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 77428.05394990367,
-      "firstLoopDps": 81960.3557312253,
-      "avgLoopDps": 81960.3557312253,
-      "twoMinDps": 76019.11666666667
+      "openerDps": 78444,
+      "firstLoopDps": 84554.89740082079,
+      "avgLoopDps": 83488.41326759302,
+      "twoMinDps": 77748.49166666667
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1534234
+            "dmg": 1557944
           },
           {
             "label": "Iuno",
@@ -523,7 +523,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 12484
+            "dmg": 12523
           },
           {
             "label": "TuneBreak",
@@ -538,11 +538,11 @@
             },
             {
               "castType": "Echo",
-              "dmg": 31494
+              "dmg": 53042
             },
             {
               "castType": "Heavy",
-              "dmg": 1369317
+              "dmg": 1371479
             },
             {
               "castType": "Skill",
@@ -570,7 +570,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 6353
+              "dmg": 6392
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             },
             {
               "castType": "Heavy",
@@ -579,25 +583,21 @@
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 5.333333333333333,
-          "Iuno": 6.65,
-          "Augusta": 13.966666666666667
+          "Shorekeeper": 5.183333333333334,
+          "Iuno": 6.5,
+          "Augusta": 14.233333333333333
         },
-        "duration": 25.95
+        "duration": 25.916666666666668
       },
       "firstLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1572356
+            "dmg": 1559076
           },
           {
             "label": "Iuno",
@@ -605,7 +605,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 37893
+            "dmg": 37897
           },
           {
             "label": "TuneBreak",
@@ -615,16 +615,16 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Echo",
-              "dmg": 47606
-            },
-            {
               "castType": "Intro",
               "dmg": 15460
             },
             {
+              "castType": "Echo",
+              "dmg": 33710
+            },
+            {
               "castType": "Heavy",
-              "dmg": 1386375
+              "dmg": 1386991
             },
             {
               "castType": "Skill",
@@ -656,7 +656,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5896
+              "dmg": 5900
             },
             {
               "castType": "Skill",
@@ -673,17 +673,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.683333333333334,
-          "Iuno": 6.65,
-          "Augusta": 13.966666666666667
+          "Shorekeeper": 4.433333333333334,
+          "Iuno": 6.5,
+          "Augusta": 13.433333333333334
         },
-        "duration": 25.3
+        "duration": 24.366666666666667
       },
       "avgLoop": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 1572356
+            "dmg": 1568340
           },
           {
             "label": "Iuno",
@@ -691,7 +691,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 37893
+            "dmg": 37897
           },
           {
             "label": "TuneBreak",
@@ -701,16 +701,16 @@
         "units": {
           "Augusta": [
             {
-              "castType": "Echo",
-              "dmg": 47606
-            },
-            {
               "castType": "Intro",
               "dmg": 15460
             },
             {
+              "castType": "Echo",
+              "dmg": 42974
+            },
+            {
               "castType": "Heavy",
-              "dmg": 1386375
+              "dmg": 1386991
             },
             {
               "castType": "Skill",
@@ -742,7 +742,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 5896
+              "dmg": 5900
             },
             {
               "castType": "Skill",
@@ -759,17 +759,17 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.683333333333334,
-          "Iuno": 6.6499999999999995,
-          "Augusta": 13.966666666666667
+          "Shorekeeper": 4.855555555555555,
+          "Iuno": 6.5,
+          "Augusta": 13.433333333333332
         },
-        "duration": 25.3
+        "duration": 24.788888888888888
       },
       "twoMin": {
         "team": [
           {
             "label": "Augusta",
-            "dmg": 6704994
+            "dmg": 6912464
           },
           {
             "label": "Iuno",
@@ -777,7 +777,7 @@
           },
           {
             "label": "Shorekeeper",
-            "dmg": 164056
+            "dmg": 164111
           },
           {
             "label": "TuneBreak",
@@ -792,11 +792,11 @@
             },
             {
               "castType": "Echo",
-              "dmg": 221918
+              "dmg": 229570
             },
             {
               "castType": "Heavy",
-              "dmg": 5856806
+              "dmg": 6056624
             },
             {
               "castType": "Skill",
@@ -824,7 +824,11 @@
           "Shorekeeper": [
             {
               "castType": "Basic",
-              "dmg": 29937
+              "dmg": 29992
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20996
             },
             {
               "castType": "Heavy",
@@ -835,18 +839,14 @@
               "dmg": 7355
             },
             {
-              "castType": "Echo",
-              "dmg": 20996
-            },
-            {
               "castType": "Liberation",
               "dmg": 100608
             }
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 24.066666666666666,
-          "Iuno": 33.25,
+          "Shorekeeper": 24.816666666666666,
+          "Iuno": 32.5,
           "Augusta": 62.68333333333333
         },
         "duration": 120
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.215,
-      "peak": 1.909,
-      "reactionLoss": 0.029
+      "stars": 2.32,
+      "peak": 1.997,
+      "reactionLoss": 0.03
     }
   }
 }

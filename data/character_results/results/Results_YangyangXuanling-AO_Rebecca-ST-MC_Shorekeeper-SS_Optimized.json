@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "1b85b88f697b79ed",
+  "hash": "0564fd0cf10a240b",
   "build": "default",
   "rotationType": "optimized",
   "author": "ChemCalcs",
@@ -23,10 +23,6 @@
           "mainStat": "CR DMG",
           "substats": [
             {
-              "name": "ER %",
-              "value": 9.2
-            },
-            {
               "name": "CR DMG",
               "value": 15
             },
@@ -41,6 +37,10 @@
             {
               "name": "Heavy DMG",
               "value": 8.6
+            },
+            {
+              "name": "ATK",
+              "value": 40
             }
           ]
         },
@@ -79,14 +79,14 @@
             {
               "name": "CR Rate",
               "value": 7.5
-            },
-            {
-              "name": "ATK",
-              "value": 40
             },
             {
               "name": "HP %",
               "value": 8.6
+            },
+            {
+              "name": "N/A",
+              "value": ""
             },
             {
               "name": "N/A",
@@ -154,7 +154,7 @@
         "percentDef": 0,
         "critRate": 37.5,
         "critDamage": 119,
-        "energyRegen": 9.2,
+        "energyRegen": 0,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 61234.67432950191,
-      "firstLoopDps": 70417.0093457944,
-      "avgLoopDps": 70550.34237438861,
-      "twoMinDps": 61972.38333333333
+      "openerDps": 64172.862453531605,
+      "firstLoopDps": 69585.44287548139,
+      "avgLoopDps": 69577.97175866495,
+      "twoMinDps": 62404.95
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1117749
+            "dmg": 1244808
           },
           {
             "label": "Rebecca",
-            "dmg": 403188
+            "dmg": 404154
           },
           {
             "label": "Shorekeeper",
@@ -534,7 +534,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 1032886
+              "dmg": 1159945
             },
             {
               "castType": "Intro",
@@ -568,7 +568,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 8471
+              "dmg": 9437
             },
             {
               "castType": "TuneHack",
@@ -581,35 +581,35 @@
               "dmg": 6484
             },
             {
+              "castType": "Echo",
+              "dmg": 3576
+            },
+            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
-            },
-            {
-              "castType": "Echo",
-              "dmg": 3576
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 10.5,
-          "Shorekeeper": 4.75,
-          "Rebecca": 10.85
+          "Yangyang Xuanling": 11.55,
+          "Shorekeeper": 4.6,
+          "Rebecca": 10.75
         },
-        "duration": 26.1
+        "duration": 26.9
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1235984
+            "dmg": 1284442
           },
           {
             "label": "Rebecca",
-            "dmg": 421731
+            "dmg": 422097
           },
           {
             "label": "Shorekeeper",
@@ -627,10 +627,6 @@
               "dmg": 27429
             },
             {
-              "castType": "Heavy",
-              "dmg": 1110513
-            },
-            {
               "castType": "Intro",
               "dmg": 12581
             },
@@ -641,12 +637,16 @@
             {
               "castType": "Echo",
               "dmg": 27389
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1158971
             }
           ],
           "Rebecca": [
             {
               "castType": "Basic",
-              "dmg": 235436
+              "dmg": 234840
             },
             {
               "castType": "Echo",
@@ -662,7 +662,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 8547
+              "dmg": 9509
             },
             {
               "castType": "TuneHack",
@@ -679,12 +679,12 @@
               "dmg": 6483
             },
             {
-              "castType": "Skill",
-              "dmg": 1680
-            },
-            {
               "castType": "Echo",
               "dmg": 4243
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1680
             },
             {
               "castType": "Heavy",
@@ -693,21 +693,21 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.45,
-          "Rebecca": 10.316666666666666,
-          "Yangyang Xuanling": 10.2
+          "Shorekeeper": 4.3,
+          "Rebecca": 10.266666666666667,
+          "Yangyang Xuanling": 11.4
         },
-        "duration": 24.966666666666665
+        "duration": 25.966666666666665
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1240882.6666666667
+            "dmg": 1284250
           },
           {
             "label": "Rebecca",
-            "dmg": 421729
+            "dmg": 422095
           },
           {
             "label": "Shorekeeper",
@@ -722,11 +722,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Outro",
-              "dmg": 28037
-            },
-            {
-              "castType": "Heavy",
-              "dmg": 1114803.6666666667
+              "dmg": 27429
             },
             {
               "castType": "Intro",
@@ -739,12 +735,16 @@
             {
               "castType": "Echo",
               "dmg": 27389
+            },
+            {
+              "castType": "Heavy",
+              "dmg": 1158779
             }
           ],
           "Rebecca": [
             {
               "castType": "Basic",
-              "dmg": 235436
+              "dmg": 234840
             },
             {
               "castType": "Echo",
@@ -760,7 +760,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 8545
+              "dmg": 9507
             },
             {
               "castType": "TuneHack",
@@ -777,12 +777,12 @@
               "dmg": 6483
             },
             {
-              "castType": "Skill",
-              "dmg": 1680
-            },
-            {
               "castType": "Echo",
               "dmg": 4243
+            },
+            {
+              "castType": "Skill",
+              "dmg": 1680
             },
             {
               "castType": "Heavy",
@@ -791,21 +791,21 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.472222222222222,
-          "Rebecca": 10.316666666666666,
-          "Yangyang Xuanling": 10.200000000000001
+          "Shorekeeper": 4.3,
+          "Rebecca": 10.266666666666667,
+          "Yangyang Xuanling": 11.4
         },
-        "duration": 24.98888888888889
+        "duration": 25.96666666666667
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5071529
+            "dmg": 5124987
           },
           {
             "label": "Rebecca",
-            "dmg": 1951090
+            "dmg": 1949540
           },
           {
             "label": "Shorekeeper",
@@ -820,29 +820,29 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 4491712
+              "dmg": 4636282
             },
             {
               "castType": "Intro",
-              "dmg": 60232
+              "dmg": 47651
             },
             {
               "castType": "Basic",
-              "dmg": 282048
+              "dmg": 223976
             },
             {
               "castType": "Echo",
-              "dmg": 125085
+              "dmg": 107362
             },
             {
               "castType": "Outro",
-              "dmg": 112452
+              "dmg": 109716
             }
           ],
           "Rebecca": [
             {
               "castType": "Basic",
-              "dmg": 1165476
+              "dmg": 1163092
             },
             {
               "castType": "Echo",
@@ -858,7 +858,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 37124
+              "dmg": 37958
             },
             {
               "castType": "TuneHack",
@@ -871,6 +871,10 @@
               "dmg": 32416
             },
             {
+              "castType": "Echo",
+              "dmg": 20548
+            },
+            {
               "castType": "Heavy",
               "dmg": 5460
             },
@@ -879,19 +883,15 @@
               "dmg": 7875
             },
             {
-              "castType": "Echo",
-              "dmg": 20548
-            },
-            {
               "castType": "Liberation",
               "dmg": 89076
             }
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 45.233333333333334,
-          "Shorekeeper": 22.65,
-          "Rebecca": 52.11666666666667
+          "Yangyang Xuanling": 46.38333333333333,
+          "Shorekeeper": 21.8,
+          "Rebecca": 51.81666666666667
         },
         "duration": 120
       }
@@ -906,9 +906,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.925,
-      "peak": 2.196,
-      "reactionLoss": 0.01
+      "stars": 1.994,
+      "peak": 2.221,
+      "reactionLoss": 0.021
     }
   }
 }
