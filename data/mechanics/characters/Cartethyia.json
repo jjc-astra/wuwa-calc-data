@@ -4,32 +4,19 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.7
-      ],
-      "concerto": [
-        0.98
-      ],
-      "tune": [
-        0.224
-      ]
+      "energy": [0.7],
+      "concerto": [0.98],
+      "tune": [0.224]
     },
     "cancelTimings": [
       {
         "time": 13
       }
     ],
-    "hitMults": [
-      "4.78%"
-    ],
+    "hitMults": ["4.78%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -45,41 +32,20 @@
   "Cartethyia_Sword to Carve My Forms 2": {
     "name": "Sword to Carve My Forms 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && ANY(@Self.PrevAction == @Cartethyia(Sword to Carve My Forms 1), @Self.PrevAction == @Cartethyia(Intro: Sword to Mark Tide's Trace), @Self.PrevAction == @Cartethyia(Plunging Attack), @Self.PrevAction == @Cartethyia(Plunging Attack (1 Sword Shadow)), @Self.PrevAction == @Cartethyia(Plunging Attack (2 Sword Shadows)), @Self.PrevAction == @Cartethyia(Plunging Attack (3 Sword Shadows))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Sword to Carve My Forms 1), @Cartethyia(Intro: Sword to Mark Tide's Trace), @Cartethyia(Plunging Attack)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.58,
-        0.58,
-        0.77
-      ],
-      "concerto": [
-        0.81,
-        0.81,
-        1.08
-      ],
-      "tune": [
-        0.1844,
-        0.1844,
-        0.2458
-      ]
+      "energy": [0.58, 0.58, 0.77],
+      "concerto": [0.81, 0.81, 1.08],
+      "tune": [0.1844, 0.1844, 0.2458]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": [
-      "3.94%",
-      "3.94%",
-      "5.25%"
-    ],
+    "hitMults": ["3.94%", "3.94%", "5.25%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -92,52 +58,25 @@
       "start": 20,
       "end": 39
     },
-    "hitFrames": [
-      30
-    ]
+    "hitFrames": [30]
   },
   "Cartethyia_Sword to Carve My Forms 3": {
     "name": "Sword to Carve My Forms 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && ANY(@Self.PrevAction == @Cartethyia(Sword to Carve My Forms 2), @Self.PrevAction == @Cartethyia(Avatar: Cartethyia)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Sword to Carve My Forms 2), @Cartethyia(Avatar: Cartethyia)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.63,
-        0.63,
-        0.63,
-        0.63
-      ],
-      "concerto": [
-        0.88,
-        0.88,
-        0.88,
-        0.88
-      ],
-      "tune": [
-        0.2004,
-        0.2004,
-        0.2004,
-        0.2004
-      ]
+      "energy": [0.63, 0.63, 0.63, 0.63],
+      "concerto": [0.88, 0.88, 0.88, 0.88],
+      "tune": [0.2004, 0.2004, 0.2004, 0.2004]
     },
     "cancelTimings": [
       {
         "time": 44
       }
     ],
-    "hitMults": [
-      "4.28%",
-      "4.28%",
-      "4.28%",
-      "4.28%"
-    ],
+    "hitMults": ["4.28%", "4.28%", "4.28%", "4.28%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -154,33 +93,13 @@
   "Cartethyia_Sword to Carve My Forms 4": {
     "name": "Sword to Carve My Forms 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.PrevAction == @Cartethyia(Sword to Carve My Forms 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Sword to Carve My Forms 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.37,
-        0.37,
-        0.37,
-        1.11
-      ],
-      "concerto": [
-        0.52,
-        0.52,
-        0.52,
-        1.55
-      ],
-      "tune": [
-        0.1179,
-        0.1179,
-        0.1179,
-        0.3536
-      ]
+      "energy": [0.37, 0.37, 0.37, 1.11],
+      "concerto": [0.52, 0.52, 0.52, 1.55],
+      "tune": [0.1179, 0.1179, 0.1179, 0.3536]
     },
     "cancelTimings": [
       {
@@ -188,12 +107,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "2.52%",
-      "2.52%",
-      "2.52%",
-      "7.54%"
-    ],
+    "hitMults": ["2.52%", "2.52%", "2.52%", "7.54%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -206,41 +120,18 @@
       "start": 17,
       "end": 41
     },
-    "hitFrames": [
-      24,
-      31
-    ]
+    "hitFrames": [24, 31]
   },
   "Cartethyia_Heavy Attack: Sword to Carve My Forms": {
     "name": "Heavy Attack: Sword to Carve My Forms",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.42,
-        0.42,
-        0.42,
-        1.25
-      ],
-      "concerto": [
-        0.59,
-        0.59,
-        0.59,
-        1.75
-      ],
-      "tune": [
-        0.1334,
-        0.1334,
-        0.1334,
-        0.4
-      ]
+      "energy": [0.42, 0.42, 0.42, 1.25],
+      "concerto": [0.59, 0.59, 0.59, 1.75],
+      "tune": [0.1334, 0.1334, 0.1334, 0.4]
     },
     "cancelTimings": [
       {
@@ -248,12 +139,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "2.08%",
-      "2.08%",
-      "2.08%",
-      "6.24%"
-    ],
+    "hitMults": ["2.08%", "2.08%", "2.08%", "6.24%"],
     "scalar": "HP",
     "input": "Basic",
     "inputType": "Hold",
@@ -265,38 +151,20 @@
       "start": 29,
       "end": 56
     },
-    "hitFrames": [
-      36,
-      43
-    ]
+    "hitFrames": [36, 43]
   },
   "Cartethyia_Sword to Bear Their Names": {
     "name": "Sword to Bear Their Names",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Basic"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        3.8,
-        3.8,
-        3.8,
-        4.88
-      ],
-      "tune": [
-        0.168,
-        0.168,
-        0.168,
-        0.216
-      ]
+      "energy": [3.8, 3.8, 3.8, 4.88],
+      "tune": [0.168, 0.168, 0.168, 0.216]
     },
     "cancelTimings": [
       {
@@ -304,12 +172,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "6.89%",
-      "6.89%",
-      "6.89%",
-      "8.86%"
-    ],
+    "hitMults": ["6.89%", "6.89%", "6.89%", "8.86%"],
     "scalar": "HP",
     "input": "Skill",
     "priority": "@Default.SkillPriority",
@@ -321,43 +184,26 @@
       "start": 4,
       "end": 40
     },
-    "hitFrames": [
-      13,
-      22
-    ],
+    "hitFrames": [13, 22],
     "stanceResult": "Midair"
   },
   "Cartethyia_Plunging Attack": {
     "name": "Plunging Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && ((@Self.HasBuff(@Cartethyia(Sword of Discord's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Divinity's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Virtue's Shadow)) ? 1 : 0)) == 0)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic",
-      "Aero Erosion"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic", "Aero Erosion"],
     "hitResources": {
-      "energy": [
-        1.33
-      ],
-      "concerto": [
-        1.86
-      ],
-      "tune": [
-        0.4248
-      ]
+      "energy": [1.33],
+      "concerto": [1.86],
+      "tune": [0.4248]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": [
-      "5.65%"
-    ],
+    "hitMults": ["5.65%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
@@ -375,33 +221,19 @@
     "name": "Plunging Attack (1 Sword Shadow)",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && ((@Self.HasBuff(@Cartethyia(Sword of Discord's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Divinity's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Virtue's Shadow)) ? 1 : 0)) == 1)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic",
-      "Aero Erosion"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic", "Aero Erosion"],
     "hitResources": {
-      "energy": [
-        1.33
-      ],
-      "concerto": [
-        1.86
-      ],
-      "tune": [
-        0.4248
-      ]
+      "energy": [1.33],
+      "concerto": [1.86],
+      "tune": [0.4248]
     },
     "cancelTimings": [
       {
         "time": 35
       }
     ],
-    "hitMults": [
-      "5.65%"
-    ],
+    "hitMults": ["5.65%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
@@ -413,36 +245,19 @@
       "start": 32,
       "end": 32
     },
-    "stanceResult": "Grounded"
+    "stanceResult": "Grounded",
+    "variantOf": "Plunging Attack"
   },
   "Cartethyia_Plunging Attack (2 Sword Shadows)": {
     "name": "Plunging Attack (2 Sword Shadows)",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && ((@Self.HasBuff(@Cartethyia(Sword of Discord's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Divinity's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Virtue's Shadow)) ? 1 : 0)) == 2)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic",
-      "Aero Erosion"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic", "Aero Erosion"],
     "hitResources": {
-      "energy": [
-        0.45,
-        0.45,
-        0.45
-      ],
-      "concerto": [
-        0.62,
-        0.62,
-        0.62
-      ],
-      "tune": [
-        0.1416,
-        0.1416,
-        0.1416
-      ]
+      "energy": [0.45, 0.45, 0.45],
+      "concerto": [0.62, 0.62, 0.62],
+      "tune": [0.1416, 0.1416, 0.1416]
     },
     "cancelTimings": [
       {
@@ -450,11 +265,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "3.30%",
-      "3.30%",
-      "3.30%"
-    ],
+    "hitMults": ["3.30%", "3.30%", "3.30%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
@@ -466,39 +277,20 @@
       "start": 33,
       "end": 48
     },
-    "hitFrames": [
-      41
-    ],
-    "stanceResult": "Grounded"
+    "hitFrames": [41],
+    "stanceResult": "Grounded",
+    "variantOf": "Plunging Attack"
   },
   "Cartethyia_Plunging Attack (3 Sword Shadows)": {
     "name": "Plunging Attack (3 Sword Shadows)",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && ((@Self.HasBuff(@Cartethyia(Sword of Discord's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Divinity's Shadow)) ? 1 : 0) + (@Self.HasBuff(@Cartethyia(Sword of Virtue's Shadow)) ? 1 : 0)) == 3)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic",
-      "Aero Erosion"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic", "Aero Erosion"],
     "hitResources": {
-      "energy": [
-        0.45,
-        0.45,
-        0.45
-      ],
-      "concerto": [
-        0.62,
-        0.62,
-        0.62
-      ],
-      "tune": [
-        0.1416,
-        0.1416,
-        0.1416
-      ]
+      "energy": [0.45, 0.45, 0.45],
+      "concerto": [0.62, 0.62, 0.62],
+      "tune": [0.1416, 0.1416, 0.1416]
     },
     "cancelTimings": [
       {
@@ -506,11 +298,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "11.29%",
-      "11.29%",
-      "11.29%"
-    ],
+    "hitMults": ["11.29%", "11.29%", "11.29%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
@@ -522,13 +310,14 @@
       "start": 32,
       "end": 52
     },
-    "stanceResult": "Grounded"
+    "stanceResult": "Grounded",
+    "variantOf": "Plunging Attack"
   },
   "Cartethyia_Power of Discord (Gained)": {
     "name": "Power of Discord (Gained)",
     "category": "Basic Attack",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Cartethyia(Plunging Attack)], OnCast[Self, @Cartethyia(Plunging Attack (1 Sword Shadow))], OnCast[Self, @Cartethyia(Plunging Attack (2 Sword Shadows))], OnCast[Self, @Cartethyia(Plunging Attack (3 Sword Shadows))], OnCast[Self, @Cartethyia(Avatar: Cartethyia (Mid-air))]) IF (@Self.HasBuff(@Cartethyia(Sword of Discord's Shadow)))",
+    "triggerRule": "ANY(OnCast[Self, @Cartethyia(Plunging Attack)], OnCast[Self, @Cartethyia(Avatar: Cartethyia (Mid-air))]) IF (@Self.HasBuff(@Cartethyia(Sword of Discord's Shadow)))",
     "effects": [
       {
         "type": "buff",
@@ -551,7 +340,7 @@
     "name": "Mandate of Divinity (Gained)",
     "category": "Basic Attack",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Cartethyia(Plunging Attack)], OnCast[Self, @Cartethyia(Plunging Attack (1 Sword Shadow))], OnCast[Self, @Cartethyia(Plunging Attack (2 Sword Shadows))], OnCast[Self, @Cartethyia(Plunging Attack (3 Sword Shadows))], OnCast[Self, @Cartethyia(Avatar: Cartethyia (Mid-air))]) IF (@Self.HasBuff(@Cartethyia(Sword of Divinity's Shadow)))",
+    "triggerRule": "ANY(OnCast[Self, @Cartethyia(Plunging Attack)], OnCast[Self, @Cartethyia(Avatar: Cartethyia (Mid-air))]) IF (@Self.HasBuff(@Cartethyia(Sword of Divinity's Shadow)))",
     "effects": [
       {
         "type": "buff",
@@ -574,7 +363,7 @@
     "name": "Heart of Virtue (Gained)",
     "category": "Basic Attack",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Cartethyia(Plunging Attack)], OnCast[Self, @Cartethyia(Plunging Attack (1 Sword Shadow))], OnCast[Self, @Cartethyia(Plunging Attack (2 Sword Shadows))], OnCast[Self, @Cartethyia(Plunging Attack (3 Sword Shadows))], OnCast[Self, @Cartethyia(Avatar: Cartethyia (Mid-air))]) IF (@Self.HasBuff(@Cartethyia(Sword of Virtue's Shadow)))",
+    "triggerRule": "ANY(OnCast[Self, @Cartethyia(Plunging Attack)], OnCast[Self, @Cartethyia(Avatar: Cartethyia (Mid-air))]) IF (@Self.HasBuff(@Cartethyia(Sword of Virtue's Shadow)))",
     "effects": [
       {
         "type": "buff",
@@ -705,35 +494,20 @@
     "name": "Tempest 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.75
-      ],
-      "concerto": [
-        1.05
-      ],
-      "tune": [
-        0.24
-      ],
-      "forte1": [
-        4
-      ]
+      "energy": [0.75],
+      "concerto": [1.05],
+      "tune": [0.24],
+      "forte1": [4]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": [
-      "6.49%"
-    ],
+    "hitMults": ["6.49%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -749,39 +523,14 @@
   "Cartethyia_Tempest 2": {
     "name": "Tempest 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && ANY(@Self.PrevAction == @Cartethyia(Tempest 1), @Self.PrevAction == @Cartethyia(Intro: Sword to Call for Freedom)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Tempest 1), @Cartethyia(Intro: Sword to Call for Freedom)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.77,
-        0.39,
-        0.39,
-        0.39
-      ],
-      "concerto": [
-        1.07,
-        0.54,
-        0.54,
-        0.54
-      ],
-      "tune": [
-        0.2439,
-        0.122,
-        0.122,
-        0.122
-      ],
-      "forte1": [
-        4,
-        4,
-        4,
-        2
-      ]
+      "energy": [0.77, 0.39, 0.39, 0.39],
+      "concerto": [1.07, 0.54, 0.54, 0.54],
+      "tune": [0.2439, 0.122, 0.122, 0.122],
+      "forte1": [4, 4, 4, 2]
     },
     "cancelTimings": [
       {
@@ -789,12 +538,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "3.63%",
-      "1.82%",
-      "1.82%",
-      "1.82%"
-    ],
+    "hitMults": ["3.63%", "1.82%", "1.82%", "1.82%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -807,59 +551,26 @@
       "start": 16,
       "end": 55
     },
-    "hitFrames": [
-      43,
-      49
-    ]
+    "hitFrames": [43, 49]
   },
   "Cartethyia_Tempest 3": {
     "name": "Tempest 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && ANY(@Self.PrevAction == @Cartethyia(Tempest 2), @Self.PrevAction == @Cartethyia(Avatar: Fleurdelys), @Self.PrevAction == @Cartethyia(May Tempest Break the Tides), @Self.PrevAction == @Cartethyia(Tempest Mid-air Attack 3)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && ANY(@Self.PrevAction == @Cartethyia(Avatar: Fleurdelys), @Self.Follows(@Cartethyia(Tempest 2), @Cartethyia(May Tempest Break the Tides), @Cartethyia(Tempest Mid-air Attack 3))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.45,
-        0.45,
-        0.45,
-        0.9
-      ],
-      "concerto": [
-        0.63,
-        0.63,
-        0.63,
-        1.26
-      ],
-      "tune": [
-        0.144,
-        0.144,
-        0.144,
-        0.288
-      ],
-      "forte1": [
-        2,
-        2,
-        2,
-        8
-      ]
+      "energy": [0.45, 0.45, 0.45, 0.9],
+      "concerto": [0.63, 0.63, 0.63, 1.26],
+      "tune": [0.144, 0.144, 0.144, 0.288],
+      "forte1": [2, 2, 2, 8]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": [
-      "2.13%",
-      "2.13%",
-      "2.13%",
-      "4.26%"
-    ],
+    "hitMults": ["2.13%", "2.13%", "2.13%", "4.26%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -872,51 +583,19 @@
       "start": 20,
       "end": 46
     },
-    "hitFrames": [
-      26,
-      30
-    ]
+    "hitFrames": [26, 30]
   },
   "Cartethyia_Tempest 4": {
     "name": "Tempest 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.PrevAction == @Cartethyia(Tempest 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Tempest 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.45,
-        0.45,
-        0.45,
-        0.45,
-        0.45
-      ],
-      "concerto": [
-        0.63,
-        0.63,
-        0.63,
-        0.63,
-        0.63
-      ],
-      "tune": [
-        0.144,
-        0.144,
-        0.144,
-        0.144,
-        0.144
-      ],
-      "forte1": [
-        2,
-        2,
-        2,
-        2,
-        2
-      ]
+      "energy": [0.45, 0.45, 0.45, 0.45, 0.45],
+      "concerto": [0.63, 0.63, 0.63, 0.63, 0.63],
+      "tune": [0.144, 0.144, 0.144, 0.144, 0.144],
+      "forte1": [2, 2, 2, 2, 2]
     },
     "cancelTimings": [
       {
@@ -924,13 +603,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "2.74%",
-      "2.74%",
-      "2.74%",
-      "2.74%",
-      "2.74%"
-    ],
+    "hitMults": ["2.74%", "2.74%", "2.74%", "2.74%", "2.74%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -947,31 +620,14 @@
   "Cartethyia_Tempest 5": {
     "name": "Tempest 5",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.PrevAction == @Cartethyia(Tempest 4))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Tempest 4)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.4,
-        1.59
-      ],
-      "concerto": [
-        0.56,
-        2.22
-      ],
-      "tune": [
-        0.1268,
-        0.5069
-      ],
-      "forte1": [
-        10,
-        10
-      ]
+      "energy": [0.4, 1.59],
+      "concerto": [0.56, 2.22],
+      "tune": [0.1268, 0.5069],
+      "forte1": [10, 10]
     },
     "cancelTimings": [
       {
@@ -979,10 +635,7 @@
         "hits": 2
       }
     ],
-    "hitMults": [
-      "7.20%",
-      "28.80%"
-    ],
+    "hitMults": ["7.20%", "28.80%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -1000,45 +653,20 @@
     "name": "Tempest Mid-air Attack 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.66,
-        0.66,
-        0.68
-      ],
-      "concerto": [
-        0.93,
-        0.93,
-        0.95
-      ],
-      "tune": [
-        0.2107,
-        0.2107,
-        0.2171
-      ],
-      "forte1": [
-        3,
-        3,
-        2
-      ]
+      "energy": [0.66, 0.66, 0.68],
+      "concerto": [0.93, 0.93, 0.95],
+      "tune": [0.2107, 0.2107, 0.2171],
+      "forte1": [3, 3, 2]
     },
     "cancelTimings": [
       {
         "time": 37
       }
     ],
-    "hitMults": [
-      "2.99%",
-      "2.99%",
-      "3.08%"
-    ],
+    "hitMults": ["2.99%", "2.99%", "3.08%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
@@ -1050,53 +678,26 @@
       "start": 11,
       "end": 37
     },
-    "hitFrames": [
-      23
-    ]
+    "hitFrames": [23]
   },
   "Cartethyia_Tempest Mid-air Attack 2": {
     "name": "Tempest Mid-air Attack 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && ANY(@Self.PrevAction == @Cartethyia(Tempest Mid-air Attack 1), @Self.PrevAction == @Cartethyia(Avatar: Fleurdelys (Mid-air))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Tempest Mid-air Attack 1), @Cartethyia(Avatar: Fleurdelys (Mid-air))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.52,
-        0.52,
-        1.03
-      ],
-      "concerto": [
-        0.72,
-        0.72,
-        1.44
-      ],
-      "tune": [
-        0.1644,
-        0.1644,
-        0.3288
-      ],
-      "forte1": [
-        5,
-        5,
-        5
-      ]
+      "energy": [0.52, 0.52, 1.03],
+      "concerto": [0.72, 0.72, 1.44],
+      "tune": [0.1644, 0.1644, 0.3288],
+      "forte1": [5, 5, 5]
     },
     "cancelTimings": [
       {
         "time": 53
       }
     ],
-    "hitMults": [
-      "7.39%",
-      "7.39%",
-      "14.77%"
-    ],
+    "hitMults": ["7.39%", "7.39%", "14.77%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
@@ -1109,43 +710,26 @@
       "start": 16,
       "end": 53
     },
-    "hitFrames": [
-      25
-    ]
+    "hitFrames": [25]
   },
   "Cartethyia_Tempest Mid-air Attack 3": {
     "name": "Tempest Mid-air Attack 3",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.48
-      ],
-      "concerto": [
-        0.67
-      ],
-      "tune": [
-        0.1528
-      ],
-      "forte1": [
-        10
-      ]
+      "energy": [0.48],
+      "concerto": [0.67],
+      "tune": [0.1528],
+      "forte1": [10]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": [
-      "2.20%"
-    ],
+    "hitMults": ["2.20%"],
     "scalar": "HP",
     "input": "Basic",
     "inputType": "Hold",
@@ -1165,40 +749,20 @@
     "name": "Tempest Heavy Attack 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.53,
-        1.23
-      ],
-      "concerto": [
-        0.74,
-        1.72
-      ],
-      "tune": [
-        0.1685,
-        0.3932
-      ],
-      "forte1": [
-        4,
-        4
-      ]
+      "energy": [0.53, 1.23],
+      "concerto": [0.74, 1.72],
+      "tune": [0.1685, 0.3932],
+      "forte1": [4, 4]
     },
     "cancelTimings": [
       {
         "time": 45
       }
     ],
-    "hitMults": [
-      "4.28%",
-      "9.97%"
-    ],
+    "hitMults": ["4.28%", "9.97%"],
     "scalar": "HP",
     "input": "Basic",
     "inputType": "Hold",
@@ -1221,35 +785,14 @@
   "Cartethyia_Tempest Heavy Attack 2": {
     "name": "Tempest Heavy Attack 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.PrevAction == @Cartethyia(Tempest Heavy Attack 1))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Follows(@Cartethyia(Tempest Heavy Attack 1)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.96,
-        0.96,
-        0.48
-      ],
-      "concerto": [
-        1.35,
-        1.35,
-        0.68
-      ],
-      "tune": [
-        0.3066,
-        0.3066,
-        0.1533
-      ],
-      "forte1": [
-        8,
-        8,
-        8
-      ]
+      "energy": [0.96, 0.96, 0.48],
+      "concerto": [1.35, 1.35, 0.68],
+      "tune": [0.3066, 0.3066, 0.1533],
+      "forte1": [8, 8, 8]
     },
     "cancelTimings": [
       {
@@ -1257,11 +800,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "7.78%",
-      "7.78%",
-      "3.89%"
-    ],
+    "hitMults": ["7.78%", "7.78%", "3.89%"],
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Grounded",
@@ -1285,30 +824,13 @@
     "name": "Upward Cut",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.76,
-        0.76
-      ],
-      "concerto": [
-        1.06,
-        1.06
-      ],
-      "tune": [
-        0.242,
-        0.242
-      ],
-      "forte1": [
-        4,
-        4
-      ]
+      "energy": [0.76, 0.76],
+      "concerto": [1.06, 1.06],
+      "tune": [0.242, 0.242],
+      "forte1": [4, 4]
     },
     "cancelTimings": [
       {
@@ -1316,10 +838,7 @@
         "hits": 2
       }
     ],
-    "hitMults": [
-      "4.54%",
-      "4.54%"
-    ],
+    "hitMults": ["4.54%", "4.54%"],
     "scalar": "HP",
     "input": "Jump",
     "stanceReq": "Grounded",
@@ -1337,38 +856,15 @@
     "name": "Sword to Answer Waves' Call",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && !@Self.HasBuff(@Cartethyia(Tides Ready)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        0.18,
-        0.18,
-        0.18,
-        0.18,
-        1.61
-      ],
-      "tune": [
-        0.0551,
-        0.0551,
-        0.0551,
-        0.0551,
-        0.5136
-      ],
-      "forte1": [
-        2,
-        2,
-        2,
-        2,
-        4
-      ]
+      "energy": [0.18, 0.18, 0.18, 0.18, 1.61],
+      "tune": [0.0551, 0.0551, 0.0551, 0.0551, 0.5136],
+      "forte1": [2, 2, 2, 2, 4]
     },
     "effects": [
       {
@@ -1381,13 +877,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "1.86%",
-      "1.86%",
-      "1.86%",
-      "1.86%",
-      "17.36%"
-    ],
+    "hitMults": ["1.86%", "1.86%", "1.86%", "1.86%", "17.36%"],
     "scalar": "HP",
     "input": "Skill",
     "priority": "@Default.SkillPriority",
@@ -1399,49 +889,22 @@
       "start": 5,
       "end": 54
     },
-    "hitFrames": [
-      11,
-      17,
-      23
-    ],
+    "hitFrames": [11, 17, 23],
     "stanceResult": "Midair"
   },
   "Cartethyia_May Tempest Break the Tides": {
     "name": "May Tempest Break the Tides",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.HasBuff(@Cartethyia(Tides Ready)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        0.66,
-        0.66,
-        2.5,
-        2.5,
-        2.5
-      ],
-      "tune": [
-        0.0551,
-        0.0551,
-        0.2079,
-        0.2079,
-        0.2079
-      ],
-      "forte1": [
-        5,
-        5,
-        6,
-        6,
-        6
-      ]
+      "energy": [0.66, 0.66, 2.5, 2.5, 2.5],
+      "tune": [0.0551, 0.0551, 0.2079, 0.2079, 0.2079],
+      "forte1": [5, 5, 6, 6, 6]
     },
     "cancelTimings": [
       {
@@ -1458,13 +921,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "1.86%",
-      "1.86%",
-      "7.03%",
-      "7.03%",
-      "7.03%"
-    ],
+    "hitMults": ["1.86%", "1.86%", "7.03%", "7.03%", "7.03%"],
     "scalar": "HP",
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
@@ -1475,11 +932,7 @@
       "start": 50,
       "end": 92
     },
-    "hitFrames": [
-      56,
-      80,
-      86
-    ],
+    "hitFrames": [56, 80, 86],
     "stanceResult": "Grounded"
   },
   "Cartethyia_Aero Erosion Burst (Trigger)": {
@@ -1501,15 +954,9 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Cartethyia_Erosion Burst]",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero Erosion"
-    ],
-    "hitMults": [
-      "100%"
-    ]
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero Erosion"],
+    "hitMults": ["100%"]
   },
   "Cartethyia_Aero Erosion Burst (Spent)": {
     "name": "Aero Erosion Burst (Spent)",
@@ -1536,9 +983,7 @@
     "name": "A Knight's Heartfelt Prayers",
     "category": "Resonance Liberation",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && !@Self.HasBuff(@Cartethyia(Manifest)))",
-    "castTypes": [
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
     "castResources": {
       "energy": -125,
       "concerto": 20
@@ -1580,27 +1025,14 @@
     "name": "Blade of Howling Squall",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Conviction >= 120)",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
     "castResources": {
       "concerto": 20,
       "forte1": -120
     },
     "hitResources": {
-      "tune": [
-        2.4,
-        2.4,
-        2.4,
-        2.4,
-        2.4,
-        2.4,
-        2.4
-      ]
+      "tune": [2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4]
     },
     "effects": [
       {
@@ -1611,15 +1043,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "13.12%",
-      "13.12%",
-      "13.12%",
-      "13.12%",
-      "13.12%",
-      "13.12%",
-      "13.12%"
-    ],
+    "hitMults": ["13.12%", "13.12%", "13.12%", "13.12%", "13.12%", "13.12%", "13.12%"],
     "scalar": "HP",
     "input": "Liberation",
     "priority": "@Default.LibPriority + 1",
@@ -1633,13 +1057,7 @@
       "start": 253,
       "end": 314
     },
-    "hitFrames": [
-      263,
-      273,
-      284,
-      294,
-      304
-    ],
+    "hitFrames": [263, 273, 284, 294, 304],
     "stanceResult": "Grounded"
   },
   "Cartethyia_Blade of Howling Squall (DMG Amp)": {
@@ -1655,9 +1073,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "(20 * Math.min(@Enemy.BuffStacks(Aero Erosion), 5))%",
-        "applyTo": [
-          "@Cartethyia(Blade of Howling Squall)"
-        ]
+        "applyTo": ["@Cartethyia(Blade of Howling Squall)"]
       }
     ]
   },
@@ -1759,38 +1175,13 @@
     "name": "Avatar: Fleurdelys",
     "category": "Resonance Liberation",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.HasBuff(@Cartethyia(Manifest)))",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.77,
-        0.39,
-        0.39,
-        0.39
-      ],
-      "concerto": [
-        1.07,
-        0.54,
-        0.54,
-        0.54
-      ],
-      "tune": [
-        0.2439,
-        0.122,
-        0.122,
-        0.122
-      ],
-      "forte1": [
-        4,
-        4,
-        4,
-        2
-      ]
+      "energy": [0.77, 0.39, 0.39, 0.39],
+      "concerto": [1.07, 0.54, 0.54, 0.54],
+      "tune": [0.2439, 0.122, 0.122, 0.122],
+      "forte1": [4, 4, 4, 2]
     },
     "cancelTimings": [
       {
@@ -1814,12 +1205,7 @@
         "target": "@Self"
       }
     ],
-    "hitMults": [
-      "3.63%",
-      "1.82%",
-      "1.82%",
-      "1.82%"
-    ],
+    "hitMults": ["3.63%", "1.82%", "1.82%", "1.82%"],
     "scalar": "HP",
     "input": "Liberation",
     "stanceReq": "Grounded",
@@ -1838,43 +1224,19 @@
       "start": 16,
       "end": 55
     },
-    "hitFrames": [
-      43,
-      49
-    ]
+    "hitFrames": [43, 49]
   },
   "Cartethyia_Avatar: Fleurdelys (Mid-air)": {
     "name": "Avatar: Fleurdelys (Mid-air)",
     "category": "Resonance Liberation",
     "triggerRule": "IF (!@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.HasBuff(@Cartethyia(Manifest)))",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.66,
-        0.66,
-        0.68
-      ],
-      "concerto": [
-        0.93,
-        0.93,
-        0.95
-      ],
-      "tune": [
-        0.2107,
-        0.2107,
-        0.2171
-      ],
-      "forte1": [
-        3,
-        3,
-        2
-      ]
+      "energy": [0.66, 0.66, 0.68],
+      "concerto": [0.93, 0.93, 0.95],
+      "tune": [0.2107, 0.2107, 0.2171],
+      "forte1": [3, 3, 2]
     },
     "cancelTimings": [
       {
@@ -1897,11 +1259,7 @@
         "target": "@Self"
       }
     ],
-    "hitMults": [
-      "2.99%",
-      "2.99%",
-      "3.08%"
-    ],
+    "hitMults": ["2.99%", "2.99%", "3.08%"],
     "scalar": "HP",
     "input": "Liberation",
     "stanceReq": "Midair",
@@ -1920,37 +1278,19 @@
       "start": 11,
       "end": 37
     },
-    "hitFrames": [
-      23
-    ]
+    "hitFrames": [23],
+    "variantOf": "Avatar: Fleurdelys"
   },
   "Cartethyia_Avatar: Cartethyia": {
     "name": "Avatar: Cartethyia",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Conviction < 120)",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.58,
-        0.58,
-        0.77
-      ],
-      "concerto": [
-        0.81,
-        0.81,
-        1.08
-      ],
-      "tune": [
-        0.1844,
-        0.1844,
-        0.2458
-      ]
+      "energy": [0.58, 0.58, 0.77],
+      "concerto": [0.81, 0.81, 1.08],
+      "tune": [0.1844, 0.1844, 0.2458]
     },
     "cancelTimings": [
       {
@@ -1972,11 +1312,7 @@
         "target": "@Self"
       }
     ],
-    "hitMults": [
-      "3.94%",
-      "3.94%",
-      "5.25%"
-    ],
+    "hitMults": ["3.94%", "3.94%", "5.25%"],
     "scalar": "HP",
     "input": "Liberation",
     "stanceReq": "Grounded",
@@ -1995,32 +1331,18 @@
       "start": 20,
       "end": 39
     },
-    "hitFrames": [
-      30
-    ]
+    "hitFrames": [30]
   },
   "Cartethyia_Avatar: Cartethyia (Mid-air)": {
     "name": "Avatar: Cartethyia (Mid-air)",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.Conviction < 120)",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic",
-      "Aero Erosion"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Basic", "Aero Erosion"],
     "hitResources": {
-      "energy": [
-        1.33
-      ],
-      "concerto": [
-        1.86
-      ],
-      "tune": [
-        0.4248
-      ]
+      "energy": [1.33],
+      "concerto": [1.86],
+      "tune": [0.4248]
     },
     "cancelTimings": [
       {
@@ -2042,9 +1364,7 @@
         "target": "@Self"
       }
     ],
-    "hitMults": [
-      "5.65%"
-    ],
+    "hitMults": ["5.65%"],
     "scalar": "HP",
     "input": "Liberation",
     "stanceReq": "Midair",
@@ -2080,9 +1400,7 @@
         "stat": "Aero Erosion DMG Amp",
         "value": "50%",
         "maxStacks": 1,
-        "applyTo": [
-          "Aero Erosion"
-        ]
+        "applyTo": ["Aero Erosion"]
       }
     ]
   },
@@ -2091,12 +1409,8 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTick[3.0] IF ((@Self.HasBuff(@Cartethyia(Fleurdelys)) && @Self.HasBuff(@Cartethyia(Manifest)) && @Self.HasBuff(@Cartethyia(Mandate of Divinity)) && @Move.DmgTypes.length > 0) && @Enemy.HasBuff(Aero Erosion))",
-    "dmgTypes": [
-      "Aero Erosion"
-    ],
-    "hitMults": [
-      "100%"
-    ]
+    "dmgTypes": ["Aero Erosion"],
+    "hitMults": ["100%"]
   },
   "Cartethyia_Wind's Indelible Imprint": {
     "name": "Wind's Indelible Imprint",
@@ -2122,29 +1436,14 @@
     "isSwapInDefault": true,
     "outroBuffStart": 32,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && !@Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        1.67,
-        1.67,
-        1.67,
-        5
-      ],
-      "tune": [
-        0.1168,
-        0.1168,
-        0.1168,
-        0.3504
-      ]
+      "energy": [1.67, 1.67, 1.67, 5],
+      "tune": [0.1168, 0.1168, 0.1168, 0.3504]
     },
     "cancelTimings": [
       {
@@ -2152,12 +1451,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "2.08%",
-      "2.08%",
-      "2.08%",
-      "6.24%"
-    ],
+    "hitMults": ["2.08%", "2.08%", "2.08%", "6.24%"],
     "scalar": "HP",
     "priority": "@Default.IntroPriority",
     "comboWindow": 56,
@@ -2168,10 +1462,7 @@
       "start": 35,
       "end": 65
     },
-    "hitFrames": [
-      47,
-      59
-    ]
+    "hitFrames": [47, 59]
   },
   "Cartethyia_Intro: Sword to Call for Freedom": {
     "name": "Intro: Sword to Call for Freedom",
@@ -2179,36 +1470,22 @@
     "isSwapInDefault": true,
     "outroBuffStart": 47,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro') && @Self.HasBuff(@Cartethyia(Fleurdelys)))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": 10
     },
     "hitResources": {
-      "energy": [
-        0.53,
-        1.23
-      ],
-      "tune": [
-        0.1685,
-        0.3932
-      ]
+      "energy": [0.53, 1.23],
+      "tune": [0.1685, 0.3932]
     },
     "cancelTimings": [
       {
         "time": 61
       }
     ],
-    "hitMults": [
-      "4.28%",
-      "9.97%"
-    ],
+    "hitMults": ["4.28%", "9.97%"],
     "scalar": "HP",
     "priority": "@Default.IntroPriority",
     "comboWindow": 34,
@@ -2224,9 +1501,7 @@
     "name": "Outro: Wind's Divine Blessing",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -2261,25 +1536,7 @@
         "stat": "CR DMG",
         "value": "25%",
         "maxStacks": 4,
-        "applyTo": [
-          "@Cartethyia(Tempest 1)",
-          "@Cartethyia(Tempest 2)",
-          "@Cartethyia(Tempest 3)",
-          "@Cartethyia(Tempest 4)",
-          "@Cartethyia(Tempest 5)",
-          "@Cartethyia(Tempest Mid-air Attack 1)",
-          "@Cartethyia(Tempest Mid-air Attack 2)",
-          "@Cartethyia(Tempest Mid-air Attack 3)",
-          "@Cartethyia(Tempest Heavy Attack 1)",
-          "@Cartethyia(Tempest Heavy Attack 2)",
-          "@Cartethyia(Upward Cut)",
-          "@Cartethyia(Sword to Answer Waves' Call)",
-          "@Cartethyia(May Tempest Break the Tides)",
-          "@Cartethyia(Blade of Howling Squall)",
-          "@Cartethyia(Avatar: Fleurdelys)",
-          "@Cartethyia(Avatar: Fleurdelys (Mid-air))",
-          "@Cartethyia(Intro: Sword to Call for Freedom)"
-        ]
+        "applyTo": ["@Cartethyia(Tempest 1)", "@Cartethyia(Tempest 2)", "@Cartethyia(Tempest 3)", "@Cartethyia(Tempest 4)", "@Cartethyia(Tempest 5)", "@Cartethyia(Tempest Mid-air Attack 1)", "@Cartethyia(Tempest Mid-air Attack 2)", "@Cartethyia(Tempest Mid-air Attack 3)", "@Cartethyia(Tempest Heavy Attack 1)", "@Cartethyia(Tempest Heavy Attack 2)", "@Cartethyia(Upward Cut)", "@Cartethyia(Sword to Answer Waves' Call)", "@Cartethyia(May Tempest Break the Tides)", "@Cartethyia(Blade of Howling Squall)", "@Cartethyia(Avatar: Fleurdelys)", "@Cartethyia(Intro: Sword to Call for Freedom)"]
       }
     ]
   },
@@ -2311,16 +1568,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "50%",
-        "applyTo": [
-          "@Cartethyia(Sword to Carve My Forms 1)",
-          "@Cartethyia(Sword to Carve My Forms 2)",
-          "@Cartethyia(Sword to Carve My Forms 3)",
-          "@Cartethyia(Sword to Carve My Forms 4)",
-          "@Cartethyia(Heavy Attack: Sword to Carve My Forms)",
-          "@Cartethyia(Intro: Sword to Mark Tide's Trace)",
-          "@Cartethyia(Intro: Sword to Call for Freedom)",
-          "@Cartethyia(Avatar: Cartethyia)"
-        ]
+        "applyTo": ["@Cartethyia(Sword to Carve My Forms 1)", "@Cartethyia(Sword to Carve My Forms 2)", "@Cartethyia(Sword to Carve My Forms 3)", "@Cartethyia(Sword to Carve My Forms 4)", "@Cartethyia(Heavy Attack: Sword to Carve My Forms)", "@Cartethyia(Intro: Sword to Mark Tide's Trace)", "@Cartethyia(Intro: Sword to Call for Freedom)", "@Cartethyia(Avatar: Cartethyia)"]
       },
       {
         "type": "buff",
@@ -2329,13 +1577,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "200%",
-        "applyTo": [
-          "@Cartethyia(Plunging Attack)",
-          "@Cartethyia(Plunging Attack (1 Sword Shadow))",
-          "@Cartethyia(Plunging Attack (2 Sword Shadows))",
-          "@Cartethyia(Plunging Attack (3 Sword Shadows))",
-          "@Cartethyia(Avatar: Cartethyia (Mid-air))"
-        ]
+        "applyTo": ["@Cartethyia(Plunging Attack)", "@Cartethyia(Avatar: Cartethyia (Mid-air))"]
       }
     ]
   },
@@ -2441,15 +1683,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Cartethyia_Free Erosion]",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero Erosion"
-    ],
-    "hitMults": [
-      "100%"
-    ]
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero Erosion"],
+    "hitMults": ["100%"]
   },
   "Cartethyia_Sequence 3: Prisoner Hanged in the Tower": {
     "name": "Sequence 3: Prisoner Hanged in the Tower",
@@ -2464,9 +1700,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "100%",
-        "applyTo": [
-          "@Cartethyia(Blade of Howling Squall)"
-        ]
+        "applyTo": ["@Cartethyia(Blade of Howling Squall)"]
       }
     ]
   },
@@ -2474,7 +1708,7 @@
     "name": "Sequence 3: Prisoner Hanged in the Tower (Aero Erosion)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(2)[@Cartethyia(Tempest 5)], AfterHit(3)[@Cartethyia(Tempest Mid-air Attack 2)], AfterHit(5)[@Cartethyia(May Tempest Break the Tides)], AfterHit(3)[@Cartethyia(Tempest Heavy Attack 2)]) IF (@Self.Sequence >= 3)",
+    "triggerRule": "ANY(AfterHit(2)[@Cartethyia(Tempest 5)], AfterHit(3)[@Cartethyia(Tempest Mid-air Attack 2)], AfterHit(3)[@Cartethyia(Tempest Heavy Attack 2)], AfterHit(5)[@Cartethyia(May Tempest Break the Tides)]) IF (@Self.Sequence >= 3)",
     "effects": [
       {
         "type": "buff",
@@ -2494,7 +1728,7 @@
     "name": "Sequence 4: Sacrifice Made for Salvation",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Self.Sequence >= 4)",
+    "triggerRule": "OnTrackerAdd[Negative Status Inflicted] IF (@Self.Sequence >= 4)",
     "effects": [
       {
         "type": "buff",
@@ -2521,25 +1755,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Taken",
         "value": "40%",
-        "applyTo": [
-          "@Cartethyia(Tempest 1)",
-          "@Cartethyia(Tempest 2)",
-          "@Cartethyia(Tempest 3)",
-          "@Cartethyia(Tempest 4)",
-          "@Cartethyia(Tempest 5)",
-          "@Cartethyia(Tempest Mid-air Attack 1)",
-          "@Cartethyia(Tempest Mid-air Attack 2)",
-          "@Cartethyia(Tempest Mid-air Attack 3)",
-          "@Cartethyia(Tempest Heavy Attack 1)",
-          "@Cartethyia(Tempest Heavy Attack 2)",
-          "@Cartethyia(Upward Cut)",
-          "@Cartethyia(Sword to Answer Waves' Call)",
-          "@Cartethyia(May Tempest Break the Tides)",
-          "@Cartethyia(Blade of Howling Squall)",
-          "@Cartethyia(Avatar: Fleurdelys)",
-          "@Cartethyia(Avatar: Fleurdelys (Mid-air))",
-          "@Cartethyia(Intro: Sword to Call for Freedom)"
-        ]
+        "applyTo": ["@Cartethyia(Tempest 1)", "@Cartethyia(Tempest 2)", "@Cartethyia(Tempest 3)", "@Cartethyia(Tempest 4)", "@Cartethyia(Tempest 5)", "@Cartethyia(Tempest Mid-air Attack 1)", "@Cartethyia(Tempest Mid-air Attack 2)", "@Cartethyia(Tempest Mid-air Attack 3)", "@Cartethyia(Tempest Heavy Attack 1)", "@Cartethyia(Tempest Heavy Attack 2)", "@Cartethyia(Upward Cut)", "@Cartethyia(Sword to Answer Waves' Call)", "@Cartethyia(May Tempest Break the Tides)", "@Cartethyia(Blade of Howling Squall)", "@Cartethyia(Avatar: Fleurdelys)", "@Cartethyia(Intro: Sword to Call for Freedom)"]
       }
     ]
   },

@@ -32,7 +32,7 @@
   "Shorekeeper_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Shorekeeper(Basic Attack 1), @Self.PrevAction == @Shorekeeper(Chaos Theory), @Self.PrevAction == @Shorekeeper(Transmutation)))",
+    "triggerRule": "IF (@Self.Follows(@Shorekeeper(Basic Attack 1), @Shorekeeper(Chaos Theory), @Shorekeeper(Transmutation)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -62,7 +62,7 @@
   "Shorekeeper_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Shorekeeper(Basic Attack 2))",
+    "triggerRule": "IF (@Self.Follows(@Shorekeeper(Basic Attack 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -92,7 +92,7 @@
   "Shorekeeper_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Shorekeeper(Basic Attack 3))",
+    "triggerRule": "IF (@Self.Follows(@Shorekeeper(Basic Attack 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -158,7 +158,7 @@
     "name": "Collapsed Core",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Shorekeeper(Basic Attack 1)], AfterHit(1)[@Shorekeeper(Basic Attack 2)], AfterHit(2)[@Shorekeeper(Basic Attack 2)], AfterHit(1)[@Shorekeeper(Basic Attack 3)], AfterHit(1)[@Shorekeeper(Basic Attack 4)], AfterHit(1)[@Shorekeeper(Mid-air Attack)])",
+    "triggerRule": "ANY(AfterHit(1)[@Shorekeeper(Basic Attack 1)], AfterHit(1)[@Shorekeeper(Basic Attack 2)], AfterHit(1)[@Shorekeeper(Basic Attack 3)], AfterHit(1)[@Shorekeeper(Basic Attack 4)], AfterHit(1)[@Shorekeeper(Mid-air Attack)], AfterHit(2)[@Shorekeeper(Basic Attack 2)])",
     "effects": [
       {
         "type": "buff",
@@ -805,7 +805,7 @@
     "name": "Collapsed Core (Overflow)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Shorekeeper(Basic Attack 1)], AfterHit(1)[@Shorekeeper(Basic Attack 2)], AfterHit(2)[@Shorekeeper(Basic Attack 2)], AfterHit(1)[@Shorekeeper(Basic Attack 3)], AfterHit(1)[@Shorekeeper(Basic Attack 4)], AfterHit(1)[@Shorekeeper(Mid-air Attack)]) IF (@Self.BuffStacks(@Shorekeeper(Collapsed Core)) >= 5)",
+    "triggerRule": "ANY(AfterHit(1)[@Shorekeeper(Basic Attack 1)], AfterHit(1)[@Shorekeeper(Basic Attack 2)], AfterHit(1)[@Shorekeeper(Basic Attack 3)], AfterHit(1)[@Shorekeeper(Basic Attack 4)], AfterHit(1)[@Shorekeeper(Mid-air Attack)], AfterHit(2)[@Shorekeeper(Basic Attack 2)]) IF (@Self.BuffStacks(@Shorekeeper(Collapsed Core)) >= 5)",
     "effects": [
       {
         "type": "tracker",

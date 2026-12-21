@@ -32,7 +32,7 @@
   "Qingxiao_Stringblade 2": {
     "name": "Stringblade 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.PrevAction == @Qingxiao(Stringblade 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.Follows(@Qingxiao(Stringblade 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -62,7 +62,7 @@
   "Qingxiao_Stringblade 3": {
     "name": "Stringblade 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && ANY(@Self.PrevAction == @Qingxiao(Stringblade 2), @Self.PrevAction == @Qingxiao(Mid-air Stringblade 3), @Self.PrevAction == @Qingxiao(Plunging Attack), @Self.PrevAction == @System(Tune Break)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.Follows(@Qingxiao(Stringblade 2), @Qingxiao(Mid-air Stringblade 3), @Qingxiao(Plunging Attack), @System(Tune Break)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -93,7 +93,7 @@
   "Qingxiao_Stringblade 4": {
     "name": "Stringblade 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && ANY(@Self.PrevAction == @Qingxiao(Stringblade 3), @Self.PrevAction == @Qingxiao(Judgement)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.Follows(@Qingxiao(Stringblade 3), @Qingxiao(Judgement)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -155,7 +155,7 @@
   "Qingxiao_Mid-air Stringblade 2": {
     "name": "Mid-air Stringblade 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.PrevAction == @Qingxiao(Mid-air Stringblade 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.Follows(@Qingxiao(Mid-air Stringblade 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -187,7 +187,7 @@
   "Qingxiao_Mid-air Stringblade 3": {
     "name": "Mid-air Stringblade 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.PrevAction == @Qingxiao(Mid-air Stringblade 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.Follows(@Qingxiao(Mid-air Stringblade 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -302,7 +302,7 @@
   "Qingxiao_Ascendant": {
     "name": "Ascendant",
     "category": "Resonance Skill",
-    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && ANY(@Self.PrevAction == @Qingxiao(Stringblade 2), @Self.PrevAction == @Qingxiao(Stringblade 3)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.Follows(@Qingxiao(Stringblade 2), @Qingxiao(Stringblade 3)))",
     "castTypes": ["Skill"],
     "dmgTypes": ["Aero", "Skill"],
     "hitResources": {
@@ -419,7 +419,7 @@
   "Qingxiao_Ephemeral Transcendence 2": {
     "name": "Ephemeral Transcendence 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))))",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && @Self.Follows(@Qingxiao(Ephemeral Transcendence 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -450,7 +450,7 @@
   "Qingxiao_Ephemeral Transcendence 3": {
     "name": "Ephemeral Transcendence 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))))",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && @Self.Follows(@Qingxiao(Ephemeral Transcendence 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -480,7 +480,7 @@
   "Qingxiao_Ephemeral Transcendence 4": {
     "name": "Ephemeral Transcendence 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))))",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent < 100 && @Self.Follows(@Qingxiao(Ephemeral Transcendence 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -535,12 +535,13 @@
       "end": 19
     },
     "hitFrames": [16],
-    "stanceResult": "Midair"
+    "stanceResult": "Midair",
+    "variantOf": "Ephemeral Transcendence 1"
   },
   "Qingxiao_Ephemeral Transcendence 2 (Heart Sword Intent Full)": {
     "name": "Ephemeral Transcendence 2 (Heart Sword Intent Full)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))))",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && @Self.Follows(@Qingxiao(Ephemeral Transcendence 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -565,12 +566,13 @@
       "end": 29
     },
     "hitFrames": [17, 20, 26],
-    "stanceResult": "Midair"
+    "stanceResult": "Midair",
+    "variantOf": "Ephemeral Transcendence 2"
   },
   "Qingxiao_Ephemeral Transcendence 3 (Heart Sword Intent Full)": {
     "name": "Ephemeral Transcendence 3 (Heart Sword Intent Full)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))))",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && @Self.Follows(@Qingxiao(Ephemeral Transcendence 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -594,12 +596,13 @@
       "start": 10,
       "end": 50
     },
-    "stanceResult": "Midair"
+    "stanceResult": "Midair",
+    "variantOf": "Ephemeral Transcendence 3"
   },
   "Qingxiao_Ephemeral Transcendence 4 (Heart Sword Intent Full)": {
     "name": "Ephemeral Transcendence 4 (Heart Sword Intent Full)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && ANY(@Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3), @Self.PrevAction == @Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))))",
+    "triggerRule": "IF (@Self.HasBuff(@Qingxiao(Ephemeral Transcendence)) && @Self.HeartSwordIntent >= 100 && @Self.Follows(@Qingxiao(Ephemeral Transcendence 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -624,7 +627,8 @@
       "end": 61
     },
     "hitFrames": [23, 32, 43],
-    "stanceResult": "Midair"
+    "stanceResult": "Midair",
+    "variantOf": "Ephemeral Transcendence 4"
   },
   "Qingxiao_Heaven's Reckoning": {
     "name": "Heaven's Reckoning",
@@ -716,13 +720,14 @@
       "end": 119
     },
     "hitFrames": [44, 47, 58, 60, 72, 83, 90, 102],
-    "stanceResult": "Midair"
+    "stanceResult": "Midair",
+    "variantOf": "Heaven's Reckoning"
   },
   "Qingxiao_Heaven's Reckoning (End)": {
     "name": "Heaven's Reckoning (End)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Qingxiao(Heaven's Reckoning)], AfterHit(all)[@Qingxiao(Heaven's Reckoning (Heaven's Clarity))])",
+    "triggerRule": "AfterHit(all)[@Qingxiao(Heaven's Reckoning)]",
     "effects": [
       {
         "type": "buffAction",
@@ -801,7 +806,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "(2 * @Enemy.BuffStacks(@Qingxiao(Mindlock)) + 5 * Math.min(@Enemy.BuffStacks(@Qingxiao(Mindlock)), 7))%",
-        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Ephemeral Transcendence 1)", "@Qingxiao(Ephemeral Transcendence 2)", "@Qingxiao(Ephemeral Transcendence 3)", "@Qingxiao(Ephemeral Transcendence 4)", "@Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 4 (Heart Sword Intent Full))", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Heaven's Reckoning (Heaven's Clarity))", "@Qingxiao(Billows Beneath Heaven)"]
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Ephemeral Transcendence 1)", "@Qingxiao(Ephemeral Transcendence 2)", "@Qingxiao(Ephemeral Transcendence 3)", "@Qingxiao(Ephemeral Transcendence 4)", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Billows Beneath Heaven)"]
       }
     ]
   },
@@ -818,7 +823,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Aero DMG Bonus",
         "value": "(2 * @Enemy.BuffStacks(@Qingxiao(Mindlock)) + 5 * Math.min(@Enemy.BuffStacks(@Qingxiao(Mindlock)), 7))%",
-        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Ephemeral Transcendence 1)", "@Qingxiao(Ephemeral Transcendence 2)", "@Qingxiao(Ephemeral Transcendence 3)", "@Qingxiao(Ephemeral Transcendence 4)", "@Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))", "@Qingxiao(Ephemeral Transcendence 4 (Heart Sword Intent Full))", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Heaven's Reckoning (Heaven's Clarity))", "@Qingxiao(Billows Beneath Heaven)"]
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Ephemeral Transcendence 1)", "@Qingxiao(Ephemeral Transcendence 2)", "@Qingxiao(Ephemeral Transcendence 3)", "@Qingxiao(Ephemeral Transcendence 4)", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Billows Beneath Heaven)"]
       }
     ]
   },
@@ -1138,7 +1143,7 @@
     "name": "Juque Perdition (Trigger)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Qingxiao(Stringblade 1)], AfterHit(1)[@Qingxiao(Stringblade 2)], AfterHit(1)[@Qingxiao(Stringblade 3)], AfterHit(1)[@Qingxiao(Stringblade 4)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 1)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 2)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 3)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 1)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 2)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 3)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 4)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 1 (Heart Sword Intent Full))], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 2 (Heart Sword Intent Full))], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 3 (Heart Sword Intent Full))], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 4 (Heart Sword Intent Full))]) IF (@Self.Sequence >= 1 && @Self.HasBuff(@Qingxiao(Exorcising Seal)))",
+    "triggerRule": "ANY(AfterHit(1)[@Qingxiao(Stringblade 1)], AfterHit(1)[@Qingxiao(Stringblade 2)], AfterHit(1)[@Qingxiao(Stringblade 3)], AfterHit(1)[@Qingxiao(Stringblade 4)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 1)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 2)], AfterHit(1)[@Qingxiao(Mid-air Stringblade 3)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 1)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 2)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 3)], AfterHit(1)[@Qingxiao(Ephemeral Transcendence 4)]) IF (@Self.Sequence >= 1 && @Self.HasBuff(@Qingxiao(Exorcising Seal)))",
     "cooldown": 1,
     "effects": [
       {
@@ -1300,7 +1305,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Taken",
         "value": "40%",
-        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Heaven's Reckoning (Heaven's Clarity))", "@Qingxiao(Billows Beneath Heaven)", "@Qingxiao(Juque Perdition)"]
+        "applyTo": ["@Qingxiao(Heavy Attack: Stringblade)", "@Qingxiao(Heaven's Reckoning)", "@Qingxiao(Billows Beneath Heaven)", "@Qingxiao(Juque Perdition)"]
       },
       {
         "type": "buff",

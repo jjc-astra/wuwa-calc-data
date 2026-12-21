@@ -4,32 +4,19 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.88
-      ],
-      "concerto": [
-        2.8
-      ],
-      "tune": [
-        0.28
-      ]
+      "energy": [0.88],
+      "concerto": [2.8],
+      "tune": [0.28]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": [
-      "57.06%"
-    ],
+    "hitMults": ["57.06%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -44,45 +31,20 @@
   "Ciaccona_Quadruple Time Steps 2": {
     "name": "Quadruple Time Steps 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Ciaccona(Quadruple Time Steps 1), @Self.PrevAction == @Ciaccona(Harmonic Allegro)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Ciaccona(Quadruple Time Steps 1), @Ciaccona(Harmonic Allegro)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.75,
-        0.38,
-        0.38,
-        1
-      ],
-      "concerto": [
-        2.4,
-        1.2,
-        1.2,
-        3.2
-      ],
-      "tune": [
-        0.24,
-        0.12,
-        0.12,
-        0.32
-      ]
+      "energy": [0.75, 0.38, 0.38, 1],
+      "concerto": [2.4, 1.2, 1.2, 3.2],
+      "tune": [0.24, 0.12, 0.12, 0.32]
     },
     "cancelTimings": [
       {
         "time": 56
       }
     ],
-    "hitMults": [
-      "48.91%",
-      "24.46%",
-      "24.46%",
-      "65.21%"
-    ],
+    "hitMults": ["48.91%", "24.46%", "24.46%", "65.21%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -94,41 +56,18 @@
       "start": 19,
       "end": 56
     },
-    "hitFrames": [
-      41,
-      47
-    ]
+    "hitFrames": [41, 47]
   },
   "Ciaccona_Quadruple Time Steps 3": {
     "name": "Quadruple Time Steps 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Ciaccona(Quadruple Time Steps 2), @Self.PrevAction == @Ciaccona(Intro: Roaming with the Wind)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Ciaccona(Quadruple Time Steps 2), @Ciaccona(Intro: Roaming with the Wind)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.51,
-        0.51,
-        0.51,
-        0.51
-      ],
-      "concerto": [
-        1.62,
-        1.62,
-        1.62,
-        1.62
-      ],
-      "tune": [
-        0.162,
-        0.162,
-        0.162,
-        0.162
-      ]
+      "energy": [0.51, 0.51, 0.51, 0.51],
+      "concerto": [1.62, 1.62, 1.62, 1.62],
+      "tune": [0.162, 0.162, 0.162, 0.162]
     },
     "cancelTimings": [
       {
@@ -136,12 +75,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "33.02%",
-      "33.02%",
-      "33.02%",
-      "33.02%"
-    ],
+    "hitMults": ["33.02%", "33.02%", "33.02%", "33.02%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -153,44 +87,21 @@
       "start": 14,
       "end": 36
     },
-    "hitFrames": [
-      28,
-      34
-    ]
+    "hitFrames": [28, 34]
   },
   "Ciaccona_Quadruple Time Steps 4": {
     "name": "Quadruple Time Steps 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Ciaccona(Quadruple Time Steps 3), @Self.PrevAction == @Ciaccona(Quadruple Time Steps Mid-air Attack 2)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Ciaccona(Quadruple Time Steps 3), @Ciaccona(Quadruple Time Steps Mid-air Attack 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "castResources": {
       "forte1": 1
     },
     "hitResources": {
-      "energy": [
-        0.94,
-        0.94,
-        0.94,
-        0.94
-      ],
-      "concerto": [
-        3,
-        3,
-        3,
-        3
-      ],
-      "tune": [
-        0.3,
-        0.3,
-        0.3,
-        0.3
-      ]
+      "energy": [0.94, 0.94, 0.94, 0.94],
+      "concerto": [3, 3, 3, 3],
+      "tune": [0.3, 0.3, 0.3, 0.3]
     },
     "cancelTimings": [
       {
@@ -198,12 +109,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "61.14%",
-      "61.14%",
-      "61.14%",
-      "61.14%"
-    ],
+    "hitMults": ["61.14%", "61.14%", "61.14%", "61.14%"],
     "input": "Basic",
     "stanceReq": "Any",
     "priority": "@Default.BasicPriority",
@@ -221,45 +127,25 @@
       "start": 18,
       "end": 67
     },
-    "hitFrames": [
-      26,
-      34
-    ],
+    "hitFrames": [26, 34],
     "stanceResult": "Grounded"
   },
   "Ciaccona_Quadruple Time Steps Mid-air Attack 1": {
     "name": "Quadruple Time Steps Mid-air Attack 1",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.85,
-        0.85
-      ],
-      "concerto": [
-        2.72,
-        2.72
-      ],
-      "tune": [
-        0.272,
-        0.272
-      ]
+      "energy": [0.85, 0.85],
+      "concerto": [2.72, 2.72],
+      "tune": [0.272, 0.272]
     },
     "cancelTimings": [
       {
         "time": 26
       }
     ],
-    "hitMults": [
-      "55.43%",
-      "55.43%"
-    ],
+    "hitMults": ["55.43%", "55.43%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -274,33 +160,13 @@
   "Ciaccona_Quadruple Time Steps Mid-air Attack 2": {
     "name": "Quadruple Time Steps Mid-air Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Ciaccona(Quadruple Time Steps Mid-air Attack 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Ciaccona(Quadruple Time Steps Mid-air Attack 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.38,
-        0.38,
-        0.38,
-        0.38
-      ],
-      "concerto": [
-        1.2,
-        1.2,
-        1.2,
-        1.2
-      ],
-      "tune": [
-        0.12,
-        0.12,
-        0.12,
-        0.12
-      ]
+      "energy": [0.38, 0.38, 0.38, 0.38],
+      "concerto": [1.2, 1.2, 1.2, 1.2],
+      "tune": [0.12, 0.12, 0.12, 0.12]
     },
     "cancelTimings": [
       {
@@ -308,12 +174,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "24.46%",
-      "24.46%",
-      "24.46%",
-      "24.46%"
-    ],
+    "hitMults": ["24.46%", "24.46%", "24.46%", "24.46%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -331,41 +192,25 @@
       "start": 36,
       "end": 53
     },
-    "hitFrames": [
-      41,
-      48
-    ]
+    "hitFrames": [41, 48]
   },
   "Ciaccona_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!(@Self.MusicalEssence >= 3))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "hitResources": {
-      "energy": [
-        1.65
-      ],
-      "concerto": [
-        5.28
-      ],
-      "tune": [
-        0.528
-      ]
+      "energy": [1.65],
+      "concerto": [5.28],
+      "tune": [0.528]
     },
     "cancelTimings": [
       {
         "time": 24
       }
     ],
-    "hitMults": [
-      "107.60%"
-    ],
+    "hitMults": ["107.60%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -383,44 +228,15 @@
     "name": "Quadruple Downbeat",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.MusicalEssence >= 3)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "concerto": 25,
       "forte1": -3
     },
     "hitResources": {
-      "energy": [
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        0.75,
-        7.47
-      ],
-      "tune": [
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.0468,
-        0.468
-      ]
+      "energy": [0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 7.47],
+      "tune": [0.0468, 0.0468, 0.0468, 0.0468, 0.0468, 0.0468, 0.0468, 0.0468, 0.0468, 0.0468, 0.468]
     },
     "cancelTimings": [
       {
@@ -428,19 +244,7 @@
         "hits": 11
       }
     ],
-    "hitMults": [
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "31.41%",
-      "314.03%"
-    ],
+    "hitMults": ["31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "314.03%"],
     "input": "Basic",
     "inputType": "Hold",
     "priority": "@Default.SkillPriority + 4",
@@ -466,41 +270,21 @@
   "Ciaccona_Harmonic Allegro": {
     "name": "Harmonic Allegro",
     "category": "Resonance Skill",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 15
     },
     "hitResources": {
-      "energy": [
-        2.4,
-        2.4,
-        2.4,
-        2.4
-      ],
-      "tune": [
-        0.125,
-        0.125,
-        0.125,
-        0.125
-      ]
+      "energy": [2.4, 2.4, 2.4, 2.4],
+      "tune": [0.125, 0.125, 0.125, 0.125]
     },
     "cancelTimings": [
       {
         "time": 36
       }
     ],
-    "hitMults": [
-      "40.39%",
-      "40.39%",
-      "40.39%",
-      "40.39%"
-    ],
+    "hitMults": ["40.39%", "40.39%", "40.39%", "40.39%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority",
     "comboWindow": 50,
@@ -511,10 +295,7 @@
       "start": 12,
       "end": 36
     },
-    "hitFrames": [
-      12,
-      24
-    ],
+    "hitFrames": [12, 24],
     "stanceResult": "Grounded"
   },
   "Ciaccona_Solo Concert": {
@@ -538,21 +319,14 @@
   "Ciaccona_Singer's Triple Cadenza (Green Tonic)": {
     "name": "Singer's Triple Cadenza (Green Tonic)",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        4.8
-      ]
+      "tune": [4.8]
     },
     "effects": [
       {
@@ -574,9 +348,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "1100.42%"
-    ],
+    "hitMults": ["1100.42%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 2020,
@@ -597,59 +369,14 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Ciaccona(Singer's Triple Cadenza (Green Tonic))]",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
-    "hitMults": [
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitMults": ["6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%"],
     "damageTimeframe": {
       "start": 246,
       "end": 2090
     },
-    "hitFrames": [
-      326,
-      424,
-      522,
-      620,
-      718,
-      816,
-      914,
-      1012,
-      1110,
-      1208,
-      1306,
-      1404,
-      1502,
-      1600,
-      1698,
-      1796,
-      1894,
-      1992
-    ],
+    "hitFrames": [326, 424, 522, 620, 718, 816, 914, 1012, 1110, 1208, 1306, 1404, 1502, 1600, 1698, 1796, 1894, 1992],
     "hitCondition": "IF (@Self.HasBuff(@Ciaccona(Recital Green)))"
   },
   "Ciaccona_Symphonic Poem: Green Tonic (Aero Erosion)": {
@@ -675,21 +402,14 @@
   "Ciaccona_Singer's Triple Cadenza (Yellow Tonic)": {
     "name": "Singer's Triple Cadenza (Yellow Tonic)",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        4.8
-      ]
+      "tune": [4.8]
     },
     "effects": [
       {
@@ -711,9 +431,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "1100.42%"
-    ],
+    "hitMults": ["1100.42%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority - 1",
     "comboWindow": 2020,
@@ -734,59 +452,14 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Ciaccona(Singer's Triple Cadenza (Yellow Tonic))]",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
-    "hitMults": [
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%",
-      "6.12%"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitMults": ["6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%", "6.12%"],
     "damageTimeframe": {
       "start": 246,
       "end": 2090
     },
-    "hitFrames": [
-      326,
-      424,
-      522,
-      620,
-      718,
-      816,
-      914,
-      1012,
-      1110,
-      1208,
-      1306,
-      1404,
-      1502,
-      1600,
-      1698,
-      1796,
-      1894,
-      1992
-    ],
+    "hitFrames": [326, 424, 522, 620, 718, 816, 914, 1012, 1110, 1208, 1306, 1404, 1502, 1600, 1698, 1796, 1894, 1992],
     "hitCondition": "IF (@Self.HasBuff(@Ciaccona(Recital Yellow)))"
   },
   "Ciaccona_Symphonic Poem: Yellow Tonic (Spectro Frazzle)": {
@@ -857,7 +530,7 @@
     "name": "Aero Erosion",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Ciaccona(Intro: Roaming with the Wind)], AfterHit(4)[@Ciaccona(Quadruple Time Steps 4)], AfterHit(1)[@Ciaccona(Harmonic Allegro)], AfterHit(11)[@Ciaccona(Quadruple Downbeat)])",
+    "triggerRule": "ANY(AfterHit(1)[@Ciaccona(Intro: Roaming with the Wind)], AfterHit(1)[@Ciaccona(Harmonic Allegro)], AfterHit(4)[@Ciaccona(Quadruple Time Steps 4)], AfterHit(11)[@Ciaccona(Quadruple Downbeat)])",
     "effects": [
       {
         "type": "buff",
@@ -886,9 +559,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "30%",
-        "applyTo": [
-          "@Ciaccona(Quadruple Downbeat)"
-        ]
+        "applyTo": ["@Ciaccona(Quadruple Downbeat)"]
       }
     ]
   },
@@ -898,33 +569,22 @@
     "isSwapInDefault": true,
     "outroBuffStart": 40,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": 1
     },
     "hitResources": {
-      "energy": [
-        10
-      ],
-      "tune": [
-        0.928
-      ]
+      "energy": [10],
+      "tune": [0.928]
     },
     "cancelTimings": [
       {
         "time": 40
       }
     ],
-    "hitMults": [
-      "189.11%"
-    ],
+    "hitMults": ["189.11%"],
     "priority": "@Default.IntroPriority",
     "comboWindow": 16,
     "actionDuration": 54,
@@ -939,9 +599,7 @@
     "name": "Outro: Windcalling Tune",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -955,9 +613,7 @@
         "stat": "Aero Erosion DMG Amp",
         "value": "100%",
         "maxStacks": 1,
-        "applyTo": [
-          "Aero Erosion"
-        ],
+        "applyTo": ["Aero Erosion"],
         "startsOnIntro": true
       }
     ],
@@ -1026,9 +682,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Ignore DEF",
         "value": "45%",
-        "applyTo": [
-          "@Ciaccona(Quadruple Downbeat)"
-        ]
+        "applyTo": ["@Ciaccona(Quadruple Downbeat)"]
       },
       {
         "type": "buff",
@@ -1061,16 +715,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Ciaccona(Quadruple Time Steps 4)] IF (@Self.Sequence >= 6)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
-    "hitMults": [
-      "220.00%"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Liberation"],
+    "hitMults": ["220.00%"],
     "damageTimeframe": {
       "start": 80,
       "end": 80

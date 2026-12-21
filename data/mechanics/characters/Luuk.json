@@ -4,40 +4,20 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.6,
-        0.6
-      ],
-      "concerto": [
-        1.2,
-        1.2
-      ],
-      "tune": [
-        0.192,
-        0.192
-      ],
-      "forte1": [
-        "(6 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(6 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.6, 0.6],
+      "concerto": [1.2, 1.2],
+      "tune": [0.192, 0.192],
+      "forte1": ["(6 * (@Self.AureateJudge > 0 ? 0 : 1))", "(6 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": [
-      "40.56%",
-      "40.56%"
-    ],
+    "hitMults": ["40.56%", "40.56%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -52,41 +32,21 @@
   "Luuk_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Luuk(Basic Attack 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Basic Attack 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.89,
-        1.34
-      ],
-      "concerto": [
-        1.78,
-        2.67
-      ],
-      "tune": [
-        0.2848,
-        0.4272
-      ],
-      "forte1": [
-        "(8.9 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(13.35 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.89, 1.34],
+      "concerto": [1.78, 2.67],
+      "tune": [0.2848, 0.4272],
+      "forte1": ["(8.9 * (@Self.AureateJudge > 0 ? 0 : 1))", "(13.35 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 51
       }
     ],
-    "hitMults": [
-      "60.16%",
-      "90.24%"
-    ],
+    "hitMults": ["60.16%", "90.24%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -102,143 +62,14 @@
   "Luuk_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Luuk(Basic Attack 2))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Basic Attack 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08,
-        0.08
-      ],
-      "concerto": [
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15,
-        0.15
-      ],
-      "tune": [
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237,
-        0.0237
-      ],
-      "forte1": [
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+      "concerto": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15],
+      "tune": [0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237, 0.0237],
+      "forte1": ["(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(0.75 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
@@ -246,38 +77,7 @@
         "hits": 30
       }
     ],
-    "hitMults": [
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%",
-      "5.02%"
-    ],
+    "hitMults": ["5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%", "5.02%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -289,70 +89,26 @@
       "start": 33,
       "end": 202
     },
-    "hitFrames": [
-      35,
-      40,
-      46,
-      52,
-      59,
-      64,
-      70,
-      76,
-      82,
-      89,
-      94,
-      100,
-      106,
-      112,
-      119,
-      124,
-      130,
-      136,
-      142,
-      149,
-      154,
-      160,
-      166,
-      172,
-      179,
-      184,
-      190,
-      196
-    ]
+    "hitFrames": [35, 40, 46, 52, 59, 64, 70, 76, 82, 89, 94, 100, 106, 112, 119, 124, 130, 136, 142, 149, 154, 160, 166, 172, 179, 184, 190, 196]
   },
   "Luuk_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Luuk(Basic Attack 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Basic Attack 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.43
-      ],
-      "concerto": [
-        2.85
-      ],
-      "tune": [
-        0.456
-      ],
-      "forte1": [
-        "(14.25 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [1.43],
+      "concerto": [2.85],
+      "tune": [0.456],
+      "forte1": ["(14.25 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": [
-      "96.33%"
-    ],
+    "hitMults": ["96.33%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -368,35 +124,20 @@
   "Luuk_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        1.35
-      ],
-      "concerto": [
-        2.7
-      ],
-      "tune": [
-        0.432
-      ],
-      "forte1": [
-        "(13.5 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [1.35],
+      "concerto": [2.7],
+      "tune": [0.432],
+      "forte1": ["(13.5 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 24
       }
     ],
-    "hitMults": [
-      "91.26%"
-    ],
+    "hitMults": ["91.26%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -419,35 +160,20 @@
   "Luuk_Mid-air Attack 1": {
     "name": "Mid-air Attack 1",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.85
-      ],
-      "concerto": [
-        1.7
-      ],
-      "tune": [
-        0.272
-      ],
-      "forte1": [
-        "(8.5 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.85],
+      "concerto": [1.7],
+      "tune": [0.272],
+      "forte1": ["(8.5 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": [
-      "57.46%"
-    ],
+    "hitMults": ["57.46%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -468,41 +194,16 @@
   "Luuk_Mid-air Attack 2: Dissection": {
     "name": "Mid-air Attack 2: Dissection",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Luuk(Mid-air Attack 1), @Self.PrevAction == @Luuk(Intro: Before Injection of Dawn)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Mid-air Attack 1), @Luuk(Intro: Before Injection of Dawn)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.42,
-        0.42,
-        0.56
-      ],
-      "concerto": [
-        0.75,
-        0.75,
-        1
-      ],
-      "tune": [
-        0.12,
-        0.12,
-        0.16
-      ],
-      "forte1": [
-        "(3.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(3.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(5 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.42, 0.42, 0.56],
+      "concerto": [0.75, 0.75, 1],
+      "tune": [0.12, 0.12, 0.16],
+      "forte1": ["(3.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(3.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(5 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
-    "hitMults": [
-      "28.23%",
-      "28.23%",
-      "37.63%"
-    ],
+    "hitMults": ["28.23%", "28.23%", "37.63%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -514,43 +215,21 @@
       "start": 11,
       "end": 27
     },
-    "hitFrames": [
-      17
-    ]
+    "hitFrames": [17]
   },
   "Luuk_Mid-air Attack 2: Resection": {
     "name": "Mid-air Attack 2: Resection",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Luuk(Mid-air Attack 1), @Self.PrevAction == @Luuk(Intro: Before Injection of Dawn)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Mid-air Attack 1), @Luuk(Intro: Before Injection of Dawn)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.75,
-        0.75
-      ],
-      "concerto": [
-        1.35,
-        1.35
-      ],
-      "tune": [
-        0.216,
-        0.216
-      ],
-      "forte1": [
-        "(6.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(6.75 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.75, 0.75],
+      "concerto": [1.35, 1.35],
+      "tune": [0.216, 0.216],
+      "forte1": ["(6.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(6.75 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
-    "hitMults": [
-      "50.42%",
-      "50.42%"
-    ],
+    "hitMults": ["50.42%", "50.42%"],
     "input": "Jump",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 1",
@@ -566,46 +245,21 @@
   "Luuk_Mid-air Attack 3: Dissection": {
     "name": "Mid-air Attack 3: Dissection",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Luuk(Mid-air Attack 2: Dissection), @Self.PrevAction == @Luuk(Mid-air Attack 2: Resection)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Mid-air Attack 2: Dissection), @Luuk(Mid-air Attack 2: Resection)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.82,
-        0.82,
-        1.09
-      ],
-      "concerto": [
-        1.19,
-        1.19,
-        1.58
-      ],
-      "tune": [
-        0.1896,
-        0.1896,
-        0.2528
-      ],
-      "forte1": [
-        "(5.93 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(5.93 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(7.9 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.82, 0.82, 1.09],
+      "concerto": [1.19, 1.19, 1.58],
+      "tune": [0.1896, 0.1896, 0.2528],
+      "forte1": ["(5.93 * (@Self.AureateJudge > 0 ? 0 : 1))", "(5.93 * (@Self.AureateJudge > 0 ? 0 : 1))", "(7.9 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 64
       }
     ],
-    "hitMults": [
-      "42.93%",
-      "42.93%",
-      "57.24%"
-    ],
+    "hitMults": ["42.93%", "42.93%", "57.24%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -627,48 +281,26 @@
       "start": 8,
       "end": 64
     },
-    "hitFrames": [
-      18
-    ]
+    "hitFrames": [18]
   },
   "Luuk_Mid-air Attack 3: Resection": {
     "name": "Mid-air Attack 3: Resection",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Luuk(Mid-air Attack 2: Dissection), @Self.PrevAction == @Luuk(Mid-air Attack 2: Resection)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Mid-air Attack 2: Dissection), @Luuk(Mid-air Attack 2: Resection)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.41,
-        1.41
-      ],
-      "concerto": [
-        2.08,
-        2.08
-      ],
-      "tune": [
-        0.332,
-        0.332
-      ],
-      "forte1": [
-        "(10.38 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(10.38 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [1.41, 1.41],
+      "concerto": [2.08, 2.08],
+      "tune": [0.332, 0.332],
+      "forte1": ["(10.38 * (@Self.AureateJudge > 0 ? 0 : 1))", "(10.38 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 47
       }
     ],
-    "hitMults": [
-      "74.92%",
-      "74.92%"
-    ],
+    "hitMults": ["74.92%", "74.92%"],
     "input": "Jump",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 1",
@@ -694,36 +326,21 @@
   "Luuk_Mid-air Attack 4": {
     "name": "Mid-air Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Luuk(Mid-air Attack 3: Dissection), @Self.PrevAction == @Luuk(Mid-air Attack 3: Resection)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Luuk(Mid-air Attack 3: Dissection), @Luuk(Mid-air Attack 3: Resection)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.55
-      ],
-      "concerto": [
-        1
-      ],
-      "tune": [
-        0.496
-      ],
-      "forte1": [
-        "(15.5 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [1.55],
+      "concerto": [1],
+      "tune": [0.496],
+      "forte1": ["(15.5 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 40
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -740,35 +357,20 @@
   "Luuk_Plunging Attack": {
     "name": "Plunging Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.55
-      ],
-      "concerto": [
-        1
-      ],
-      "tune": [
-        0.496
-      ],
-      "forte1": [
-        "(15.5 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [1.55],
+      "concerto": [1],
+      "tune": [0.496],
+      "forte1": ["(15.5 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 40
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -786,35 +388,20 @@
     "name": "Golden Reflux",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Luuk(Aureole of Execution)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
     "hitResources": {
-      "energy": [
-        2.3
-      ],
-      "concerto": [
-        4.6
-      ],
-      "tune": [
-        0.736
-      ],
-      "forte1": [
-        "(23 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [2.3],
+      "concerto": [4.6],
+      "tune": [0.736],
+      "forte1": ["(23 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": [
-      "201.20%"
-    ],
+    "hitMults": ["201.20%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 82,
@@ -861,46 +448,13 @@
     "name": "Aureole of Execution: Ring",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Aureole of Execution)) && @Self.Tracker(Luuk_Aureole Form) == 0 && !(@Self.AureateJudge > 0))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.96,
-        0.96,
-        0.96,
-        0.96,
-        0.96,
-        3.2
-      ],
-      "concerto": [
-        1.2,
-        1.2,
-        1.2,
-        1.2,
-        1.2,
-        4
-      ],
-      "tune": [
-        0.1248,
-        0.1248,
-        0.1248,
-        0.1248,
-        0.1248,
-        0.416
-      ],
-      "forte1": [
-        "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(13 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [0.96, 0.96, 0.96, 0.96, 0.96, 3.2],
+      "concerto": [1.2, 1.2, 1.2, 1.2, 1.2, 4],
+      "tune": [0.1248, 0.1248, 0.1248, 0.1248, 0.1248, 0.416],
+      "forte1": ["(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))", "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))", "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))", "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))", "(3.9 * (@Self.AureateJudge > 0 ? 0 : 1))", "(13 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
@@ -932,14 +486,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "26.56%",
-      "26.56%",
-      "26.56%",
-      "26.56%",
-      "26.56%",
-      "88.53%"
-    ],
+    "hitMults": ["26.56%", "26.56%", "26.56%", "26.56%", "26.56%", "88.53%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 46,
@@ -949,52 +496,21 @@
       "start": 15,
       "end": 46
     },
-    "hitFrames": [
-      21,
-      27,
-      33,
-      39
-    ]
+    "hitFrames": [21, 27, 33, 39]
   },
   "Luuk_Aureole of Execution: Ring (Aureate Judge)": {
     "name": "Aureole of Execution: Ring (Aureate Judge)",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Aureole of Execution)) && @Self.Tracker(Luuk_Aureole Form) == 0 && @Self.AureateJudge > 0)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "forte2": -100
     },
     "hitResources": {
-      "energy": [
-        0.96,
-        0.96,
-        0.96,
-        0.96,
-        0.96,
-        3.2
-      ],
-      "concerto": [
-        1.2,
-        1.2,
-        1.2,
-        1.2,
-        1.2,
-        4
-      ],
-      "tune": [
-        0.4272,
-        0.4272,
-        0.4272,
-        0.4272,
-        0.4272,
-        1.424
-      ]
+      "energy": [0.96, 0.96, 0.96, 0.96, 0.96, 3.2],
+      "concerto": [1.2, 1.2, 1.2, 1.2, 1.2, 4],
+      "tune": [0.4272, 0.4272, 0.4272, 0.4272, 0.4272, 1.424]
     },
     "cancelTimings": [
       {
@@ -1026,14 +542,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "55.78%",
-      "55.78%",
-      "55.78%",
-      "55.78%",
-      "55.78%",
-      "185.91%"
-    ],
+    "hitMults": ["55.78%", "55.78%", "55.78%", "55.78%", "55.78%", "185.91%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 46,
@@ -1043,45 +552,20 @@
       "start": 15,
       "end": 46
     },
-    "hitFrames": [
-      21,
-      27,
-      33,
-      39
-    ]
+    "hitFrames": [21, 27, 33, 39],
+    "variantOf": "Aureole of Execution: Ring"
   },
   "Luuk_Aureole of Execution: Breach": {
     "name": "Aureole of Execution: Breach",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Aureole of Execution)) && @Self.Tracker(Luuk_Aureole Form) == 1 && !(@Self.AureateJudge > 0))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        2.67,
-        2.67,
-        2.67
-      ],
-      "concerto": [
-        3.34,
-        3.34,
-        3.34
-      ],
-      "tune": [
-        0.344,
-        0.344,
-        0.344
-      ],
-      "forte1": [
-        "(10.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(10.75 * (@Self.AureateJudge > 0 ? 0 : 1))",
-        "(10.75 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [2.67, 2.67, 2.67],
+      "concerto": [3.34, 3.34, 3.34],
+      "tune": [0.344, 0.344, 0.344],
+      "forte1": ["(10.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(10.75 * (@Self.AureateJudge > 0 ? 0 : 1))", "(10.75 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
@@ -1113,11 +597,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "95.91%",
-      "95.91%",
-      "95.91%"
-    ],
+    "hitMults": ["95.91%", "95.91%", "95.91%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 112,
@@ -1132,32 +612,15 @@
     "name": "Aureole of Execution: Breach (Aureate Judge)",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Aureole of Execution)) && @Self.Tracker(Luuk_Aureole Form) == 1 && @Self.AureateJudge > 0)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "forte2": -100
     },
     "hitResources": {
-      "energy": [
-        2.67,
-        2.67,
-        2.67
-      ],
-      "concerto": [
-        3.34,
-        3.34,
-        3.34
-      ],
-      "tune": [
-        1.184,
-        1.184,
-        1.184
-      ]
+      "energy": [2.67, 2.67, 2.67],
+      "concerto": [3.34, 3.34, 3.34],
+      "tune": [1.184, 1.184, 1.184]
     },
     "cancelTimings": [
       {
@@ -1189,11 +652,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "201.40%",
-      "201.40%",
-      "201.40%"
-    ],
+    "hitMults": ["201.40%", "201.40%", "201.40%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 112,
@@ -1202,32 +661,20 @@
     "damageTimeframe": {
       "start": 33,
       "end": 45
-    }
+    },
+    "variantOf": "Aureole of Execution: Breach"
   },
   "Luuk_Aureole of Execution: Glare": {
     "name": "Aureole of Execution: Glare",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Aureole of Execution)) && @Self.Tracker(Luuk_Aureole Form) == 2 && !(@Self.AureateJudge > 0))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        6
-      ],
-      "concerto": [
-        10
-      ],
-      "tune": [
-        0.784
-      ],
-      "forte1": [
-        "(24.5 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [6],
+      "concerto": [10],
+      "tune": [0.784],
+      "forte1": ["(24.5 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
@@ -1266,9 +713,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "354.11%"
-    ],
+    "hitMults": ["354.11%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
@@ -1289,26 +734,15 @@
     "name": "Aureole of Execution: Glare (Aureate Judge)",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Aureole of Execution)) && @Self.Tracker(Luuk_Aureole Form) == 2 && @Self.AureateJudge > 0)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "forte2": -100
     },
     "hitResources": {
-      "energy": [
-        6
-      ],
-      "concerto": [
-        10
-      ],
-      "tune": [
-        3.304
-      ]
+      "energy": [6],
+      "concerto": [10],
+      "tune": [3.304]
     },
     "cancelTimings": [
       {
@@ -1348,9 +782,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "743.62%"
-    ],
+    "hitMults": ["743.62%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
@@ -1365,32 +797,20 @@
     "damageTimeframe": {
       "start": 50,
       "end": 50
-    }
+    },
+    "variantOf": "Aureole of Execution: Glare"
   },
   "Luuk_Golden Impale": {
     "name": "Golden Impale",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Golden Impale)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        2.3
-      ],
-      "concerto": [
-        4.6
-      ],
-      "tune": [
-        0.736
-      ],
-      "forte1": [
-        "(23 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [2.3],
+      "concerto": [4.6],
+      "tune": [0.736],
+      "forte1": ["(23 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
@@ -1410,9 +830,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "155.47%"
-    ],
+    "hitMults": ["155.47%"],
     "input": "Basic",
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 82,
@@ -1428,23 +846,12 @@
     "name": "Gavel of Earthshaker",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Solid-State Ichor)) && !@Self.HasBuff(@Luuk(Gavel of Earthshaker Judge)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        6
-      ],
-      "tune": [
-        0.808
-      ],
-      "forte1": [
-        "(25.25 * (@Self.AureateJudge > 0 ? 0 : 1))"
-      ]
+      "energy": [6],
+      "tune": [0.808],
+      "forte1": ["(25.25 * (@Self.AureateJudge > 0 ? 0 : 1))"]
     },
     "cancelTimings": [
       {
@@ -1460,9 +867,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "306.90%"
-    ],
+    "hitMults": ["306.90%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 2",
@@ -1479,20 +884,11 @@
     "name": "Gavel of Earthshaker (Aureate Judge)",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Luuk(Solid-State Ichor)) && @Self.HasBuff(@Luuk(Gavel of Earthshaker Judge)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        6
-      ],
-      "tune": [
-        3.328
-      ]
+      "energy": [6],
+      "tune": [3.328]
     },
     "cancelTimings": [
       {
@@ -1508,9 +904,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "644.48%"
-    ],
+    "hitMults": ["644.48%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 2",
@@ -1521,13 +915,14 @@
       "start": 26,
       "end": 26
     },
-    "stanceResult": "Grounded"
+    "stanceResult": "Grounded",
+    "variantOf": "Gavel of Earthshaker"
   },
   "Luuk_Ichor Deposit (Set)": {
     "name": "Ichor Deposit (Set)",
     "category": "Resonance Skill",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Luuk(Aureole of Execution: Glare)], AfterHit(1)[@Luuk(Aureole of Execution: Glare (Aureate Judge))])",
+    "triggerRule": "AfterHit(1)[@Luuk(Aureole of Execution: Glare)]",
     "effects": [
       {
         "type": "buff",
@@ -1543,7 +938,7 @@
     "name": "Ichor Deposit (Gavel)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Luuk(Gavel of Earthshaker)], AfterHit(1)[@Luuk(Gavel of Earthshaker (Aureate Judge))]) IF (@Self.HasBuff(@Luuk(Ichor Deposit)))",
+    "triggerRule": "AfterHit(1)[@Luuk(Gavel of Earthshaker)] IF (@Self.HasBuff(@Luuk(Ichor Deposit)))",
     "effects": [
       {
         "type": "tracker",
@@ -1579,16 +974,9 @@
     "category": "Resonance Skill",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Luuk_Ichor Detonation]",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
-    "hitMults": [
-      "(153.45 * (@Self.HasBuff(@Luuk(Gavel of Earthshaker Judge)) ? (@Self.Sequence >= 3 ? 3.46 : 2.1) : 1))%"
-    ]
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitMults": ["(153.45 * (@Self.HasBuff(@Luuk(Gavel of Earthshaker Judge)) ? (@Self.Sequence >= 3 ? 3.46 : 2.1) : 1))%"]
   },
   "Luuk_Aureate Judge": {
     "name": "Aureate Judge",
@@ -1637,26 +1025,14 @@
   "Luuk_Rewritten in Winter's Margins": {
     "name": "Rewritten in Winter's Margins",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        5.04,
-        0.336,
-        0.336,
-        0.336,
-        0.336,
-        0.336
-      ]
+      "tune": [5.04, 0.336, 0.336, 0.336, 0.336, 0.336]
     },
     "effects": [
       {
@@ -1674,14 +1050,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "(745.54 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%",
-      "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%",
-      "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%",
-      "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%",
-      "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%",
-      "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%"
-    ],
+    "hitMults": ["(745.54 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 15,
@@ -1694,12 +1063,7 @@
       "start": 230,
       "end": 242
     },
-    "hitFrames": [
-      232,
-      234,
-      237,
-      239
-    ],
+    "hitFrames": [232, 234, 237, 239],
     "stanceResult": "Grounded"
   },
   "Luuk_Endnotes on the Endgame (Spent)": {
@@ -1723,39 +1087,22 @@
     "isSwapInDefault": true,
     "outroBuffStart": 23,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": "(@Self.AureateJudge > 0 ? 0 : 100)"
     },
     "hitResources": {
-      "energy": [
-        3.34,
-        3.34,
-        3.34
-      ],
-      "tune": [
-        0.344,
-        0.344,
-        0.344
-      ]
+      "energy": [3.34, 3.34, 3.34],
+      "tune": [0.344, 0.344, 0.344]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": [
-      "72.67%",
-      "72.67%",
-      "72.67%"
-    ],
+    "hitMults": ["72.67%", "72.67%", "72.67%"],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -1777,19 +1124,12 @@
     "name": "Outro: Bow to the Last Light",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Spectro", "Outro"],
     "castResources": {
       "concerto": -100
     },
-    "hitMults": [
-      "500.00%"
-    ],
+    "hitMults": ["500.00%"],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -1801,7 +1141,7 @@
     "name": "Tune Strain",
     "category": "Tune Break",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Luuk(Intro: Before Injection of Dawn)], AfterHit(1)[@Luuk(Golden Reflux)], AfterHit(1)[@Luuk(Aureole of Execution: Ring)], AfterHit(1)[@Luuk(Aureole of Execution: Breach)], AfterHit(1)[@Luuk(Aureole of Execution: Glare)], AfterHit(1)[@Luuk(Aureole of Execution: Ring (Aureate Judge))], AfterHit(1)[@Luuk(Aureole of Execution: Breach (Aureate Judge))], AfterHit(1)[@Luuk(Aureole of Execution: Glare (Aureate Judge))], AfterHit(1)[@Luuk(Mid-air Attack 2: Resection)], AfterHit(1)[@Luuk(Mid-air Attack 3: Resection)])",
+    "triggerRule": "ANY(AfterHit(1)[@Luuk(Intro: Before Injection of Dawn)], AfterHit(1)[@Luuk(Golden Reflux)], AfterHit(1)[@Luuk(Aureole of Execution: Ring)], AfterHit(1)[@Luuk(Aureole of Execution: Breach)], AfterHit(1)[@Luuk(Aureole of Execution: Glare)], AfterHit(1)[@Luuk(Mid-air Attack 2: Resection)], AfterHit(1)[@Luuk(Mid-air Attack 3: Resection)])",
     "effects": [
       {
         "type": "buff",
@@ -1902,7 +1242,7 @@
     "name": "Ichor Blade (Thrown)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Luuk(Intro: Before Injection of Dawn)], OnCast[Self, @Luuk(Aureole of Execution: Breach)], OnCast[Self, @Luuk(Aureole of Execution: Breach (Aureate Judge))])",
+    "triggerRule": "ANY(OnCast[Self, @Luuk(Intro: Before Injection of Dawn)], OnCast[Self, @Luuk(Aureole of Execution: Breach)])",
     "effects": [
       {
         "type": "buff",
@@ -1919,50 +1259,10 @@
     "name": "Ichor Blade",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Luuk(Intro: Before Injection of Dawn)], OnCast[Self, @Luuk(Aureole of Execution: Breach)], OnCast[Self, @Luuk(Aureole of Execution: Breach (Aureate Judge))])",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
-    "hitMults": [
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1",
-      "1"
-    ],
+    "triggerRule": "ANY(OnCast[Self, @Luuk(Intro: Before Injection of Dawn)], OnCast[Self, @Luuk(Aureole of Execution: Breach)])",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
+    "hitMults": ["1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1"],
     "scalar": "",
     "hitCondition": "IF (@Self.HasBuff(@Luuk(Ichor Blade)))",
     "damageTimeframe": {
@@ -1983,15 +1283,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "150%",
-        "applyTo": [
-          "@Luuk(Mid-air Attack 1)",
-          "@Luuk(Mid-air Attack 2: Dissection)",
-          "@Luuk(Mid-air Attack 2: Resection)",
-          "@Luuk(Mid-air Attack 3: Dissection)",
-          "@Luuk(Mid-air Attack 3: Resection)",
-          "@Luuk(Mid-air Attack 4)",
-          "@Luuk(Plunging Attack)"
-        ]
+        "applyTo": ["@Luuk(Mid-air Attack 1)", "@Luuk(Mid-air Attack 2: Dissection)", "@Luuk(Mid-air Attack 2: Resection)", "@Luuk(Mid-air Attack 3: Dissection)", "@Luuk(Mid-air Attack 3: Resection)", "@Luuk(Mid-air Attack 4)", "@Luuk(Plunging Attack)"]
       }
     ]
   },
@@ -2008,12 +1300,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "64.7619%",
-        "applyTo": [
-          "@Luuk(Aureole of Execution: Ring (Aureate Judge))",
-          "@Luuk(Aureole of Execution: Breach (Aureate Judge))",
-          "@Luuk(Aureole of Execution: Glare (Aureate Judge))",
-          "@Luuk(Gavel of Earthshaker (Aureate Judge))"
-        ]
+        "applyTo": ["@Luuk(Aureole of Execution: Ring (Aureate Judge))", "@Luuk(Aureole of Execution: Breach (Aureate Judge))", "@Luuk(Aureole of Execution: Glare (Aureate Judge))", "@Luuk(Gavel of Earthshaker (Aureate Judge))"]
       }
     ]
   },
@@ -2048,10 +1335,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "80%",
-        "applyTo": [
-          "@Luuk(Intro: Before Injection of Dawn)",
-          "@Luuk(Outro: Bow to the Last Light)"
-        ]
+        "applyTo": ["@Luuk(Intro: Before Injection of Dawn)", "@Luuk(Outro: Bow to the Last Light)"]
       },
       {
         "type": "buff",
@@ -2060,9 +1344,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "50%",
-        "applyTo": [
-          "@Luuk(Golden Reflux)"
-        ]
+        "applyTo": ["@Luuk(Golden Reflux)"]
       }
     ]
   },
@@ -2081,17 +1363,7 @@
         "stat": "DMG Taken",
         "value": "30%",
         "maxStacks": 1,
-        "applyTo": [
-          "@Luuk(Aureole of Execution: Ring)",
-          "@Luuk(Aureole of Execution: Ring (Aureate Judge))",
-          "@Luuk(Aureole of Execution: Breach)",
-          "@Luuk(Aureole of Execution: Breach (Aureate Judge))",
-          "@Luuk(Aureole of Execution: Glare)",
-          "@Luuk(Aureole of Execution: Glare (Aureate Judge))",
-          "@Luuk(Gavel of Earthshaker)",
-          "@Luuk(Gavel of Earthshaker (Aureate Judge))",
-          "@Luuk(Ichor Deposit)"
-        ]
+        "applyTo": ["@Luuk(Aureole of Execution: Ring)", "@Luuk(Aureole of Execution: Breach)", "@Luuk(Aureole of Execution: Glare)", "@Luuk(Gavel of Earthshaker)", "@Luuk(Ichor Deposit)"]
       }
     ]
   },
@@ -2109,9 +1381,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "(40 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)))%",
-        "applyTo": [
-          "@Luuk(Rewritten in Winter's Margins)"
-        ]
+        "applyTo": ["@Luuk(Rewritten in Winter's Margins)"]
       }
     ]
   }

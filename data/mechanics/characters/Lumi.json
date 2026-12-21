@@ -94,7 +94,7 @@
   "Lumi_Red Light: Basic Attack 2": {
     "name": "Red Light: Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) == 0 && @Self.PrevAction == @Lumi(Red Light: Basic Attack 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) == 0 && @Self.Follows(@Lumi(Red Light: Basic Attack 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -118,7 +118,7 @@
   "Lumi_Red Light: Basic Attack 3": {
     "name": "Red Light: Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) == 0 && @Self.PrevAction == @Lumi(Red Light: Basic Attack 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) == 0 && @Self.Follows(@Lumi(Red Light: Basic Attack 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -199,7 +199,7 @@
     "name": "Pounce",
     "category": "Resonance Skill",
     "isSwapInDefault": true,
-    "triggerRule": "IF ((@Prev.Unit != @Self.Name || @Self.HasBuff(@Lumi(Yellow Light Form))) && @Self.Forte1 < 100)",
+    "triggerRule": "IF ((@Move.IsSwapIn || @Self.HasBuff(@Lumi(Yellow Light Form))) && @Self.Forte1 < 100)",
     "castTypes": ["Skill"],
     "dmgTypes": ["Electro", "Skill"],
     "hitResources": {
@@ -358,7 +358,7 @@
   "Lumi_Red Spotlight: Basic Attack 2": {
     "name": "Red Spotlight: Basic Attack 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) > 0 && @Self.PrevAction == @Lumi(Red Spotlight: Basic Attack 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) > 0 && @Self.Follows(@Lumi(Red Spotlight: Basic Attack 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -389,7 +389,7 @@
   "Lumi_Red Spotlight: Basic Attack 3": {
     "name": "Red Spotlight: Basic Attack 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) > 0 && @Self.PrevAction == @Lumi(Red Spotlight: Basic Attack 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Lumi(Red Light Form)) && @Self.Tracker(@Lumi(Red Spotlight Mode)) > 0 && @Self.Follows(@Lumi(Red Spotlight: Basic Attack 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -458,7 +458,7 @@
     "name": "Energized Pounce",
     "category": "Forte Circuit",
     "isSwapInDefault": true,
-    "triggerRule": "IF ((@Prev.Unit != @Self.Name || @Self.HasBuff(@Lumi(Yellow Light Form))) && @Self.YellowLightSpark>= @Self.MaxYellowLightSpark)",
+    "triggerRule": "IF ((@Move.IsSwapIn || @Self.HasBuff(@Lumi(Yellow Light Form))) && @Self.YellowLightSpark>= @Self.MaxYellowLightSpark)",
     "castTypes": ["Skill"],
     "dmgTypes": ["Electro", "Basic"],
     "castResources": {
@@ -794,7 +794,7 @@
     "name": "Laser Beam (Tracker Clear)",
     "category": "Inherent Skill",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Lumi(Laser Beam (Yellow Form))],AfterHit(all)[@Lumi(Laser Beam (Red Form))])",
+    "triggerRule": "ANY(AfterHit(all)[@Lumi(Laser Beam (Yellow Form))], AfterHit(all)[@Lumi(Laser Beam (Red Form))])",
     "effects": [
       {
         "type": "tracker",

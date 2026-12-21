@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 45593.49636483807,
-      "firstLoopDps": 55486.028513238285,
-      "avgLoopDps": 57212.58215962441,
-      "twoMinDps": 54937.6
+      "firstLoopDps": 55715.437881873724,
+      "avgLoopDps": 57439.22199865862,
+      "twoMinDps": 55125.333333333336
     },
     "contribution": {
       "opener": {
@@ -613,7 +613,7 @@
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 768531
+            "dmg": 774163
           },
           {
             "label": "Rover (Spectro)",
@@ -644,7 +644,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 130560
+              "dmg": 136192
             },
             {
               "castType": "Intro",
@@ -719,7 +719,7 @@
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 821385.6666666666
+            "dmg": 827017.6666666666
           },
           {
             "label": "Rover (Spectro)",
@@ -750,7 +750,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 138069.33333333334
+              "dmg": 143701.33333333334
             },
             {
               "castType": "Intro",
@@ -825,7 +825,7 @@
         "team": [
           {
             "label": "Phoebe",
-            "dmg": 3713932
+            "dmg": 3736460
           },
           {
             "label": "Rover (Spectro)",
@@ -872,7 +872,7 @@
             },
             {
               "castType": "Outro",
-              "dmg": 556032
+              "dmg": 578560
             }
           ],
           "Rover (Spectro)": [
@@ -931,13 +931,13 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Serrated Loop: Combo requirement not met: needs !@Next.Name || (@Next.Name == Name && !@Next.CastTypes.includes('Outro'))."
+        "Serrated Loop: Combo requirement not met: can't be swapped out of."
       ]
     },
     "difficulty": {
-      "stars": 2.379,
+      "stars": 2.391,
       "peak": 2.022,
-      "reactionLoss": 0.027
+      "reactionLoss": 0.029
     }
   }
 }

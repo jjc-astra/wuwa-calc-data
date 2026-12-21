@@ -4,35 +4,20 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.75
-      ],
-      "concerto": [
-        1.5
-      ],
-      "tune": [
-        0.2392
-      ],
-      "forte1": [
-        "(1.3 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.75],
+      "concerto": [1.5],
+      "tune": [0.2392],
+      "forte1": ["(1.3 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": [
-      "50.53%"
-    ],
+    "hitMults": ["50.53%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -47,41 +32,21 @@
   "Brant_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Brant(Basic Attack 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Basic Attack 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.75,
-        0.75
-      ],
-      "concerto": [
-        1.5,
-        1.5
-      ],
-      "tune": [
-        0.24,
-        0.24
-      ],
-      "forte1": [
-        "(1.31 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.31 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.75, 0.75],
+      "concerto": [1.5, 1.5],
+      "tune": [0.24, 0.24],
+      "forte1": ["(1.31 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.31 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 24
       }
     ],
-    "hitMults": [
-      "50.70%",
-      "50.70%"
-    ],
+    "hitMults": ["50.70%", "50.70%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -97,56 +62,21 @@
   "Brant_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Brant(Basic Attack 2))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Basic Attack 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.33,
-        0.33,
-        0.33,
-        0.49,
-        0.49
-      ],
-      "concerto": [
-        0.66,
-        0.66,
-        0.66,
-        0.98,
-        0.98
-      ],
-      "tune": [
-        0.1044,
-        0.1044,
-        0.1044,
-        0.1566,
-        0.1566
-      ],
-      "forte1": [
-        "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.85 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.85 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.33, 0.33, 0.33, 0.49, 0.49],
+      "concerto": [0.66, 0.66, 0.66, 0.98, 0.98],
+      "tune": [0.1044, 0.1044, 0.1044, 0.1566, 0.1566],
+      "forte1": ["(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.57 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.85 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.85 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": [
-      "22.06%",
-      "22.06%",
-      "22.06%",
-      "33.08%",
-      "33.08%"
-    ],
+    "hitMults": ["22.06%", "22.06%", "22.06%", "33.08%", "33.08%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -158,56 +88,19 @@
       "start": 13,
       "end": 46
     },
-    "hitFrames": [
-      19,
-      25,
-      38
-    ]
+    "hitFrames": [19, 25, 38]
   },
   "Brant_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Brant(Basic Attack 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Basic Attack 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.42,
-        0.34,
-        0.34,
-        0.34,
-        0.34,
-        0.34
-      ],
-      "concerto": [
-        0.83,
-        0.67,
-        0.67,
-        0.67,
-        0.67,
-        0.67
-      ],
-      "tune": [
-        0.1326,
-        0.1061,
-        0.1061,
-        0.1061,
-        0.1061,
-        0.1061
-      ],
-      "forte1": [
-        "(0.72 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.42, 0.34, 0.34, 0.34, 0.34, 0.34],
+      "concerto": [0.83, 0.67, 0.67, 0.67, 0.67, 0.67],
+      "tune": [0.1326, 0.1061, 0.1061, 0.1061, 0.1061, 0.1061],
+      "forte1": ["(0.72 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.58 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
@@ -215,14 +108,7 @@
         "hits": 6
       }
     ],
-    "hitMults": [
-      "28.02%",
-      "22.42%",
-      "22.42%",
-      "22.42%",
-      "22.42%",
-      "22.42%"
-    ],
+    "hitMults": ["28.02%", "22.42%", "22.42%", "22.42%", "22.42%", "22.42%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -234,45 +120,25 @@
       "start": 34,
       "end": 65
     },
-    "hitFrames": [
-      52,
-      55,
-      59,
-      62
-    ]
+    "hitFrames": [52, 55, 59, 62]
   },
   "Brant_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
     "hitResources": {
-      "energy": [
-        2.93
-      ],
-      "concerto": [
-        5.85
-      ],
-      "tune": [
-        0.9352
-      ],
-      "forte1": [
-        "(7.25 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [2.93],
+      "concerto": [5.85],
+      "tune": [0.9352],
+      "forte1": ["(7.25 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": [
-      "197.55%"
-    ],
+    "hitMults": ["197.55%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -288,36 +154,21 @@
   "Brant_Rhapsodic Riff": {
     "name": "Rhapsodic Riff",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Basic Attack 2), @Self.PrevAction == @Brant(Basic Attack 4), @Self.PrevAction == @Brant(Mid-air Attack 4)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Basic Attack 2), @Brant(Basic Attack 4), @Brant(Mid-air Attack 4)))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Fusion", "Heavy"],
     "hitResources": {
-      "energy": [
-        2.5
-      ],
-      "concerto": [
-        5
-      ],
-      "tune": [
-        0.8
-      ],
-      "forte1": [
-        "(6.2 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [2.5],
+      "concerto": [5],
+      "tune": [0.8],
+      "forte1": ["(6.2 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 53
       }
     ],
-    "hitMults": [
-      "168.99%"
-    ],
+    "hitMults": ["168.99%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -340,35 +191,20 @@
     "name": "Mid-air Attack 1",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Brant(Interlude Applause)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        1.82
-      ],
-      "concerto": [
-        3.64
-      ],
-      "tune": [
-        0.5816
-      ],
-      "forte1": [
-        "(4.51 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [1.82],
+      "concerto": [3.64],
+      "tune": [0.5816],
+      "forte1": ["(4.51 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 13
       }
     ],
-    "hitMults": [
-      "122.86%"
-    ],
+    "hitMults": ["122.86%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.HeavyPriority",
@@ -384,75 +220,20 @@
     "name": "Mid-air Attack 1 (Charged)",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Brant(Interlude Applause)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        1.82,
-        0.5,
-        0.74,
-        0.62,
-        0.62,
-        0.62,
-        0.62,
-        0.62,
-        0.62
-      ],
-      "concerto": [
-        3.64,
-        0.99,
-        1.48,
-        1.23,
-        1.23,
-        1.23,
-        1.23,
-        1.23,
-        1.23
-      ],
-      "tune": [
-        0.5816,
-        0.1574,
-        0.236,
-        0.1967,
-        0.1967,
-        0.1967,
-        0.1967,
-        0.1967,
-        0.1967
-      ],
-      "forte1": [
-        "(4.51 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.22 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.83 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [1.82, 0.5, 0.74, 0.62, 0.62, 0.62, 0.62, 0.62, 0.62],
+      "concerto": [3.64, 0.99, 1.48, 1.23, 1.23, 1.23, 1.23, 1.23, 1.23],
+      "tune": [0.5816, 0.1574, 0.236, 0.1967, 0.1967, 0.1967, 0.1967, 0.1967, 0.1967],
+      "forte1": ["(4.51 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.22 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.83 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.53 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 146
       }
     ],
-    "hitMults": [
-      "122.86%",
-      "33.25%",
-      "49.87%",
-      "41.56%",
-      "41.56%",
-      "41.56%",
-      "41.56%",
-      "41.56%",
-      "41.56%"
-    ],
+    "hitMults": ["122.86%", "33.25%", "49.87%", "41.56%", "41.56%", "41.56%", "41.56%", "41.56%", "41.56%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -470,44 +251,19 @@
       "start": 13,
       "end": 146
     },
-    "hitFrames": [
-      51,
-      66,
-      86,
-      96,
-      109,
-      121,
-      133
-    ]
+    "hitFrames": [51, 66, 86, 96, 109, 121, 133]
   },
   "Brant_Mid-air Attack 2": {
     "name": "Mid-air Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 1), @Self.PrevAction == @Brant(Mid-air Attack 1 (Flip))) || @Self.HasBuff(@Brant(Interlude Applause)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Mid-air Attack 1), @Brant(Mid-air Attack 1 (Flip))) || @Self.HasBuff(@Brant(Interlude Applause)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        1.26,
-        1.26
-      ],
-      "concerto": [
-        2.52,
-        2.52
-      ],
-      "tune": [
-        0.402,
-        0.402
-      ],
-      "forte1": [
-        "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [1.26, 1.26],
+      "concerto": [2.52, 2.52],
+      "tune": [0.402, 0.402],
+      "forte1": ["(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
@@ -523,10 +279,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "84.92%",
-      "84.92%"
-    ],
+    "hitMults": ["84.92%", "84.92%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.HeavyPriority",
@@ -542,55 +295,14 @@
   "Brant_Mid-air Attack 2 (Charged)": {
     "name": "Mid-air Attack 2 (Charged)",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 1), @Self.PrevAction == @Brant(Mid-air Attack 1 (Flip))) || @Self.HasBuff(@Brant(Interlude Applause)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Mid-air Attack 1), @Brant(Mid-air Attack 1 (Flip))) || @Self.HasBuff(@Brant(Interlude Applause)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        1.26,
-        1.26,
-        0.49,
-        0.49,
-        0.49,
-        0.49,
-        0.49,
-        0.49
-      ],
-      "concerto": [
-        2.52,
-        2.52,
-        0.98,
-        0.98,
-        0.98,
-        0.98,
-        0.98,
-        0.98
-      ],
-      "tune": [
-        0.402,
-        0.402,
-        0.1556,
-        0.1556,
-        0.1556,
-        0.1556,
-        0.1556,
-        0.1556
-      ],
-      "forte1": [
-        "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [1.26, 1.26, 0.49, 0.49, 0.49, 0.49, 0.49, 0.49],
+      "concerto": [2.52, 2.52, 0.98, 0.98, 0.98, 0.98, 0.98, 0.98],
+      "tune": [0.402, 0.402, 0.1556, 0.1556, 0.1556, 0.1556, 0.1556, 0.1556],
+      "forte1": ["(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.12 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.11 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
@@ -606,16 +318,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "84.92%",
-      "84.92%",
-      "32.87%",
-      "32.87%",
-      "32.87%",
-      "32.87%",
-      "32.87%",
-      "32.87%"
-    ],
+    "hitMults": ["84.92%", "84.92%", "32.87%", "32.87%", "32.87%", "32.87%", "32.87%", "32.87%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -634,73 +337,26 @@
       "start": 27,
       "end": 106
     },
-    "hitFrames": [
-      46,
-      56,
-      65,
-      75,
-      86,
-      96
-    ]
+    "hitFrames": [46, 56, 65, 75, 86, 96]
   },
   "Brant_Mid-air Attack 3": {
     "name": "Mid-air Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 2), @Self.PrevAction == @Brant(Mid-air Attack 2 (Flip))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Mid-air Attack 2), @Brant(Mid-air Attack 2 (Flip))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.42,
-        0.42,
-        0.42,
-        0.42,
-        0.42,
-        0.42
-      ],
-      "concerto": [
-        0.84,
-        0.84,
-        0.84,
-        0.84,
-        0.84,
-        0.84
-      ],
-      "tune": [
-        0.1333,
-        0.1333,
-        0.1333,
-        0.1333,
-        0.1333,
-        0.1333
-      ],
-      "forte1": [
-        "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.42, 0.42, 0.42, 0.42, 0.42, 0.42],
+      "concerto": [0.84, 0.84, 0.84, 0.84, 0.84, 0.84],
+      "tune": [0.1333, 0.1333, 0.1333, 0.1333, 0.1333, 0.1333],
+      "forte1": ["(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(1.55 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 44
       }
     ],
-    "hitMults": [
-      "28.17%",
-      "28.17%",
-      "28.17%",
-      "28.17%",
-      "28.17%",
-      "28.17%"
-    ],
+    "hitMults": ["28.17%", "28.17%", "28.17%", "28.17%", "28.17%", "28.17%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.HeavyPriority",
@@ -716,43 +372,14 @@
   "Brant_Mid-air Attack 4": {
     "name": "Mid-air Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Brant(Mid-air Attack 3 (Flip)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Mid-air Attack 3 (Flip))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        1.51,
-        0.38,
-        0.38,
-        0.38,
-        1.13
-      ],
-      "concerto": [
-        3.01,
-        0.76,
-        0.76,
-        0.76,
-        2.26
-      ],
-      "tune": [
-        0.4806,
-        0.1202,
-        0.1202,
-        0.1202,
-        0.3605
-      ],
-      "forte1": [
-        "(3.73 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(2.8 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [1.51, 0.38, 0.38, 0.38, 1.13],
+      "concerto": [3.01, 0.76, 0.76, 0.76, 2.26],
+      "tune": [0.4806, 0.1202, 0.1202, 0.1202, 0.3605],
+      "forte1": ["(3.73 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(0.94 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(2.8 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
@@ -760,13 +387,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "101.53%",
-      "25.39%",
-      "25.39%",
-      "25.39%",
-      "76.15%"
-    ],
+    "hitMults": ["101.53%", "25.39%", "25.39%", "25.39%", "76.15%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.HeavyPriority",
@@ -778,51 +399,27 @@
       "start": 42,
       "end": 91
     },
-    "hitFrames": [
-      66,
-      71,
-      76
-    ],
+    "hitFrames": [66, 71, 76],
     "stanceResult": "Grounded"
   },
   "Brant_Mid-air Attack 1 (Flip)": {
     "name": "Mid-air Attack 1 (Flip)",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 1), @Self.PrevAction == @Brant(Mid-air Attack 1 (Charged))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Mid-air Attack 1), @Brant(Mid-air Attack 1 (Charged))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.5,
-        0.88
-      ],
-      "concerto": [
-        1,
-        1.75
-      ],
-      "tune": [
-        0.16,
-        0.28
-      ],
-      "forte1": [
-        "(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.5, 0.88],
+      "concerto": [1, 1.75],
+      "tune": [0.16, 0.28],
+      "forte1": ["(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "33.80%",
-      "59.15%"
-    ],
+    "hitMults": ["33.80%", "59.15%"],
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Midair",
@@ -838,41 +435,21 @@
   "Brant_Mid-air Attack 2 (Flip)": {
     "name": "Mid-air Attack 2 (Flip)",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Brant(Mid-air Attack 2), @Self.PrevAction == @Brant(Mid-air Attack 2 (Charged))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Brant(Mid-air Attack 2), @Brant(Mid-air Attack 2 (Charged))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.5,
-        0.88
-      ],
-      "concerto": [
-        1,
-        1.75
-      ],
-      "tune": [
-        0.16,
-        0.28
-      ],
-      "forte1": [
-        "(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.5, 0.88],
+      "concerto": [1, 1.75],
+      "tune": [0.16, 0.28],
+      "forte1": ["(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "33.80%",
-      "59.15%"
-    ],
+    "hitMults": ["33.80%", "59.15%"],
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Midair",
@@ -889,40 +466,20 @@
     "name": "Mid-air Attack 3 (Flip)",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PrevAction == @Brant(Mid-air Attack 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        0.5,
-        0.88
-      ],
-      "concerto": [
-        1,
-        1.75
-      ],
-      "tune": [
-        0.16,
-        0.28
-      ],
-      "forte1": [
-        "(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [0.5, 0.88],
+      "concerto": [1, 1.75],
+      "tune": [0.16, 0.28],
+      "forte1": ["(1.86 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.26 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "33.80%",
-      "59.15%"
-    ],
+    "hitMults": ["33.80%", "59.15%"],
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Midair",
@@ -933,45 +490,29 @@
     "damageTimeframe": {
       "start": 8,
       "end": 20
-    }
+    },
+    "variantOf": "Mid-air Attack 3"
   },
   "Brant_Anchors Aweigh!": {
     "name": "Anchors Aweigh!",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.Bravo < 100)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Skill"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        4.31,
-        2.87
-      ],
-      "tune": [
-        0.6096,
-        0.4064
-      ],
-      "forte1": [
-        "(4.73 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))",
-        "(3.15 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [4.31, 2.87],
+      "tune": [0.6096, 0.4064],
+      "forte1": ["(4.73 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))", "(3.15 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 23
       }
     ],
-    "hitMults": [
-      "200.35%",
-      "133.57%"
-    ],
+    "hitMults": ["200.35%", "133.57%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -989,35 +530,20 @@
     "name": "Plunging Attack",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.Bravo < 100)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
-      "energy": [
-        1.55
-      ],
-      "concerto": [
-        3.1
-      ],
-      "tune": [
-        0.496
-      ],
-      "forte1": [
-        "(3.83 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"
-      ]
+      "energy": [1.55],
+      "concerto": [3.1],
+      "tune": [0.496],
+      "forte1": ["(3.83 * (@Self.HasBuff(@Brant(Aflame)) ? 2 : 1))"]
     },
     "cancelTimings": [
       {
         "time": 32
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Skill",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -1034,42 +560,16 @@
     "name": "Returned from Ashes",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Bravo >= 100)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
     "castResources": {
       "concerto": 20,
       "forte1": -100
     },
     "hitResources": {
-      "energy": [
-        0.75,
-        0.75,
-        1.5,
-        3,
-        3,
-        21
-      ],
-      "concerto": [
-        0.75,
-        0.75,
-        1.5,
-        3,
-        3,
-        21
-      ],
-      "tune": [
-        0.158,
-        0.158,
-        0.316,
-        0.632,
-        0.632,
-        4.424
-      ]
+      "energy": [0.75, 0.75, 1.5, 3, 3, 21],
+      "concerto": [0.75, 0.75, 1.5, 3, 3, 21],
+      "tune": [0.158, 0.158, 0.316, 0.632, 0.632, 4.424]
     },
     "cancelTimings": [
       {
@@ -1084,14 +584,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "47.22%",
-      "47.22%",
-      "94.44%",
-      "188.87%",
-      "188.87%",
-      "1322.09%"
-    ],
+    "hitMults": ["47.22%", "47.22%", "94.44%", "188.87%", "188.87%", "1322.09%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 72,
@@ -1101,12 +594,7 @@
       "start": 15,
       "end": 115
     },
-    "hitFrames": [
-      29,
-      49,
-      107,
-      110
-    ],
+    "hitFrames": [29, 49, 107, 110],
     "stanceResult": "Grounded"
   },
   "Brant_Waves of Acclaims": {
@@ -1114,9 +602,7 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "AfterHit[Self] IF (Math.floor(Math.round(@Self.Bravo * 100) / 2500) > @Self.Tracker(Brant_Bravo Quarters))",
-    "castTypes": [
-      "Heal"
-    ],
+    "castTypes": ["Heal"],
     "effects": [
       {
         "type": "tracker",
@@ -1199,25 +685,14 @@
   "Brant_To the Horizon": {
     "name": "To the Horizon",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Fusion", "Liberation"],
     "castResources": {
       "energy": -175,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        0.6,
-        0.6,
-        0.6,
-        0.6,
-        2.4
-      ]
+      "tune": [0.6, 0.6, 0.6, 0.6, 2.4]
     },
     "cancelTimings": [
       {
@@ -1233,13 +708,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "85.06%",
-      "85.06%",
-      "85.06%",
-      "85.06%",
-      "340.21%"
-    ],
+    "hitMults": ["85.06%", "85.06%", "85.06%", "85.06%", "340.21%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 304,
@@ -1252,11 +721,7 @@
       "start": 120,
       "end": 146
     },
-    "hitFrames": [
-      125,
-      130,
-      135
-    ]
+    "hitFrames": [125, 130, 135]
   },
   "Brant_Aflame": {
     "name": "Aflame",
@@ -1295,25 +760,14 @@
     "isSwapInDefault": true,
     "outroBuffStart": 40,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Fusion", "Intro"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "tune": [
-        0.96,
-        0.24
-      ],
-      "forte1": [
-        20,
-        5
-      ]
+      "tune": [0.96, 0.24],
+      "forte1": [20, 5]
     },
     "cancelTimings": [
       {
@@ -1331,10 +785,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "202.79%",
-      "50.70%"
-    ],
+    "hitMults": ["202.79%", "50.70%"],
     "priority": "@Default.IntroPriority",
     "comboWindow": 44,
     "actionDuration": 108,
@@ -1350,9 +801,7 @@
     "name": "Outro: The Course is Set!",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -1414,18 +863,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "CR Rate",
         "value": "30%",
-        "applyTo": [
-          "@Brant(Mid-air Attack 1)",
-          "@Brant(Mid-air Attack 2)",
-          "@Brant(Mid-air Attack 3)",
-          "@Brant(Mid-air Attack 4)",
-          "@Brant(Mid-air Attack 1 (Charged))",
-          "@Brant(Mid-air Attack 2 (Charged))",
-          "@Brant(Mid-air Attack 1 (Flip))",
-          "@Brant(Mid-air Attack 2 (Flip))",
-          "@Brant(Mid-air Attack 3 (Flip))",
-          "@Brant(Returned from Ashes)"
-        ]
+        "applyTo": ["@Brant(Mid-air Attack 1)", "@Brant(Mid-air Attack 2)", "@Brant(Mid-air Attack 3)", "@Brant(Mid-air Attack 4)", "@Brant(Mid-air Attack 1 (Charged))", "@Brant(Mid-air Attack 2 (Charged))", "@Brant(Mid-air Attack 1 (Flip))", "@Brant(Mid-air Attack 2 (Flip))", "@Brant(Returned from Ashes)"]
       }
     ]
   },
@@ -1466,16 +904,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Brant_For Smiles and Cheers (Blast) Trigger]",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
-    "hitMults": [
-      "440.00%"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitMults": ["440.00%"],
     "damageTimeframe": {
       "start": 3,
       "end": 3
@@ -1503,9 +934,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "42%",
-        "applyTo": [
-          "@Brant(Returned from Ashes)"
-        ]
+        "applyTo": ["@Brant(Returned from Ashes)"]
       }
     ]
   },
@@ -1514,9 +943,7 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Brant(Returned from Ashes)] IF (@Self.Sequence >= 4)",
-    "castTypes": [
-      "Heal"
-    ],
+    "castTypes": ["Heal"],
     "effects": [
       {
         "type": "tracker",
@@ -1557,17 +984,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "30%",
-        "applyTo": [
-          "@Brant(Mid-air Attack 1)",
-          "@Brant(Mid-air Attack 2)",
-          "@Brant(Mid-air Attack 3)",
-          "@Brant(Mid-air Attack 4)",
-          "@Brant(Mid-air Attack 1 (Charged))",
-          "@Brant(Mid-air Attack 2 (Charged))",
-          "@Brant(Mid-air Attack 1 (Flip))",
-          "@Brant(Mid-air Attack 2 (Flip))",
-          "@Brant(Mid-air Attack 3 (Flip))"
-        ]
+        "applyTo": ["@Brant(Mid-air Attack 1)", "@Brant(Mid-air Attack 2)", "@Brant(Mid-air Attack 3)", "@Brant(Mid-air Attack 4)", "@Brant(Mid-air Attack 1 (Charged))", "@Brant(Mid-air Attack 2 (Charged))", "@Brant(Mid-air Attack 1 (Flip))", "@Brant(Mid-air Attack 2 (Flip))"]
       }
     ]
   },
@@ -1576,16 +993,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Brant(Returned from Ashes)] IF (@Self.Sequence >= 6)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Fusion",
-      "Basic"
-    ],
-    "hitMults": [
-      "804.59%"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Fusion", "Basic"],
+    "hitMults": ["804.59%"],
     "damageTimeframe": {
       "start": 158,
       "end": 158

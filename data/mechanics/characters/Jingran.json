@@ -31,7 +31,7 @@
   "Jingran_Drink Soul 2": {
     "name": "Drink Soul 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && ANY(@Self.PrevAction == @Jingran(Drink Soul 1), @Self.PrevAction == @Jingran(Mid-air Attack), @Self.PrevAction == @Jingran(Intro: Question the Tombs), @Self.PrevAction == @Jingran(Heavy Attack: Soul Raid), @Self.PrevAction == @Jingran(Heavy Attack: Stardome Meander), @Self.PrevAction == @Jingran(Netherworld Traverse), @Self.PrevAction == @Jingran(Afterlife's Guide), @Self.PrevAction == @System(Tune Break), @Self.PrevAction == @System(Dodge)))",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Follows(@Jingran(Drink Soul 1), @Jingran(Mid-air Attack), @Jingran(Intro: Question the Tombs), @Jingran(Heavy Attack: Soul Raid), @Jingran(Heavy Attack: Stardome Meander), @Jingran(Netherworld Traverse), @Jingran(Afterlife's Guide), @System(Tune Break), @System(Dodge)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -60,7 +60,7 @@
   "Jingran_Drink Soul 3": {
     "name": "Drink Soul 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Drink Soul 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Follows(@Jingran(Drink Soul 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Heavy"],
     "castResources": {
@@ -92,7 +92,7 @@
   "Jingran_Drink Soul 4": {
     "name": "Drink Soul 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Drink Soul 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Follows(@Jingran(Drink Soul 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Heavy"],
     "castResources": {
@@ -154,7 +154,7 @@
   "Jingran_Devil's Bane 2": {
     "name": "Devil's Bane 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && ANY(@Self.PrevAction == @Jingran(Devil's Bane 1), @Self.PrevAction == @Jingran(Mid-air Attack), @Self.PrevAction == @Jingran(Intro: Question the Tombs), @Self.PrevAction == @Jingran(Heavy Attack: Soul Raid), @Self.PrevAction == @Jingran(Heavy Attack: Stardome Meander), @Self.PrevAction == @Jingran(Netherworld Traverse), @Self.PrevAction == @Jingran(Afterlife's Guide), @Self.PrevAction == @System(Tune Break), @Self.PrevAction == @System(Dodge)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Follows(@Jingran(Devil's Bane 1), @Jingran(Mid-air Attack), @Jingran(Intro: Question the Tombs), @Jingran(Heavy Attack: Soul Raid), @Jingran(Heavy Attack: Stardome Meander), @Jingran(Netherworld Traverse), @Jingran(Afterlife's Guide), @System(Tune Break), @System(Dodge)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -183,7 +183,7 @@
   "Jingran_Devil's Bane 3": {
     "name": "Devil's Bane 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Devil's Bane 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Follows(@Jingran(Devil's Bane 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Heavy"],
     "castResources": {
@@ -216,7 +216,7 @@
   "Jingran_Devil's Bane 4": {
     "name": "Devil's Bane 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.PrevAction == @Jingran(Devil's Bane 3))",
+    "triggerRule": "IF (!@Self.HasBuff(@Jingran(Yin Vessel)) && @Self.Follows(@Jingran(Devil's Bane 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Heavy"],
     "castResources": {

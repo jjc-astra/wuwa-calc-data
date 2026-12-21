@@ -4,32 +4,19 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Self.SwordstersSoliloquy < 200 && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.75
-      ],
-      "concerto": [
-        2.4
-      ],
-      "tune": [
-        0.24
-      ]
+      "energy": [0.75],
+      "concerto": [2.4],
+      "tune": [0.24]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": [
-      "41.76%"
-    ],
+    "hitMults": ["41.76%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -44,37 +31,20 @@
   "Qiuyuan_Inkwash 2": {
     "name": "Inkwash 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.SwordstersSoliloquy < 200 && @Self.PrevAction == @Qiuyuan(Inkwash 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.SwordstersSoliloquy < 200 && @Self.Follows(@Qiuyuan(Inkwash 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.63,
-        0.63
-      ],
-      "concerto": [
-        2,
-        2
-      ],
-      "tune": [
-        0.2,
-        0.2
-      ]
+      "energy": [0.63, 0.63],
+      "concerto": [2, 2],
+      "tune": [0.2, 0.2]
     },
     "cancelTimings": [
       {
         "time": 29
       }
     ],
-    "hitMults": [
-      "34.80%",
-      "34.80%"
-    ],
+    "hitMults": ["34.80%", "34.80%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -90,39 +60,16 @@
   "Qiuyuan_Inkwash 3": {
     "name": "Inkwash 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.SwordstersSoliloquy < 200 && @Self.PrevAction == @Qiuyuan(Inkwash 2))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.SwordstersSoliloquy < 200 && @Self.Follows(@Qiuyuan(Inkwash 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "castResources": {
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 100)"
     },
     "hitResources": {
-      "energy": [
-        0.45,
-        0.45,
-        0.45,
-        0.45,
-        1.18
-      ],
-      "concerto": [
-        1.42,
-        1.42,
-        1.42,
-        1.42,
-        3.78
-      ],
-      "tune": [
-        0.1416,
-        0.1416,
-        0.1416,
-        0.1416,
-        0.3776
-      ]
+      "energy": [0.45, 0.45, 0.45, 0.45, 1.18],
+      "concerto": [1.42, 1.42, 1.42, 1.42, 3.78],
+      "tune": [0.1416, 0.1416, 0.1416, 0.1416, 0.3776]
     },
     "cancelTimings": [
       {
@@ -130,13 +77,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "24.64%",
-      "24.64%",
-      "24.64%",
-      "24.64%",
-      "65.69%"
-    ],
+    "hitMults": ["24.64%", "24.64%", "24.64%", "24.64%", "65.69%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -148,49 +89,28 @@
       "start": 24,
       "end": 58
     },
-    "hitFrames": [
-      34,
-      40,
-      49
-    ]
+    "hitFrames": [34, 40, 49]
   },
   "Qiuyuan_Thus Spoke the Blade: Inkwash 1": {
     "name": "Thus Spoke the Blade: Inkwash 1",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.SwordstersSoliloquy >= 200 && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 100)"
     },
     "hitResources": {
-      "energy": [
-        0.75,
-        0.75
-      ],
-      "concerto": [
-        2.4,
-        2.4
-      ],
-      "tune": [
-        0.24,
-        0.24
-      ]
+      "energy": [0.75, 0.75],
+      "concerto": [2.4, 2.4],
+      "tune": [0.24, 0.24]
     },
     "cancelTimings": [
       {
         "time": 21
       }
     ],
-    "hitMults": [
-      "59.65%",
-      "59.65%"
-    ],
+    "hitMults": ["59.65%", "59.65%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -206,44 +126,23 @@
   "Qiuyuan_Thus Spoke the Blade: Inkwash 2": {
     "name": "Thus Spoke the Blade: Inkwash 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.PrevAction == @Qiuyuan(Thus Spoke the Blade: Inkwash 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Qiuyuan(Thus Spoke the Blade: Inkwash 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 100)"
     },
     "hitResources": {
-      "energy": [
-        0.7,
-        0.7,
-        0.94
-      ],
-      "concerto": [
-        2.24,
-        2.24,
-        2.99
-      ],
-      "tune": [
-        0.2239,
-        0.2239,
-        0.2986
-      ]
+      "energy": [0.7, 0.7, 0.94],
+      "concerto": [2.24, 2.24, 2.99],
+      "tune": [0.2239, 0.2239, 0.2986]
     },
     "cancelTimings": [
       {
         "time": 47
       }
     ],
-    "hitMults": [
-      "55.65%",
-      "55.65%",
-      "74.20%"
-    ],
+    "hitMults": ["55.65%", "55.65%", "74.20%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -255,49 +154,21 @@
       "start": 18,
       "end": 47
     },
-    "hitFrames": [
-      27
-    ]
+    "hitFrames": [27]
   },
   "Qiuyuan_Thus Spoke the Blade: Inkwash 3": {
     "name": "Thus Spoke the Blade: Inkwash 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Qiuyuan(Thus Spoke the Blade: Inkwash 2), @Self.PrevAction == @Qiuyuan(Intro: Attack the Must-Defend), @Self.PrevAction == @Qiuyuan(Straw Cape in Drizzly Rain)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Qiuyuan(Thus Spoke the Blade: Inkwash 2), @Qiuyuan(Intro: Attack the Must-Defend), @Qiuyuan(Straw Cape in Drizzly Rain)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 100)"
     },
     "hitResources": {
-      "energy": [
-        0.37,
-        0.37,
-        0.37,
-        0.37,
-        0.37,
-        1.84
-      ],
-      "concerto": [
-        0.71,
-        0.71,
-        0.71,
-        0.71,
-        0.71,
-        3.52
-      ],
-      "tune": [
-        0.0586,
-        0.0586,
-        0.0586,
-        0.0586,
-        0.0586,
-        0.2932
-      ]
+      "energy": [0.37, 0.37, 0.37, 0.37, 0.37, 1.84],
+      "concerto": [0.71, 0.71, 0.71, 0.71, 0.71, 3.52],
+      "tune": [0.0586, 0.0586, 0.0586, 0.0586, 0.0586, 0.2932]
     },
     "cancelTimings": [
       {
@@ -305,14 +176,7 @@
         "hits": 6
       }
     ],
-    "hitMults": [
-      "14.58%",
-      "14.58%",
-      "14.58%",
-      "14.58%",
-      "14.58%",
-      "72.87%"
-    ],
+    "hitMults": ["14.58%", "14.58%", "14.58%", "14.58%", "14.58%", "72.87%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -324,46 +188,28 @@
       "start": 20,
       "end": 110
     },
-    "hitFrames": [
-      56,
-      56,
-      74,
-      92
-    ]
+    "hitFrames": [56, 56, 74, 92]
   },
   "Qiuyuan_Thus Spoke the Blade: Inkwash 4": {
     "name": "Thus Spoke the Blade: Inkwash 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Qiuyuan(Thus Spoke the Blade: Inkwash 3), @Self.PrevAction == @Qiuyuan(Heavy Attack)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Qiuyuan(Thus Spoke the Blade: Inkwash 3), @Qiuyuan(Heavy Attack)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 100)"
     },
     "hitResources": {
-      "energy": [
-        4.34
-      ],
-      "concerto": [
-        8.33
-      ],
-      "tune": [
-        0.6936
-      ]
+      "energy": [4.34],
+      "concerto": [8.33],
+      "tune": [0.6936]
     },
     "cancelTimings": [
       {
         "time": 6
       }
     ],
-    "hitMults": [
-      "172.37%"
-    ],
+    "hitMults": ["172.37%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -379,32 +225,19 @@
   "Qiuyuan_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        2.1
-      ],
-      "concerto": [
-        6.72
-      ],
-      "tune": [
-        0.672
-      ]
+      "energy": [2.1],
+      "concerto": [6.72],
+      "tune": [0.672]
     },
     "cancelTimings": [
       {
         "time": 36
       }
     ],
-    "hitMults": [
-      "116.91%"
-    ],
+    "hitMults": ["116.91%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -421,32 +254,19 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!@Self.HasBuff(@Qiuyuan(Inksplash of Mind)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "hitResources": {
-      "energy": [
-        2.09
-      ],
-      "concerto": [
-        6.67
-      ],
-      "tune": [
-        0.6664
-      ]
+      "energy": [2.09],
+      "concerto": [6.67],
+      "tune": [0.6664]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "165.61%"
-    ],
+    "hitMults": ["165.61%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -463,38 +283,15 @@
     "name": "Thus Spoke the Blade: To Teach",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) && @Self.SwordstersSoliloquy >= 600 && @Self.SwordstersSoliloquy < 800)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": -200
     },
     "hitResources": {
-      "energy": [
-        1.54,
-        1.54,
-        1.54,
-        1.54,
-        1.54
-      ],
-      "concerto": [
-        2.95,
-        2.95,
-        2.95,
-        2.95,
-        2.95
-      ],
-      "tune": [
-        0.2453,
-        0.2453,
-        0.2453,
-        0.2453,
-        0.2453
-      ]
+      "energy": [1.54, 1.54, 1.54, 1.54, 1.54],
+      "concerto": [2.95, 2.95, 2.95, 2.95, 2.95],
+      "tune": [0.2453, 0.2453, 0.2453, 0.2453, 0.2453]
     },
     "cancelTimings": [
       {
@@ -510,13 +307,7 @@
         "source": "Thus Spoke the Blade: To Teach"
       }
     ],
-    "hitMults": [
-      "91.44%",
-      "91.44%",
-      "91.44%",
-      "91.44%",
-      "91.44%"
-    ],
+    "hitMults": ["91.44%", "91.44%", "91.44%", "91.44%", "91.44%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -534,51 +325,21 @@
       "start": 38,
       "end": 86
     },
-    "hitFrames": [
-      46,
-      56,
-      68
-    ]
+    "hitFrames": [46, 56, 68]
   },
   "Qiuyuan_Thus Spoke the Blade: To Save": {
     "name": "Thus Spoke the Blade: To Save",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) && @Self.SwordstersSoliloquy >= 400 && @Self.SwordstersSoliloquy < 600)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": -200
     },
     "hitResources": {
-      "energy": [
-        0.65,
-        0.65,
-        0.53,
-        0.53,
-        0.65,
-        0.53
-      ],
-      "concerto": [
-        1.24,
-        1.24,
-        1.02,
-        1.02,
-        1.24,
-        1.02
-      ],
-      "tune": [
-        0.1031,
-        0.1031,
-        0.0844,
-        0.0844,
-        0.1031,
-        0.0844
-      ]
+      "energy": [0.65, 0.65, 0.53, 0.53, 0.65, 0.53],
+      "concerto": [1.24, 1.24, 1.02, 1.02, 1.24, 1.02],
+      "tune": [0.1031, 0.1031, 0.0844, 0.0844, 0.1031, 0.0844]
     },
     "cancelTimings": [
       {
@@ -595,14 +356,7 @@
         "source": "Thus Spoke the Blade: To Save"
       }
     ],
-    "hitMults": [
-      "38.44%",
-      "38.44%",
-      "31.45%",
-      "31.45%",
-      "38.44%",
-      "31.45%"
-    ],
+    "hitMults": ["38.44%", "38.44%", "31.45%", "31.45%", "38.44%", "31.45%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -614,37 +368,21 @@
       "start": 29,
       "end": 59
     },
-    "hitFrames": [
-      29,
-      35,
-      47,
-      53
-    ]
+    "hitFrames": [29, 35, 47, 53]
   },
   "Qiuyuan_Thus Spoke the Blade: To Sacrifice": {
     "name": "Thus Spoke the Blade: To Sacrifice",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) && @Self.SwordstersSoliloquy >= 200 && @Self.SwordstersSoliloquy < 400)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "forte1": -200
     },
     "hitResources": {
-      "energy": [
-        3.65
-      ],
-      "concerto": [
-        37.01
-      ],
-      "tune": [
-        0.584
-      ]
+      "energy": [3.65],
+      "concerto": [37.01],
+      "tune": [0.584]
     },
     "cancelTimings": [
       {
@@ -660,9 +398,7 @@
         "source": "Thus Spoke the Blade: To Sacrifice"
       }
     ],
-    "hitMults": [
-      "217.70%"
-    ],
+    "hitMults": ["217.70%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -689,38 +425,21 @@
     "name": "Through the Groves",
     "category": "Resonance Skill",
     "triggerRule": "IF (!(@Self.Sequence >= 3 && @Self.Concerto >= 100 && !@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) && @Self.Cooldown(Straw Cape in Drizzly Rain) <= 0))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        5.03,
-        5.03,
-        5.03
-      ],
-      "tune": [
-        0.2891,
-        0.2891,
-        0.2891
-      ]
+      "energy": [5.03, 5.03, 5.03],
+      "tune": [0.2891, 0.2891, 0.2891]
     },
     "cancelTimings": [
       {
         "time": 61
       }
     ],
-    "hitMults": [
-      "71.84%",
-      "71.84%",
-      "71.84%"
-    ],
+    "hitMults": ["71.84%", "71.84%", "71.84%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -738,31 +457,14 @@
     "name": "Undaunted Wayfarer",
     "category": "Resonance Skill",
     "triggerRule": "IF (!(@Self.Sequence >= 3 && @Self.Concerto >= 100 && !@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) && @Self.Cooldown(Straw Cape in Drizzly Rain) <= 0))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        2.31,
-        2.31,
-        2.31,
-        2.31,
-        6.14
-      ],
-      "tune": [
-        0.0641,
-        0.0641,
-        0.0641,
-        0.0641,
-        0.1709
-      ]
+      "energy": [2.31, 2.31, 2.31, 2.31, 6.14],
+      "tune": [0.0641, 0.0641, 0.0641, 0.0641, 0.1709]
     },
     "cancelTimings": [
       {
@@ -770,13 +472,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "32.33%",
-      "32.33%",
-      "32.33%",
-      "32.33%",
-      "86.21%"
-    ],
+    "hitMults": ["32.33%", "32.33%", "32.33%", "32.33%", "86.21%"],
     "input": "Skill",
     "inputType": "Hold",
     "priority": "@Default.SkillPriority",
@@ -794,11 +490,7 @@
       "start": 14,
       "end": 83
     },
-    "hitFrames": [
-      23,
-      44,
-      65
-    ],
+    "hitFrames": [23, 44, 65],
     "shareCooldownWith": "Through the Groves",
     "stanceResult": "Grounded"
   },
@@ -806,32 +498,15 @@
     "name": "Straw Cape in Drizzly Rain",
     "category": "Resonance Chain",
     "triggerRule": "IF (@Self.Sequence >= 3 && @Self.Concerto >= 100 && !@Self.HasBuff(@Qiuyuan(Inksplash of Mind)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "concerto": -60,
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 400)"
     },
     "hitResources": {
-      "energy": [
-        2.31,
-        2.31,
-        2.31,
-        2.31,
-        6.14
-      ],
-      "tune": [
-        0.0641,
-        0.0641,
-        0.0641,
-        0.0641,
-        0.1709
-      ]
+      "energy": [2.31, 2.31, 2.31, 2.31, 6.14],
+      "tune": [0.0641, 0.0641, 0.0641, 0.0641, 0.1709]
     },
     "cancelTimings": [
       {
@@ -864,13 +539,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "75.00%",
-      "75.00%",
-      "75.00%",
-      "75.00%",
-      "200.00%"
-    ],
+    "hitMults": ["75.00%", "75.00%", "75.00%", "75.00%", "200.00%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
@@ -886,11 +555,7 @@
       "start": 14,
       "end": 83
     },
-    "hitFrames": [
-      23,
-      44,
-      65
-    ],
+    "hitFrames": [23, 44, 65],
     "stanceResult": "Grounded",
     "cooldown": 20
   },
@@ -909,9 +574,7 @@
         "stat": "DMG Bonus",
         "value": "30%",
         "maxStacks": 1,
-        "applyTo": [
-          "Echo"
-        ]
+        "applyTo": ["Echo"]
       }
     ]
   },
@@ -930,9 +593,7 @@
         "stat": "DMG Bonus",
         "value": "30%",
         "maxStacks": 1,
-        "applyTo": [
-          "Echo"
-        ]
+        "applyTo": ["Echo"]
       }
     ]
   },
@@ -1037,11 +698,7 @@
         "stat": "DMG Taken",
         "value": "50%",
         "maxStacks": 1,
-        "applyTo": [
-          "@Qiuyuan(Thus Spoke the Blade: To Teach)",
-          "@Qiuyuan(Thus Spoke the Blade: To Save)",
-          "@Qiuyuan(Thus Spoke the Blade: To Sacrifice)"
-        ],
+        "applyTo": ["@Qiuyuan(Thus Spoke the Blade: To Teach)", "@Qiuyuan(Thus Spoke the Blade: To Save)", "@Qiuyuan(Thus Spoke the Blade: To Sacrifice)"],
         "removeOnSwap": true
       }
     ]
@@ -1081,32 +738,21 @@
         "stat": "Multiplicative Mult",
         "value": "600%",
         "maxStacks": 1,
-        "applyTo": [
-          "@Qiuyuan(Thus Spoke the Blade: To Teach)",
-          "@Qiuyuan(Thus Spoke the Blade: To Save)",
-          "@Qiuyuan(Thus Spoke the Blade: To Sacrifice)"
-        ]
+        "applyTo": ["@Qiuyuan(Thus Spoke the Blade: To Teach)", "@Qiuyuan(Thus Spoke the Blade: To Save)", "@Qiuyuan(Thus Spoke the Blade: To Sacrifice)"]
       }
     ]
   },
   "Qiuyuan_Sundering Strike": {
     "name": "Sundering Strike",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        9.6
-      ]
+      "tune": [9.6]
     },
     "effects": [
       {
@@ -1120,9 +766,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "795.24%"
-    ],
+    "hitMults": ["795.24%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 28,
@@ -1143,36 +787,15 @@
     "isSwapInDefault": true,
     "outroBuffStart": 48,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Heavy"],
     "castResources": {
       "concerto": 10,
       "forte1": "(@Self.HasBuff(@Qiuyuan(Inksplash of Mind)) ? 0 : 400)"
     },
     "hitResources": {
-      "energy": [
-        6,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        0.4,
-        2
-      ],
-      "tune": [
-        0.576,
-        0.0384,
-        0.0384,
-        0.0384,
-        0.0384,
-        0.0384,
-        0.192
-      ]
+      "energy": [6, 0.4, 0.4, 0.4, 0.4, 0.4, 2],
+      "tune": [0.576, 0.0384, 0.0384, 0.0384, 0.0384, 0.0384, 0.192]
     },
     "cancelTimings": [
       {
@@ -1180,15 +803,7 @@
         "hits": 7
       }
     ],
-    "hitMults": [
-      "143.15%",
-      "9.55%",
-      "9.55%",
-      "9.55%",
-      "9.55%",
-      "9.55%",
-      "47.72%"
-    ],
+    "hitMults": ["143.15%", "9.55%", "9.55%", "9.55%", "9.55%", "9.55%", "47.72%"],
     "priority": "@Default.IntroPriority",
     "comboWindow": 660,
     "actionDuration": 74,
@@ -1198,25 +813,14 @@
       "start": 68,
       "end": 133
     },
-    "hitFrames": [
-      73,
-      86,
-      98,
-      111,
-      124
-    ]
+    "hitFrames": [73, 86, 98, 111, 124]
   },
   "Qiuyuan_Outro: Strike Before Ready": {
     "name": "Outro: Strike Before Ready",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100 && !@Self.HasBuff(@Qiuyuan(Sheath Fallen)))",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "concerto": -100
     },
@@ -1230,15 +834,11 @@
         "stat": "DMG Amp",
         "value": "50%",
         "removeOnSwap": true,
-        "applyTo": [
-          "Echo"
-        ],
+        "applyTo": ["Echo"],
         "startsOnIntro": true
       }
     ],
-    "hitMults": [
-      "100.00%"
-    ],
+    "hitMults": ["100.00%"],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -1250,13 +850,8 @@
     "name": "Outro: Sheath Fallen New Shoots Revealed",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100 && @Self.HasBuff(@Qiuyuan(Sheath Fallen)))",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "concerto": -100
     },
@@ -1270,9 +865,7 @@
         "stat": "DMG Amp",
         "value": "50%",
         "removeOnSwap": true,
-        "applyTo": [
-          "Echo"
-        ],
+        "applyTo": ["Echo"],
         "startsOnIntro": true
       },
       {
@@ -1283,9 +876,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "500.00%"
-    ],
+    "hitMults": ["500.00%"],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -1324,9 +915,7 @@
         "stat": "DMG Amp",
         "value": "30%",
         "maxStacks": 1,
-        "applyTo": [
-          "Echo"
-        ]
+        "applyTo": ["Echo"]
       }
     ]
   },
@@ -1343,9 +932,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "62.8741%",
-        "applyTo": [
-          "@Qiuyuan(Sundering Strike)"
-        ]
+        "applyTo": ["@Qiuyuan(Sundering Strike)"]
       }
     ]
   },
@@ -1386,16 +973,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "ANY(OnBuffExpire[Qiuyuan_Inksplash of Mind], OnBuffRemove[Qiuyuan_Inksplash of Mind]) IF (@Self.Sequence >= 6 && @Active.Name == @Self.Name)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
-    "hitMults": [
-      "600.00%"
-    ]
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitMults": ["600.00%"]
   },
   "Qiuyuan_Sequence 6: Thus I Heard (Crit DMG)": {
     "name": "Sequence 6: Thus I Heard (Crit DMG)",

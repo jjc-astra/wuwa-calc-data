@@ -60,7 +60,7 @@
     "name": "Extra Energy",
     "category": "Echo Passive",
     "isPassive": true,
-    "triggerRule": "OnHit[Self,@Impermanence Heron(Impermanence Heron)]",
+    "triggerRule": "OnHit[Self, @Impermanence Heron(Impermanence Heron)]",
     "effects": [
       {
         "type": "resource",

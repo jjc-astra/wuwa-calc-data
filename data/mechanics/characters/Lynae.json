@@ -72,7 +72,7 @@
   "Lynae_Chroma Drift 2": {
     "name": "Chroma Drift 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && ANY(@Self.PrevAction == @Lynae(Chroma Drift 1), @Self.PrevAction == @Lynae(Lynae-Style Palettes), @Self.PrevAction == @Lynae(Lynae-Style Palettes (Exit))))",
+    "triggerRule": "IF (!@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Chroma Drift 1), @Lynae(Lynae-Style Palettes)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -103,7 +103,7 @@
   "Lynae_Chroma Drift 3": {
     "name": "Chroma Drift 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.PrevAction == @Lynae(Chroma Drift 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Chroma Drift 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -341,7 +341,7 @@
   "Lynae_Kaleidoscopic Parade 2": {
     "name": "Kaleidoscopic Parade 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && ANY(@Self.PrevAction == @Lynae(Kaleidoscopic Parade 1), @Self.PrevAction == @Lynae(Additive Color), @Self.PrevAction == @Lynae(Iridescent Splash), @Self.PrevAction == @Lynae(Visual Impact), @Self.PrevAction == @Lynae(Polychrome Leap 1), @Self.PrevAction == @Lynae(To a Vivid Tomorrow!)))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Kaleidoscopic Parade 1), @Lynae(Additive Color), @Lynae(Iridescent Splash), @Lynae(Visual Impact), @Lynae(Polychrome Leap 1), @Lynae(To a Vivid Tomorrow!)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -370,7 +370,7 @@
   "Lynae_Kaleidoscopic Parade 3": {
     "name": "Kaleidoscopic Parade 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.PrevAction == @Lynae(Kaleidoscopic Parade 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Kaleidoscopic Parade 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -400,7 +400,7 @@
   "Lynae_Kaleidoscopic Parade 4": {
     "name": "Kaleidoscopic Parade 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.PrevAction == @Lynae(Kaleidoscopic Parade 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Kaleidoscopic Parade 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -430,7 +430,7 @@
   "Lynae_Kaleidoscopic Parade 5": {
     "name": "Kaleidoscopic Parade 5",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.PrevAction == @Lynae(Kaleidoscopic Parade 4))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Kaleidoscopic Parade 4)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -596,7 +596,7 @@
   "Lynae_Polychrome Leap 2": {
     "name": "Polychrome Leap 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.PrevAction == @Lynae(Polychrome Leap 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Polychrome Leap 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
@@ -625,7 +625,7 @@
   "Lynae_Polychrome Leap 3": {
     "name": "Polychrome Leap 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.PrevAction == @Lynae(Polychrome Leap 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Polychrome Leap 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
@@ -766,7 +766,7 @@
     "name": "Lumiflow",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "OnTick(0.5) IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Active.Name == @Self.Name && (@Self.PrevAction == @Lynae(Kaleidoscopic Parade 1) || @Self.PrevAction == @Lynae(Kaleidoscopic Parade 2) || @Self.PrevAction == @Lynae(Kaleidoscopic Parade 3) || @Self.PrevAction == @Lynae(Kaleidoscopic Parade 4) || @Self.PrevAction == @Lynae(Kaleidoscopic Parade 5) || @Self.PrevAction == @Lynae(Kaleidoscopic Parade Ground Heavy Attack) || @Self.PrevAction == @Lynae(Kaleidoscopic Parade Mid-air Heavy Attack) || @Self.PrevAction == @Lynae(Additive Color) || @Self.PrevAction == @Lynae(To a Vivid Tomorrow!)))",
+    "triggerRule": "OnTick(0.5) IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Active.Name == @Self.Name && @Self.Follows(@Lynae(Kaleidoscopic Parade 1), @Lynae(Kaleidoscopic Parade 2), @Lynae(Kaleidoscopic Parade 3), @Lynae(Kaleidoscopic Parade 4), @Lynae(Kaleidoscopic Parade 5), @Lynae(Kaleidoscopic Parade Ground Heavy Attack), @Lynae(Kaleidoscopic Parade Mid-air Heavy Attack), @Lynae(Additive Color), @Lynae(To a Vivid Tomorrow!)))",
     "effects": [
       {
         "type": "resource",
@@ -927,7 +927,8 @@
       "end": 62
     },
     "hitFrames": [51, 58],
-    "shareCooldownWith": "Additive Color"
+    "shareCooldownWith": "Additive Color",
+    "variantOf": "Lynae-Style Palettes"
   },
   "Lynae_Additive Color": {
     "name": "Additive Color",
@@ -1012,7 +1013,7 @@
   "Lynae_To a Vivid Tomorrow!": {
     "name": "To a Vivid Tomorrow!",
     "category": "Resonance Liberation",
-    "triggerRule": "IF (@Self.PrevAction == @Lynae(Prismatic Overblast))",
+    "triggerRule": "IF (@Self.Follows(@Lynae(Prismatic Overblast)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {

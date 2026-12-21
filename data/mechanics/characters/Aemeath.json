@@ -32,7 +32,7 @@
   "Aemeath_Basic Attack: Aemeath Stage 2": {
     "name": "Basic Attack: Aemeath Stage 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 1), @Self.PrevAction == @Aemeath(Form Switch: Aemeath), @Self.PrevAction == @Aemeath(Mid-air Attack: Aemeath), @Self.PrevAction == @Aemeath(Seraphic Duet: Encore), @Self.PrevAction == @Aemeath(Sync Strike: Call of Dawn)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Aemeath Stage 1), @Aemeath(Form Switch: Aemeath), @Aemeath(Mid-air Attack: Aemeath), @Aemeath(Seraphic Duet: Encore), @Aemeath(Sync Strike: Call of Dawn)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -63,7 +63,7 @@
   "Aemeath_Basic Attack: Aemeath Stage 3": {
     "name": "Basic Attack: Aemeath Stage 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 2), @Self.PrevAction == @Aemeath(Heavy Attack: Aemeath Charged II), @Self.PrevAction == @Aemeath(Intro: Songs Across the Universe), @Self.PrevAction == @System(Tune Break)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Aemeath Stage 2), @Aemeath(Heavy Attack: Aemeath Charged II), @Aemeath(Intro: Songs Across the Universe), @System(Tune Break)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -94,7 +94,7 @@
   "Aemeath_Basic Attack: Aemeath Stage 4": {
     "name": "Basic Attack: Aemeath Stage 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 3))",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Aemeath Stage 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -164,7 +164,7 @@
   "Aemeath_Basic Attack: Mech Stage 2": {
     "name": "Basic Attack: Mech Stage 2",
     "category": "Resonance Skill",
-    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 1), @Self.PrevAction == @Aemeath(Form Switch: Mech), @Self.PrevAction == @Aemeath(Sync Strike: Armament Merge), @Self.PrevAction == @Aemeath(Seraphic Duet: Overture), @Self.PrevAction == @Aemeath(Heavenfall Edict: Overdrive)))",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Mech Stage 1), @Aemeath(Form Switch: Mech), @Aemeath(Sync Strike: Armament Merge), @Aemeath(Seraphic Duet: Overture), @Aemeath(Heavenfall Edict: Overdrive)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -194,7 +194,7 @@
   "Aemeath_Basic Attack: Mech Stage 3": {
     "name": "Basic Attack: Mech Stage 3",
     "category": "Resonance Skill",
-    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 2), @Self.PrevAction == @Aemeath(Heavy Attack: Mech Charged II), @Self.PrevAction == @Aemeath(Intro: Debut of Meteoric Radiance), @Self.PrevAction == @System(Tune Break)))",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Mech Stage 2), @Aemeath(Heavy Attack: Mech Charged II), @Aemeath(Intro: Debut of Meteoric Radiance), @System(Tune Break)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -225,7 +225,7 @@
   "Aemeath_Basic Attack: Mech Stage 4": {
     "name": "Basic Attack: Mech Stage 4",
     "category": "Resonance Skill",
-    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Mech Stage 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -461,7 +461,7 @@
   "Aemeath_Sync Strike: Armament Merge": {
     "name": "Sync Strike: Armament Merge",
     "category": "Resonance Skill",
-    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 2), @Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 3), @Self.PrevAction == @Aemeath(Basic Attack: Aemeath Stage 4), @Self.PrevAction == @Aemeath(Heavy Attack: Aemeath Charged II)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Aemeath Stage 2), @Aemeath(Basic Attack: Aemeath Stage 3), @Aemeath(Basic Attack: Aemeath Stage 4), @Aemeath(Heavy Attack: Aemeath Charged II)))",
     "castTypes": ["Skill"],
     "dmgTypes": ["Fusion", "Skill"],
     "hitResources": {
@@ -500,7 +500,7 @@
   "Aemeath_Sync Strike: Call of Dawn": {
     "name": "Sync Strike: Call of Dawn",
     "category": "Resonance Skill",
-    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && ANY(@Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 2), @Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 3), @Self.PrevAction == @Aemeath(Basic Attack: Mech Stage 4), @Self.PrevAction == @Aemeath(Heavy Attack: Mech Charged II)))",
+    "triggerRule": "IF (@Self.HasBuff(@Aemeath(Mech Form)) && @Self.Follows(@Aemeath(Basic Attack: Mech Stage 2), @Aemeath(Basic Attack: Mech Stage 3), @Aemeath(Basic Attack: Mech Stage 4), @Aemeath(Heavy Attack: Mech Charged II)))",
     "castTypes": ["Skill"],
     "dmgTypes": ["Fusion", "Skill"],
     "hitResources": {

@@ -3,35 +3,20 @@
     "name": "Basic Attack 1",
     "category": "Basic Attack",
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.93
-      ],
-      "concerto": [
-        1.85
-      ],
-      "tune": [
-        0.296
-      ],
-      "forte1": [
-        5
-      ]
+      "energy": [0.93],
+      "concerto": [1.85],
+      "tune": [0.296],
+      "forte1": [5]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": [
-      "58.85%"
-    ],
+    "hitMults": ["58.85%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -47,36 +32,21 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "isSwapInDefault": true,
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Zani(Basic Attack 1), @Self.PrevAction == @Zani(Heavy Slash - Nightfall), @Self.PrevAction == @Zani(Heavy Slash - Nightfall (Stage 2))) || @Prev.Unit != @Self.Name)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (ANY(@Self.Follows(@Zani(Basic Attack 1), @Zani(Heavy Slash - Nightfall), @Zani(Heavy Slash - Nightfall (Stage 2))), @Move.IsSwapIn))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.25
-      ],
-      "concerto": [
-        2.5
-      ],
-      "tune": [
-        0.4
-      ],
-      "forte1": [
-        5
-      ]
+      "energy": [1.25],
+      "concerto": [2.5],
+      "tune": [0.4],
+      "forte1": [5]
     },
     "cancelTimings": [
       {
         "time": 18
       }
     ],
-    "hitMults": [
-      "79.53%"
-    ],
+    "hitMults": ["79.53%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -92,46 +62,21 @@
   "Zani_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Zani(Basic Attack 2), @Self.PrevAction == @Zani(Heavy Attack), @Self.PrevAction == @Zani(Mid-air Attack), @Self.PrevAction == @Zani(Standard Defense Protocol)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Zani(Basic Attack 2), @Zani(Heavy Attack), @Zani(Mid-air Attack), @Zani(Standard Defense Protocol)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.67,
-        0.67,
-        0.67
-      ],
-      "concerto": [
-        1.34,
-        1.34,
-        1.34
-      ],
-      "tune": [
-        0.2134,
-        0.2134,
-        0.2134
-      ],
-      "forte1": [
-        5,
-        5,
-        10
-      ]
+      "energy": [0.67, 0.67, 0.67],
+      "concerto": [1.34, 1.34, 1.34],
+      "tune": [0.2134, 0.2134, 0.2134],
+      "forte1": [5, 5, 10]
     },
     "cancelTimings": [
       {
         "time": 51
       }
     ],
-    "hitMults": [
-      "42.42%",
-      "42.42%",
-      "42.42%"
-    ],
+    "hitMults": ["42.42%", "42.42%", "42.42%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -143,58 +88,26 @@
       "start": 12,
       "end": 51
     },
-    "hitFrames": [
-      33
-    ]
+    "hitFrames": [33]
   },
   "Zani_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Zani(Breakthrough))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Zani(Breakthrough)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.07,
-        1.07,
-        1.07,
-        1.07
-      ],
-      "concerto": [
-        2.13,
-        2.13,
-        2.13,
-        2.13
-      ],
-      "tune": [
-        0.34,
-        0.34,
-        0.34,
-        0.34
-      ],
-      "forte1": [
-        5,
-        5,
-        5,
-        10
-      ]
+      "energy": [1.07, 1.07, 1.07, 1.07],
+      "concerto": [2.13, 2.13, 2.13, 2.13],
+      "tune": [0.34, 0.34, 0.34, 0.34],
+      "forte1": [5, 5, 5, 10]
     },
     "cancelTimings": [
       {
         "time": 77
       }
     ],
-    "hitMults": [
-      "67.60%",
-      "67.60%",
-      "67.60%",
-      "67.60%"
-    ],
+    "hitMults": ["67.60%", "67.60%", "67.60%", "67.60%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -206,74 +119,21 @@
       "start": 26,
       "end": 77
     },
-    "hitFrames": [
-      42,
-      69
-    ]
+    "hitFrames": [42, 69]
   },
   "Zani_Breakthrough": {
     "name": "Breakthrough",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Zani(Basic Attack 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Zani(Basic Attack 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.97,
-        0.28,
-        0.28,
-        0.28,
-        0.28,
-        0.28,
-        0.28,
-        0.28
-      ],
-      "concerto": [
-        1.94,
-        0.56,
-        0.56,
-        0.56,
-        0.56,
-        0.56,
-        0.56,
-        0.56
-      ],
-      "tune": [
-        0.3094,
-        0.0884,
-        0.0884,
-        0.0884,
-        0.0884,
-        0.0884,
-        0.0884,
-        0.0884
-      ],
-      "forte1": [
-        15,
-        10,
-        10,
-        10,
-        10,
-        10,
-        10,
-        10
-      ]
+      "energy": [0.97, 0.28, 0.28, 0.28, 0.28, 0.28, 0.28, 0.28],
+      "concerto": [1.94, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56],
+      "tune": [0.3094, 0.0884, 0.0884, 0.0884, 0.0884, 0.0884, 0.0884, 0.0884],
+      "forte1": [15, 10, 10, 10, 10, 10, 10, 10]
     },
-    "hitMults": [
-      "61.50%",
-      "17.58%",
-      "17.58%",
-      "17.58%",
-      "17.58%",
-      "17.58%",
-      "17.58%",
-      "17.58%"
-    ],
+    "hitMults": ["61.50%", "17.58%", "17.58%", "17.58%", "17.58%", "17.58%", "17.58%", "17.58%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -285,47 +145,25 @@
       "start": 26,
       "end": 110
     },
-    "hitFrames": [
-      50,
-      60,
-      70,
-      80,
-      90,
-      100
-    ]
+    "hitFrames": [50, 60, 70, 80, 90, 100]
   },
   "Zani_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.65
-      ],
-      "concerto": [
-        3.3
-      ],
-      "tune": [
-        0.528
-      ],
-      "forte1": [
-        5
-      ]
+      "energy": [1.65],
+      "concerto": [3.3],
+      "tune": [0.528],
+      "forte1": [5]
     },
     "cancelTimings": [
       {
         "time": 48
       }
     ],
-    "hitMults": [
-      "104.98%"
-    ],
+    "hitMults": ["104.98%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -347,50 +185,20 @@
   "Zani_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.65,
-        0.65,
-        0.65,
-        0.65
-      ],
-      "concerto": [
-        1.3,
-        1.3,
-        1.3,
-        1.3
-      ],
-      "tune": [
-        0.2066,
-        0.2066,
-        0.2066,
-        0.2066
-      ],
-      "forte1": [
-        5,
-        5,
-        5,
-        5
-      ]
+      "energy": [0.65, 0.65, 0.65, 0.65],
+      "concerto": [1.3, 1.3, 1.3, 1.3],
+      "tune": [0.2066, 0.2066, 0.2066, 0.2066],
+      "forte1": [5, 5, 5, 5]
     },
     "cancelTimings": [
       {
         "time": 47
       }
     ],
-    "hitMults": [
-      "41.08%",
-      "41.08%",
-      "41.08%",
-      "41.08%"
-    ],
+    "hitMults": ["41.08%", "41.08%", "41.08%", "41.08%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -402,42 +210,28 @@
       "start": 12,
       "end": 47
     },
-    "hitFrames": [
-      35,
-      41
-    ]
+    "hitFrames": [35, 41]
   },
   "Zani_Standard Defense Protocol": {
     "name": "Standard Defense Protocol",
     "category": "Resonance Skill",
     "triggerRule": "IF (!(@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Blaze >= 30) && !(!@Self.HasBuff(@Zani(Inferno Mode)) && @Self.RedundantEnergy >= 100))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
     "castResources": {
       "concerto": 5,
       "forte1": 20
     },
     "hitResources": {
-      "energy": [
-        5.67
-      ],
-      "tune": [
-        0.2144
-      ]
+      "energy": [5.67],
+      "tune": [0.2144]
     },
     "cancelTimings": [
       {
         "time": 8
       }
     ],
-    "hitMults": [
-      "63.94%"
-    ],
+    "hitMults": ["63.94%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 3",
@@ -460,7 +254,7 @@
     "name": "Standard Defense Protocol (Redundant Energy)",
     "category": "Resonance Skill",
     "isPassive": true,
-    "triggerRule": "OnCast[Self, @Zani(Basic Attack 3)] IF (@Self.PrevAction == @Zani(Standard Defense Protocol) && !@Self.HasBuff(@Zani(Inferno Mode)))",
+    "triggerRule": "OnCast[Self, @Zani(Basic Attack 3)] IF (@Self.Follows(@Zani(Standard Defense Protocol)) && !@Self.HasBuff(@Zani(Inferno Mode)))",
     "effects": [
       {
         "type": "resource",
@@ -473,34 +267,16 @@
     "name": "Targeted Action",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Zani(Inferno Mode)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill",
-      "Spectro Frazzle"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill", "Spectro Frazzle"],
     "castResources": {
       "concerto": 10,
       "forte1": -100
     },
     "hitResources": {
-      "energy": [
-        1.74,
-        0.58,
-        3.47
-      ],
-      "concerto": [
-        3,
-        1,
-        6
-      ],
-      "tune": [
-        0.3468,
-        0.1156,
-        0.6936
-      ]
+      "energy": [1.74, 0.58, 3.47],
+      "concerto": [3, 1, 6],
+      "tune": [0.3468, 0.1156, 0.6936]
     },
     "cancelTimings": [
       {
@@ -517,16 +293,10 @@
         "stat": "DMG Amp",
         "value": "20%",
         "maxStacks": 1,
-        "applyTo": [
-          "Spectro Frazzle"
-        ]
+        "applyTo": ["Spectro Frazzle"]
       }
     ],
-    "hitMults": [
-      "86.19%",
-      "28.73%",
-      "172.37%"
-    ],
+    "hitMults": ["86.19%", "28.73%", "172.37%"],
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -538,9 +308,7 @@
       "start": 57,
       "end": 119
     },
-    "hitFrames": [
-      108
-    ]
+    "hitFrames": [108]
   },
   "Zani_Targeted Action (Heliacal Ember)": {
     "name": "Targeted Action (Heliacal Ember)",
@@ -603,9 +371,7 @@
     "name": "Scorching Light",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Blaze >= 30)",
-    "castTypes": [
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -617,9 +383,7 @@
     "name": "Scorching Light (Hold)",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Blaze >= 30)",
-    "castTypes": [
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -633,41 +397,15 @@
     "category": "Forte Circuit",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Blaze >= 30)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy",
-      "Spectro Frazzle"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy", "Spectro Frazzle"],
     "hitResources": {
-      "energy": [
-        0.57,
-        1.35,
-        0.34
-      ],
-      "concerto": [
-        0.75,
-        1.8,
-        0.45
-      ],
-      "tune": [
-        0.1,
-        0.24,
-        0.06
-      ],
-      "forte2": [
-        0,
-        -10,
-        0
-      ]
+      "energy": [0.57, 1.35, 0.34],
+      "concerto": [0.75, 1.8, 0.45],
+      "tune": [0.1, 0.24, 0.06],
+      "forte2": [0, -10, 0]
     },
-    "hitMults": [
-      "49.71%",
-      "119.29%",
-      "29.83%"
-    ],
+    "hitMults": ["49.71%", "119.29%", "29.83%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -678,64 +416,26 @@
       "start": 20,
       "end": 31
     },
-    "hitFrames": [
-      29
-    ]
+    "hitFrames": [29]
   },
   "Zani_Heavy Slash - Dawning": {
     "name": "Heavy Slash - Dawning",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.PrevAction == @Zani(Heavy Slash - Daybreak))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy",
-      "Spectro Frazzle"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Follows(@Zani(Heavy Slash - Daybreak)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy", "Spectro Frazzle"],
     "hitResources": {
-      "energy": [
-        1.79,
-        0.41,
-        1.79,
-        0.57,
-        0.57
-      ],
-      "concerto": [
-        2.1,
-        0.48,
-        2.1,
-        0.66,
-        0.66
-      ],
-      "tune": [
-        0.3173,
-        0.0726,
-        0.3173,
-        0.0998,
-        0.0998
-      ],
-      "forte2": [
-        -10,
-        0,
-        -10,
-        0,
-        0
-      ]
+      "energy": [1.79, 0.41, 1.79, 0.57, 0.57],
+      "concerto": [2.1, 0.48, 2.1, 0.66, 0.66],
+      "tune": [0.3173, 0.0726, 0.3173, 0.0998, 0.0998],
+      "forte2": [-10, 0, -10, 0, 0]
     },
     "cancelTimings": [
       {
         "time": 71
       }
     ],
-    "hitMults": [
-      "148.43%",
-      "33.93%",
-      "148.43%",
-      "46.65%",
-      "46.65%"
-    ],
+    "hitMults": ["148.43%", "33.93%", "148.43%", "46.65%", "46.65%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 2",
@@ -747,69 +447,19 @@
       "start": 18,
       "end": 71
     },
-    "hitFrames": [
-      28,
-      56,
-      67
-    ]
+    "hitFrames": [28, 56, 67]
   },
   "Zani_Heavy Slash - Nightfall": {
     "name": "Heavy Slash - Nightfall",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && (ANY(@Self.PrevAction == @Zani(Heavy Slash - Dawning), @Self.PrevAction == @Zani(Scorching Light (Hold)))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy",
-      "Spectro Frazzle"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Follows(@Zani(Heavy Slash - Dawning), @Zani(Scorching Light (Hold))))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy", "Spectro Frazzle"],
     "hitResources": {
-      "energy": [
-        1.17,
-        0.36,
-        1.17,
-        0.36,
-        1.8,
-        0.18,
-        0.18,
-        0.63,
-        3.15
-      ],
-      "concerto": [
-        1.56,
-        0.48,
-        1.56,
-        0.48,
-        2.4,
-        0.24,
-        0.24,
-        0.84,
-        4.2
-      ],
-      "tune": [
-        0.208,
-        0.064,
-        0.208,
-        0.064,
-        0.32,
-        0.032,
-        0.032,
-        0.112,
-        0.56
-      ],
-      "forte2": [
-        -5,
-        0,
-        -5,
-        0,
-        -10,
-        0,
-        0,
-        0,
-        -20
-      ]
+      "energy": [1.17, 0.36, 1.17, 0.36, 1.8, 0.18, 0.18, 0.63, 3.15],
+      "concerto": [1.56, 0.48, 1.56, 0.48, 2.4, 0.24, 0.24, 0.84, 4.2],
+      "tune": [0.208, 0.064, 0.208, 0.064, 0.32, 0.032, 0.032, 0.112, 0.56],
+      "forte2": [-5, 0, -5, 0, -10, 0, 0, 0, -20]
     },
     "cancelTimings": [
       {
@@ -820,17 +470,7 @@
         "time": 133
       }
     ],
-    "hitMults": [
-      "(51.70 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(5, @Self.Blaze))%",
-      "15.91%",
-      "(51.70 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(5, @Self.Blaze))%",
-      "15.91%",
-      "(79.53 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(10, @Self.Blaze))%",
-      "7.96%",
-      "7.96%",
-      "27.84%",
-      "(139.17 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(20, @Self.Blaze))%"
-    ],
+    "hitMults": ["(51.70 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(5, @Self.Blaze))%", "15.91%", "(51.70 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(5, @Self.Blaze))%", "15.91%", "(79.53 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(10, @Self.Blaze))%", "7.96%", "7.96%", "27.84%", "(139.17 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(20, @Self.Blaze))%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 2",
@@ -842,70 +482,26 @@
       "start": 22,
       "end": 133
     },
-    "hitFrames": [
-      32,
-      51,
-      61,
-      80,
-      90,
-      94,
-      118
-    ]
+    "hitFrames": [32, 51, 61, 80, 90, 94, 118]
   },
   "Zani_Heavy Slash - Nightfall (Stage 2)": {
     "name": "Heavy Slash - Nightfall (Stage 2)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.PrevAction == @Zani(Heavy Slash - Nightfall))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy",
-      "Spectro Frazzle"
-    ],
+    "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && @Self.Follows(@Zani(Heavy Slash - Nightfall)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Heavy", "Spectro Frazzle"],
     "hitResources": {
-      "energy": [
-        1.8,
-        0.18,
-        0.18,
-        0.63,
-        3.15
-      ],
-      "concerto": [
-        2.4,
-        0.24,
-        0.24,
-        0.84,
-        4.2
-      ],
-      "tune": [
-        0.32,
-        0.032,
-        0.032,
-        0.112,
-        0.56
-      ],
-      "forte2": [
-        -10,
-        0,
-        0,
-        0,
-        -20
-      ]
+      "energy": [1.8, 0.18, 0.18, 0.63, 3.15],
+      "concerto": [2.4, 0.24, 0.24, 0.84, 4.2],
+      "tune": [0.32, 0.032, 0.032, 0.112, 0.56],
+      "forte2": [-10, 0, 0, 0, -20]
     },
     "cancelTimings": [
       {
         "time": 58
       }
     ],
-    "hitMults": [
-      "(79.53 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(10, @Self.Blaze))%",
-      "7.96%",
-      "7.96%",
-      "27.84%",
-      "(139.17 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(20, @Self.Blaze))%"
-    ],
+    "hitMults": ["(79.53 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(10, @Self.Blaze))%", "7.96%", "7.96%", "27.84%", "(139.17 + (9.95 + (@Self.Sequence >= 6 ? 40 : 0)) * Math.min(20, @Self.Blaze))%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 2",
@@ -917,23 +513,15 @@
       "start": 6,
       "end": 58
     },
-    "hitFrames": [
-      15,
-      19,
-      43
-    ]
+    "hitFrames": [15, 19, 43]
   },
   "Zani_Heliacal Ember Detonation": {
     "name": "Heliacal Ember Detonation",
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "OnBuffAdd[Spectro Frazzle]",
-    "dmgTypes": [
-      "Spectro Frazzle"
-    ],
-    "hitMults": [
-      "(((@Enemy.BuffStacks(Spectro Frazzle) >= 1 ? @StatusMult(Spectro Frazzle, 1) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 2 ? @StatusMult(Spectro Frazzle, 2) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 3 ? @StatusMult(Spectro Frazzle, 3) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 4 ? @StatusMult(Spectro Frazzle, 4) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 5 ? @StatusMult(Spectro Frazzle, 5) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 6 ? @StatusMult(Spectro Frazzle, 6) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 7 ? @StatusMult(Spectro Frazzle, 7) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 8 ? @StatusMult(Spectro Frazzle, 8) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 9 ? @StatusMult(Spectro Frazzle, 9) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 10 ? @StatusMult(Spectro Frazzle, 10) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 11 ? @StatusMult(Spectro Frazzle, 11) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 12 ? @StatusMult(Spectro Frazzle, 12) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 13 ? @StatusMult(Spectro Frazzle, 13) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 14 ? @StatusMult(Spectro Frazzle, 14) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 15 ? @StatusMult(Spectro Frazzle, 15) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 16 ? @StatusMult(Spectro Frazzle, 16) : 0)) / @StatusMult(Spectro Frazzle, Math.max(@Enemy.BuffStacks(Spectro Frazzle), 1)) * 100)%"
-    ]
+    "dmgTypes": ["Spectro Frazzle"],
+    "hitMults": ["(((@Enemy.BuffStacks(Spectro Frazzle) >= 1 ? @StatusMult(Spectro Frazzle, 1) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 2 ? @StatusMult(Spectro Frazzle, 2) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 3 ? @StatusMult(Spectro Frazzle, 3) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 4 ? @StatusMult(Spectro Frazzle, 4) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 5 ? @StatusMult(Spectro Frazzle, 5) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 6 ? @StatusMult(Spectro Frazzle, 6) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 7 ? @StatusMult(Spectro Frazzle, 7) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 8 ? @StatusMult(Spectro Frazzle, 8) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 9 ? @StatusMult(Spectro Frazzle, 9) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 10 ? @StatusMult(Spectro Frazzle, 10) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 11 ? @StatusMult(Spectro Frazzle, 11) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 12 ? @StatusMult(Spectro Frazzle, 12) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 13 ? @StatusMult(Spectro Frazzle, 13) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 14 ? @StatusMult(Spectro Frazzle, 14) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 15 ? @StatusMult(Spectro Frazzle, 15) : 0) + (@Enemy.BuffStacks(Spectro Frazzle) >= 16 ? @StatusMult(Spectro Frazzle, 16) : 0)) / @StatusMult(Spectro Frazzle, Math.max(@Enemy.BuffStacks(Spectro Frazzle), 1)) * 100)%"]
   },
   "Zani_Heliacal Ember": {
     "name": "Heliacal Ember",
@@ -1128,22 +716,15 @@
     "name": "Rekindle",
     "category": "Resonance Liberation",
     "triggerRule": "IF (!@Self.HasBuff(@Zani(Inferno Mode)))",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Liberation"],
     "castResources": {
       "energy": -125,
       "concerto": 20,
       "forte2": 50
     },
     "hitResources": {
-      "tune": [
-        6.72
-      ]
+      "tune": [6.72]
     },
     "effects": [
       {
@@ -1162,9 +743,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "318.52%"
-    ],
+    "hitMults": ["318.52%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 332,
@@ -1192,14 +771,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "25%",
-        "applyTo": [
-          "@Zani(Basic Attack 1)",
-          "@Zani(Basic Attack 2)",
-          "@Zani(Basic Attack 3)",
-          "@Zani(Basic Attack 4)",
-          "@Zani(Breakthrough)",
-          "@Zani(Mid-air Attack)"
-        ]
+        "applyTo": ["@Zani(Basic Attack 1)", "@Zani(Basic Attack 2)", "@Zani(Basic Attack 3)", "@Zani(Basic Attack 4)", "@Zani(Breakthrough)", "@Zani(Mid-air Attack)"]
       }
     ]
   },
@@ -1207,21 +779,13 @@
     "name": "The Last Stand",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Zani(Inferno Mode)) && (@Self.Blaze < 30 || !@Self.HasBuff(@Zani(Inferno Mode Start))))",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Liberation"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "tune": [
-        1.512,
-        8.568
-      ]
+      "tune": [1.512, 8.568]
     },
     "effects": [
       {
@@ -1244,10 +808,7 @@
         "value": "-Math.max(@Self.Blaze - 100, 0)"
       }
     ],
-    "hitMults": [
-      "191.12%",
-      "(1082.96 + (@Self.Sequence >= 3 ? Math.min(8 * @Self.Tracker(Zani_Blaze Spent), 1200) : 0))%"
-    ],
+    "hitMults": ["191.12%", "(1082.96 + (@Self.Sequence >= 3 ? Math.min(8 * @Self.Tracker(Zani_Blaze Spent), 1200) : 0))%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority + 1",
     "comboWindow": 36,
@@ -1287,34 +848,15 @@
     "isSwapInDefault": true,
     "outroBuffStart": 74,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": 50
     },
     "hitResources": {
-      "energy": [
-        1.2,
-        1.2,
-        1.2,
-        1.2,
-        1.2,
-        4
-      ],
-      "tune": [
-        0.122,
-        0.122,
-        0.122,
-        0.122,
-        0.122,
-        0.4064
-      ]
+      "energy": [1.2, 1.2, 1.2, 1.2, 1.2, 4],
+      "tune": [0.122, 0.122, 0.122, 0.122, 0.122, 0.4064]
     },
     "cancelTimings": [
       {
@@ -1333,14 +875,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "24.24%",
-      "24.24%",
-      "24.24%",
-      "24.24%",
-      "24.24%",
-      "80.80%"
-    ],
+    "hitMults": ["24.24%", "24.24%", "24.24%", "24.24%", "24.24%", "80.80%"],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -1356,24 +891,14 @@
       "start": 20,
       "end": 78
     },
-    "hitFrames": [
-      26,
-      32,
-      38,
-      44
-    ]
+    "hitFrames": [26, 32, 38, 44]
   },
   "Zani_Outro: Beacon For the Future": {
     "name": "Outro: Beacon For the Future",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Spectro Frazzle"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Spectro", "Spectro Frazzle"],
     "castResources": {
       "concerto": -100
     },
@@ -1390,9 +915,7 @@
         "startsOnIntro": true
       }
     ],
-    "hitMults": [
-      "(150 * (1 + 0.1 * @Enemy.BuffStacks(Heliacal Ember)))%"
-    ],
+    "hitMults": ["(150 * (1 + 0.1 * @Enemy.BuffStacks(Heliacal Ember)))%"],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -1460,9 +983,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "80%",
-        "applyTo": [
-          "@Zani(Targeted Action)"
-        ]
+        "applyTo": ["@Zani(Targeted Action)"]
       }
     ]
   },
@@ -1484,7 +1005,7 @@
     "name": "Sequence 3: Each Day A New Commute (10 Blaze)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(2)[@Zani(Heavy Slash - Daybreak)], AfterHit(1)[@Zani(Heavy Slash - Dawning)], AfterHit(3)[@Zani(Heavy Slash - Dawning)], AfterHit(5)[@Zani(Heavy Slash - Nightfall)], AfterHit(1)[@Zani(Heavy Slash - Nightfall (Stage 2))]) IF (@Self.Sequence >= 3)",
+    "triggerRule": "ANY(AfterHit(2)[@Zani(Heavy Slash - Daybreak)], AfterHit(1)[@Zani(Heavy Slash - Dawning)], AfterHit(1)[@Zani(Heavy Slash - Nightfall (Stage 2))], AfterHit(3)[@Zani(Heavy Slash - Dawning)], AfterHit(5)[@Zani(Heavy Slash - Nightfall)]) IF (@Self.Sequence >= 3)",
     "effects": [
       {
         "type": "tracker",
@@ -1553,9 +1074,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "120%",
-        "applyTo": [
-          "@Zani(Rekindle)"
-        ]
+        "applyTo": ["@Zani(Rekindle)"]
       }
     ]
   },
@@ -1572,12 +1091,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "40%",
-        "applyTo": [
-          "@Zani(Heavy Slash - Daybreak)",
-          "@Zani(Heavy Slash - Dawning)",
-          "@Zani(Heavy Slash - Nightfall)",
-          "@Zani(Heavy Slash - Nightfall (Stage 2))"
-        ]
+        "applyTo": ["@Zani(Heavy Slash - Daybreak)", "@Zani(Heavy Slash - Dawning)", "@Zani(Heavy Slash - Nightfall)", "@Zani(Heavy Slash - Nightfall (Stage 2))"]
       }
     ]
   },

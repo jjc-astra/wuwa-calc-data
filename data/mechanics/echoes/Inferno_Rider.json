@@ -2,7 +2,7 @@
   "Inferno Rider_Inferno Rider 3": {
     "name": "Inferno Rider 3",
     "category": "Echo Skill",
-    "triggerRule": "IF (@Self.PrevAction == @Inferno Rider(Inferno Rider 2))",
+    "triggerRule": "IF (@Self.Follows(@Inferno Rider(Inferno Rider 2)))",
     "dmgTypes": ["Echo", "Fusion"],
     "hitResources": {
       "energy": [4.41]

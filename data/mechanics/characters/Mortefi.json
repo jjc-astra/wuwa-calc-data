@@ -32,7 +32,7 @@
   "Mortefi_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Basic Attack 1))",
+    "triggerRule": "IF (@Self.Follows(@Mortefi(Basic Attack 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -62,7 +62,7 @@
   "Mortefi_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Basic Attack 2))",
+    "triggerRule": "IF (@Self.Follows(@Mortefi(Basic Attack 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -92,7 +92,7 @@
   "Mortefi_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Basic Attack 3))",
+    "triggerRule": "IF (@Self.Follows(@Mortefi(Basic Attack 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -146,7 +146,7 @@
   "Mortefi_Mid-air Attack 2": {
     "name": "Mid-air Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Mortefi(Mid-air Attack 1))",
+    "triggerRule": "IF (@Self.Follows(@Mortefi(Mid-air Attack 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {

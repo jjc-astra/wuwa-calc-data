@@ -39,7 +39,7 @@
   "Suisui_Zephyr 2": {
     "name": "Zephyr 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Zephyr 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Zephyr 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -76,7 +76,7 @@
   "Suisui_Zephyr 3": {
     "name": "Zephyr 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Zephyr 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Zephyr 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -114,7 +114,7 @@
   "Suisui_Zephyr 4": {
     "name": "Zephyr 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Zephyr 3))",
+    "triggerRule": "IF (!@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Zephyr 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -240,7 +240,7 @@
   "Suisui_Drizzle 2": {
     "name": "Drizzle 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Drizzle 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -272,7 +272,7 @@
   "Suisui_Drizzle 3": {
     "name": "Drizzle 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Drizzle 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -304,7 +304,7 @@
   "Suisui_Drizzle 4": {
     "name": "Drizzle 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && (@Self.PrevAction == @Suisui(Drizzle 3) || (@Self.Sequence >= 3 && @Self.PrevAction == @Suisui(Skill - Drizzle Stance))))",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && (@Self.Follows(@Suisui(Drizzle 3)) || (@Self.Sequence >= 3 && @Self.Follows(@Suisui(Skill - Drizzle Stance)))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -370,7 +370,7 @@
   "Suisui_Swallow's Cut (Release)": {
     "name": "Swallow's Cut (Release)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle Heavy Attack))",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Drizzle Heavy Attack)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -439,7 +439,7 @@
   "Suisui_Illuminating Dew": {
     "name": "Illuminating Dew",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.PrevAction == @Suisui(Drizzle Heavy Attack))",
+    "triggerRule": "IF (@Self.HasBuff(@Suisui(Drizzle Stance)) && @Self.Follows(@Suisui(Drizzle Heavy Attack)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -681,7 +681,8 @@
       "start": 60,
       "end": 60
     },
-    "shareCooldownWith": "Awakening Spring"
+    "shareCooldownWith": "Awakening Spring",
+    "variantOf": "Awakening Spring"
   },
   "Suisui_Intro: Tinkling Jade (Sky Over Water)": {
     "name": "Intro: Tinkling Jade (Sky Over Water)",
@@ -744,13 +745,14 @@
     "damageTimeframe": {
       "start": 60,
       "end": 60
-    }
+    },
+    "variantOf": "Intro: Tinkling Jade"
   },
   "Suisui_Tinkling Jade (Glacio Chafe)": {
     "name": "Tinkling Jade (Glacio Chafe)",
     "category": "Intro",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Suisui(Awakening Spring)], AfterHit(1)[@Suisui(Awakening Spring (Sky Over Water))], AfterHit(1)[@Suisui(Intro: Tinkling Jade)], AfterHit(1)[@Suisui(Intro: Tinkling Jade (Sky Over Water))])",
+    "triggerRule": "ANY(AfterHit(1)[@Suisui(Awakening Spring)], AfterHit(1)[@Suisui(Intro: Tinkling Jade)])",
     "effects": [
       {
         "type": "buff",
@@ -828,7 +830,7 @@
     "name": "Ceaseless Landscape Max Stacks",
     "category": "Resonance Liberation",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe]) IF (@Team.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Negative Status]) IF (@Team.HasBuff(@Suisui(Ceaseless Landscape)))",
     "effects": [
       {
         "type": "buff",
@@ -1110,7 +1112,7 @@
     "name": "Undulating Mist (ATK)",
     "category": "Outro",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Consumed], OnTrackerAdd[Aero Erosion Consumed], OnTrackerAdd[Electro Flare Consumed], OnTrackerAdd[Fusion Burst Consumed], OnTrackerAdd[Glacio Chafe Consumed], OnTrackerAdd[Havoc Bane Consumed], OnTrackerAdd[Electro Rage Consumed]) IF (@Self.HasBuff(@Suisui(Undulating Mist)))",
+    "triggerRule": "OnTrackerAdd[Negative Status Consumed] IF (@Self.HasBuff(@Suisui(Undulating Mist)))",
     "actsForUnit": true,
     "effects": [
       {
@@ -1173,7 +1175,7 @@
     "name": "Sequence 1: Mountains Washed Into Paintings",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Self.Tracker(Suisui S1) > 0 && @Self.HasBuff(@Suisui(Undulating Mist)))",
+    "triggerRule": "ANY(OnTrackerAdd[Negative Status Inflicted], OnHit[Negative Status]) IF (@Self.Tracker(Suisui S1) > 0 && @Self.HasBuff(@Suisui(Undulating Mist)))",
     "actsForUnit": true,
     "effects": [
       {
@@ -1193,7 +1195,7 @@
     "name": "Sequence 2: Clouds Pour Like Molten Gold",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe], OnTrackerAdd[Havoc Bane Consumed]) IF (@Self.Tracker(Suisui S2) > 0 && @Team.HasBuff(@Suisui(Ceaseless Landscape)))",
+    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Negative Status], OnTrackerAdd[Havoc Bane Consumed]) IF (@Self.Tracker(Suisui S2) > 0 && @Team.HasBuff(@Suisui(Ceaseless Landscape)))",
     "actsForUnit": true,
     "effects": [
       {
@@ -1296,7 +1298,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "CR DMG",
         "value": "500%",
-        "applyTo": ["@Suisui(Awakening Spring)", "@Suisui(Awakening Spring (Sky Over Water))", "@Suisui(Intro: Tinkling Jade)", "@Suisui(Intro: Tinkling Jade (Sky Over Water))"]
+        "applyTo": ["@Suisui(Awakening Spring)", "@Suisui(Intro: Tinkling Jade)"]
       }
     ]
   }

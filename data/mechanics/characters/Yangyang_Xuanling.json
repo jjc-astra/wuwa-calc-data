@@ -32,7 +32,7 @@
   "Yangyang Xuanling_Azure Sword 2": {
     "name": "Azure Sword 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.PrevAction == @Yangyang Xuanling(Azure Sword 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.Follows(@Yangyang Xuanling(Azure Sword 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -63,7 +63,7 @@
   "Yangyang Xuanling_Azure Sword 3": {
     "name": "Azure Sword 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.PrevAction == @Yangyang Xuanling(Azure Sword 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.Follows(@Yangyang Xuanling(Azure Sword 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -93,7 +93,7 @@
   "Yangyang Xuanling_Azure Sword 4": {
     "name": "Azure Sword 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.PrevAction == @Yangyang Xuanling(Azure Sword 3))",
+    "triggerRule": "IF (!@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.Follows(@Yangyang Xuanling(Azure Sword 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -184,7 +184,7 @@
   "Yangyang Xuanling_Feather Sword 2": {
     "name": "Feather Sword 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && !@Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.PrevAction == @Yangyang Xuanling(Feather Sword 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && !@Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.Follows(@Yangyang Xuanling(Feather Sword 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -216,7 +216,7 @@
   "Yangyang Xuanling_Feather Sword 3": {
     "name": "Feather Sword 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && !@Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.PrevAction == @Yangyang Xuanling(Feather Sword 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && !@Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.Follows(@Yangyang Xuanling(Feather Sword 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -248,7 +248,7 @@
   "Yangyang Xuanling_Feather Sword 4": {
     "name": "Feather Sword 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && !@Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.PrevAction == @Yangyang Xuanling(Feather Sword 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && !@Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.Follows(@Yangyang Xuanling(Feather Sword 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -657,7 +657,7 @@
   "Yangyang Xuanling_Havoc in Bloom 2": {
     "name": "Havoc in Bloom 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.PrevAction == @Yangyang Xuanling(Havoc in Bloom 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.Follows(@Yangyang Xuanling(Havoc in Bloom 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Heavy"],
     "hitResources": {
@@ -685,7 +685,7 @@
   "Yangyang Xuanling_Havoc in Bloom 3": {
     "name": "Havoc in Bloom 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.PrevAction == @Yangyang Xuanling(Havoc in Bloom 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Yangyang Xuanling(Feather Sword Stance)) && @Self.HasBuff(@Yangyang Xuanling(Hark the Wind)) && @Self.Follows(@Yangyang Xuanling(Havoc in Bloom 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Heavy"],
     "hitResources": {
@@ -1437,7 +1437,7 @@
     "name": "Shadow of Xuanling: Still as Withered Wood",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Self.HasBuff(@Yangyang Xuanling(Still as Withered Wood)) && @Active.Name == @Self.Name)",
+    "triggerRule": "OnTrackerAdd[Negative Status Inflicted] IF (@Self.HasBuff(@Yangyang Xuanling(Still as Withered Wood)) && @Active.Name == @Self.Name)",
     "cooldown": 1,
     "castTypes": ["Heavy"],
     "dmgTypes": ["Havoc", "Heavy"],

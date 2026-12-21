@@ -4,32 +4,19 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Self.FullStop < 50 && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.84
-      ],
-      "concerto": [
-        1.67
-      ],
-      "tune": [
-        0.2664
-      ]
+      "energy": [0.84],
+      "concerto": [1.67],
+      "tune": [0.2664]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": [
-      "52.97%"
-    ],
+    "hitMults": ["52.97%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -44,37 +31,20 @@
   "Sigrika_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Sigrika(Basic Attack 1), @Self.PrevAction == @Sigrika(Heavy Attack), @Self.PrevAction == @Sigrika(Mid-air Attack), @Self.PrevAction == @Sigrika(Intro: Solsworn Etymology)) || (@Self.FullStop >= 50 && @Move.IsNextInCombo))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Sigrika(Basic Attack 1), @Sigrika(Heavy Attack), @Sigrika(Mid-air Attack), @Sigrika(Intro: Solsworn Etymology)) || (@Self.FullStop >= 50 && @Move.IsNextInCombo))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.8,
-        0.8
-      ],
-      "concerto": [
-        1.59,
-        1.59
-      ],
-      "tune": [
-        0.2532,
-        0.2532
-      ]
+      "energy": [0.8, 0.8],
+      "concerto": [1.59, 1.59],
+      "tune": [0.2532, 0.2532]
     },
     "cancelTimings": [
       {
         "time": 30
       }
     ],
-    "hitMults": [
-      "50.34%",
-      "50.34%"
-    ],
+    "hitMults": ["50.34%", "50.34%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -90,41 +60,20 @@
   "Sigrika_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Sigrika(Basic Attack 2), @Self.PrevAction == @Sigrika(BOOMY BOOM!)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Sigrika(Basic Attack 2), @Sigrika(BOOMY BOOM!)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.53,
-        0.53,
-        0.7
-      ],
-      "concerto": [
-        1.05,
-        1.05,
-        1.4
-      ],
-      "tune": [
-        0.168,
-        0.168,
-        0.224
-      ]
+      "energy": [0.53, 0.53, 0.7],
+      "concerto": [1.05, 1.05, 1.4],
+      "tune": [0.168, 0.168, 0.224]
     },
     "cancelTimings": [
       {
         "time": 34
       }
     ],
-    "hitMults": [
-      "33.41%",
-      "33.41%",
-      "44.54%"
-    ],
+    "hitMults": ["33.41%", "33.41%", "44.54%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -136,40 +85,18 @@
       "start": 8,
       "end": 34
     },
-    "hitFrames": [
-      16
-    ]
+    "hitFrames": [16]
   },
   "Sigrika_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Sigrika(Basic Attack 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Sigrika(Basic Attack 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.65,
-        0.82,
-        0.82,
-        0.98
-      ],
-      "concerto": [
-        1.3,
-        1.63,
-        1.63,
-        1.95
-      ],
-      "tune": [
-        0.208,
-        0.26,
-        0.26,
-        0.312
-      ]
+      "energy": [0.65, 0.82, 0.82, 0.98],
+      "concerto": [1.3, 1.63, 1.63, 1.95],
+      "tune": [0.208, 0.26, 0.26, 0.312]
     },
     "cancelTimings": [
       {
@@ -177,12 +104,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "41.36%",
-      "51.70%",
-      "51.70%",
-      "62.03%"
-    ],
+    "hitMults": ["41.36%", "51.70%", "51.70%", "62.03%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -200,40 +122,24 @@
       "start": 22,
       "end": 72
     },
-    "hitFrames": [
-      28,
-      46
-    ]
+    "hitFrames": [28, 46]
   },
   "Sigrika_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        1.55
-      ],
-      "concerto": [
-        3.1
-      ],
-      "tune": [
-        0.496
-      ]
+      "energy": [1.55],
+      "concerto": [3.1],
+      "tune": [0.496]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -256,36 +162,19 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF ((@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) < 2)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.92,
-        0.92
-      ],
-      "concerto": [
-        1.83,
-        1.83
-      ],
-      "tune": [
-        0.2924,
-        0.2924
-      ]
+      "energy": [0.92, 0.92],
+      "concerto": [1.83, 1.83],
+      "tune": [0.2924, 0.2924]
     },
     "cancelTimings": [
       {
         "time": 32
       }
     ],
-    "hitMults": [
-      "58.14%",
-      "58.14%"
-    ],
+    "hitMults": ["58.14%", "58.14%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -318,32 +207,12 @@
     "name": "Elucidated",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.HasBuff(@Sigrika(Decipher)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Echo"],
     "hitResources": {
-      "energy": [
-        0.52,
-        0.52,
-        0.52,
-        1.04
-      ],
-      "concerto": [
-        1.04,
-        1.04,
-        1.04,
-        2.07
-      ],
-      "tune": [
-        0.1652,
-        0.1652,
-        0.1652,
-        0.3303
-      ]
+      "energy": [0.52, 0.52, 0.52, 1.04],
+      "concerto": [1.04, 1.04, 1.04, 2.07],
+      "tune": [0.1652, 0.1652, 0.1652, 0.3303]
     },
     "cancelTimings": [
       {
@@ -360,12 +229,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "61.56%",
-      "61.56%",
-      "61.56%",
-      "123.11%"
-    ],
+    "hitMults": ["61.56%", "61.56%", "61.56%", "123.11%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -376,53 +240,25 @@
       "start": 8,
       "end": 66
     },
-    "hitFrames": [
-      16,
-      24
-    ]
+    "hitFrames": [16, 24]
   },
   "Sigrika_BOOMY BOOM!": {
     "name": "BOOMY BOOM!",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Sigrika(Decipher)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "hitResources": {
-      "energy": [
-        0.45,
-        0.45,
-        0.45,
-        0.9
-      ],
-      "concerto": [
-        0.9,
-        0.9,
-        0.9,
-        1.8
-      ],
-      "tune": [
-        0.144,
-        0.144,
-        0.144,
-        0.288
-      ]
+      "energy": [0.45, 0.45, 0.45, 0.9],
+      "concerto": [0.9, 0.9, 0.9, 1.8],
+      "tune": [0.144, 0.144, 0.144, 0.288]
     },
     "cancelTimings": [
       {
         "time": 48
       }
     ],
-    "hitMults": [
-      "28.63%",
-      "28.63%",
-      "28.63%",
-      "57.26%"
-    ],
+    "hitMults": ["28.63%", "28.63%", "28.63%", "57.26%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
@@ -434,44 +270,18 @@
       "start": 10,
       "end": 48
     },
-    "hitFrames": [
-      16,
-      36
-    ]
+    "hitFrames": [16, 36]
   },
   "Sigrika_BIG BOOMY BOOM!": {
     "name": "BIG BOOMY BOOM!",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Sigrika(Decipher)) && @Self.FullStop < 50)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Echo"],
     "hitResources": {
-      "energy": [
-        0.25,
-        0.25,
-        0.25,
-        0.25,
-        1.45
-      ],
-      "concerto": [
-        0.49,
-        0.49,
-        0.49,
-        0.49,
-        2.9
-      ],
-      "tune": [
-        0.0773,
-        0.0773,
-        0.0773,
-        0.0773,
-        0.4637
-      ]
+      "energy": [0.25, 0.25, 0.25, 0.25, 1.45],
+      "concerto": [0.49, 0.49, 0.49, 0.49, 2.9],
+      "tune": [0.0773, 0.0773, 0.0773, 0.0773, 0.4637]
     },
     "cancelTimings": [
       {
@@ -487,13 +297,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "28.81%",
-      "28.81%",
-      "28.81%",
-      "28.81%",
-      "172.85%"
-    ],
+    "hitMults": ["28.81%", "28.81%", "28.81%", "28.81%", "172.85%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -509,32 +313,12 @@
     "name": "Soliskin to the Aid",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Sigrika(Decipher)) && @Self.FullStop >= 50)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Echo"],
     "hitResources": {
-      "energy": [
-        0.24,
-        0.24,
-        0.24,
-        1.45
-      ],
-      "concerto": [
-        0.47,
-        0.47,
-        0.47,
-        2.9
-      ],
-      "tune": [
-        0.0747,
-        0.0747,
-        0.0747,
-        0.4637
-      ]
+      "energy": [0.24, 0.24, 0.24, 1.45],
+      "concerto": [0.47, 0.47, 0.47, 2.9],
+      "tune": [0.0747, 0.0747, 0.0747, 0.4637]
     },
     "cancelTimings": [
       {
@@ -550,12 +334,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "27.83%",
-      "27.83%",
-      "27.83%",
-      "172.85%"
-    ],
+    "hitMults": ["27.83%", "27.83%", "27.83%", "172.85%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -566,10 +345,7 @@
       "start": 6,
       "end": 50
     },
-    "hitFrames": [
-      16,
-      24
-    ]
+    "hitFrames": [16, 24]
   },
   "Sigrika_Rune: Trust": {
     "name": "Rune: Trust",
@@ -809,23 +585,12 @@
     "name": "Schemata of Runes: Runic Outburst",
     "category": "Forte Circuit",
     "triggerRule": "IF ((@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) >= 2 && (Math.floor(@Self.Tracker(Sigrika_Rune Order) / Math.pow(10, (@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) - 2)) == 12 || Math.floor(@Self.Tracker(Sigrika_Rune Order) / Math.pow(10, (@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) - 2)) == 21))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
     "hitResources": {
-      "energy": [
-        3.34
-      ],
-      "concerto": [
-        0.5
-      ],
-      "tune": [
-        0.2664
-      ]
+      "energy": [3.34],
+      "concerto": [0.5],
+      "tune": [0.2664]
     },
     "cancelTimings": [
       {
@@ -840,10 +605,7 @@
         "triggerRule": "OnCast[Self]"
       }
     ],
-    "hitMults": [
-      "132.51%",
-      "0%"
-    ],
+    "hitMults": ["132.51%", "0%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -874,23 +636,12 @@
     "name": "Schemata of Runes: Runic Soliskin",
     "category": "Forte Circuit",
     "triggerRule": "IF ((@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) >= 2 && (Math.floor(@Self.Tracker(Sigrika_Rune Order) / Math.pow(10, (@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) - 2)) == 22))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
     "hitResources": {
-      "energy": [
-        3.34
-      ],
-      "concerto": [
-        0.5
-      ],
-      "tune": [
-        0.2664
-      ]
+      "energy": [3.34],
+      "concerto": [0.5],
+      "tune": [0.2664]
     },
     "cancelTimings": [
       {
@@ -905,10 +656,7 @@
         "triggerRule": "OnCast[Self]"
       }
     ],
-    "hitMults": [
-      "132.51%",
-      "0%"
-    ],
+    "hitMults": ["132.51%", "0%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -939,23 +687,12 @@
     "name": "Schemata of Runes: Runic Chain Whip",
     "category": "Forte Circuit",
     "triggerRule": "IF ((@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) >= 2 && (Math.floor(@Self.Tracker(Sigrika_Rune Order) / Math.pow(10, (@Self.Tracker(Sigrika_Rune Order) >= 1000 ? 4 : (@Self.Tracker(Sigrika_Rune Order) >= 100 ? 3 : (@Self.Tracker(Sigrika_Rune Order) >= 10 ? 2 : (@Self.Tracker(Sigrika_Rune Order) >= 1 ? 1 : 0)))) - 2)) == 11))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
     "hitResources": {
-      "energy": [
-        3.34
-      ],
-      "concerto": [
-        0.5
-      ],
-      "tune": [
-        0.2664
-      ]
+      "energy": [3.34],
+      "concerto": [0.5],
+      "tune": [0.2664]
     },
     "cancelTimings": [
       {
@@ -970,10 +707,7 @@
         "triggerRule": "OnCast[Self]"
       }
     ],
-    "hitMults": [
-      "132.51%",
-      "0%"
-    ],
+    "hitMults": ["132.51%", "0%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -1050,12 +784,7 @@
         "stat": "DMG Amp",
         "value": "30%",
         "maxStacks": "(@Self.Sequence >= 3 ? 4 : 2)",
-        "applyTo": [
-          "@Sigrika(Runic Outburst)",
-          "@Sigrika(Runic Soliskin)",
-          "@Sigrika(Runic Chain Whip)",
-          "@Sigrika(Learn My True Name)"
-        ]
+        "applyTo": ["@Sigrika(Runic Outburst)", "@Sigrika(Runic Soliskin)", "@Sigrika(Runic Chain Whip)", "@Sigrika(Learn My True Name)"]
       }
     ]
   },
@@ -1078,42 +807,19 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Sigrika_Runic Outburst Trigger]",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
-    "hitMults": [
-      "(117.67 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(205.92 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(264.75 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitMults": ["(117.67 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(205.92 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(264.75 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%"],
     "hitResources": {
-      "energy": [
-        2,
-        3.5,
-        4.5
-      ],
-      "concerto": [
-        1.4,
-        2.45,
-        3.15
-      ],
-      "tune": [
-        0.496,
-        0.868,
-        1.116
-      ]
+      "energy": [2, 3.5, 4.5],
+      "concerto": [1.4, 2.45, 3.15],
+      "tune": [0.496, 0.868, 1.116]
     },
     "damageTimeframe": {
       "start": 20,
       "end": 68
     },
-    "hitFrames": [
-      36
-    ]
+    "hitFrames": [36]
   },
   "Sigrika_Runic Soliskin (Trigger)": {
     "name": "Runic Soliskin (Trigger)",
@@ -1134,57 +840,19 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Sigrika_Runic Soliskin Trigger]",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
-    "hitMults": [
-      "(39.76 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(119.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitMults": ["(39.76 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(59.63 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(119.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%"],
     "hitResources": {
-      "energy": [
-        1,
-        1.5,
-        1.5,
-        1.5,
-        1.5,
-        3
-      ],
-      "concerto": [
-        0.7,
-        1.05,
-        1.05,
-        1.05,
-        1.05,
-        2.1
-      ],
-      "tune": [
-        0.248,
-        0.372,
-        0.372,
-        0.372,
-        0.372,
-        0.744
-      ]
+      "energy": [1, 1.5, 1.5, 1.5, 1.5, 3],
+      "concerto": [0.7, 1.05, 1.05, 1.05, 1.05, 2.1],
+      "tune": [0.248, 0.372, 0.372, 0.372, 0.372, 0.744]
     },
     "damageTimeframe": {
       "start": 18,
       "end": 78
     },
-    "hitFrames": [
-      36,
-      45,
-      54,
-      63
-    ]
+    "hitFrames": [36, 45, 54, 63]
   },
   "Sigrika_Runic Chain Whip (Trigger)": {
     "name": "Runic Chain Whip (Trigger)",
@@ -1205,62 +873,19 @@
     "category": "Forte Circuit",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Sigrika_Runic Chain Whip Trigger]",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
-    "hitMults": [
-      "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(66.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(66.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%",
-      "(66.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Echo"],
+    "hitMults": ["(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(49.70 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(66.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(66.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%", "(66.26 * (@Self.Tracker(Sigrika_Vitality Spent) >= 30 ? 1.5 : 1))%"],
     "hitResources": {
-      "energy": [
-        1.25,
-        1.25,
-        1.25,
-        1.25,
-        1.67,
-        1.67,
-        1.67
-      ],
-      "concerto": [
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        1.17,
-        1.17,
-        1.17
-      ],
-      "tune": [
-        0.31,
-        0.31,
-        0.31,
-        0.31,
-        0.4134,
-        0.4134,
-        0.4134
-      ]
+      "energy": [1.25, 1.25, 1.25, 1.25, 1.67, 1.67, 1.67],
+      "concerto": [0.88, 0.88, 0.88, 0.88, 1.17, 1.17, 1.17],
+      "tune": [0.31, 0.31, 0.31, 0.31, 0.4134, 0.4134, 0.4134]
     },
     "damageTimeframe": {
       "start": 6,
       "end": 66
     },
-    "hitFrames": [
-      12,
-      18,
-      24,
-      54,
-      60
-    ]
+    "hitFrames": [12, 18, 24, 54, 60]
   },
   "Sigrika_Soliskin Vitality (DMG Amp)": {
     "name": "Soliskin Vitality (DMG Amp)",
@@ -1276,11 +901,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "(@Self.Tracker(Sigrika_Vitality Spent) < 30 ? @Self.Tracker(Sigrika_Vitality Spent) * 1.5 : 0)%",
-        "applyTo": [
-          "@Sigrika(Runic Outburst)",
-          "@Sigrika(Runic Soliskin)",
-          "@Sigrika(Runic Chain Whip)"
-        ]
+        "applyTo": ["@Sigrika(Runic Outburst)", "@Sigrika(Runic Soliskin)", "@Sigrika(Runic Chain Whip)"]
       }
     ]
   },
@@ -1303,30 +924,16 @@
     "name": "Learn My True Name",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.FullStop >= 100)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "concerto": 10,
       "forte1": -100
     },
     "hitResources": {
-      "energy": [
-        1.36,
-        4.07
-      ],
-      "concerto": [
-        5,
-        15
-      ],
-      "tune": [
-        2.5334,
-        7.6002
-      ]
+      "energy": [1.36, 4.07],
+      "concerto": [5, 15],
+      "tune": [2.5334, 7.6002]
     },
     "cancelTimings": [
       {
@@ -1334,10 +941,7 @@
         "hits": 2
       }
     ],
-    "hitMults": [
-      "302.87%",
-      "908.61%"
-    ],
+    "hitMults": ["302.87%", "908.61%"],
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -1368,21 +972,14 @@
   "Sigrika_Where Trust Leads Me!": {
     "name": "Where Trust Leads Me!",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Echo"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Echo"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        5.04
-      ]
+      "tune": [5.04]
     },
     "effects": [
       {
@@ -1394,9 +991,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "861.43%"
-    ],
+    "hitMults": ["861.43%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
@@ -1423,23 +1018,14 @@
     "isSwapInDefault": true,
     "outroBuffStart": 42,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        10
-      ],
-      "tune": [
-        0.7736
-      ]
+      "energy": [10],
+      "tune": [0.7736]
     },
     "cancelTimings": [
       {
@@ -1456,9 +1042,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "163.42%"
-    ],
+    "hitMults": ["163.42%"],
     "priority": "@Default.IntroPriority",
     "comboWindow": 32,
     "actionDuration": 58,
@@ -1473,13 +1057,8 @@
     "name": "Outro: In This Very Moment",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Aero", "Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -1499,9 +1078,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "795.00%"
-    ],
+    "hitMults": ["795.00%"],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -1601,9 +1178,7 @@
         "stat": "DMG Bonus",
         "value": "3%",
         "maxStacks": 6,
-        "applyTo": [
-          "Echo"
-        ]
+        "applyTo": ["Echo"]
       },
       {
         "type": "tracker",
@@ -1636,9 +1211,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "30%",
-        "applyTo": [
-          "Echo"
-        ]
+        "applyTo": ["Echo"]
       }
     ]
   },
@@ -1656,9 +1229,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "Math.min(Math.max(@Self.Stat(energyRegen) - 125, 0) * 2, 50)%",
-        "applyTo": [
-          "Echo"
-        ]
+        "applyTo": ["Echo"]
       }
     ]
   },
@@ -1675,11 +1246,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "70%",
-        "applyTo": [
-          "@Sigrika(Elucidated)",
-          "@Sigrika(BIG BOOMY BOOM!)",
-          "@Sigrika(Soliskin to the Aid)"
-        ]
+        "applyTo": ["@Sigrika(Elucidated)", "@Sigrika(BIG BOOMY BOOM!)", "@Sigrika(Soliskin to the Aid)"]
       }
     ]
   },
@@ -1696,9 +1263,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "120%",
-        "applyTo": [
-          "@Sigrika(Learn My True Name)"
-        ]
+        "applyTo": ["@Sigrika(Learn My True Name)"]
       }
     ]
   },
@@ -1749,9 +1314,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "30%",
-        "applyTo": [
-          "@Sigrika(Where Trust Leads Me!)"
-        ]
+        "applyTo": ["@Sigrika(Where Trust Leads Me!)"]
       }
     ]
   },
@@ -1785,12 +1348,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Amp",
         "value": "(15 * @Self.BuffStacks(@Sigrika(Innate Gift?)))%",
-        "applyTo": [
-          "@Sigrika(Runic Outburst)",
-          "@Sigrika(Runic Soliskin)",
-          "@Sigrika(Runic Chain Whip)",
-          "@Sigrika(Learn My True Name)"
-        ]
+        "applyTo": ["@Sigrika(Runic Outburst)", "@Sigrika(Runic Soliskin)", "@Sigrika(Runic Chain Whip)", "@Sigrika(Learn My True Name)"]
       },
       {
         "type": "buff",
@@ -1800,12 +1358,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Ignore DEF",
         "value": "(7.5 * @Self.BuffStacks(@Sigrika(Innate Gift?)))%",
-        "applyTo": [
-          "@Sigrika(Runic Outburst)",
-          "@Sigrika(Runic Soliskin)",
-          "@Sigrika(Runic Chain Whip)",
-          "@Sigrika(Learn My True Name)"
-        ]
+        "applyTo": ["@Sigrika(Runic Outburst)", "@Sigrika(Runic Soliskin)", "@Sigrika(Runic Chain Whip)", "@Sigrika(Learn My True Name)"]
       }
     ]
   }

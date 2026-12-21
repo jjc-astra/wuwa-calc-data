@@ -4,35 +4,20 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.5
-      ],
-      "concerto": [
-        2
-      ],
-      "tune": [
-        0.28
-      ],
-      "forte1": [
-        3
-      ]
+      "energy": [0.5],
+      "concerto": [2],
+      "tune": [0.28],
+      "forte1": [3]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": [
-      "59.15%"
-    ],
+    "hitMults": ["59.15%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -47,36 +32,21 @@
   "Rover (Spectro)_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Spectro)_Basic Attack 1\")",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Spectro)_Basic Attack 1\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1
-      ],
-      "concerto": [
-        4
-      ],
-      "tune": [
-        0.36
-      ],
-      "forte1": [
-        5
-      ]
+      "energy": [1],
+      "concerto": [4],
+      "tune": [0.36],
+      "forte1": [5]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": [
-      "76.05%"
-    ],
+    "hitMults": ["76.05%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -92,43 +62,14 @@
   "Rover (Spectro)_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Spectro)_Basic Attack 2\")",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Spectro)_Basic Attack 2\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.3,
-        0.3,
-        0.3,
-        0.3,
-        0.3
-      ],
-      "concerto": [
-        0.8,
-        0.8,
-        0.8,
-        0.8,
-        0.8
-      ],
-      "tune": [
-        0.072,
-        0.072,
-        0.072,
-        0.072,
-        0.072
-      ],
-      "forte1": [
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
+      "energy": [0.3, 0.3, 0.3, 0.3, 0.3],
+      "concerto": [0.8, 0.8, 0.8, 0.8, 0.8],
+      "tune": [0.072, 0.072, 0.072, 0.072, 0.072],
+      "forte1": [1, 1, 1, 1, 1]
     },
     "cancelTimings": [
       {
@@ -136,13 +77,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "15.21%",
-      "15.21%",
-      "15.21%",
-      "15.21%",
-      "15.21%"
-    ],
+    "hitMults": ["15.21%", "15.21%", "15.21%", "15.21%", "15.21%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -158,36 +93,21 @@
   "Rover (Spectro)_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Spectro)_Basic Attack 3\")",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Spectro)_Basic Attack 3\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        2
-      ],
-      "concerto": [
-        6
-      ],
-      "tune": [
-        0.616
-      ],
-      "forte1": [
-        7
-      ]
+      "energy": [2],
+      "concerto": [6],
+      "tune": [0.616],
+      "forte1": [7]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "130.13%"
-    ],
+    "hitMults": ["130.13%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -203,35 +123,20 @@
   "Rover (Spectro)_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.51
-      ],
-      "concerto": [
-        1
-      ],
-      "tune": [
-        0.496
-      ],
-      "forte1": [
-        5
-      ]
+      "energy": [0.51],
+      "concerto": [1],
+      "tune": [0.496],
+      "forte1": [5]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -253,42 +158,13 @@
   "Rover (Spectro)_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.28,
-        0.28,
-        0.28,
-        0.28,
-        0.28
-      ],
-      "concerto": [
-        0.91,
-        0.91,
-        0.91,
-        0.91,
-        0.91
-      ],
-      "tune": [
-        0.456,
-        0.456,
-        0.456,
-        0.456,
-        0.456
-      ],
-      "forte1": [
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
+      "energy": [0.28, 0.28, 0.28, 0.28, 0.28],
+      "concerto": [0.91, 0.91, 0.91, 0.91, 0.91],
+      "tune": [0.456, 0.456, 0.456, 0.456, 0.456],
+      "forte1": [1, 1, 1, 1, 1]
     },
     "cancelTimings": [
       {
@@ -296,13 +172,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "19.27%",
-      "19.27%",
-      "19.27%",
-      "19.27%",
-      "19.27%"
-    ],
+    "hitMults": ["19.27%", "19.27%", "19.27%", "19.27%", "19.27%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -318,24 +188,13 @@
   "Rover (Spectro)_Heavy Attack: Resonance": {
     "name": "Heavy Attack: Resonance",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Spectro)_Basic Attack 3\", @Self.PrevAction == \"Rover (Spectro)_Heavy Attack\"))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Spectro)_Basic Attack 3\", \"Rover (Spectro)_Heavy Attack\"))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        1.12
-      ],
-      "concerto": [
-        3.6
-      ],
-      "tune": [
-        0.36
-      ]
+      "energy": [1.12],
+      "concerto": [3.6],
+      "tune": [0.36]
     },
     "cancelTimings": [
       {
@@ -354,9 +213,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "76.05%"
-    ],
+    "hitMults": ["76.05%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -372,36 +229,21 @@
   "Rover (Spectro)_Heavy Attack: Aftertune": {
     "name": "Heavy Attack: Aftertune",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Spectro)_Heavy Attack: Resonance\")",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Spectro)_Heavy Attack: Resonance\"))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        1.87
-      ],
-      "concerto": [
-        6
-      ],
-      "tune": [
-        0.6
-      ],
-      "forte1": [
-        45
-      ]
+      "energy": [1.87],
+      "concerto": [6],
+      "tune": [0.6],
+      "forte1": [45]
     },
     "cancelTimings": [
       {
         "time": 15
       }
     ],
-    "hitMults": [
-      "126.75%"
-    ],
+    "hitMults": ["126.75%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -418,32 +260,21 @@
     "name": "Resonating Slashes",
     "category": "Resonance Skill",
     "triggerRule": "IF (!(@Self.DiminutiveSound >= 50))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        10
-      ],
-      "tune": [
-        0.48
-      ]
+      "energy": [10],
+      "tune": [0.48]
     },
     "cancelTimings": [
       {
         "time": 16
       }
     ],
-    "hitMults": [
-      "236.19%"
-    ],
+    "hitMults": ["236.19%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -466,28 +297,15 @@
   "Rover (Spectro)_Resonating Spin": {
     "name": "Resonating Spin",
     "category": "Forte Circuit",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
     "castResources": {
       "concerto": 20,
       "forte1": -50
     },
     "hitResources": {
-      "energy": [
-        5,
-        5,
-        2
-      ],
-      "tune": [
-        1.092,
-        1.092,
-        0
-      ]
+      "energy": [5, 5, 2],
+      "tune": [1.092, 1.092, 0]
     },
     "cancelTimings": [
       {
@@ -495,11 +313,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "129.08%",
-      "129.08%",
-      "39.77%"
-    ],
+    "hitMults": ["129.08%", "129.08%", "39.77%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
@@ -517,9 +331,7 @@
       "start": 19,
       "end": 61
     },
-    "hitFrames": [
-      31
-    ],
+    "hitFrames": [31],
     "shareCooldownWith": "Resonating Slashes"
   },
   "Rover (Spectro)_Spectro Frazzle (Resonating Spin)": {
@@ -545,37 +357,20 @@
   "Rover (Spectro)_Resonating Echoes": {
     "name": "Resonating Echoes",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Spectro)_Resonating Spin\")",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Spectro)_Resonating Spin\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Skill"],
     "hitResources": {
-      "energy": [
-        0.5,
-        2
-      ],
-      "concerto": [
-        3,
-        5
-      ],
-      "tune": [
-        0.24,
-        0.48
-      ]
+      "energy": [0.5, 2],
+      "concerto": [3, 5],
+      "tune": [0.24, 0.48]
     },
     "cancelTimings": [
       {
         "time": 36
       }
     ],
-    "hitMults": [
-      "79.53%",
-      "159.05%"
-    ],
+    "hitMults": ["79.53%", "159.05%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
@@ -601,9 +396,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "60%",
-        "applyTo": [
-          "@Rover (Spectro)(Resonating Echoes)"
-        ]
+        "applyTo": ["@Rover (Spectro)(Resonating Echoes)"]
       }
     ]
   },
@@ -639,27 +432,16 @@
   "Rover (Spectro)_Echoing Orchestra": {
     "name": "Echoing Orchestra",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Liberation"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        1.3964,
-        4.7477
-      ]
+      "tune": [1.3964, 4.7477]
     },
-    "hitMults": [
-      "198.81%",
-      "675.96%"
-    ],
+    "hitMults": ["198.81%", "675.96%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
@@ -700,33 +482,22 @@
     "isSwapInDefault": true,
     "outroBuffStart": 56,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": 50
     },
     "hitResources": {
-      "energy": [
-        10
-      ],
-      "tune": [
-        0.488
-      ]
+      "energy": [10],
+      "tune": [0.488]
     },
     "cancelTimings": [
       {
         "time": 56
       }
     ],
-    "hitMults": [
-      "168.99%"
-    ],
+    "hitMults": ["168.99%"],
     "priority": "@Default.IntroPriority",
     "comboWindow": 28,
     "actionDuration": 72,
@@ -741,9 +512,7 @@
     "name": "Outro: Instant",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -821,9 +590,7 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTick(1) IF (@Self.Sequence >= 4 && @Self.HasBuff(Rover Spectro_S4 Healing))",
-    "castTypes": [
-      "Heal"
-    ],
+    "castTypes": ["Heal"],
     "effects": [
       {
         "type": "tracker",

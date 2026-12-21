@@ -17,32 +17,19 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Self.MoldableCrystal < 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.8
-      ],
-      "concerto": [
-        1.6
-      ],
-      "tune": [
-        0.256
-      ]
+      "energy": [0.8],
+      "concerto": [1.6],
+      "tune": [0.256]
     },
     "cancelTimings": [
       {
         "time": 13
       }
     ],
-    "hitMults": [
-      "54.08%"
-    ],
+    "hitMults": ["54.08%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -57,41 +44,20 @@
   "Carlotta_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.MoldableCrystal < 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.PrevAction == @Carlotta(Basic Attack 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.MoldableCrystal < 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.Follows(@Carlotta(Basic Attack 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.59,
-        0.59,
-        0.78
-      ],
-      "concerto": [
-        1.17,
-        1.17,
-        1.56
-      ],
-      "tune": [
-        0.1872,
-        0.1872,
-        0.2496
-      ]
+      "energy": [0.59, 0.59, 0.78],
+      "concerto": [1.17, 1.17, 1.56],
+      "tune": [0.1872, 0.1872, 0.2496]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": [
-      "39.55%",
-      "39.55%",
-      "52.73%"
-    ],
+    "hitMults": ["39.55%", "39.55%", "52.73%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -103,44 +69,25 @@
       "start": 16,
       "end": 38
     },
-    "hitFrames": [
-      30
-    ]
+    "hitFrames": [30]
   },
   "Carlotta_Basic Attack (Swap-In)": {
     "name": "Basic Attack (Swap-In)",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.MoldableCrystal < 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Prev.Name != @Self.Name)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.MoldableCrystal < 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Move.IsSwapIn)",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.6,
-        0.9
-      ],
-      "concerto": [
-        1.2,
-        1.8
-      ],
-      "tune": [
-        0.192,
-        0.288
-      ]
+      "energy": [0.6, 0.9],
+      "concerto": [1.2, 1.8],
+      "tune": [0.192, 0.288]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": [
-      "40.56%",
-      "60.84%"
-    ],
+    "hitMults": ["40.56%", "60.84%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -156,32 +103,19 @@
     "name": "Necessary Measures 1",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.MoldableCrystal >= 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.98
-      ],
-      "concerto": [
-        1.95
-      ],
-      "tune": [
-        0.312
-      ]
+      "energy": [0.98],
+      "concerto": [1.95],
+      "tune": [0.312]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": [
-      "65.91%"
-    ],
+    "hitMults": ["65.91%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -196,37 +130,20 @@
   "Carlotta_Necessary Measures 2": {
     "name": "Necessary Measures 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.MoldableCrystal >= 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.PrevAction == @Carlotta(Necessary Measures 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.MoldableCrystal >= 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.Follows(@Carlotta(Necessary Measures 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.89,
-        1.09
-      ],
-      "concerto": [
-        1.78,
-        2.18
-      ],
-      "tune": [
-        0.2844,
-        0.3476
-      ]
+      "energy": [0.89, 1.09],
+      "concerto": [1.78, 2.18],
+      "tune": [0.2844, 0.3476]
     },
     "cancelTimings": [
       {
         "time": 36
       }
     ],
-    "hitMults": [
-      "60.08%",
-      "73.43%"
-    ],
+    "hitMults": ["60.08%", "73.43%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -242,49 +159,20 @@
   "Carlotta_Necessary Measures 3": {
     "name": "Necessary Measures 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.MoldableCrystal >= 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.PrevAction == @Carlotta(Necessary Measures 2))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.MoldableCrystal >= 1 && !@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.Follows(@Carlotta(Necessary Measures 2)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.35,
-        0.35,
-        0.35,
-        0.35,
-        2.07
-      ],
-      "concerto": [
-        0.69,
-        0.69,
-        0.69,
-        0.69,
-        4.14
-      ],
-      "tune": [
-        0.1104,
-        0.1104,
-        0.1104,
-        0.1104,
-        0.6624
-      ]
+      "energy": [0.35, 0.35, 0.35, 0.35, 2.07],
+      "concerto": [0.69, 0.69, 0.69, 0.69, 4.14],
+      "tune": [0.1104, 0.1104, 0.1104, 0.1104, 0.6624]
     },
     "cancelTimings": [
       {
         "time": 58
       }
     ],
-    "hitMults": [
-      "23.33%",
-      "23.33%",
-      "23.33%",
-      "23.33%",
-      "139.93%"
-    ],
+    "hitMults": ["23.33%", "23.33%", "23.33%", "23.33%", "139.93%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
@@ -296,11 +184,7 @@
       "start": 6,
       "end": 58
     },
-    "hitFrames": [
-      8,
-      12,
-      14
-    ]
+    "hitFrames": [8, 12, 14]
   },
   "Carlotta_Necessary Measures (Substance)": {
     "name": "Necessary Measures (Substance)",
@@ -323,33 +207,20 @@
   "Carlotta_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "triggerRule": "IF (!(@Self.PrevAction == @Carlotta(Chromatic Splendor)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (!@Self.Follows(@Carlotta(Chromatic Splendor)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        3
-      ],
-      "concerto": [
-        6
-      ],
-      "tune": [
-        0.96
-      ]
+      "energy": [3],
+      "concerto": [6],
+      "tune": [0.96]
     },
     "cancelTimings": [
       {
         "time": 36
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -371,33 +242,20 @@
   "Carlotta_Mid-air Attack (Chromatic Splendor)": {
     "name": "Mid-air Attack (Chromatic Splendor)",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Carlotta(Chromatic Splendor))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Carlotta(Chromatic Splendor)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        3
-      ],
-      "concerto": [
-        6
-      ],
-      "tune": [
-        0.96
-      ]
+      "energy": [3],
+      "concerto": [6],
+      "tune": [0.96]
     },
     "cancelTimings": [
       {
         "time": 39
       }
     ],
-    "hitMults": [
-      "104.78%"
-    ],
+    "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
@@ -414,42 +272,26 @@
       "start": 39,
       "end": 39
     },
-    "stanceResult": "Grounded"
+    "stanceResult": "Grounded",
+    "variantOf": "Mid-air Attack"
   },
   "Carlotta_Customary Greetings": {
     "name": "Customary Greetings",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Carlotta(Twilight Tango)) && ANY(@Self.PrevAction == @Carlotta(Mid-air Attack), @Self.PrevAction == @Carlotta(Mid-air Attack (Chromatic Splendor))))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Basic"
-    ],
+    "triggerRule": "IF (!@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.Follows(@Carlotta(Mid-air Attack)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
-      "energy": [
-        0.95,
-        1.16
-      ],
-      "concerto": [
-        1.89,
-        2.31
-      ],
-      "tune": [
-        0.3024,
-        0.3696
-      ]
+      "energy": [0.95, 1.16],
+      "concerto": [1.89, 2.31],
+      "tune": [0.3024, 0.3696]
     },
     "cancelTimings": [
       {
         "time": 46
       }
     ],
-    "hitMults": [
-      "107.99%",
-      "131.99%"
-    ],
+    "hitMults": ["107.99%", "131.99%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 2",
@@ -466,48 +308,19 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (!(@Self.Substance >= 120) && !@Self.HasBuff(@Carlotta(Twilight Tango)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.34,
-        0.34,
-        0.34,
-        0.34,
-        0.9
-      ],
-      "concerto": [
-        0.68,
-        0.68,
-        0.68,
-        0.68,
-        1.8
-      ],
-      "tune": [
-        0.108,
-        0.108,
-        0.108,
-        0.108,
-        0.288
-      ]
+      "energy": [0.34, 0.34, 0.34, 0.34, 0.9],
+      "concerto": [0.68, 0.68, 0.68, 0.68, 1.8],
+      "tune": [0.108, 0.108, 0.108, 0.108, 0.288]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": [
-      "22.82%",
-      "22.82%",
-      "22.82%",
-      "22.82%",
-      "60.84%"
-    ],
+    "hitMults": ["22.82%", "22.82%", "22.82%", "22.82%", "60.84%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -519,42 +332,21 @@
       "start": 15,
       "end": 38
     },
-    "hitFrames": [
-      16,
-      18,
-      19
-    ]
+    "hitFrames": [16, 18, 19]
   },
   "Carlotta_Containment Tactics": {
     "name": "Containment Tactics",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.HasBuff(@Carlotta(Tinted Crystal)) && !@Self.HasBuff(@Carlotta(Twilight Tango)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Heavy"],
     "castResources": {
       "concerto": 15,
       "forte1": -120
     },
     "hitResources": {
-      "energy": [
-        0.34,
-        0.34,
-        0.34,
-        0.34,
-        0.9
-      ],
-      "tune": [
-        0.108,
-        0.108,
-        0.108,
-        0.108,
-        0.288
-      ]
+      "energy": [0.34, 0.34, 0.34, 0.34, 0.9],
+      "tune": [0.108, 0.108, 0.108, 0.108, 0.288]
     },
     "cancelTimings": [
       {
@@ -569,13 +361,7 @@
         "value": "Math.max(@Self.Cooldown(Art of Violence) - 6, 0)"
       }
     ],
-    "hitMults": [
-      "34.23%",
-      "34.23%",
-      "34.23%",
-      "34.23%",
-      "91.26%"
-    ],
+    "hitMults": ["34.23%", "34.23%", "34.23%", "34.23%", "91.26%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -587,11 +373,7 @@
       "start": 15,
       "end": 38
     },
-    "hitFrames": [
-      16,
-      18,
-      19
-    ]
+    "hitFrames": [16, 18, 19]
   },
   "Carlotta_Moldable Crystal (Basic Attack 2)": {
     "name": "Moldable Crystal (Basic Attack 2)",
@@ -681,25 +463,14 @@
     "name": "Art of Violence",
     "category": "Resonance Skill",
     "triggerRule": "IF (!@Self.HasBuff(@Carlotta(Chromatic Splendor)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
     "castResources": {
       "concerto": 5
     },
     "hitResources": {
-      "energy": [
-        1,
-        1
-      ],
-      "tune": [
-        0.3068,
-        0.3068
-      ]
+      "energy": [1, 1],
+      "tune": [0.3068, 0.3068]
     },
     "cancelTimings": [
       {
@@ -717,10 +488,7 @@
         "removeOnSwap": true
       }
     ],
-    "hitMults": [
-      "144.11%",
-      "144.11%"
-    ],
+    "hitMults": ["144.11%", "144.11%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -737,27 +505,14 @@
     "name": "Chromatic Splendor",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.HasBuff(@Carlotta(Chromatic Splendor)))",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Glacio", "Skill"],
     "castResources": {
       "concerto": 5
     },
     "hitResources": {
-      "energy": [
-        0.6,
-        0.6,
-        1.8
-      ],
-      "tune": [
-        0.24,
-        0.24,
-        0.72
-      ]
+      "energy": [0.6, 0.6, 1.8],
+      "tune": [0.24, 0.24, 0.72]
     },
     "cancelTimings": [
       {
@@ -773,11 +528,7 @@
         "value": "ALL"
       }
     ],
-    "hitMults": [
-      "112.73%",
-      "112.73%",
-      "338.18%"
-    ],
+    "hitMults": ["112.73%", "112.73%", "338.18%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -794,9 +545,7 @@
       "start": 40,
       "end": 82
     },
-    "hitFrames": [
-      53
-    ],
+    "hitFrames": [53],
     "stanceChanges": [
       {
         "stance": "Midair",
@@ -842,34 +591,15 @@
     "name": "Imminent Oblivion",
     "category": "Forte Circuit",
     "triggerRule": "IF (!@Self.HasBuff(@Carlotta(Tinted Crystal)) && !@Self.HasBuff(@Carlotta(Twilight Tango)))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Skill"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Glacio", "Skill"],
     "castResources": {
       "concerto": 15,
       "forte1": -120
     },
     "hitResources": {
-      "energy": [
-        1.36,
-        1.36,
-        1.36,
-        1.36,
-        1.36,
-        10.2
-      ],
-      "tune": [
-        0.7789,
-        0.7789,
-        0.7789,
-        0.7789,
-        0.7789,
-        5.8416
-      ]
+      "energy": [1.36, 1.36, 1.36, 1.36, 1.36, 10.2],
+      "tune": [0.7789, 0.7789, 0.7789, 0.7789, 0.7789, 5.8416]
     },
     "cancelTimings": [
       {
@@ -892,14 +622,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "66.83%",
-      "66.83%",
-      "66.83%",
-      "66.83%",
-      "66.83%",
-      "501.21%"
-    ],
+    "hitMults": ["66.83%", "66.83%", "66.83%", "66.83%", "66.83%", "501.21%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -921,12 +644,7 @@
       "start": 18,
       "end": 92
     },
-    "hitFrames": [
-      25,
-      31,
-      38,
-      42
-    ]
+    "hitFrames": [25, 31, 38, 42]
   },
   "Carlotta_Final Bow": {
     "name": "Final Bow",
@@ -943,11 +661,7 @@
         "stat": "Multiplicative Mult",
         "value": "80%",
         "maxStacks": 1,
-        "applyTo": [
-          "@Carlotta(Era of New Wave)",
-          "@Carlotta(Death Knell)",
-          "@Carlotta(Fatal Finale)"
-        ]
+        "applyTo": ["@Carlotta(Era of New Wave)", "@Carlotta(Death Knell)", "@Carlotta(Fatal Finale)"]
       }
     ]
   },
@@ -955,21 +669,14 @@
     "name": "Era of New Wave",
     "category": "Resonance Liberation",
     "triggerRule": "IF (!@Self.HasBuff(@Carlotta(Twilight Tango)))",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Skill"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Skill"],
     "castResources": {
       "energy": -125,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        3.36
-      ]
+      "tune": [3.36]
     },
     "cancelTimings": [
       {
@@ -996,9 +703,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "402.71%"
-    ],
+    "hitMults": ["402.71%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
@@ -1023,32 +728,15 @@
     "name": "Death Knell",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.MetaVector < 4)",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Skill"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Skill"],
     "castResources": {
       "concerto": 7,
       "forte3": 1
     },
     "hitResources": {
-      "energy": [
-        5,
-        0,
-        0,
-        0,
-        0
-      ],
-      "tune": [
-        0.96,
-        0,
-        0,
-        0,
-        0
-      ]
+      "energy": [5, 0, 0, 0, 0],
+      "tune": [0.96, 0, 0, 0, 0]
     },
     "cancelTimings": [
       {
@@ -1056,17 +744,9 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "183.64%",
-      "14.50%",
-      "14.50%",
-      "14.50%",
-      "14.50%"
-    ],
+    "hitMults": ["183.64%", "14.50%", "14.50%", "14.50%", "14.50%"],
     "input": "Liberation",
-    "altInputs": [
-      "Basic"
-    ],
+    "altInputs": ["Basic"],
     "priority": "@Default.BasicPriority",
     "comboWindow": 70,
     "actionDuration": 70,
@@ -1075,31 +755,20 @@
       "start": 40,
       "end": 83
     },
-    "hitFrames": [
-      81,
-      81,
-      83
-    ],
+    "hitFrames": [81, 81, 83],
     "stanceResult": "Grounded"
   },
   "Carlotta_Fatal Finale": {
     "name": "Fatal Finale",
     "category": "Resonance Liberation",
     "triggerRule": "IF (@Self.HasBuff(@Carlotta(Twilight Tango)) && @Self.MetaVector >= 4)",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Skill"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Glacio", "Skill"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "tune": [
-        5.04
-      ]
+      "tune": [5.04]
     },
     "cancelTimings": [
       {
@@ -1118,13 +787,9 @@
         "value": -4
       }
     ],
-    "hitMults": [
-      "644.33%"
-    ],
+    "hitMults": ["644.33%"],
     "input": "Liberation",
-    "altInputs": [
-      "Basic"
-    ],
+    "altInputs": ["Basic"],
     "priority": "@Default.BasicPriority",
     "comboWindow": 90,
     "actionDuration": 170,
@@ -1173,7 +838,7 @@
     "name": "Deconstruction",
     "category": "Inherent Skill",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Carlotta(Intro: Wintertime Aria)], AfterHit(2)[@Carlotta(Intro: Wintertime Aria)], AfterHit(3)[@Carlotta(Intro: Wintertime Aria)], AfterHit(3)[@Carlotta(Chromatic Splendor)], AfterHit(1)[@Carlotta(Era of New Wave)], AfterHit(1)[@Carlotta(Death Knell)], AfterHit(6)[@Carlotta(Imminent Oblivion)])",
+    "triggerRule": "ANY(AfterHit(1)[@Carlotta(Intro: Wintertime Aria)], AfterHit(1)[@Carlotta(Era of New Wave)], AfterHit(1)[@Carlotta(Death Knell)], AfterHit(2)[@Carlotta(Intro: Wintertime Aria)], AfterHit(3)[@Carlotta(Intro: Wintertime Aria)], AfterHit(3)[@Carlotta(Chromatic Splendor)], AfterHit(6)[@Carlotta(Imminent Oblivion)])",
     "effects": [
       {
         "type": "buff",
@@ -1193,28 +858,15 @@
     "isSwapInDefault": true,
     "outroBuffStart": 58,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Glacio", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": 30
     },
     "hitResources": {
-      "energy": [
-        6,
-        2,
-        2
-      ],
-      "tune": [
-        0.5601,
-        0.1867,
-        0.1867
-      ]
+      "energy": [6, 2, 2],
+      "tune": [0.5601, 0.1867, 0.1867]
     },
     "cancelTimings": [
       {
@@ -1222,11 +874,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "178.93%",
-      "59.65%",
-      "59.65%"
-    ],
+    "hitMults": ["178.93%", "59.65%", "59.65%"],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -1242,27 +890,18 @@
       "start": 56,
       "end": 80
     },
-    "hitFrames": [
-      65
-    ]
+    "hitFrames": [65]
   },
   "Carlotta_Outro: Closing Remark": {
     "name": "Outro: Closing Remark",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Glacio", "Outro"],
     "castResources": {
       "concerto": -100
     },
-    "hitMults": [
-      "794.20%"
-    ],
+    "hitMults": ["794.20%"],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0,
     "damageTimeframe": {
@@ -1313,9 +952,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "126%",
-        "applyTo": [
-          "@Carlotta(Fatal Finale)"
-        ]
+        "applyTo": ["@Carlotta(Fatal Finale)"]
       }
     ]
   },
@@ -1332,10 +969,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "93%",
-        "applyTo": [
-          "@Carlotta(Art of Violence)",
-          "@Carlotta(Chromatic Splendor)"
-        ]
+        "applyTo": ["@Carlotta(Art of Violence)", "@Carlotta(Chromatic Splendor)"]
       }
     ]
   },
@@ -1344,16 +978,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnCast[Self, @Carlotta(Outro: Closing Remark)] IF (@Self.Sequence >= 3)",
-    "castTypes": [
-      "Outro"
-    ],
-    "dmgTypes": [
-      "Glacio",
-      "Outro"
-    ],
-    "hitMults": [
-      "1032.18%"
-    ],
+    "castTypes": ["Outro"],
+    "dmgTypes": ["Glacio", "Outro"],
+    "hitMults": ["1032.18%"],
     "damageTimeframe": {
       "start": 9,
       "end": 9
@@ -1390,9 +1017,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "47%",
-        "applyTo": [
-          "@Carlotta(Imminent Oblivion)"
-        ]
+        "applyTo": ["@Carlotta(Imminent Oblivion)"]
       }
     ]
   },
@@ -1409,9 +1034,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "186.6%",
-        "applyTo": [
-          "@Carlotta(Death Knell)"
-        ]
+        "applyTo": ["@Carlotta(Death Knell)"]
       }
     ]
   }

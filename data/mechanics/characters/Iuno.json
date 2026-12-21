@@ -31,7 +31,7 @@
   "Iuno_Moon Ring 2": {
     "name": "Moon Ring 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 1), @Self.PrevAction == @Iuno(Enhanced Moon Ring 1)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.Follows(@Iuno(Moon Ring 1), @Iuno(Enhanced Moon Ring 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -61,7 +61,7 @@
   "Iuno_Moon Ring 3": {
     "name": "Moon Ring 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 2), @Self.PrevAction == @Iuno(Enhanced Moon Ring 2)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.Follows(@Iuno(Moon Ring 2), @Iuno(Enhanced Moon Ring 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -173,7 +173,7 @@
   "Iuno_Enhanced Moon Ring 2": {
     "name": "Enhanced Moon Ring 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 1), @Self.PrevAction == @Iuno(Enhanced Moon Ring 1)))",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && @Self.Follows(@Iuno(Moon Ring 1), @Iuno(Enhanced Moon Ring 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -204,7 +204,7 @@
   "Iuno_Enhanced Moon Ring 3": {
     "name": "Enhanced Moon Ring 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && ANY(@Self.PrevAction == @Iuno(Moon Ring 2), @Self.PrevAction == @Iuno(Enhanced Moon Ring 2)))",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && !@Self.HasBuff(@Iuno(New Moon)) && @Self.Follows(@Iuno(Moon Ring 2), @Iuno(Enhanced Moon Ring 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
@@ -307,7 +307,7 @@
   "Iuno_Moonbow 2": {
     "name": "Moonbow 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience > 0) && ANY(@Self.PrevAction == @Iuno(Moonbow 1), @Self.PrevAction == @Iuno(Enhanced Moonbow 1)))",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience > 0) && @Self.Follows(@Iuno(Moonbow 1), @Iuno(Enhanced Moonbow 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Liberation"],
     "hitResources": {
@@ -335,7 +335,7 @@
   "Iuno_Moonbow 3": {
     "name": "Moonbow 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience > 0) && ANY(@Self.PrevAction == @Iuno(Moonbow 2), @Self.PrevAction == @Iuno(Enhanced Moonbow 2)))",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && !(@Self.Sentience > 0) && @Self.Follows(@Iuno(Moonbow 2), @Iuno(Enhanced Moonbow 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Liberation"],
     "hitResources": {
@@ -402,7 +402,7 @@
   "Iuno_Enhanced Moonbow 2": {
     "name": "Enhanced Moonbow 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience > 0 && ANY(@Self.PrevAction == @Iuno(Moonbow 1), @Self.PrevAction == @Iuno(Enhanced Moonbow 1)))",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience > 0 && @Self.Follows(@Iuno(Moonbow 1), @Iuno(Enhanced Moonbow 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Liberation"],
     "castResources": {
@@ -442,7 +442,7 @@
   "Iuno_Enhanced Moonbow 3": {
     "name": "Enhanced Moonbow 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience > 0 && ANY(@Self.PrevAction == @Iuno(Moonbow 2), @Self.PrevAction == @Iuno(Enhanced Moonbow 2)))",
+    "triggerRule": "IF (@Self.HasBuff(@Iuno(Lunar Cycle)) && @Self.HasBuff(@Iuno(New Moon)) && @Self.Sentience > 0 && @Self.Follows(@Iuno(Moonbow 2), @Iuno(Enhanced Moonbow 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Aero", "Liberation"],
     "castResources": {

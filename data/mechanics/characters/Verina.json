@@ -3,32 +3,19 @@
     "name": "Basic Attack 1",
     "category": "Basic Attack",
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.95
-      ],
-      "concerto": [
-        3.04
-      ],
-      "tune": [
-        0.76
-      ]
+      "energy": [0.95],
+      "concerto": [3.04],
+      "tune": [0.76]
     },
     "cancelTimings": [
       {
         "time": 14
       }
     ],
-    "hitMults": [
-      "37.86%"
-    ],
+    "hitMults": ["37.86%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -43,33 +30,20 @@
   "Verina_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Verina(Basic Attack 1))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Verina(Basic Attack 1)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.28
-      ],
-      "concerto": [
-        4.11
-      ],
-      "tune": [
-        1.02
-      ]
+      "energy": [1.28],
+      "concerto": [4.11],
+      "tune": [1.02]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "51.16%"
-    ],
+    "hitMults": ["51.16%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -86,27 +60,13 @@
     "name": "Basic Attack 3",
     "category": "Basic Attack",
     "isSwapInDefault": true,
-    "triggerRule": "IF (@Self.PrevAction == @Verina(Basic Attack 2) || @Prev.Unit != @Self.Name)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (ANY(@Self.Follows(@Verina(Basic Attack 2)), @Move.IsSwapIn))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.64,
-        0.64
-      ],
-      "concerto": [
-        2.05,
-        2.05
-      ],
-      "tune": [
-        0.51,
-        0.51
-      ]
+      "energy": [0.64, 0.64],
+      "concerto": [2.05, 2.05],
+      "tune": [0.51, 0.51]
     },
     "cancelTimings": [
       {
@@ -114,10 +74,7 @@
         "hits": 2
       }
     ],
-    "hitMults": [
-      "25.58%",
-      "25.58%"
-    ],
+    "hitMults": ["25.58%", "25.58%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -133,33 +90,20 @@
   "Verina_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Verina(Basic Attack 3))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Verina(Basic Attack 3)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.69
-      ],
-      "concerto": [
-        5.41
-      ],
-      "tune": [
-        1.36
-      ]
+      "energy": [1.69],
+      "concerto": [5.41],
+      "tune": [1.36]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": [
-      "67.32%"
-    ],
+    "hitMults": ["67.32%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -175,36 +119,21 @@
   "Verina_Basic Attack 5": {
     "name": "Basic Attack 5",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Verina(Basic Attack 4))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Verina(Basic Attack 4)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.8
-      ],
-      "concerto": [
-        5.76
-      ],
-      "tune": [
-        1.44
-      ],
-      "forte1": [
-        1
-      ]
+      "energy": [1.8],
+      "concerto": [5.76],
+      "tune": [1.44],
+      "forte1": [1]
     },
     "cancelTimings": [
       {
         "time": 10
       }
     ],
-    "hitMults": [
-      "71.62%"
-    ],
+    "hitMults": ["71.62%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -221,32 +150,19 @@
     "name": "Mid-air Attack 1",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PhotosynthesisEnergy < 1)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.41
-      ],
-      "concerto": [
-        4.53
-      ],
-      "tune": [
-        1.134
-      ]
+      "energy": [1.41],
+      "concerto": [4.53],
+      "tune": [1.134]
     },
     "cancelTimings": [
       {
         "time": 15
       }
     ],
-    "hitMults": [
-      "56.37%"
-    ],
+    "hitMults": ["56.37%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -261,27 +177,16 @@
   "Verina_Mid-air Attack 1: Starflower Blooms": {
     "name": "Mid-air Attack 1: Starflower Blooms",
     "category": "Forte Circuit",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "forte1": -1,
       "concerto": 12
     },
     "hitResources": {
-      "energy": [
-        1.41
-      ],
-      "concerto": [
-        4.53
-      ],
-      "tune": [
-        1.134
-      ]
+      "energy": [1.41],
+      "concerto": [4.53],
+      "tune": [1.134]
     },
     "cancelTimings": [
       {
@@ -296,9 +201,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "67.64%"
-    ],
+    "hitMults": ["67.64%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 1",
@@ -313,33 +216,20 @@
   "Verina_Mid-air Attack 2": {
     "name": "Mid-air Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PhotosynthesisEnergy < 1 && ANY(@Self.PrevAction == @Verina(Mid-air Attack 1), @Self.PrevAction == @Verina(Mid-air Attack 1: Starflower Blooms)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.PhotosynthesisEnergy < 1 && @Self.Follows(@Verina(Mid-air Attack 1), @Verina(Mid-air Attack 1: Starflower Blooms)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        1.33
-      ],
-      "concerto": [
-        4.28
-      ],
-      "tune": [
-        1.07
-      ]
+      "energy": [1.33],
+      "concerto": [4.28],
+      "tune": [1.07]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": [
-      "53.19%"
-    ],
+    "hitMults": ["53.19%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -355,28 +245,17 @@
   "Verina_Mid-air Attack 2: Starflower Blooms": {
     "name": "Mid-air Attack 2: Starflower Blooms",
     "category": "Forte Circuit",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Verina(Mid-air Attack 1), @Self.PrevAction == @Verina(Mid-air Attack 1: Starflower Blooms)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Verina(Mid-air Attack 1), @Verina(Mid-air Attack 1: Starflower Blooms)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "forte1": -1,
       "concerto": 12
     },
     "hitResources": {
-      "energy": [
-        1.33
-      ],
-      "concerto": [
-        4.28
-      ],
-      "tune": [
-        1.07
-      ]
+      "energy": [1.33],
+      "concerto": [4.28],
+      "tune": [1.07]
     },
     "cancelTimings": [
       {
@@ -391,9 +270,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "63.82%"
-    ],
+    "hitMults": ["63.82%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 1",
@@ -409,30 +286,13 @@
   "Verina_Mid-air Attack 3": {
     "name": "Mid-air Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PhotosynthesisEnergy < 1 && ANY(@Self.PrevAction == @Verina(Mid-air Attack 2), @Self.PrevAction == @Verina(Mid-air Attack 2: Starflower Blooms)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.PhotosynthesisEnergy < 1 && @Self.Follows(@Verina(Mid-air Attack 2), @Verina(Mid-air Attack 2: Starflower Blooms)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
-      "energy": [
-        0.63,
-        0.63,
-        0.63
-      ],
-      "concerto": [
-        2.04,
-        2.04,
-        2.04
-      ],
-      "tune": [
-        0.5114,
-        0.5114,
-        0.5114
-      ]
+      "energy": [0.63, 0.63, 0.63],
+      "concerto": [2.04, 2.04, 2.04],
+      "tune": [0.5114, 0.5114, 0.5114]
     },
     "cancelTimings": [
       {
@@ -440,11 +300,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "25.42%",
-      "25.42%",
-      "25.42%"
-    ],
+    "hitMults": ["25.42%", "25.42%", "25.42%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
@@ -460,34 +316,17 @@
   "Verina_Mid-air Attack 3: Starflower Blooms": {
     "name": "Mid-air Attack 3: Starflower Blooms",
     "category": "Forte Circuit",
-    "triggerRule": "IF (ANY(@Self.PrevAction == @Verina(Mid-air Attack 2), @Self.PrevAction == @Verina(Mid-air Attack 2: Starflower Blooms)))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(@Verina(Mid-air Attack 2), @Verina(Mid-air Attack 2: Starflower Blooms)))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
       "forte1": -1,
       "concerto": 12
     },
     "hitResources": {
-      "energy": [
-        0.63,
-        0.63,
-        0.63
-      ],
-      "concerto": [
-        2.04,
-        2.04,
-        2.04
-      ],
-      "tune": [
-        0.5114,
-        0.5114,
-        0.5114
-      ]
+      "energy": [0.63, 0.63, 0.63],
+      "concerto": [2.04, 2.04, 2.04],
+      "tune": [0.5114, 0.5114, 0.5114]
     },
     "cancelTimings": [
       {
@@ -503,11 +342,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "30.50%",
-      "30.50%",
-      "30.50%"
-    ],
+    "hitMults": ["30.50%", "30.50%", "30.50%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.BasicPriority + 1",
@@ -524,32 +359,19 @@
     "name": "Heavy Attack",
     "category": "Basic Attack",
     "triggerRule": "IF (@Self.PhotosynthesisEnergy < 1)",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        2.5
-      ],
-      "concerto": [
-        8
-      ],
-      "tune": [
-        2
-      ]
+      "energy": [2.5],
+      "concerto": [8],
+      "tune": [2]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": [
-      "99.41%"
-    ],
+    "hitMults": ["99.41%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -571,32 +393,19 @@
   "Verina_Mid-air Heavy Attack": {
     "name": "Mid-air Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.51
-      ],
-      "concerto": [
-        1
-      ],
-      "tune": [
-        1.24
-      ]
+      "energy": [0.51],
+      "concerto": [1],
+      "tune": [1.24]
     },
     "cancelTimings": [
       {
         "time": 31
       }
     ],
-    "hitMults": [
-      "61.64%"
-    ],
+    "hitMults": ["61.64%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -619,30 +428,16 @@
   "Verina_Heavy Attack: Starflower Blooms": {
     "name": "Heavy Attack: Starflower Blooms",
     "category": "Forte Circuit",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "castResources": {
       "forte1": -1,
       "concerto": 12
     },
     "hitResources": {
-      "energy": [
-        1.16,
-        1.75
-      ],
-      "concerto": [
-        1.86,
-        2.8
-      ],
-      "tune": [
-        0.584,
-        0.876
-      ]
+      "energy": [1.16, 1.75],
+      "concerto": [1.86, 2.8],
+      "tune": [0.584, 0.876]
     },
     "cancelTimings": [
       {
@@ -657,10 +452,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "64.95%",
-      "97.42%"
-    ],
+    "hitMults": ["64.95%", "97.42%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -683,30 +475,15 @@
   "Verina_Botany Experiment": {
     "name": "Botany Experiment",
     "category": "Resonance Skill",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Spectro", "Skill"],
     "castResources": {
       "concerto": 30,
       "forte1": 1
     },
     "hitResources": {
-      "energy": [
-        3,
-        3,
-        3,
-        6
-      ],
-      "tune": [
-        0.532,
-        0.532,
-        0.532,
-        1.064
-      ]
+      "energy": [3, 3, 3, 6],
+      "tune": [0.532, 0.532, 0.532, 1.064]
     },
     "cancelTimings": [
       {
@@ -714,12 +491,7 @@
         "hits": 4
       }
     ],
-    "hitMults": [
-      "35.79%",
-      "35.79%",
-      "35.79%",
-      "71.58%"
-    ],
+    "hitMults": ["35.79%", "35.79%", "35.79%", "71.58%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -737,21 +509,13 @@
       "start": 24,
       "end": 45
     },
-    "hitFrames": [
-      27,
-      30
-    ]
+    "hitFrames": [27, 30]
   },
   "Verina_Arboreal Flourish": {
     "name": "Arboreal Flourish",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Spectro", "Liberation"],
     "castResources": {
       "energy": -175,
       "concerto": 20
@@ -764,9 +528,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "198.81%"
-    ],
+    "hitMults": ["198.81%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
@@ -817,17 +579,9 @@
     "category": "Resonance Liberation",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Verina_Photosynthesis Mark Trigger]",
-    "castTypes": [
-      "Coordinated"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Liberation",
-      "Coordinated"
-    ],
-    "hitMults": [
-      "9.95%"
-    ],
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Spectro", "Liberation", "Coordinated"],
+    "hitMults": ["9.95%"],
     "damageTimeframe": {
       "start": 22,
       "end": 22
@@ -847,36 +601,23 @@
     "isSwapInDefault": true,
     "outroBuffStart": 52,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Heavy"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Spectro", "Heavy"],
     "castResources": {
       "concerto": 10,
       "forte1": 1
     },
     "hitResources": {
-      "energy": [
-        2.5
-      ],
-      "concerto": [
-        8
-      ],
-      "tune": [
-        2
-      ]
+      "energy": [2.5],
+      "concerto": [8],
+      "tune": [2]
     },
     "cancelTimings": [
       {
         "time": 76
       }
     ],
-    "hitMults": [
-      "99.41%"
-    ],
+    "hitMults": ["99.41%"],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -897,9 +638,7 @@
     "name": "Outro: Blossom",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -937,9 +676,7 @@
     "category": "Outro",
     "isPassive": true,
     "triggerRule": "OnTick(1) IF (@Self.HasBuff(@Verina(Blossom Healing)))",
-    "castTypes": [
-      "Heal"
-    ],
+    "castTypes": ["Heal"],
     "effects": [
       {
         "type": "tracker",
@@ -989,9 +726,7 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTick(5) IF (@Self.Sequence >= 1 && @Self.HasBuff(@Verina(S1 Healing)))",
-    "castTypes": [
-      "Heal"
-    ],
+    "castTypes": ["Heal"],
     "effects": [
       {
         "type": "tracker",
@@ -1051,12 +786,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "DMG Bonus",
         "value": "20%",
-        "applyTo": [
-          "@Verina(Mid-air Attack 1: Starflower Blooms)",
-          "@Verina(Mid-air Attack 2: Starflower Blooms)",
-          "@Verina(Mid-air Attack 3: Starflower Blooms)",
-          "@Verina(Heavy Attack: Starflower Blooms)"
-        ]
+        "applyTo": ["@Verina(Mid-air Attack 1: Starflower Blooms)", "@Verina(Mid-air Attack 2: Starflower Blooms)", "@Verina(Mid-air Attack 3: Starflower Blooms)", "@Verina(Heavy Attack: Starflower Blooms)"]
       }
     ]
   },
@@ -1080,17 +810,9 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTrackerAdd[Verina_Joyous Harvest Trigger]",
-    "castTypes": [
-      "Coordinated"
-    ],
-    "dmgTypes": [
-      "Spectro",
-      "Liberation",
-      "Coordinated"
-    ],
-    "hitMults": [
-      "9.95%"
-    ],
+    "castTypes": ["Coordinated"],
+    "dmgTypes": ["Spectro", "Liberation", "Coordinated"],
+    "hitMults": ["9.95%"],
     "damageTimeframe": {
       "start": 22,
       "end": 22

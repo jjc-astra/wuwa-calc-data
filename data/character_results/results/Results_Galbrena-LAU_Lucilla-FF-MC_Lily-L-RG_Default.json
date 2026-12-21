@@ -883,7 +883,7 @@
     "issues": {
       "errors": [],
       "warnings": [
-        "Seraphic Execution 4: Combo requirement not met: needs Demon Hypostasis; needs Seraphic Execution 3 || (PrevAction == Hellstride && Tracker(Galbrena_Held Step) == 4) first, not Hellstride.",
+        "Seraphic Execution 4: Combo requirement not met: needs Demon Hypostasis; needs Seraphic Execution 3 before it or (Hellstride before it and Tracker(Galbrena_Held Step) == 4).",
         "Seraphic Execution 5: Combo requirement not met: needs Demon Hypostasis."
       ]
     },

@@ -37,7 +37,7 @@
     "name": "Present Self 2",
     "category": "Basic Attack",
     "isSwapInDefault": true,
-    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && (@Self.PrevAction == @Hiyuki(Present Self 1) || @Prev.Unit != @Self.Name))",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.Follows(@Hiyuki(Present Self 1)), @Move.IsSwapIn))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -72,7 +72,7 @@
   "Hiyuki_Present Self 3": {
     "name": "Present Self 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Present Self 2), @Self.PrevAction == @Hiyuki(Skill - Present Self),  @Self.PrevAction == @Hiyuki(Intro: Frostedge (Present Self)), @Self.PrevAction == @System(Tune Break)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Follows(@Hiyuki(Present Self 2), @Hiyuki(Skill - Present Self), @Hiyuki(Intro: Frostedge (Present Self)), @System(Tune Break)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "castResources": {
@@ -302,7 +302,7 @@
     "name": "Foreclaimed Self 2",
     "category": "Forte Circuit",
     "isSwapInDefault": true,
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self)), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Prev.Unit != @Self.Name))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.Follows(@Hiyuki(Foreclaimed Self 1), @Hiyuki(Intro: Frostedge (Foreclaimed Self)), @Hiyuki(Foreclaimed Self Heavy Attack)), @Move.IsSwapIn))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -332,7 +332,7 @@
   "Hiyuki_Foreclaimed Self 3": {
     "name": "Foreclaimed Self 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @System(Tune Break)))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Follows(@Hiyuki(Foreclaimed Self 2), @System(Tune Break)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -369,7 +369,7 @@
   "Hiyuki_Foreclaimed Self 4": {
     "name": "Foreclaimed Self 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Follows(@Hiyuki(Foreclaimed Self 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -400,7 +400,7 @@
   "Hiyuki_Foreclaimed Self 5": {
     "name": "Foreclaimed Self 5",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.PrevAction == @Hiyuki(Foreclaimed Self 4))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Follows(@Hiyuki(Foreclaimed Self 4)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -462,7 +462,7 @@
   "Hiyuki_Foreclaimed Self Mid-air Attack 2": {
     "name": "Foreclaimed Self Mid-air Attack 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.HasBuff(@Hiyuki(Mid-air Cycle 1))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.Follows(@Hiyuki(Foreclaimed Self Mid-air Attack 1)), @Self.HasBuff(@Hiyuki(Mid-air Cycle 1))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -493,7 +493,7 @@
   "Hiyuki_Foreclaimed Self Mid-air Attack 3": {
     "name": "Foreclaimed Self Mid-air Attack 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.HasBuff(@Hiyuki(Mid-air Cycle 2))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.Follows(@Hiyuki(Foreclaimed Self Mid-air Attack 2)), @Self.HasBuff(@Hiyuki(Mid-air Cycle 2))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "hitResources": {
@@ -794,7 +794,7 @@
   "Hiyuki_Iai Stance": {
     "name": "Iai Stance",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Frostheart >= 100 && ANY(@Self.PrevAction == @Hiyuki(Foreclaimed Self 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self 4), @Self.PrevAction == @Hiyuki(Foreclaimed Self 5), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Attack 3), @Self.PrevAction == @Hiyuki(Foreclaimed Self Mid-air Plunge), @Self.PrevAction == @Hiyuki(Foreclaimed Self Heavy Attack), @Self.PrevAction == @Hiyuki(Frostblight: Jade Cleave), @Self.PrevAction == @Hiyuki(Frostblight: Petalfall), @Self.PrevAction == @Hiyuki(Basic Attack: Iai), @Self.PrevAction == @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Frostheart >= 100 && @Self.Follows(@Hiyuki(Foreclaimed Self 1), @Hiyuki(Foreclaimed Self 2), @Hiyuki(Foreclaimed Self 3), @Hiyuki(Foreclaimed Self 4), @Hiyuki(Foreclaimed Self 5), @Hiyuki(Foreclaimed Self Mid-air Attack 1), @Hiyuki(Foreclaimed Self Mid-air Attack 2), @Hiyuki(Foreclaimed Self Mid-air Attack 3), @Hiyuki(Foreclaimed Self Mid-air Plunge), @Hiyuki(Foreclaimed Self Heavy Attack), @Hiyuki(Frostblight: Jade Cleave), @Hiyuki(Frostblight: Petalfall), @Hiyuki(Basic Attack: Iai), @Hiyuki(Intro: Frostedge (Foreclaimed Self))))",
     "castTypes": ["Dodge"],
     "priorityTimeline": [
       {
@@ -817,7 +817,7 @@
   "Hiyuki_Basic Attack: Iai": {
     "name": "Basic Attack: Iai",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && ANY(@Self.PrevAction == @Hiyuki(Iai Stance), @Self.PrevAction == @Hiyuki(Basic Attack: Iai)))",
+    "triggerRule": "IF (@Self.HasBuff(@Hiyuki(Foreclaimed Self)) && @Self.Follows(@Hiyuki(Iai Stance), @Hiyuki(Basic Attack: Iai)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Liberation"],
     "castResources": {
@@ -1023,7 +1023,8 @@
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    }
+    },
+    "variantOf": "Foreclaiming: Blade Liberation"
   },
   "Hiyuki_Foreclaiming: Blade Liberation (1 Snowforged Blade)": {
     "name": "Foreclaiming: Blade Liberation (1 Snowforged Blade)",
@@ -1072,7 +1073,8 @@
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    }
+    },
+    "variantOf": "Foreclaiming: Blade Liberation"
   },
   "Hiyuki_Foreclaiming: Blade Liberation (2 Snowforged Blades)": {
     "name": "Foreclaiming: Blade Liberation (2 Snowforged Blades)",
@@ -1121,13 +1123,14 @@
     "damageTimeframe": {
       "start": 216,
       "end": 270
-    }
+    },
+    "variantOf": "Foreclaiming: Blade Liberation"
   },
   "Hiyuki_Foreclaimed Self (End)": {
     "name": "Foreclaimed Self (End)",
     "category": "Resonance Liberation",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation)], AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation (3 Snowforged Blades))], AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation (1 Snowforged Blade))], AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation (2 Snowforged Blades))])",
+    "triggerRule": "AfterHit(all)[@Hiyuki(Foreclaiming: Blade Liberation)]",
     "effects": [
       {
         "type": "buffAction",
@@ -1142,7 +1145,7 @@
     "name": "Glacio Chafe (1 Stack)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(6)[@Hiyuki(Present Self 3)], AfterHit(3)[@Hiyuki(Heavy Attack: Frost Splinter)], AfterHit(5)[@Hiyuki(Foreclaimed Self 3)], AfterHit(5)[@Hiyuki(Foreclaimed Self 4)], AfterHit(1)[@Hiyuki(Foreclaimed Self 5)], AfterHit(4)[@Hiyuki(Foreclaimed Self Mid-air Attack 2)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Attack 3)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Plunge)], AfterHit(9)[@Hiyuki(Heavy Attack: Bitterfrost)], AfterHit(1)[@Hiyuki(Intro: Frostedge (Present Self))], AfterHit(1)[@Hiyuki(Intro: Frostedge (Foreclaimed Self))])",
+    "triggerRule": "ANY(AfterHit(6)[@Hiyuki(Present Self 3)], AfterHit(3)[@Hiyuki(Heavy Attack: Frost Splinter)], AfterHit(5)[@Hiyuki(Foreclaimed Self 3)], AfterHit(5)[@Hiyuki(Foreclaimed Self 4)], AfterHit(1)[@Hiyuki(Foreclaimed Self 5)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Attack 3)], AfterHit(1)[@Hiyuki(Foreclaimed Self Mid-air Plunge)], AfterHit(1)[@Hiyuki(Intro: Frostedge)], AfterHit(4)[@Hiyuki(Foreclaimed Self Mid-air Attack 2)], AfterHit(9)[@Hiyuki(Heavy Attack: Bitterfrost)])",
     "effects": [
       {
         "type": "buff",
@@ -1460,7 +1463,8 @@
     "damageTimeframe": {
       "start": 42,
       "end": 42
-    }
+    },
+    "variantOf": "Intro: Frostedge"
   },
   "Hiyuki_Intro: Frostedge (Foreclaimed Self)": {
     "name": "Intro: Frostedge (Foreclaimed Self)",
@@ -1497,7 +1501,8 @@
     "damageTimeframe": {
       "start": 42,
       "end": 42
-    }
+    },
+    "variantOf": "Intro: Frostedge"
   },
   "Hiyuki_Outro: Snowlight Blessing": {
     "name": "Outro: Snowlight Blessing",
@@ -1763,7 +1768,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "CR DMG",
         "value": "500%",
-        "applyTo": ["@Hiyuki(Foreclaiming: Inward Vision)", "@Hiyuki(Foreclaiming: Blade Liberation)", "@Hiyuki(Foreclaiming: Blade Liberation (3 Snowforged Blades))", "@Hiyuki(Foreclaiming: Blade Liberation (1 Snowforged Blade))", "@Hiyuki(Foreclaiming: Blade Liberation (2 Snowforged Blades))"]
+        "applyTo": ["@Hiyuki(Foreclaiming: Inward Vision)", "@Hiyuki(Foreclaiming: Blade Liberation)"]
       }
     ]
   },

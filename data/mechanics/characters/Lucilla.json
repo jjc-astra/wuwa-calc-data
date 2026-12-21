@@ -31,7 +31,7 @@
   "Lucilla_Snapshot 2": {
     "name": "Snapshot 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Snapshot 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Snapshot 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -60,7 +60,7 @@
   "Lucilla_Snapshot 3: Commendable": {
     "name": "Snapshot 3: Commendable",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Snapshot 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Snapshot 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -91,7 +91,7 @@
   "Lucilla_Snapshot 3: Unremarkable": {
     "name": "Snapshot 3: Unremarkable",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Snapshot 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Snapshot 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -146,7 +146,7 @@
     },
     "hitFrames": [22, 28, 57, 70, 101],
     "shareCooldownWith": "Compensate",
-    "swapEndsMove": true
+    "hitCondition": "IF (@Hit.OnField)"
   },
   "Lucilla_Compensate": {
     "name": "Compensate",
@@ -309,7 +309,8 @@
       "start": 204,
       "end": 204
     },
-    "stanceResult": "Grounded"
+    "stanceResult": "Grounded",
+    "variantOf": "Clear As Day"
   },
   "Lucilla_Tracing Forms 1": {
     "name": "Tracing Forms 1",
@@ -342,7 +343,7 @@
   "Lucilla_Tracing Forms 2": {
     "name": "Tracing Forms 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.PrevAction == @Lucilla(Tracing Forms 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Tracing Forms 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -371,7 +372,7 @@
   "Lucilla_Tracing Forms 3 (3 Photos)": {
     "name": "Tracing Forms 3 (3 Photos)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 2), @Self.PrevAction == @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 3)",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Tracing Forms 2), @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 3)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -398,12 +399,13 @@
     "damageTimeframe": {
       "start": 34,
       "end": 118
-    }
+    },
+    "variantOf": "Tracing Forms 3"
   },
   "Lucilla_Tracing Forms 3 (2 Photos)": {
     "name": "Tracing Forms 3 (2 Photos)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 2), @Self.PrevAction == @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 2)",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Tracing Forms 2), @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 2)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -430,12 +432,13 @@
     "damageTimeframe": {
       "start": 34,
       "end": 82
-    }
+    },
+    "variantOf": "Tracing Forms 3"
   },
   "Lucilla_Tracing Forms 3 (1 Photo)": {
     "name": "Tracing Forms 3 (1 Photo)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 2), @Self.PrevAction == @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 1)",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Follows(@Lucilla(Tracing Forms 2), @Lucilla(Intro: Clip It: Hard Cut)) && @Self.Photos >= 1)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -461,12 +464,13 @@
     "damageTimeframe": {
       "start": 34,
       "end": 46
-    }
+    },
+    "variantOf": "Tracing Forms 3"
   },
   "Lucilla_Letting It Go": {
     "name": "Letting It Go",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Mode != 2 && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 3 (1 Photo)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (2 Photos)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (3 Photos))))",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Mode != 2 && @Self.Follows(@Lucilla(Tracing Forms 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -502,7 +506,7 @@
   "Lucilla_Letting It Go (Echo)": {
     "name": "Letting It Go (Echo)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Mode == 2 && ANY(@Self.PrevAction == @Lucilla(Tracing Forms 3 (1 Photo)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (2 Photos)), @Self.PrevAction == @Lucilla(Tracing Forms 3 (3 Photos))))",
+    "triggerRule": "IF (@Self.HasBuff(@Lucilla(Reminiscence)) && @Self.Mode == 2 && @Self.Follows(@Lucilla(Tracing Forms 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Echo"],
     "hitResources": {
@@ -533,13 +537,14 @@
       "start": 0,
       "end": 54
     },
-    "hitFrames": [12, 24]
+    "hitFrames": [12, 24],
+    "variantOf": "Letting It Go"
   },
   "Lucilla_Reminiscence (End)": {
     "name": "Reminiscence (End)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Lucilla(Letting It Go)], AfterHit(all)[@Lucilla(Letting It Go (Echo))])",
+    "triggerRule": "AfterHit(all)[@Lucilla(Letting It Go)]",
     "effects": [
       {
         "type": "buffAction",
@@ -564,7 +569,7 @@
     "name": "Oblivion (Glacio Chafe) (Trigger)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode != 2)",
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3)], AfterHit(3)[@Lucilla(Tracing Forms 3)], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode != 2)",
     "effects": [
       {
         "type": "tracker",
@@ -607,7 +612,7 @@
     "name": "Oblivion (Echo) (Trigger)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3)], AfterHit(3)[@Lucilla(Tracing Forms 3)], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
     "effects": [
       {
         "type": "tracker",
@@ -630,7 +635,7 @@
     "name": "Oblivion 1 (Echo Skill)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "triggerRule": "AfterHit(1)[@Lucilla(Tracing Forms 3)] IF (@Self.Mode == 2)",
     "effects": [
       {
         "type": "tracker",
@@ -645,7 +650,7 @@
     "name": "Oblivion 2 (Echo Skill)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "triggerRule": "AfterHit(3)[@Lucilla(Tracing Forms 3)] IF (@Self.Mode == 2)",
     "effects": [
       {
         "type": "tracker",
@@ -675,7 +680,7 @@
     "name": "Film Roll",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))]) IF (@Self.Mode != 2)",
+    "triggerRule": "OnCast[Self, @Lucilla(Clear As Day)] IF (@Self.Mode != 2)",
     "effects": [
       {
         "type": "buff",
@@ -692,7 +697,7 @@
     "name": "Film Roll (Photos)",
     "category": "Inherent Skill",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode != 2)",
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3)], AfterHit(3)[@Lucilla(Tracing Forms 3)], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode != 2)",
     "effects": [
       {
         "type": "buff",
@@ -709,7 +714,7 @@
     "name": "Zoom",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
+    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], AfterHit(1)[@Lucilla(Tracing Forms 3)], AfterHit(3)[@Lucilla(Tracing Forms 3)], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Mode == 2)",
     "effects": [
       {
         "type": "buff",
@@ -970,7 +975,7 @@
     "name": "Sequence 2: Slumbering Moonlight (Glacio Chafe)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))]) IF (@Self.Sequence >= 2 && @Self.Mode != 2)",
+    "triggerRule": "OnCast[Self, @Lucilla(Clear As Day)] IF (@Self.Sequence >= 2 && @Self.Mode != 2)",
     "effects": [
       {
         "type": "buff",
@@ -989,7 +994,7 @@
     "name": "Sequence 2: Slumbering Moonlight (Echo)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, @Lucilla(Clear As Day)], OnCast[Self, @Lucilla(Clear As Day (Echo))]) IF (@Self.Sequence >= 2 && @Self.Mode == 2)",
+    "triggerRule": "OnCast[Self, @Lucilla(Clear As Day)] IF (@Self.Sequence >= 2 && @Self.Mode == 2)",
     "effects": [
       {
         "type": "buff",
@@ -1017,7 +1022,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "100%",
-        "applyTo": ["@Lucilla(Letting It Go)", "@Lucilla(Letting It Go (Echo))"]
+        "applyTo": ["@Lucilla(Letting It Go)"]
       }
     ]
   },
@@ -1025,7 +1030,7 @@
     "name": "Sequence 4: The Past Fades Into Silence",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Sequence >= 4)",
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3)], AfterHit(3)[@Lucilla(Tracing Forms 3)], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Sequence >= 4)",
     "effects": [
       {
         "type": "buff",
@@ -1060,7 +1065,7 @@
     "name": "Sequence 6: Gazing In the Mist of Time",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3 (1 Photo))], AfterHit(1)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (2 Photos))], AfterHit(1)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(3)[@Lucilla(Tracing Forms 3 (3 Photos))], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Sequence >= 6)",
+    "triggerRule": "ANY(AfterHit(1)[@Lucilla(Tracing Forms 3)], AfterHit(3)[@Lucilla(Tracing Forms 3)], AfterHit(6)[@Lucilla(Tracing Forms 3 (3 Photos))]) IF (@Self.Sequence >= 6)",
     "effects": [
       {
         "type": "buff",
@@ -1071,7 +1076,7 @@
         "stat": "DMG Bonus",
         "value": "200%",
         "maxStacks": 3,
-        "applyTo": ["@Lucilla(Letting It Go)", "@Lucilla(Letting It Go (Echo))"]
+        "applyTo": ["@Lucilla(Letting It Go)"]
       }
     ]
   },
@@ -1079,7 +1084,7 @@
     "name": "Sequence 6: Gazing In the Mist of Time (End)",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Lucilla(Letting It Go)], AfterHit(all)[@Lucilla(Letting It Go (Echo))]) IF (@Self.Sequence >= 6)",
+    "triggerRule": "AfterHit(all)[@Lucilla(Letting It Go)] IF (@Self.Sequence >= 6)",
     "effects": [
       {
         "type": "buffAction",

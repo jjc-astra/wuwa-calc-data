@@ -32,7 +32,7 @@
     "name": "Basic Attack 2",
     "category": "Basic Attack",
     "isSwapInDefault": true,
-    "triggerRule": "IF (@Prev.Unit != @Self.Name || @Self.PrevAction == @Sanhua(Basic Attack 1))",
+    "triggerRule": "IF (ANY(@Move.IsSwapIn, @Self.Follows(@Sanhua(Basic Attack 1))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -62,7 +62,7 @@
   "Sanhua_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Sanhua(Basic Attack 2))",
+    "triggerRule": "IF (@Self.Follows(@Sanhua(Basic Attack 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -87,7 +87,7 @@
   "Sanhua_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Sanhua(Basic Attack 3) || @Self.PrevAction == @Sanhua(Heavy Attack))",
+    "triggerRule": "IF (@Self.Follows(@Sanhua(Basic Attack 3), @Sanhua(Heavy Attack)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -117,7 +117,7 @@
   "Sanhua_Basic Attack 5": {
     "name": "Basic Attack 5",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == @Sanhua(Basic Attack 4))",
+    "triggerRule": "IF (@Self.Follows(@Sanhua(Basic Attack 4)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Glacio", "Basic"],
     "hitResources": {
@@ -265,6 +265,7 @@
     ],
     "input": "Basic",
     "inputType": "Hold",
+    "allowSimultaneous": true,
     "priority": "@Default.HeavyPriority + 10",
     "actionDuration": 6
   },
@@ -443,7 +444,7 @@
     "name": "Intro Skill",
     "category": "Intro",
     "isSwapInDefault": true,
-    "triggerRule": "IF (@Prev.Unit != @Self.Name && @Prev.CastTypes.includes('Outro'))",
+    "triggerRule": "IF (@Move.IsSwapIn && @Prev.CastTypes.includes('Outro'))",
     "castTypes": ["Intro"],
     "dmgTypes": ["Glacio", "Intro"],
     "castResources": {

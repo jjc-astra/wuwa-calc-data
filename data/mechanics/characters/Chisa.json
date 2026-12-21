@@ -32,7 +32,7 @@
   "Chisa_Reign of Silence 2": {
     "name": "Reign of Silence 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Reign of Silence 1), @Self.PrevAction == @Chisa(Intro: Reverberance Return), @Self.PrevAction == @Chisa(Moment of Nihility)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Reign of Silence 1), @Chisa(Intro: Reverberance Return), @Chisa(Moment of Nihility)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -63,7 +63,7 @@
   "Chisa_Rending Lunge": {
     "name": "Rending Lunge",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Reign of Silence 2), @Self.PrevAction == @Chisa(Eye of Unraveling), @Self.PrevAction == @Chisa(Thread Withdrawn)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Eye of Unraveling), @Self.Follows(@Chisa(Reign of Silence 2), @Chisa(Thread Withdrawn))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -100,7 +100,7 @@
   "Chisa_Rending Lunge (Mid-air)": {
     "name": "Rending Lunge (Mid-air)",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.PrevAction == @Chisa(Eye of Unraveling (Mid-air)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Eye of Unraveling (Mid-air))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -127,12 +127,13 @@
       "end": 61
     },
     "hitFrames": [24, 27, 32],
-    "stanceResult": "Grounded"
+    "stanceResult": "Grounded",
+    "variantOf": "Rending Lunge"
   },
   "Chisa_Death Snip": {
     "name": "Death Snip",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Rending Lunge), @Self.PrevAction == @Chisa(Rending Lunge (Mid-air))))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Rending Lunge)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -163,7 +164,7 @@
   "Chisa_Death Snip With Spread": {
     "name": "Death Snip With Spread",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Rending Lunge), @Self.PrevAction == @Chisa(Rending Lunge (Mid-air))))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Rending Lunge)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -195,7 +196,7 @@
   "Chisa_Death Snip With Spread (Auto)": {
     "name": "Death Snip With Spread (Auto)",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Rending Lunge), @Self.PrevAction == @Chisa(Rending Lunge (Mid-air))))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Rending Lunge)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -222,13 +223,14 @@
       "start": 14,
       "end": 75
     },
-    "hitFrames": [30, 64]
+    "hitFrames": [30, 64],
+    "variantOf": "Death Snip With Spread"
   },
   "Chisa_Death Snip (Healing)": {
     "name": "Death Snip (Healing)",
     "category": "Basic Attack",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(all)[@Chisa(Death Snip)], AfterHit(all)[@Chisa(Death Snip With Spread)], AfterHit(all)[@Chisa(Death Snip With Spread (Auto))])",
+    "triggerRule": "ANY(AfterHit(all)[@Chisa(Death Snip)], AfterHit(all)[@Chisa(Death Snip With Spread)])",
     "castTypes": ["Heal"],
     "effects": [
       {
@@ -242,7 +244,7 @@
   "Chisa_Thread Withdrawn": {
     "name": "Thread Withdrawn",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Death Snip), @Self.PrevAction == @Chisa(Death Snip With Spread), @Self.PrevAction == @Chisa(Death Snip With Spread (Auto))))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Death Snip), @Chisa(Death Snip With Spread)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -386,7 +388,7 @@
   "Chisa_Hanging Finality": {
     "name": "Hanging Finality",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.PrevAction == @Chisa(Heavy Attack))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Heavy Attack)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Basic"],
     "hitResources": {
@@ -480,12 +482,13 @@
       "start": 8,
       "end": 8
     },
-    "shareCooldownWith": "Eye of Unraveling"
+    "shareCooldownWith": "Eye of Unraveling",
+    "variantOf": "Eye of Unraveling"
   },
   "Chisa_Serrated Loop": {
     "name": "Serrated Loop",
     "category": "Resonance Skill",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.RingofChainsaw >= 100 && (!@Next.Name || (@Next.Name == @Self.Name && !@Next.CastTypes.includes('Outro'))))",
+    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.RingofChainsaw >= 100 && !@Move.IsSwapOut)",
     "castTypes": ["Skill"],
     "dmgTypes": ["Havoc", "Skill"],
     "hitResources": {
@@ -531,45 +534,6 @@
     },
     "hitFrames": [32, 39, 41, 46, 53, 63]
   },
-  "Chisa_Serrated Loop (Half Hold)": {
-    "name": "Serrated Loop (Half Hold)",
-    "category": "Resonance Skill",
-    "triggerRule": "IF (!@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.RingofChainsaw >= 100 && (!@Next.Name || (@Next.Name == @Self.Name && !@Next.CastTypes.includes('Outro'))))",
-    "castTypes": ["Skill"],
-    "dmgTypes": ["Havoc", "Skill"],
-    "hitResources": {
-      "energy": [0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.37, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16],
-      "concerto": [0.74, 0.74, 0.74, 0.74, 0.74, 0.74, 0.74, 0.74, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32],
-      "tune": [0.117, 0.117, 0.117, 0.117, 0.117, 0.117, 0.117, 0.117, 0.0501, 0.0501, 0.0501, 0.0501, 0.0501, 0.0501, 0.0501, 0.0501]
-    },
-    "effects": [
-      {
-        "type": "buff",
-        "name": "Chisa_Chainsaw Mode",
-        "label": "Chainsaw Mode",
-        "target": "@Self",
-        "duration": "@Default.PermanentDuration"
-      },
-      {
-        "type": "resource",
-        "name": "forte2",
-        "value": -100
-      }
-    ],
-    "hitMults": ["17.45%", "17.45%", "17.45%", "17.45%", "17.45%", "17.45%", "17.45%", "17.45%", "7.46%", "7.46%", "7.46%", "7.46%", "7.46%", "7.46%", "7.46%", "7.46%"],
-    "input": "Skill",
-    "inputType": "Hold",
-    "stanceReq": "Grounded",
-    "priority": "@Default.SkillPriority",
-    "comboWindow": 34,
-    "actionDuration": 137,
-    "swapTiming": "@Default.SwapTime",
-    "damageTimeframe": {
-      "start": 27,
-      "end": 137
-    },
-    "hitFrames": [32, 39, 41, 46, 53, 63, 78, 92, 98, 104, 110, 116, 122, 132]
-  },
   "Chisa_Serrated Loop (Hold)": {
     "name": "Serrated Loop (Hold)",
     "category": "Resonance Skill",
@@ -600,6 +564,12 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "(@Move.IsSwapOut ? 0 : @Default.SkillPriority)"
+      }
+    ],
     "comboWindow": 14,
     "actionDuration": 174,
     "swapTiming": "@Default.SwapTime",
@@ -608,19 +578,13 @@
       "end": 174
     },
     "hitFrames": [32, 39, 41, 46, 53, 63, 78, 92, 98, 104, 110, 116, 122, 128, 132, 134, 137, 145, 149, 157, 162, 169],
-    "cancelTimings": [
-      {
-        "time": 12,
-        "hits": 0,
-        "triggerRule": "OnSwapIn[Self]"
-      }
-    ]
+    "variantOf": "Serrated Loop"
   },
   "Chisa_Unseen Snare": {
     "name": "Unseen Snare",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Chisa(Eye of Unraveling)], AfterHit(1)[@Chisa(Eye of Unraveling (Mid-air))], AfterHit(1)[@Chisa(Serrated Loop)], AfterHit(1)[@Chisa(Serrated Loop (Half Hold))], AfterHit(1)[@Chisa(Serrated Loop (Hold))])",
+    "triggerRule": "ANY(AfterHit(1)[@Chisa(Eye of Unraveling)], AfterHit(1)[@Chisa(Serrated Loop)])",
     "effects": [
       {
         "type": "buff",
@@ -725,7 +689,7 @@
   "Chisa_Sawring Blitz 2": {
     "name": "Sawring Blitz 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Sawring Blitz 1), @Self.PrevAction == @Chisa(Intro: Reverberance Return), @Self.PrevAction == @Chisa(Serrated Loop), @Self.PrevAction == @Chisa(Serrated Loop (Half Hold)), @Self.PrevAction == @Chisa(Serrated Loop (Hold))) && (!@Next.Name || (@Next.Name == @Self.Name && !@Next.CastTypes.includes('Outro'))))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Sawring Blitz 1), @Chisa(Intro: Reverberance Return), @Chisa(Serrated Loop)) && !@Move.IsSwapOut)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -764,7 +728,7 @@
   "Chisa_Sawring Blitz 2 (After Plunge)": {
     "name": "Sawring Blitz 2 (After Plunge)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Sawring Blitz 1), @Self.PrevAction == @Chisa(Intro: Reverberance Return), @Self.PrevAction == @Chisa(Serrated Loop), @Self.PrevAction == @Chisa(Serrated Loop (Half Hold)), @Self.PrevAction == @Chisa(Serrated Loop (Hold))) && (!@Next.Name || (@Next.Name == @Self.Name && !@Next.CastTypes.includes('Outro'))))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Sawring Blitz 1), @Chisa(Intro: Reverberance Return), @Chisa(Serrated Loop)) && !@Move.IsSwapOut)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -798,7 +762,8 @@
       "start": 11,
       "end": 35
     },
-    "hitFrames": [14, 14, 18, 25, 29, 32]
+    "hitFrames": [14, 14, 18, 25, 29, 32],
+    "variantOf": "Sawring Blitz 2"
   },
   "Chisa_Sawring Blitz 2 (Hold)": {
     "name": "Sawring Blitz 2 (Hold)",
@@ -817,11 +782,6 @@
       {
         "time": 73,
         "hits": 18
-      },
-      {
-        "time": 12,
-        "hits": 0,
-        "triggerRule": "OnSwapIn[Self]"
       }
     ],
     "hitMults": ["10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%"],
@@ -831,8 +791,12 @@
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
+        "time": 0,
+        "priority": "(@Move.IsSwapOut ? 0 : @Default.HeavyPriority)"
+      },
+      {
         "time": 73,
-        "priority": "@Default.BasicPriority"
+        "priority": "(@Move.IsSwapOut ? 0 : @Default.BasicPriority)"
       }
     ],
     "comboOrder": 1,
@@ -843,7 +807,8 @@
       "start": 19,
       "end": 78
     },
-    "hitFrames": [21, 23, 25, 33, 38, 39, 43, 45, 51, 52, 57, 60, 65, 66, 71, 73]
+    "hitFrames": [21, 23, 25, 33, 38, 39, 43, 45, 51, 52, 57, 60, 65, 66, 71, 73],
+    "variantOf": "Sawring Blitz 2"
   },
   "Chisa_Sawring Blitz 2 (Hold After Plunge)": {
     "name": "Sawring Blitz 2 (Hold After Plunge)",
@@ -862,11 +827,6 @@
       {
         "time": 53,
         "hits": 18
-      },
-      {
-        "time": 12,
-        "hits": 0,
-        "triggerRule": "OnSwapIn[Self]"
       }
     ],
     "hitMults": ["10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%", "10.64%"],
@@ -876,8 +836,12 @@
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
+        "time": 0,
+        "priority": "(@Move.IsSwapOut ? 0 : @Default.HeavyPriority)"
+      },
+      {
         "time": 53,
-        "priority": "@Default.BasicPriority"
+        "priority": "(@Move.IsSwapOut ? 0 : @Default.BasicPriority)"
       }
     ],
     "comboOrder": 1,
@@ -888,12 +852,13 @@
       "start": 11,
       "end": 62
     },
-    "hitFrames": [14, 14, 18, 25, 29, 32, 35, 37, 42, 42, 47, 48, 53, 53, 57, 57]
+    "hitFrames": [14, 14, 18, 25, 29, 32, 35, 37, 42, 42, 47, 48, 53, 53, 57, 57],
+    "variantOf": "Sawring Blitz 2"
   },
   "Chisa_Sawring Blitz 2: Discordance": {
     "name": "Sawring Blitz 2: Discordance",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Sawring Blitz 2), @Self.PrevAction == @Chisa(Sawring Blitz 2 (After Plunge)), @Self.PrevAction == @Chisa(Sawring Blitz 2 (Hold)), @Self.PrevAction == @Chisa(Sawring Blitz 2 (Hold After Plunge))))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Sawring Blitz 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -931,7 +896,7 @@
   "Chisa_Sawring Blitz 3": {
     "name": "Sawring Blitz 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Sawring Blitz 2), @Self.PrevAction == @Chisa(Sawring Blitz 2 (After Plunge)), @Self.PrevAction == @Chisa(Sawring Blitz 2 (Hold)), @Self.PrevAction == @Chisa(Sawring Blitz 2 (Hold After Plunge)), @Self.PrevAction == @Chisa(Sawring Blitz 2: Discordance)) && (!@Next.Name || (@Next.Name == @Self.Name && !@Next.CastTypes.includes('Outro'))))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Sawring Blitz 2), @Chisa(Sawring Blitz 2: Discordance)) && !@Move.IsSwapOut)",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -964,7 +929,7 @@
   "Chisa_Sawring Blitz 3 (Hold)": {
     "name": "Sawring Blitz 3 (Hold)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Sawring Blitz 2), @Self.PrevAction == @Chisa(Sawring Blitz 2 (After Plunge)), @Self.PrevAction == @Chisa(Sawring Blitz 2 (Hold)), @Self.PrevAction == @Chisa(Sawring Blitz 2 (Hold After Plunge)), @Self.PrevAction == @Chisa(Sawring Blitz 2: Discordance)))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Sawring Blitz 2), @Chisa(Sawring Blitz 2: Discordance)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -978,11 +943,6 @@
       {
         "time": 96,
         "hits": 14
-      },
-      {
-        "time": 12,
-        "hits": 0,
-        "triggerRule": "OnSwapIn[Self]"
       }
     ],
     "hitMults": ["15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%", "15.98%"],
@@ -990,6 +950,12 @@
     "inputType": "Hold",
     "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
+    "priorityTimeline": [
+      {
+        "time": 0,
+        "priority": "(@Move.IsSwapOut ? 0 : @Default.HeavyPriority)"
+      }
+    ],
     "comboOrder": 2,
     "comboWindow": 10,
     "actionDuration": 99,
@@ -998,12 +964,13 @@
       "start": 32,
       "end": 99
     },
-    "hitFrames": [38, 41, 47, 50, 56, 62, 66, 73, 77, 84, 88, 96]
+    "hitFrames": [38, 41, 47, 50, 56, 62, 66, 73, 77, 84, 88, 96],
+    "variantOf": "Sawring Blitz 3"
   },
   "Chisa_Sawring Blitz 3: Falltone": {
     "name": "Sawring Blitz 3: Falltone",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.PrevAction == @Chisa(Sawring Blitz 3), @Self.PrevAction == @Chisa(Sawring Blitz 3 (Hold))))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && @Self.Follows(@Chisa(Sawring Blitz 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "hitResources": {
@@ -1045,7 +1012,7 @@
   "Chisa_Sawring Eradication": {
     "name": "Sawring Eradication",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(ANY(@Self.PrevAction == @Chisa(Sawring Blitz 3), @Self.PrevAction == @Chisa(Sawring Blitz 3 (Hold)), @Self.PrevAction == @Chisa(Sawring Blitz 3: Falltone)), @Self.RingofChainsaw <= 0))",
+    "triggerRule": "IF (@Self.HasBuff(@Chisa(Chainsaw Mode)) && ANY(@Self.Follows(@Chisa(Sawring Blitz 3), @Chisa(Sawring Blitz 3: Falltone)), @Self.RingofChainsaw <= 0))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Havoc", "Liberation"],
     "castResources": {
@@ -1176,7 +1143,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "(@Self.Sequence >= 3 && @Self.HasBuff(@Chisa(Woven Myriad - Convergence)) ? 240 : 120)%",
-        "applyTo": ["@Chisa(Sawring Blitz 1)", "@Chisa(Sawring Blitz 2)", "@Chisa(Sawring Blitz 2 (After Plunge))", "@Chisa(Sawring Blitz 2 (Hold))", "@Chisa(Sawring Blitz 2 (Hold After Plunge))", "@Chisa(Sawring Blitz 3)", "@Chisa(Sawring Blitz 3 (Hold))", "@Chisa(Sawring Blitz 2: Discordance)", "@Chisa(Sawring Blitz 3: Falltone)", "@Chisa(Sawring Eradication)"]
+        "applyTo": ["@Chisa(Sawring Blitz 1)", "@Chisa(Sawring Blitz 2)", "@Chisa(Sawring Blitz 3)", "@Chisa(Sawring Blitz 2: Discordance)", "@Chisa(Sawring Blitz 3: Falltone)", "@Chisa(Sawring Eradication)"]
       }
     ]
   },
@@ -1232,7 +1199,8 @@
     "comboWindow": 64,
     "actionDuration": 55,
     "swapTiming": 54,
-    "motionStop": 36,
+    "motionStop": 31,
+    "motionStopStart": 5,
     "damageTimeframe": {
       "start": 39,
       "end": 39
@@ -1320,7 +1288,7 @@
     "name": "Thread of Bane (Granted)",
     "category": "Outro",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnHit[Spectro Frazzle], OnTrackerAdd[Aero Erosion Inflicted], OnHit[Aero Erosion], OnTrackerAdd[Electro Flare Inflicted], OnHit[Electro Flare], OnTrackerAdd[Fusion Burst Inflicted], OnHit[Fusion Burst], OnTrackerAdd[Glacio Chafe Inflicted], OnHit[Glacio Chafe], OnTrackerAdd[Electro Rage Inflicted], OnHit[Electro Rage], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Self.HasBuff(@Chisa(Resonant Thread of Closure)))",
+    "triggerRule": "ANY(OnTrackerAdd[Negative Status Inflicted], OnHit[Negative Status]) IF (@Self.HasBuff(@Chisa(Resonant Thread of Closure)))",
     "actsForUnit": true,
     "effects": [
       {
@@ -1356,7 +1324,7 @@
     "name": "Sequence 1: Wandering Through the Desolate Corridors",
     "category": "Resonance Chain",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Chisa(Eye of Unraveling)], AfterHit(1)[@Chisa(Eye of Unraveling (Mid-air))], AfterHit(1)[@Chisa(Serrated Loop)], AfterHit(1)[@Chisa(Serrated Loop (Half Hold))], AfterHit(1)[@Chisa(Serrated Loop (Hold))]) IF (@Self.Sequence >= 1)",
+    "triggerRule": "ANY(AfterHit(1)[@Chisa(Eye of Unraveling)], AfterHit(1)[@Chisa(Serrated Loop)]) IF (@Self.Sequence >= 1)",
     "effects": [
       {
         "type": "buff",

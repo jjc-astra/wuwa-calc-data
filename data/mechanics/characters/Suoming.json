@@ -64,7 +64,7 @@
   "Suoming_Furled Canopy 2": {
     "name": "Furled Canopy 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Awakened Mind)) && ANY(@Self.PrevAction == @Suoming(Furled Canopy 1), @Self.PrevAction == @Suoming(Rift Cleaver)))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Awakened Mind)) && @Self.Follows(@Suoming(Furled Canopy 1), @Suoming(Rift Cleaver)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -95,7 +95,7 @@
   "Suoming_Furled Canopy 3": {
     "name": "Furled Canopy 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Awakened Mind)) && @Self.PrevAction == @Suoming(Furled Canopy 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Awakened Mind)) && @Self.Follows(@Suoming(Furled Canopy 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -202,7 +202,7 @@
   "Suoming_Unfurled Canopy 2": {
     "name": "Unfurled Canopy 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && ANY(@Self.PrevAction == @Suoming(Unfurled Canopy 1), @Self.HasBuff(@Suoming(Seal Master)) && @Self.PrevAction == @Suoming(Unfurled Canopy 4)))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && ANY(@Self.Follows(@Suoming(Unfurled Canopy 1)), @Self.HasBuff(@Suoming(Seal Master)) && @Self.Follows(@Suoming(Unfurled Canopy 4))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -239,7 +239,7 @@
   "Suoming_Unfurled Canopy 3": {
     "name": "Unfurled Canopy 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && ANY(@Self.PrevAction == @Suoming(Unfurled Canopy 2), @Self.PrevAction == @Suoming(Rift Cleaver)))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && @Self.Follows(@Suoming(Unfurled Canopy 2), @Suoming(Rift Cleaver)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -270,7 +270,7 @@
   "Suoming_Unfurled Canopy 4": {
     "name": "Unfurled Canopy 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && @Self.PrevAction == @Suoming(Unfurled Canopy 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && @Self.Follows(@Suoming(Unfurled Canopy 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -317,7 +317,7 @@
   "Suoming_Whirling Thunder 1": {
     "name": "Whirling Thunder 1",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && @Self.PrevAction == @Suoming(Unfurled Canopy 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && @Self.Follows(@Suoming(Unfurled Canopy 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -349,7 +349,7 @@
   "Suoming_Whirling Thunder 2": {
     "name": "Whirling Thunder 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && ANY(@Self.PrevAction == @Suoming(Whirling Thunder 1), @Self.PrevAction == @Suoming(Intro: Thunder Rending), @Self.PrevAction == @Suoming(Intro: Whirling Thunder (Unison))))",
+    "triggerRule": "IF (@Self.HasBuff(@Suoming(Deep Mind)) && @Self.Follows(@Suoming(Whirling Thunder 1), @Suoming(Intro: Thunder Rending), @Suoming(Intro: Whirling Thunder (Unison))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -497,7 +497,7 @@
   "Suoming_Engraved Heart": {
     "name": "Engraved Heart",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.PrevAction == @Suoming(Unforsaken Mind))",
+    "triggerRule": "IF (@Self.Follows(@Suoming(Unforsaken Mind)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "castResources": {

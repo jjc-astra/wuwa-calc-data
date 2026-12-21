@@ -33,7 +33,7 @@
   "Denia_Stagecraft Form Stage 2": {
     "name": "Stagecraft Form Stage 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && @Self.PrevAction == @Denia(Stagecraft Form Stage 1))",
+    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && @Self.Follows(@Denia(Stagecraft Form Stage 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -64,7 +64,7 @@
   "Denia_Stagecraft Form Stage 3": {
     "name": "Stagecraft Form Stage 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && @Self.PrevAction == @Denia(Stagecraft Form Stage 2))",
+    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && @Self.Follows(@Denia(Stagecraft Form Stage 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -95,7 +95,7 @@
   "Denia_Stagecraft Form Stage 4": {
     "name": "Stagecraft Form Stage 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.Sequence >= 3 && @Self.DarkCore >= 5) && ANY(@Self.PrevAction == @Denia(Stagecraft Form Stage 3), @Self.PrevAction == @Denia(Intro: It's Been A While!)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.Sequence >= 3 && @Self.DarkCore >= 5) && @Self.Follows(@Denia(Stagecraft Form Stage 3), @Denia(Intro: It's Been A While!)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -126,7 +126,7 @@
   "Denia_Stagecraft Form Stage 4 (5 Dark Cores)": {
     "name": "Stagecraft Form Stage 4 (5 Dark Cores)",
     "category": "Basic Attack",
-    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && @Self.Sequence >= 3 && @Self.DarkCore >= 5 && ANY(@Self.PrevAction == @Denia(Stagecraft Form Stage 3), @Self.PrevAction == @Denia(Intro: It's Been A While!)))",
+    "triggerRule": "IF (!@Self.HasBuff(@Denia(Breakdown Form)) && @Self.Sequence >= 3 && @Self.DarkCore >= 5 && @Self.Follows(@Denia(Stagecraft Form Stage 3), @Denia(Intro: It's Been A While!)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "castResources": {
@@ -155,7 +155,8 @@
     "damageTimeframe": {
       "start": 18,
       "end": 18
-    }
+    },
+    "variantOf": "Stagecraft Form Stage 4"
   },
   "Denia_Stagecraft Form Mid-air Attack": {
     "name": "Stagecraft Form Mid-air Attack",
@@ -338,12 +339,13 @@
     "damageTimeframe": {
       "start": 13,
       "end": 13
-    }
+    },
+    "variantOf": "Breakdown Form Stage 1"
   },
   "Denia_Breakdown Form Stage 2 (Void Particle)": {
     "name": "Breakdown Form Stage 2 (Void Particle)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 1), @Self.PrevAction == @Denia(Breakdown Form Stage 1 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && @Self.Follows(@Denia(Breakdown Form Stage 1), @Denia(Mid-air Breakdown Form Stage 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitResources": {
@@ -371,12 +373,13 @@
       "start": 14,
       "end": 44
     },
-    "hitFrames": [26, 32, 38]
+    "hitFrames": [26, 32, 38],
+    "variantOf": "Breakdown Form Stage 2"
   },
   "Denia_Breakdown Form Stage 3 (Void Particle)": {
     "name": "Breakdown Form Stage 3 (Void Particle)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 2), @Self.PrevAction == @Denia(Breakdown Form Stage 2 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && @Self.Follows(@Denia(Breakdown Form Stage 2), @Denia(Mid-air Breakdown Form Stage 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitResources": {
@@ -402,12 +405,13 @@
     "damageTimeframe": {
       "start": 23,
       "end": 23
-    }
+    },
+    "variantOf": "Breakdown Form Stage 3"
   },
   "Denia_Breakdown Form Stage 4 (Void Particle)": {
     "name": "Breakdown Form Stage 4 (Void Particle)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 3), @Self.PrevAction == @Denia(Breakdown Form Stage 3 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && @Self.Follows(@Denia(Breakdown Form Stage 3), @Denia(Mid-air Breakdown Form Stage 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitResources": {
@@ -434,7 +438,8 @@
     "damageTimeframe": {
       "start": 14,
       "end": 36
-    }
+    },
+    "variantOf": "Breakdown Form Stage 4"
   },
   "Denia_Breakdown Form Heavy Attack (Void Particle)": {
     "name": "Breakdown Form Heavy Attack (Void Particle)",
@@ -499,7 +504,7 @@
   "Denia_Breakdown Form Stage 2": {
     "name": "Breakdown Form Stage 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 1), @Self.PrevAction == @Denia(Breakdown Form Stage 1 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && @Self.Follows(@Denia(Breakdown Form Stage 1), @Denia(Mid-air Breakdown Form Stage 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -531,7 +536,7 @@
   "Denia_Breakdown Form Stage 3": {
     "name": "Breakdown Form Stage 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 2), @Self.PrevAction == @Denia(Breakdown Form Stage 2 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && @Self.Follows(@Denia(Breakdown Form Stage 2), @Denia(Mid-air Breakdown Form Stage 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -561,7 +566,7 @@
   "Denia_Breakdown Form Stage 4": {
     "name": "Breakdown Form Stage 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 3), @Self.PrevAction == @Denia(Breakdown Form Stage 3 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && @Self.Follows(@Denia(Breakdown Form Stage 3), @Denia(Mid-air Breakdown Form Stage 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -647,12 +652,13 @@
     "damageTimeframe": {
       "start": 13,
       "end": 13
-    }
+    },
+    "variantOf": "Mid-air Breakdown Form Stage 1"
   },
   "Denia_Mid-air Breakdown Form Stage 2 (Void Particle)": {
     "name": "Mid-air Breakdown Form Stage 2 (Void Particle)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 1), @Self.PrevAction == @Denia(Breakdown Form Stage 1 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && @Self.Follows(@Denia(Breakdown Form Stage 1), @Denia(Mid-air Breakdown Form Stage 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitResources": {
@@ -680,12 +686,13 @@
       "start": 14,
       "end": 44
     },
-    "hitFrames": [26, 32, 38]
+    "hitFrames": [26, 32, 38],
+    "variantOf": "Mid-air Breakdown Form Stage 2"
   },
   "Denia_Mid-air Breakdown Form Stage 3 (Void Particle)": {
     "name": "Mid-air Breakdown Form Stage 3 (Void Particle)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 2), @Self.PrevAction == @Denia(Breakdown Form Stage 2 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && @Self.Follows(@Denia(Breakdown Form Stage 2), @Denia(Mid-air Breakdown Form Stage 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitResources": {
@@ -711,12 +718,13 @@
     "damageTimeframe": {
       "start": 23,
       "end": 23
-    }
+    },
+    "variantOf": "Mid-air Breakdown Form Stage 3"
   },
   "Denia_Mid-air Breakdown Form Stage 4 (Void Particle)": {
     "name": "Mid-air Breakdown Form Stage 4 (Void Particle)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 3), @Self.PrevAction == @Denia(Breakdown Form Stage 3 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.VoidParticle > 0 && @Self.Follows(@Denia(Breakdown Form Stage 3), @Denia(Mid-air Breakdown Form Stage 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitResources": {
@@ -755,7 +763,8 @@
         "stance": "Grounded",
         "time": 44
       }
-    ]
+    ],
+    "variantOf": "Mid-air Breakdown Form Stage 4"
   },
   "Denia_Mid-air Breakdown Form Heavy Attack (Void Particle)": {
     "name": "Mid-air Breakdown Form Heavy Attack (Void Particle)",
@@ -832,7 +841,7 @@
   "Denia_Mid-air Breakdown Form Stage 2": {
     "name": "Mid-air Breakdown Form Stage 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 1), @Self.PrevAction == @Denia(Breakdown Form Stage 1 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 1 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && @Self.Follows(@Denia(Breakdown Form Stage 1), @Denia(Mid-air Breakdown Form Stage 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -864,7 +873,7 @@
   "Denia_Mid-air Breakdown Form Stage 3": {
     "name": "Mid-air Breakdown Form Stage 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 2), @Self.PrevAction == @Denia(Breakdown Form Stage 2 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 2 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && @Self.Follows(@Denia(Breakdown Form Stage 2), @Denia(Mid-air Breakdown Form Stage 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -894,7 +903,7 @@
   "Denia_Mid-air Breakdown Form Stage 4": {
     "name": "Mid-air Breakdown Form Stage 4",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && ANY(@Self.PrevAction == @Denia(Breakdown Form Stage 3), @Self.PrevAction == @Denia(Breakdown Form Stage 3 (Void Particle)), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3), @Self.PrevAction == @Denia(Mid-air Breakdown Form Stage 3 (Void Particle))))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && !(@Self.VoidParticle > 0) && @Self.Follows(@Denia(Breakdown Form Stage 3), @Denia(Mid-air Breakdown Form Stage 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Fusion", "Basic"],
     "hitResources": {
@@ -1047,7 +1056,7 @@
   "Denia_Banish Stage 2": {
     "name": "Banish Stage 2",
     "category": "Resonance Skill",
-    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.PrevAction == @Denia(Banish Stage 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Denia(Breakdown Form)) && @Self.Follows(@Denia(Banish Stage 1)))",
     "castTypes": ["Skill"],
     "dmgTypes": ["Fusion", "Liberation"],
     "castResources": {
@@ -1396,7 +1405,7 @@
     "name": "Resonance Mode (Erosion Field)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Denia(Erosion Field)], AfterHit(2)[@Denia(Erosion Field)], AfterHit(3)[@Denia(Erosion Field)], AfterHit(4)[@Denia(Erosion Field)], AfterHit(5)[@Denia(Erosion Field)], AfterHit(6)[@Denia(Erosion Field)], AfterHit(7)[@Denia(Erosion Field)], AfterHit(8)[@Denia(Erosion Field)], AfterHit(1)[@Denia(Erosion Field (Sequence 4))], AfterHit(2)[@Denia(Erosion Field (Sequence 4))], AfterHit(3)[@Denia(Erosion Field (Sequence 4))], AfterHit(4)[@Denia(Erosion Field (Sequence 4))], AfterHit(5)[@Denia(Erosion Field (Sequence 4))], AfterHit(6)[@Denia(Erosion Field (Sequence 4))], AfterHit(7)[@Denia(Erosion Field (Sequence 4))], AfterHit(8)[@Denia(Erosion Field (Sequence 4))], AfterHit(9)[@Denia(Erosion Field (Sequence 4))], AfterHit(10)[@Denia(Erosion Field (Sequence 4))])",
+    "triggerRule": "ANY(AfterHit(1)[@Denia(Erosion Field)], AfterHit(1)[@Denia(Erosion Field (Sequence 4))], AfterHit(2)[@Denia(Erosion Field)], AfterHit(2)[@Denia(Erosion Field (Sequence 4))], AfterHit(3)[@Denia(Erosion Field)], AfterHit(3)[@Denia(Erosion Field (Sequence 4))], AfterHit(4)[@Denia(Erosion Field)], AfterHit(4)[@Denia(Erosion Field (Sequence 4))], AfterHit(5)[@Denia(Erosion Field)], AfterHit(5)[@Denia(Erosion Field (Sequence 4))], AfterHit(6)[@Denia(Erosion Field)], AfterHit(6)[@Denia(Erosion Field (Sequence 4))], AfterHit(7)[@Denia(Erosion Field)], AfterHit(7)[@Denia(Erosion Field (Sequence 4))], AfterHit(8)[@Denia(Erosion Field)], AfterHit(8)[@Denia(Erosion Field (Sequence 4))], AfterHit(9)[@Denia(Erosion Field (Sequence 4))], AfterHit(10)[@Denia(Erosion Field (Sequence 4))])",
     "cooldown": 2,
     "effects": [
       {
@@ -1426,7 +1435,7 @@
     "name": "Resonance Mode (Stagecraft Form Stage 4)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Denia(Stagecraft Form Stage 4)], AfterHit(1)[@Denia(Stagecraft Form Stage 4 (5 Dark Cores))])",
+    "triggerRule": "AfterHit(1)[@Denia(Stagecraft Form Stage 4)]",
     "cooldown": 2,
     "effects": [
       {
@@ -1441,7 +1450,7 @@
     "name": "Resonance Mode (Breakdown Form Stage 3)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Denia(Breakdown Form Stage 3)], AfterHit(1)[@Denia(Breakdown Form Stage 3 (Void Particle))])",
+    "triggerRule": "AfterHit(1)[@Denia(Breakdown Form Stage 3)]",
     "cooldown": 2,
     "effects": [
       {
@@ -1456,7 +1465,7 @@
     "name": "Resonance Mode (Breakdown Form Stage 4)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Denia(Breakdown Form Stage 4)], AfterHit(1)[@Denia(Breakdown Form Stage 4 (Void Particle))])",
+    "triggerRule": "AfterHit(1)[@Denia(Breakdown Form Stage 4)]",
     "cooldown": 2,
     "effects": [
       {
@@ -1471,7 +1480,7 @@
     "name": "Resonance Mode (Mid-air Breakdown Form Stage 3)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Denia(Mid-air Breakdown Form Stage 3)], AfterHit(1)[@Denia(Mid-air Breakdown Form Stage 3 (Void Particle))])",
+    "triggerRule": "AfterHit(1)[@Denia(Mid-air Breakdown Form Stage 3)]",
     "cooldown": 2,
     "effects": [
       {
@@ -1486,7 +1495,7 @@
     "name": "Resonance Mode (Mid-air Breakdown Form Stage 4)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "ANY(AfterHit(1)[@Denia(Mid-air Breakdown Form Stage 4)], AfterHit(1)[@Denia(Mid-air Breakdown Form Stage 4 (Void Particle))])",
+    "triggerRule": "AfterHit(1)[@Denia(Mid-air Breakdown Form Stage 4)]",
     "cooldown": 2,
     "effects": [
       {

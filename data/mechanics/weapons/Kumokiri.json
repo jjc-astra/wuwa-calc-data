@@ -35,7 +35,7 @@
     "name": "Thread of Fate (Liberation DMG)",
     "category": "Weapon Passive",
     "isPassive": true,
-    "triggerRule": "ANY(OnCast[Self, Intro], OnTrackerAdd[Self, Spectro Frazzle Inflicted], OnTrackerAdd[Self, Aero Erosion Inflicted], OnTrackerAdd[Self, Electro Flare Inflicted], OnTrackerAdd[Self, Fusion Burst Inflicted], OnTrackerAdd[Self, Glacio Chafe Inflicted], OnTrackerAdd[Self, Havoc Bane Inflicted])",
+    "triggerRule": "ANY(OnCast[Self, Intro], OnTrackerAdd[Self, Negative Status Inflicted])",
     "effects": [
       {
         "type": "buff",
@@ -53,7 +53,7 @@
     "name": "Thread of Fate (Team)",
     "category": "Weapon Passive",
     "isPassive": true,
-    "triggerRule": "ANY(OnTrackerAdd[Spectro Frazzle Inflicted], OnTrackerAdd[Aero Erosion Inflicted], OnTrackerAdd[Electro Flare Inflicted], OnTrackerAdd[Fusion Burst Inflicted], OnTrackerAdd[Glacio Chafe Inflicted], OnTrackerAdd[Havoc Bane Inflicted]) IF (@Team.HasBuff(Thread of Fate Max Stacks))",
+    "triggerRule": "OnTrackerAdd[Negative Status Inflicted] IF (@Team.HasBuff(Thread of Fate Max Stacks))",
     "actsForUnit": true,
     "effects": [
       {

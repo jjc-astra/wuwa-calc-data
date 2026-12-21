@@ -4,32 +4,19 @@
     "category": "Basic Attack",
     "isSwapInDefault": true,
     "triggerRule": "IF (@Move.IsNextInCombo)",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.76
-      ],
-      "concerto": [
-        2.41
-      ],
-      "tune": [
-        0.2408
-      ]
+      "energy": [0.76],
+      "concerto": [2.41],
+      "tune": [0.2408]
     },
     "cancelTimings": [
       {
         "time": 7
       }
     ],
-    "hitMults": [
-      "35.31%"
-    ],
+    "hitMults": ["35.31%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -44,37 +31,20 @@
   "Rover (Aero)_Basic Attack 2": {
     "name": "Basic Attack 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Aero)_Basic Attack 1\")",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Basic Attack 1\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.92,
-        0.92
-      ],
-      "concerto": [
-        2.94,
-        2.94
-      ],
-      "tune": [
-        0.2936,
-        0.2936
-      ]
+      "energy": [0.92, 0.92],
+      "concerto": [2.94, 2.94],
+      "tune": [0.2936, 0.2936]
     },
     "cancelTimings": [
       {
         "time": 31
       }
     ],
-    "hitMults": [
-      "43.05%",
-      "43.05%"
-    ],
+    "hitMults": ["43.05%", "43.05%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -90,156 +60,16 @@
   "Rover (Aero)_Basic Attack 3": {
     "name": "Basic Attack 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Basic Attack 2\", @Self.PrevAction == \"Rover (Aero)_Heavy Attack\"))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Basic Attack 2\", \"Rover (Aero)_Heavy Attack\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        2.24,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "concerto": [
-        7.15,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "tune": [
-        0.7144,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "forte1": [
-        10,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
+      "energy": [2.24, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "concerto": [7.15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "tune": [0.7144, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "forte1": [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
-    "hitMults": [
-      "55.05%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%",
-      "1.99%"
-    ],
+    "hitMults": ["55.05%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%", "1.99%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -251,66 +81,26 @@
       "start": 12,
       "end": 132
     },
-    "hitFrames": [
-      36,
-      40,
-      44,
-      48,
-      52,
-      56,
-      60,
-      64,
-      68,
-      72,
-      76,
-      80,
-      84,
-      88,
-      92,
-      96,
-      100,
-      104,
-      108,
-      112,
-      116,
-      120,
-      124,
-      128
-    ]
+    "hitFrames": [36, 40, 44, 48, 52, 56, 60, 64, 68, 72, 76, 80, 84, 88, 92, 96, 100, 104, 108, 112, 116, 120, 124, 128]
   },
   "Rover (Aero)_Basic Attack 4": {
     "name": "Basic Attack 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Basic Attack 3\", @Self.PrevAction == \"Rover (Aero)_Mid-air Attack\"))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Basic Attack 3\", \"Rover (Aero)_Mid-air Attack\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        1.64
-      ],
-      "concerto": [
-        5.24
-      ],
-      "tune": [
-        0.5232
-      ],
-      "forte1": [
-        10
-      ]
+      "energy": [1.64],
+      "concerto": [5.24],
+      "tune": [0.5232],
+      "forte1": [10]
     },
     "cancelTimings": [
       {
         "time": 23
       }
     ],
-    "hitMults": [
-      "76.72%"
-    ],
+    "hitMults": ["76.72%"],
     "input": "Basic",
     "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
@@ -326,32 +116,19 @@
   "Rover (Aero)_Mid-air Attack": {
     "name": "Mid-air Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Basic"
-    ],
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Basic"],
     "hitResources": {
-      "energy": [
-        0.52
-      ],
-      "concerto": [
-        9.6
-      ],
-      "tune": [
-        0.96
-      ]
+      "energy": [0.52],
+      "concerto": [9.6],
+      "tune": [0.96]
     },
     "cancelTimings": [
       {
         "time": 38
       }
     ],
-    "hitMults": [
-      "140.76%"
-    ],
+    "hitMults": ["140.76%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
@@ -368,29 +145,12 @@
   "Rover (Aero)_Heavy Attack": {
     "name": "Heavy Attack",
     "category": "Basic Attack",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.39,
-        0.39,
-        0.39
-      ],
-      "concerto": [
-        1.23,
-        1.23,
-        1.23
-      ],
-      "tune": [
-        0.1222,
-        0.1222,
-        0.1222
-      ]
+      "energy": [0.39, 0.39, 0.39],
+      "concerto": [1.23, 1.23, 1.23],
+      "tune": [0.1222, 0.1222, 0.1222]
     },
     "cancelTimings": [
       {
@@ -398,11 +158,7 @@
         "hits": 3
       }
     ],
-    "hitMults": [
-      "17.91%",
-      "17.91%",
-      "17.91%"
-    ],
+    "hitMults": ["17.91%", "17.91%", "17.91%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -414,44 +170,25 @@
       "start": 2,
       "end": 21
     },
-    "hitFrames": [
-      11
-    ]
+    "hitFrames": [11]
   },
   "Rover (Aero)_Heavy Attack: Razor Wind": {
     "name": "Heavy Attack: Razor Wind",
     "category": "Basic Attack",
-    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Basic Attack 3\", @Self.PrevAction == \"Rover (Aero)_Heavy Attack\"))",
-    "castTypes": [
-      "Heavy"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Heavy"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Basic Attack 3\", \"Rover (Aero)_Heavy Attack\"))",
+    "castTypes": ["Heavy"],
+    "dmgTypes": ["Aero", "Heavy"],
     "hitResources": {
-      "energy": [
-        0.78,
-        0.95
-      ],
-      "concerto": [
-        2.49,
-        3.04
-      ],
-      "tune": [
-        0.2481,
-        0.3032
-      ]
+      "energy": [0.78, 0.95],
+      "concerto": [2.49, 3.04],
+      "tune": [0.2481, 0.3032]
     },
     "cancelTimings": [
       {
         "time": 20
       }
     ],
-    "hitMults": [
-      "36.37%",
-      "44.46%"
-    ],
+    "hitMults": ["36.37%", "44.46%"],
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
@@ -468,27 +205,14 @@
   "Rover (Aero)_Cloudburst Dance 1": {
     "name": "Cloudburst Dance 1",
     "category": "Forte Circuit",
-    "triggerRule": "IF (ANY(@Self.PrevAction == \"Rover (Aero)_Awakening Gale\", @Self.PrevAction == \"Rover (Aero)_Intro: Relentless Squall\", @Self.PrevAction == \"Rover (Aero)_Heavy Attack: Razor Wind\"))",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Awakening Gale\", \"Rover (Aero)_Intro: Relentless Squall\", \"Rover (Aero)_Heavy Attack: Razor Wind\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Skill"],
     "hitResources": {
-      "energy": [
-        0.92
-      ],
-      "concerto": [
-        2.93
-      ],
-      "tune": [
-        0.2928
-      ],
-      "forte1": [
-        25
-      ]
+      "energy": [0.92],
+      "concerto": [2.93],
+      "tune": [0.2928],
+      "forte1": [25]
     },
     "cancelTimings": [
       {
@@ -503,9 +227,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "128.80%"
-    ],
+    "hitMults": ["128.80%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -520,27 +242,14 @@
   "Rover (Aero)_Cloudburst Dance 2": {
     "name": "Cloudburst Dance 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Aero)_Cloudburst Dance 1\")",
-    "castTypes": [
-      "Basic"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Cloudburst Dance 1\"))",
+    "castTypes": ["Basic"],
+    "dmgTypes": ["Aero", "Skill"],
     "hitResources": {
-      "energy": [
-        1.01
-      ],
-      "concerto": [
-        3.22
-      ],
-      "tune": [
-        0.3216
-      ],
-      "forte1": [
-        25
-      ]
+      "energy": [1.01],
+      "concerto": [3.22],
+      "tune": [0.3216],
+      "forte1": [25]
     },
     "cancelTimings": [
       {
@@ -555,9 +264,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "141.47%"
-    ],
+    "hitMults": ["141.47%"],
     "input": "Basic",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -580,35 +287,21 @@
     "name": "Awakening Gale",
     "category": "Resonance Skill",
     "triggerRule": "IF (@Self.Windstrings < 120)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 10
     },
     "hitResources": {
-      "energy": [
-        2,
-        3
-      ],
-      "tune": [
-        0.3021,
-        0.4532
-      ]
+      "energy": [2, 3],
+      "tune": [0.3021, 0.4532]
     },
     "cancelTimings": [
       {
         "time": 41
       }
     ],
-    "hitMults": [
-      "66.44%",
-      "99.66%"
-    ],
+    "hitMults": ["66.44%", "99.66%"],
     "input": "Skill",
     "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority",
@@ -631,41 +324,21 @@
   "Rover (Aero)_Skyfall Severance": {
     "name": "Skyfall Severance",
     "category": "Resonance Skill",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 5
     },
     "hitResources": {
-      "energy": [
-        0.34,
-        0.34,
-        0.34,
-        1.5
-      ],
-      "tune": [
-        0.1067,
-        0.1067,
-        0.1067,
-        0.48
-      ]
+      "energy": [0.34, 0.34, 0.34, 1.5],
+      "tune": [0.1067, 0.1067, 0.1067, 0.48]
     },
     "cancelTimings": [
       {
         "time": 45
       }
     ],
-    "hitMults": [
-      "23.37%",
-      "23.37%",
-      "23.37%",
-      "105.15%"
-    ],
+    "hitMults": ["23.37%", "23.37%", "23.37%", "105.15%"],
     "input": "Skill",
     "stanceReq": "Midair",
     "priority": "@Default.SkillPriority",
@@ -677,10 +350,7 @@
       "start": 9,
       "end": 45
     },
-    "hitFrames": [
-      19,
-      28
-    ],
+    "hitFrames": [19, 28],
     "stanceResult": "Grounded"
   },
   "Rover (Aero)_Skyfall Severance: Aero Erosion (+1)": {
@@ -790,32 +460,15 @@
     "name": "Unbound Flow",
     "category": "Forte Circuit",
     "triggerRule": "IF (@Self.Windstrings >= 120)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 20,
       "forte1": -60
     },
     "hitResources": {
-      "energy": [
-        2,
-        2,
-        2,
-        2,
-        2
-      ],
-      "tune": [
-        0.597,
-        0.597,
-        0.597,
-        0.597,
-        0.597
-      ]
+      "energy": [2, 2, 2, 2, 2],
+      "tune": [0.597, 0.597, 0.597, 0.597, 0.597]
     },
     "cancelTimings": [
       {
@@ -823,13 +476,7 @@
         "hits": 5
       }
     ],
-    "hitMults": [
-      "34.30%",
-      "34.30%",
-      "34.30%",
-      "34.30%",
-      "34.30%"
-    ],
+    "hitMults": ["34.30%", "34.30%", "34.30%", "34.30%", "34.30%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 34,
@@ -839,44 +486,29 @@
       "start": 6,
       "end": 27
     },
-    "hitFrames": [
-      11,
-      17,
-      22
-    ],
+    "hitFrames": [11, 17, 22],
     "stanceResult": "Grounded"
   },
   "Rover (Aero)_Unbound Flow (Stage 2)": {
     "name": "Unbound Flow (Stage 2)",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.PrevAction == \"Rover (Aero)_Unbound Flow\")",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
+    "triggerRule": "IF (@Self.Follows(\"Rover (Aero)_Unbound Flow\"))",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
     "castResources": {
       "concerto": 20,
       "forte1": -60
     },
     "hitResources": {
-      "energy": [
-        20
-      ],
-      "tune": [
-        2.8288
-      ]
+      "energy": [20],
+      "tune": [2.8288]
     },
     "cancelTimings": [
       {
         "time": 12
       }
     ],
-    "hitMults": [
-      "723.03%"
-    ],
+    "hitMults": ["723.03%"],
     "input": "Skill",
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
@@ -899,24 +531,13 @@
     "name": "Unbound Flow (Stage 2) (Off-Field)",
     "category": "Forte Circuit",
     "isPassive": true,
-    "triggerRule": "OnSwapOut[Self] IF (@Self.PrevAction == \"Rover (Aero)_Unbound Flow\" && @Self.Windstrings >= 60)",
-    "castTypes": [
-      "Skill"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Skill"
-    ],
-    "hitMults": [
-      "723.03%"
-    ],
+    "triggerRule": "OnSwapOut[Self] IF (@Self.Follows(\"Rover (Aero)_Unbound Flow\") && @Self.Windstrings >= 60)",
+    "castTypes": ["Skill"],
+    "dmgTypes": ["Aero", "Skill"],
+    "hitMults": ["723.03%"],
     "hitResources": {
-      "energy": [
-        20
-      ],
-      "tune": [
-        2.8288
-      ]
+      "energy": [20],
+      "tune": [2.8288]
     },
     "damageTimeframe": {
       "start": 12,
@@ -938,21 +559,14 @@
   "Rover (Aero)_Omega Storm": {
     "name": "Omega Storm",
     "category": "Resonance Liberation",
-    "castTypes": [
-      "Liberation"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Liberation"
-    ],
+    "castTypes": ["Liberation"],
+    "dmgTypes": ["Aero", "Liberation"],
     "castResources": {
       "energy": -100,
       "concerto": 20
     },
     "hitResources": {
-      "tune": [
-        4.8
-      ]
+      "tune": [4.8]
     },
     "effects": [
       {
@@ -962,9 +576,7 @@
         "value": 1
       }
     ],
-    "hitMults": [
-      "536.79%"
-    ],
+    "hitMults": ["536.79%"],
     "input": "Liberation",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
@@ -998,26 +610,15 @@
     "isSwapInDefault": true,
     "outroBuffStart": 34,
     "triggerRule": "IF (@Prev.CastTypes.includes('Outro'))",
-    "castTypes": [
-      "Intro"
-    ],
-    "dmgTypes": [
-      "Aero",
-      "Intro"
-    ],
+    "castTypes": ["Intro"],
+    "dmgTypes": ["Aero", "Intro"],
     "castResources": {
       "concerto": 10,
       "forte1": 20
     },
     "hitResources": {
-      "energy": [
-        4,
-        6
-      ],
-      "tune": [
-        0.4586,
-        0.6879
-      ]
+      "energy": [4, 6],
+      "tune": [0.4586, 0.6879]
     },
     "cancelTimings": [
       {
@@ -1036,10 +637,7 @@
         "maxStacks": 1
       }
     ],
-    "hitMults": [
-      "79.53%",
-      "119.29%"
-    ],
+    "hitMults": ["79.53%", "119.29%"],
     "priority": "@Default.IntroPriority",
     "comboWindow": 19,
     "actionDuration": 85,
@@ -1055,9 +653,7 @@
     "name": "Outro: Storm's Echo",
     "category": "Outro",
     "triggerRule": "OnCast[Outro, Self] IF (@Self.Concerto >= 100)",
-    "castTypes": [
-      "Outro"
-    ],
+    "castTypes": ["Outro"],
     "castResources": {
       "concerto": -100
     },
@@ -1139,9 +735,7 @@
     "category": "Resonance Chain",
     "isPassive": true,
     "triggerRule": "OnTick(3) IF (@Self.Sequence >= 2 && @Self.HasBuff(Rover Aero_S2 Healing))",
-    "castTypes": [
-      "Heal"
-    ],
+    "castTypes": ["Heal"],
     "effects": [
       {
         "type": "tracker",
@@ -1198,9 +792,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "20%",
-        "applyTo": [
-          "@Rover (Aero)(Omega Storm)"
-        ]
+        "applyTo": ["@Rover (Aero)(Omega Storm)"]
       }
     ]
   },
@@ -1217,11 +809,7 @@
         "duration": "@Default.PermanentDuration",
         "stat": "Multiplicative Mult",
         "value": "30%",
-        "applyTo": [
-          "@Rover (Aero)(Unbound Flow)",
-          "@Rover (Aero)(Unbound Flow (Stage 2))",
-          "@Rover (Aero)(Unbound Flow (Stage 2) (Off-Field))"
-        ]
+        "applyTo": ["@Rover (Aero)(Unbound Flow)", "@Rover (Aero)(Unbound Flow (Stage 2))", "@Rover (Aero)(Unbound Flow (Stage 2) (Off-Field))"]
       }
     ]
   }

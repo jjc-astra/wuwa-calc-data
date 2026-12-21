@@ -54,7 +54,7 @@
   "Hsin_Answering Form 2": {
     "name": "Answering Form 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Answering Form)) && ANY(@Self.PrevAction == @Hsin(Answering Form 1), @Self.PrevAction == @Hsin(Heavy Attack: Answering Form), @Self.PrevAction == @Hsin(Mid-air Attack: Answering Form)))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Answering Form)) && @Self.Follows(@Hsin(Answering Form 1), @Hsin(Heavy Attack: Answering Form), @Hsin(Mid-air Attack: Answering Form)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -85,7 +85,7 @@
   "Hsin_Answering Form 3": {
     "name": "Answering Form 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Answering Form)) && ANY(@Self.PrevAction == @Hsin(Answering Form 2), @Self.PrevAction == @Hsin(Invoked Form: Answering), @Self.PrevAction == @Hsin(Intro: Answering Form), @Self.PrevAction == @Hsin(Intro: Answering Form (Manifold Unison)), @Self.PrevAction == @Hsin(Intro: Answering Form (Source Intent))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Answering Form)) && @Self.Follows(@Hsin(Answering Form 2), @Hsin(Invoked Form: Answering), @Hsin(Intro: Answering Form), @Hsin(Intro: Answering Form (Manifold Unison)), @Hsin(Intro: Answering Form (Source Intent))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -116,7 +116,7 @@
   "Hsin_Answering Form 4": {
     "name": "Answering Form 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Answering Form)) && ANY(@Self.PrevAction == @Hsin(Answering Form 3), @Self.PrevAction == @Hsin(Heartward by Moon: Answering Form), @Self.PrevAction == @Hsin(Intro: Answering Form (Electro Flare))))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Answering Form)) && @Self.Follows(@Hsin(Answering Form 3), @Hsin(Heartward by Moon: Answering Form), @Hsin(Intro: Answering Form (Electro Flare))))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -707,7 +707,7 @@
   "Hsin_Illumining Form 2": {
     "name": "Illumining Form 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && !@Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.PrevAction == @Hsin(Illumining Form 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && !@Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.Follows(@Hsin(Illumining Form 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -737,7 +737,7 @@
   "Hsin_Illumining Form 3": {
     "name": "Illumining Form 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && !@Self.HasBuff(@Hsin(Mechanism Dominion)) && ANY(@Self.PrevAction == @Hsin(Illumining Form 2), @Self.PrevAction == @Hsin(Heavy Attack: Illumining Form)))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && !@Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.Follows(@Hsin(Illumining Form 2), @Hsin(Heavy Attack: Illumining Form)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -996,7 +996,7 @@
   "Hsin_Pillars Aligned 2": {
     "name": "Pillars Aligned 2",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && @Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.PrevAction == @Hsin(Pillars Aligned 1))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && @Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.Follows(@Hsin(Pillars Aligned 1)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -1027,7 +1027,7 @@
   "Hsin_Pillars Aligned 3": {
     "name": "Pillars Aligned 3",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && @Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.PrevAction == @Hsin(Pillars Aligned 2))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && @Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.Follows(@Hsin(Pillars Aligned 2)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
@@ -1078,7 +1078,7 @@
   "Hsin_Pillars Aligned 4": {
     "name": "Pillars Aligned 4",
     "category": "Basic Attack",
-    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && @Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.PrevAction == @Hsin(Pillars Aligned 3))",
+    "triggerRule": "IF (@Self.HasBuff(@Hsin(Illumining Form)) && @Self.HasBuff(@Hsin(Mechanism Dominion)) && @Self.Follows(@Hsin(Pillars Aligned 3)))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Electro", "Basic"],
     "hitResources": {
