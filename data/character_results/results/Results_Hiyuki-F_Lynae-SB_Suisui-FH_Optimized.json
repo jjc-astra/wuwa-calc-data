@@ -508,7 +508,7 @@
       "openerDps": 34759.80952380953,
       "firstLoopDps": 119920.7574430823,
       "avgLoopDps": 101913.49872478552,
-      "twoMinDps": 110594.44166666667
+      "twoMinDps": 110427.98333333334
     },
     "contribution": {
       "opener": {
@@ -541,12 +541,12 @@
               "dmg": 65778
             },
             {
-              "castType": "Echo",
-              "dmg": 25158
-            },
-            {
               "castType": "Liberation",
               "dmg": 88000
+            },
+            {
+              "castType": "Echo",
+              "dmg": 25158
             }
           ],
           "Lynae": [
@@ -627,12 +627,12 @@
               "dmg": 1091790
             },
             {
-              "castType": "Echo",
-              "dmg": 155361
-            },
-            {
               "castType": "Skill",
               "dmg": 359782
+            },
+            {
+              "castType": "Echo",
+              "dmg": 155361
             },
             {
               "castType": "Basic",
@@ -725,12 +725,12 @@
               "dmg": 169873.33333333334
             },
             {
-              "castType": "Echo",
-              "dmg": 23368.666666666668
-            },
-            {
               "castType": "Skill",
               "dmg": 54717.666666666664
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23368.666666666668
             },
             {
               "castType": "Basic",
@@ -797,7 +797,7 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 10595492
+            "dmg": 10575517
           },
           {
             "label": "Lynae",
@@ -827,12 +827,12 @@
               "dmg": 545654
             },
             {
-              "castType": "Echo",
-              "dmg": 252281
-            },
-            {
               "castType": "Liberation",
               "dmg": 7958071
+            },
+            {
+              "castType": "Echo",
+              "dmg": 232306
             }
           ],
           "Lynae": [
@@ -903,9 +903,9 @@
       ]
     },
     "difficulty": {
-      "stars": 4.069,
+      "stars": 4.063,
       "peak": 3.801,
-      "reactionLoss": 0.04
+      "reactionLoss": 0.039
     }
   }
 }

@@ -508,7 +508,7 @@
       "openerDps": 85346.30188679245,
       "firstLoopDps": 102881.64435946463,
       "avgLoopDps": 102881.64435946463,
-      "twoMinDps": 92201.85833333334
+      "twoMinDps": 92073.98333333334
     },
     "contribution": {
       "opener": {
@@ -537,16 +537,16 @@
               "dmg": 791365
             },
             {
-              "castType": "Echo",
-              "dmg": 38374
-            },
-            {
               "castType": "Liberation",
               "dmg": 804960
             },
             {
               "castType": "Basic",
               "dmg": 14328
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38374
             },
             {
               "castType": "Skill",
@@ -627,16 +627,16 @@
               "dmg": 815983
             },
             {
-              "castType": "Echo",
-              "dmg": 38374
-            },
-            {
               "castType": "Liberation",
               "dmg": 1074991
             },
             {
               "castType": "Basic",
               "dmg": 17250
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38374
             }
           ],
           "Lucilla": [
@@ -717,16 +717,16 @@
               "dmg": 815983
             },
             {
-              "castType": "Echo",
-              "dmg": 38374
-            },
-            {
               "castType": "Liberation",
               "dmg": 1074991
             },
             {
               "castType": "Basic",
               "dmg": 17250
+            },
+            {
+              "castType": "Echo",
+              "dmg": 38374
             }
           ],
           "Lucilla": [
@@ -781,7 +781,7 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 8069340
+            "dmg": 8053995
           },
           {
             "label": "Lucilla",
@@ -803,16 +803,16 @@
               "dmg": 3347647
             },
             {
-              "castType": "Echo",
-              "dmg": 168841
-            },
-            {
               "castType": "Liberation",
               "dmg": 4049022
             },
             {
               "castType": "Basic",
               "dmg": 66078
+            },
+            {
+              "castType": "Echo",
+              "dmg": 153496
             },
             {
               "castType": "Skill",
@@ -873,9 +873,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.01,
+      "stars": 2.003,
       "peak": 2.188,
-      "reactionLoss": 0.014
+      "reactionLoss": 0.013
     }
   }
 }

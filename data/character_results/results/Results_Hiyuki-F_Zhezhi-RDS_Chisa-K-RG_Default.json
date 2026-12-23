@@ -508,7 +508,7 @@
       "openerDps": 56712.767441860466,
       "firstLoopDps": 72044.6183206107,
       "avgLoopDps": 72954.77099236642,
-      "twoMinDps": 64108.95
+      "twoMinDps": 63996.875
     },
     "contribution": {
       "opener": {
@@ -533,10 +533,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 34251
-            },
-            {
               "castType": "Liberation",
               "dmg": 730326
             },
@@ -547,6 +543,10 @@
             {
               "castType": "Basic",
               "dmg": 12787
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34251
             },
             {
               "castType": "Skill",
@@ -623,10 +623,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 34251
-            },
-            {
               "castType": "Liberation",
               "dmg": 973354
             },
@@ -637,6 +633,10 @@
             {
               "castType": "Basic",
               "dmg": 15398
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34251
             },
             {
               "castType": "Skill",
@@ -717,10 +717,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 34251
-            },
-            {
               "castType": "Liberation",
               "dmg": 975910
             },
@@ -731,6 +727,10 @@
             {
               "castType": "Basic",
               "dmg": 15398
+            },
+            {
+              "castType": "Echo",
+              "dmg": 34251
             },
             {
               "castType": "Skill",
@@ -797,7 +797,7 @@
           },
           {
             "label": "Zhezhi",
-            "dmg": 1026688
+            "dmg": 1013239
           },
           {
             "label": "Chisa",
@@ -811,10 +811,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 137004
-            },
-            {
               "castType": "Liberation",
               "dmg": 3658056
             },
@@ -825,6 +821,10 @@
             {
               "castType": "Basic",
               "dmg": 58981
+            },
+            {
+              "castType": "Echo",
+              "dmg": 137004
             },
             {
               "castType": "Skill",
@@ -850,7 +850,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 62761
+              "dmg": 49312
             }
           ],
           "Chisa": [
@@ -889,9 +889,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.198,
+      "stars": 2.19,
       "peak": 2.206,
-      "reactionLoss": 0.012
+      "reactionLoss": 0.011
     }
   }
 }

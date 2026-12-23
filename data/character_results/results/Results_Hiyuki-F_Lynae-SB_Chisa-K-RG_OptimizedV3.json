@@ -505,8 +505,8 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 40607.05882352941,
-      "firstLoopDps": 103057.61567319716,
+      "openerDps": 40229.80392156862,
+      "firstLoopDps": 102904.45185493956,
       "avgLoopDps": 99606.52,
       "twoMinDps": 98339.06666666667
     },
@@ -515,7 +515,7 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 262110
+            "dmg": 256338
           },
           {
             "label": "Lynae",
@@ -543,10 +543,6 @@
             {
               "castType": "Liberation",
               "dmg": 141028
-            },
-            {
-              "castType": "Echo",
-              "dmg": 5772
             }
           ],
           "Lynae": [
@@ -559,12 +555,12 @@
               "dmg": 21472
             },
             {
-              "castType": "Echo",
-              "dmg": 11500
-            },
-            {
               "castType": "Liberation",
               "dmg": 36770
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11500
             },
             {
               "castType": "Intro",
@@ -581,12 +577,12 @@
               "dmg": 9547
             },
             {
-              "castType": "Echo",
-              "dmg": 3482
-            },
-            {
               "castType": "Liberation",
               "dmg": 226552
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3482
             }
           ]
         },
@@ -601,11 +597,11 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 3055248
+            "dmg": 3061020
           },
           {
             "label": "Lynae",
-            "dmg": 608275
+            "dmg": 596379
           },
           {
             "label": "Chisa",
@@ -619,10 +615,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 72021
-            },
-            {
               "castType": "Liberation",
               "dmg": 2284274
             },
@@ -633,6 +625,10 @@
             {
               "castType": "Skill",
               "dmg": 158052
+            },
+            {
+              "castType": "Echo",
+              "dmg": 77793
             },
             {
               "castType": "Basic",
@@ -657,16 +653,16 @@
               "dmg": 273810
             },
             {
-              "castType": "Echo",
-              "dmg": 25236
-            },
-            {
               "castType": "Skill",
               "dmg": 24936
             },
             {
               "castType": "Liberation",
               "dmg": 42670
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13340
             }
           ],
           "Chisa": [
@@ -743,16 +739,16 @@
           ],
           "Lynae": [
             {
+              "castType": "Liberation",
+              "dmg": 23780
+            },
+            {
               "castType": "Echo",
               "dmg": 7435
             },
             {
               "castType": "Outro",
               "dmg": 2682.3333333333335
-            },
-            {
-              "castType": "Liberation",
-              "dmg": 23780
             },
             {
               "castType": "TuneRupture",
@@ -777,12 +773,12 @@
               "dmg": 3095
             },
             {
-              "castType": "Basic",
-              "dmg": 10356.833333333334
-            },
-            {
               "castType": "Liberation",
               "dmg": 112244
+            },
+            {
+              "castType": "Basic",
+              "dmg": 10356.833333333334
             },
             {
               "castType": "Skill",
@@ -853,12 +849,12 @@
               "dmg": 81179
             },
             {
-              "castType": "Echo",
-              "dmg": 69450
-            },
-            {
               "castType": "Liberation",
               "dmg": 222120
+            },
+            {
+              "castType": "Echo",
+              "dmg": 69450
             },
             {
               "castType": "Intro",
@@ -883,12 +879,12 @@
               "dmg": 92960
             },
             {
-              "castType": "Echo",
-              "dmg": 23370
-            },
-            {
               "castType": "Liberation",
               "dmg": 966714
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23370
             },
             {
               "castType": "Intro",
@@ -913,9 +909,9 @@
       ]
     },
     "difficulty": {
-      "stars": 3.435,
+      "stars": 3.447,
       "peak": 3.134,
-      "reactionLoss": 0.041
+      "reactionLoss": 0.044
     }
   }
 }

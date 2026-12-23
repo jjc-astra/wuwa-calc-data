@@ -508,7 +508,7 @@
       "openerDps": 65107.42537313433,
       "firstLoopDps": 77781.44236960722,
       "avgLoopDps": 77282.16355441081,
-      "twoMinDps": 72572.76666666666
+      "twoMinDps": 72427.59166666666
     },
     "contribution": {
       "opener": {
@@ -567,10 +567,6 @@
               "dmg": 53517
             },
             {
-              "castType": "Echo",
-              "dmg": 24573
-            },
-            {
               "castType": "Skill",
               "dmg": 11164
             },
@@ -581,13 +577,13 @@
             {
               "castType": "Liberation",
               "dmg": 79890
+            },
+            {
+              "castType": "Echo",
+              "dmg": 24573
             }
           ],
           "Chisa": [
-            {
-              "castType": "Echo",
-              "dmg": 27675
-            },
             {
               "castType": "Basic",
               "dmg": 10375
@@ -599,6 +595,10 @@
             {
               "castType": "Liberation",
               "dmg": 233408
+            },
+            {
+              "castType": "Echo",
+              "dmg": 27675
             }
           ]
         },
@@ -673,23 +673,19 @@
               "dmg": 64232
             },
             {
-              "castType": "Echo",
-              "dmg": 29160
-            },
-            {
               "castType": "Skill",
               "dmg": 13244
             },
             {
               "castType": "Heavy",
               "dmg": 57634
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29160
             }
           ],
           "Chisa": [
-            {
-              "castType": "Echo",
-              "dmg": 30940
-            },
             {
               "castType": "Intro",
               "dmg": 5282
@@ -705,6 +701,10 @@
             {
               "castType": "Liberation",
               "dmg": 193981
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30940
             }
           ]
         },
@@ -779,23 +779,19 @@
               "dmg": 64232
             },
             {
-              "castType": "Echo",
-              "dmg": 29160
-            },
-            {
               "castType": "Skill",
               "dmg": 13244
             },
             {
               "castType": "Heavy",
               "dmg": 57634
+            },
+            {
+              "castType": "Echo",
+              "dmg": 29160
             }
           ],
           "Chisa": [
-            {
-              "castType": "Echo",
-              "dmg": 30940
-            },
             {
               "castType": "Intro",
               "dmg": 5282
@@ -811,6 +807,10 @@
             {
               "castType": "Liberation",
               "dmg": 193981
+            },
+            {
+              "castType": "Echo",
+              "dmg": 30940
             }
           ]
         },
@@ -825,7 +825,7 @@
         "team": [
           {
             "label": "Cartethyia",
-            "dmg": 5199518
+            "dmg": 5182097
           },
           {
             "label": "Ciaccona",
@@ -856,7 +856,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 87105
+              "dmg": 69684
             },
             {
               "castType": "Skill",
@@ -881,10 +881,6 @@
               "dmg": 310445
             },
             {
-              "castType": "Echo",
-              "dmg": 141213
-            },
-            {
               "castType": "Skill",
               "dmg": 64140
             },
@@ -895,13 +891,13 @@
             {
               "castType": "Liberation",
               "dmg": 470479
+            },
+            {
+              "castType": "Echo",
+              "dmg": 141213
             }
           ],
           "Chisa": [
-            {
-              "castType": "Echo",
-              "dmg": 151435
-            },
             {
               "castType": "Basic",
               "dmg": 43823
@@ -913,6 +909,10 @@
             {
               "castType": "Liberation",
               "dmg": 1009332
+            },
+            {
+              "castType": "Echo",
+              "dmg": 151435
             },
             {
               "castType": "Intro",
@@ -935,9 +935,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.795,
+      "stars": 1.788,
       "peak": 1.84,
-      "reactionLoss": 0.016
+      "reactionLoss": 0.015
     }
   }
 }

@@ -373,15 +373,15 @@
           ]
         },
         {
-          "mainStat": "ER %",
+          "mainStat": "Glacio DMG",
           "substats": [
+            {
+              "name": "ER %",
+              "value": 9.2
+            },
             {
               "name": "CR DMG",
               "value": 15
-            },
-            {
-              "name": "CR Rate",
-              "value": 7.5
             },
             {
               "name": "HP %",
@@ -401,12 +401,12 @@
           "mainStat": "ER %",
           "substats": [
             {
-              "name": "CR DMG",
-              "value": 15
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "CR DMG",
+              "value": 15
             },
             {
               "name": "ATK",
@@ -426,12 +426,12 @@
           "mainStat": "HP %",
           "substats": [
             {
-              "name": "CR DMG",
-              "value": 15
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "CR DMG",
+              "value": 15
             },
             {
               "name": "ATK",
@@ -451,12 +451,12 @@
           "mainStat": "HP %",
           "substats": [
             {
-              "name": "CR DMG",
-              "value": 15
+              "name": "ER %",
+              "value": 9.2
             },
             {
-              "name": "CR Rate",
-              "value": 7.5
+              "name": "CR DMG",
+              "value": 15
             },
             {
               "name": "N/A",
@@ -480,9 +480,9 @@
         "percentAtk": 8.6,
         "flatDef": 0,
         "percentDef": 0,
-        "critRate": 37.5,
+        "critRate": 7.5,
         "critDamage": 119,
-        "energyRegen": 73.2,
+        "energyRegen": 78,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -490,7 +490,7 @@
         "libDmgBonus": 0,
         "spectroDmgBonus": 0,
         "fusionDmgBonus": 0,
-        "glacioDmgBonus": 0,
+        "glacioDmgBonus": 30,
         "aeroDmgBonus": 0,
         "electroDmgBonus": 0,
         "havocDmgBonus": 0,
@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 33265.501489572984,
-      "firstLoopDps": 88222.6,
-      "avgLoopDps": 100787.08055723803,
-      "twoMinDps": 91332.78333333334
+      "openerDps": 33292.194637537235,
+      "firstLoopDps": 88208.96666666666,
+      "avgLoopDps": 100769.30950938826,
+      "twoMinDps": 91295.30833333333
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 48645
+            "dmg": 49093
           }
         ],
         "units": {
@@ -559,34 +559,34 @@
               "dmg": 12938
             },
             {
-              "castType": "Echo",
-              "dmg": 4774
-            },
-            {
               "castType": "Liberation",
               "dmg": 202613
             },
             {
               "castType": "Intro",
               "dmg": 5745
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4774
             }
           ],
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 6537
+              "dmg": 5984
             },
             {
               "castType": "Skill",
-              "dmg": 37486
+              "dmg": 38872
             },
             {
               "castType": "Heavy",
-              "dmg": 2403
+              "dmg": 2203
             },
             {
               "castType": "Echo",
-              "dmg": 2219
+              "dmg": 2034
             }
           ]
         },
@@ -609,7 +609,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 89268
+            "dmg": 88859
           },
           {
             "label": "TuneBreak",
@@ -627,12 +627,12 @@
               "dmg": 532027
             },
             {
-              "castType": "Echo",
-              "dmg": 47576
-            },
-            {
               "castType": "Skill",
               "dmg": 154996
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47576
             },
             {
               "castType": "Basic",
@@ -653,26 +653,26 @@
               "dmg": 236147
             },
             {
-              "castType": "Echo",
-              "dmg": 4915
-            },
-            {
               "castType": "Intro",
               "dmg": 7664
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4915
             }
           ],
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 70094
+              "dmg": 72120
             },
             {
               "castType": "Basic",
-              "dmg": 14265
+              "dmg": 12441
             },
             {
               "castType": "Echo",
-              "dmg": 4909
+              "dmg": 4298
             }
           ]
         },
@@ -695,7 +695,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 58780.88888888889
+            "dmg": 58454.88888888889
           },
           {
             "label": "TuneBreak",
@@ -713,12 +713,12 @@
               "dmg": 335377.1111111111
             },
             {
-              "castType": "Echo",
-              "dmg": 31717.333333333332
-            },
-            {
               "castType": "Skill",
               "dmg": 93742.66666666667
+            },
+            {
+              "castType": "Echo",
+              "dmg": 31717.333333333332
             },
             {
               "castType": "Basic",
@@ -739,26 +739,26 @@
               "dmg": 157533.77777777778
             },
             {
-              "castType": "Echo",
-              "dmg": 3276.6666666666665
-            },
-            {
               "castType": "Intro",
               "dmg": 5109.333333333333
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3276.6666666666665
             }
           ],
           "Suisui": [
             {
               "castType": "Intro",
-              "dmg": 45486
+              "dmg": 46895.555555555555
             },
             {
               "castType": "Basic",
-              "dmg": 10022.222222222223
+              "dmg": 8694
             },
             {
               "castType": "Echo",
-              "dmg": 3272.6666666666665
+              "dmg": 2865.3333333333335
             }
           ]
         },
@@ -781,7 +781,7 @@
           },
           {
             "label": "Suisui",
-            "dmg": 391996
+            "dmg": 387499
           },
           {
             "label": "TuneBreak",
@@ -821,38 +821,38 @@
               "dmg": 71965
             },
             {
-              "castType": "Echo",
-              "dmg": 19519
-            },
-            {
               "castType": "Liberation",
               "dmg": 911515
             },
             {
               "castType": "Intro",
               "dmg": 28737
+            },
+            {
+              "castType": "Echo",
+              "dmg": 19519
             }
           ],
           "Suisui": [
             {
               "castType": "Basic",
-              "dmg": 56590
+              "dmg": 49412
             },
             {
               "castType": "Skill",
-              "dmg": 37486
+              "dmg": 38872
             },
             {
               "castType": "Heavy",
-              "dmg": 2403
+              "dmg": 2203
             },
             {
               "castType": "Echo",
-              "dmg": 21855
+              "dmg": 14928
             },
             {
               "castType": "Intro",
-              "dmg": 273662
+              "dmg": 282084
             }
           ]
         },
@@ -873,9 +873,9 @@
       ]
     },
     "difficulty": {
-      "stars": 3.311,
+      "stars": 3.309,
       "peak": 3.051,
-      "reactionLoss": 0.022
+      "reactionLoss": 0.021
     }
   }
 }

@@ -505,7 +505,7 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 56075.14437242192,
+      "openerDps": 55422.67530936947,
       "firstLoopDps": 59886.333973128596,
       "avgLoopDps": 59849.50735764555,
       "twoMinDps": 56909.74166666667
@@ -523,7 +523,7 @@
           },
           {
             "label": "Lupa",
-            "dmg": 206073
+            "dmg": 187619
           },
           {
             "label": "TuneBreak",
@@ -577,16 +577,16 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 32084
-            },
-            {
               "castType": "Skill",
               "dmg": 31814
             },
             {
               "castType": "Liberation",
               "dmg": 114127
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13630
             },
             {
               "castType": "Basic",
@@ -671,6 +671,10 @@
               "dmg": 252471
             },
             {
+              "castType": "Echo",
+              "dmg": 18454
+            },
+            {
               "castType": "Skill",
               "dmg": 32714
             },
@@ -681,10 +685,6 @@
             {
               "castType": "Heavy",
               "dmg": 20060
-            },
-            {
-              "castType": "Echo",
-              "dmg": 18454
             }
           ]
         },
@@ -761,6 +761,10 @@
               "dmg": 252471
             },
             {
+              "castType": "Echo",
+              "dmg": 18454
+            },
+            {
               "castType": "Skill",
               "dmg": 32714
             },
@@ -771,10 +775,6 @@
             {
               "castType": "Heavy",
               "dmg": 20060
-            },
-            {
-              "castType": "Echo",
-              "dmg": 18454
             }
           ]
         },
@@ -851,16 +851,16 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 87446
-            },
-            {
               "castType": "Skill",
               "dmg": 162670
             },
             {
               "castType": "Liberation",
               "dmg": 1124011
+            },
+            {
+              "castType": "Echo",
+              "dmg": 87446
             },
             {
               "castType": "Basic",

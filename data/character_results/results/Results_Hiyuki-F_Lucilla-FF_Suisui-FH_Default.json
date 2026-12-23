@@ -508,7 +508,7 @@
       "openerDps": 85675.74832009773,
       "firstLoopDps": 111436.53947368421,
       "avgLoopDps": 111434.07894736843,
-      "twoMinDps": 96364.94166666667
+      "twoMinDps": 95970.75
     },
     "contribution": {
       "opener": {
@@ -537,10 +537,6 @@
               "dmg": 789175
             },
             {
-              "castType": "Echo",
-              "dmg": 47303
-            },
-            {
               "castType": "Liberation",
               "dmg": 974285
             },
@@ -549,15 +545,15 @@
               "dmg": 15037
             },
             {
+              "castType": "Echo",
+              "dmg": 47303
+            },
+            {
               "castType": "Skill",
               "dmg": 101015
             }
           ],
           "Lucilla": [
-            {
-              "castType": "Echo",
-              "dmg": 20673
-            },
             {
               "castType": "Intro",
               "dmg": 5033
@@ -569,6 +565,10 @@
             {
               "castType": "Basic",
               "dmg": 228158
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20673
             }
           ],
           "Suisui": [
@@ -623,23 +623,19 @@
               "dmg": 129871
             },
             {
-              "castType": "Echo",
-              "dmg": 47303
-            },
-            {
               "castType": "Liberation",
               "dmg": 1305833
             },
             {
               "castType": "Basic",
               "dmg": 18105
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47303
             }
           ],
           "Lucilla": [
-            {
-              "castType": "Echo",
-              "dmg": 23981
-            },
             {
               "castType": "Intro",
               "dmg": 8538
@@ -651,6 +647,10 @@
             {
               "castType": "Basic",
               "dmg": 264665
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23981
             }
           ],
           "Suisui": [
@@ -663,12 +663,12 @@
               "dmg": 2560
             },
             {
-              "castType": "Echo",
-              "dmg": 3896
-            },
-            {
               "castType": "Basic",
               "dmg": 9761
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3896
             }
           ]
         },
@@ -709,23 +709,19 @@
               "dmg": 129871
             },
             {
-              "castType": "Echo",
-              "dmg": 47303
-            },
-            {
               "castType": "Liberation",
               "dmg": 1305756.6666666667
             },
             {
               "castType": "Basic",
               "dmg": 18105
+            },
+            {
+              "castType": "Echo",
+              "dmg": 47303
             }
           ],
           "Lucilla": [
-            {
-              "castType": "Echo",
-              "dmg": 23981
-            },
             {
               "castType": "Intro",
               "dmg": 8538
@@ -737,6 +733,10 @@
             {
               "castType": "Basic",
               "dmg": 264665
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23981
             }
           ],
           "Suisui": [
@@ -749,12 +749,12 @@
               "dmg": 2560
             },
             {
-              "castType": "Echo",
-              "dmg": 3896
-            },
-            {
               "castType": "Basic",
               "dmg": 9775
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3896
             }
           ]
         },
@@ -769,7 +769,7 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 9248914
+            "dmg": 9201611
           },
           {
             "label": "Lucilla",
@@ -791,10 +791,6 @@
               "dmg": 3465243
             },
             {
-              "castType": "Echo",
-              "dmg": 236515
-            },
-            {
               "castType": "Liberation",
               "dmg": 4940215
             },
@@ -803,15 +799,15 @@
               "dmg": 87457
             },
             {
+              "castType": "Echo",
+              "dmg": 189212
+            },
+            {
               "castType": "Skill",
               "dmg": 519484
             }
           ],
           "Lucilla": [
-            {
-              "castType": "Echo",
-              "dmg": 116597
-            },
             {
               "castType": "Intro",
               "dmg": 39185
@@ -823,6 +819,10 @@
             {
               "castType": "Basic",
               "dmg": 1286818
+            },
+            {
+              "castType": "Echo",
+              "dmg": 116597
             }
           ],
           "Suisui": [
@@ -857,9 +857,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.691,
+      "stars": 1.686,
       "peak": 2.179,
-      "reactionLoss": 0.009
+      "reactionLoss": 0.008
     }
   }
 }

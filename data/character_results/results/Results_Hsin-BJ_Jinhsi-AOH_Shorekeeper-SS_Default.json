@@ -577,16 +577,16 @@
               "dmg": 6339
             },
             {
-              "castType": "Echo",
-              "dmg": 3576
-            },
-            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             }
           ]
         },
@@ -663,10 +663,6 @@
               "dmg": 25338
             },
             {
-              "castType": "Echo",
-              "dmg": 4828
-            },
-            {
               "castType": "Basic",
               "dmg": 6055
             },
@@ -677,6 +673,10 @@
             {
               "castType": "Heavy",
               "dmg": 945
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4828
             }
           ]
         },
@@ -753,10 +753,6 @@
               "dmg": 25338
             },
             {
-              "castType": "Echo",
-              "dmg": 4828
-            },
-            {
               "castType": "Basic",
               "dmg": 6055
             },
@@ -767,6 +763,10 @@
             {
               "castType": "Heavy",
               "dmg": 945
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4828
             }
           ]
         },
@@ -843,16 +843,16 @@
               "dmg": 30122
             },
             {
-              "castType": "Echo",
-              "dmg": 22888
-            },
-            {
               "castType": "Heavy",
               "dmg": 5180
             },
             {
               "castType": "Skill",
               "dmg": 7395
+            },
+            {
+              "castType": "Echo",
+              "dmg": 22888
             },
             {
               "castType": "Liberation",
@@ -875,9 +875,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.756,
+      "stars": 1.757,
       "peak": 1.637,
-      "reactionLoss": 0.034
+      "reactionLoss": 0.035
     }
   }
 }

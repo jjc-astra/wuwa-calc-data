@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 75819.46308724832,
+      "openerDps": 75029.15436241611,
       "firstLoopDps": 86640.92,
       "avgLoopDps": 86640.92,
-      "twoMinDps": 79450.03333333334
+      "twoMinDps": 79379.61666666667
     },
     "contribution": {
       "opener": {
@@ -523,7 +523,7 @@
           },
           {
             "label": "Lupa",
-            "dmg": 211960
+            "dmg": 192334
           },
           {
             "label": "System",
@@ -549,12 +549,12 @@
               "dmg": 858288
             },
             {
-              "castType": "Echo",
-              "dmg": 33800
-            },
-            {
               "castType": "Fusion Burst",
               "dmg": 174914
+            },
+            {
+              "castType": "Echo",
+              "dmg": 33800
             }
           ],
           "Denia": [
@@ -581,16 +581,16 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 33470
-            },
-            {
               "castType": "Skill",
               "dmg": 34074
             },
             {
               "castType": "Liberation",
               "dmg": 115921
+            },
+            {
+              "castType": "Echo",
+              "dmg": 13844
             },
             {
               "castType": "Basic",
@@ -647,12 +647,12 @@
               "dmg": 858288
             },
             {
-              "castType": "Echo",
-              "dmg": 33800
-            },
-            {
               "castType": "Fusion Burst",
               "dmg": 189356
+            },
+            {
+              "castType": "Echo",
+              "dmg": 33800
             }
           ],
           "Denia": [
@@ -683,6 +683,10 @@
               "dmg": 215645
             },
             {
+              "castType": "Echo",
+              "dmg": 19626
+            },
+            {
               "castType": "Skill",
               "dmg": 37376
             },
@@ -693,10 +697,6 @@
             {
               "castType": "Heavy",
               "dmg": 21337
-            },
-            {
-              "castType": "Echo",
-              "dmg": 19626
             }
           ]
         },
@@ -745,12 +745,12 @@
               "dmg": 858288
             },
             {
-              "castType": "Echo",
-              "dmg": 33800
-            },
-            {
               "castType": "Fusion Burst",
               "dmg": 189356
+            },
+            {
+              "castType": "Echo",
+              "dmg": 33800
             }
           ],
           "Denia": [
@@ -781,6 +781,10 @@
               "dmg": 215645
             },
             {
+              "castType": "Echo",
+              "dmg": 19626
+            },
+            {
               "castType": "Skill",
               "dmg": 37376
             },
@@ -791,10 +795,6 @@
             {
               "castType": "Heavy",
               "dmg": 21337
-            },
-            {
-              "castType": "Echo",
-              "dmg": 19626
             }
           ]
         },
@@ -809,7 +809,7 @@
         "team": [
           {
             "label": "Aemeath",
-            "dmg": 5073544
+            "dmg": 5065094
           },
           {
             "label": "Denia",
@@ -843,12 +843,12 @@
               "dmg": 3638183
             },
             {
-              "castType": "Echo",
-              "dmg": 143650
-            },
-            {
               "castType": "Fusion Burst",
               "dmg": 742982
+            },
+            {
+              "castType": "Echo",
+              "dmg": 135200
             }
           ],
           "Denia": [
@@ -875,16 +875,16 @@
           ],
           "Lupa": [
             {
-              "castType": "Echo",
-              "dmg": 92348
-            },
-            {
               "castType": "Skill",
               "dmg": 183578
             },
             {
               "castType": "Liberation",
               "dmg": 978501
+            },
+            {
+              "castType": "Echo",
+              "dmg": 92348
             },
             {
               "castType": "Basic",
@@ -909,9 +909,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.216,
+      "stars": 1.214,
       "peak": 1.138,
-      "reactionLoss": 0.005
+      "reactionLoss": 0.004
     }
   }
 }

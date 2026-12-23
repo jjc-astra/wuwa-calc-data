@@ -537,12 +537,12 @@
         "units": {
           "Cartethyia": [
             {
-              "castType": "Echo",
-              "dmg": 20167
-            },
-            {
               "castType": "Intro",
               "dmg": 23633
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20167
             },
             {
               "castType": "Basic",
@@ -593,16 +593,16 @@
               "dmg": 6392
             },
             {
-              "castType": "Echo",
-              "dmg": 3576
-            },
-            {
               "castType": "Heavy",
               "dmg": 1400
             },
             {
               "castType": "Skill",
               "dmg": 1155
+            },
+            {
+              "castType": "Echo",
+              "dmg": 3576
             }
           ]
         },
@@ -639,12 +639,12 @@
         "units": {
           "Cartethyia": [
             {
-              "castType": "Echo",
-              "dmg": 20167
-            },
-            {
               "castType": "Intro",
               "dmg": 23633
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20167
             },
             {
               "castType": "Basic",
@@ -695,10 +695,6 @@
               "dmg": 21585
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Basic",
               "dmg": 5161
             },
@@ -709,6 +705,10 @@
             {
               "castType": "Heavy",
               "dmg": 805
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
             }
           ]
         },
@@ -745,12 +745,12 @@
         "units": {
           "Cartethyia": [
             {
-              "castType": "Echo",
-              "dmg": 20167
-            },
-            {
               "castType": "Intro",
               "dmg": 23633
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20167
             },
             {
               "castType": "Basic",
@@ -801,10 +801,6 @@
               "dmg": 21585
             },
             {
-              "castType": "Echo",
-              "dmg": 4113
-            },
-            {
               "castType": "Basic",
               "dmg": 5161
             },
@@ -815,6 +811,10 @@
             {
               "castType": "Heavy",
               "dmg": 805
+            },
+            {
+              "castType": "Echo",
+              "dmg": 4113
             }
           ]
         },
@@ -851,12 +851,12 @@
         "units": {
           "Cartethyia": [
             {
-              "castType": "Echo",
-              "dmg": 100835
-            },
-            {
               "castType": "Intro",
               "dmg": 118165
+            },
+            {
+              "castType": "Echo",
+              "dmg": 100835
             },
             {
               "castType": "Basic",
@@ -907,16 +907,16 @@
               "dmg": 27036
             },
             {
-              "castType": "Echo",
-              "dmg": 20028
-            },
-            {
               "castType": "Heavy",
               "dmg": 4620
             },
             {
               "castType": "Skill",
               "dmg": 6475
+            },
+            {
+              "castType": "Echo",
+              "dmg": 20028
             },
             {
               "castType": "Liberation",
@@ -939,9 +939,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.148,
+      "stars": 2.152,
       "peak": 1.916,
-      "reactionLoss": 0.037
+      "reactionLoss": 0.038
     }
   }
 }

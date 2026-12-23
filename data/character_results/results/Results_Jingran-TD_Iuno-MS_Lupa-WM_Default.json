@@ -505,7 +505,7 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 82004.08459214502,
+      "openerDps": 81515.74622356496,
       "firstLoopDps": 85458.5140802876,
       "avgLoopDps": 85458.5140802876,
       "twoMinDps": 81652.50833333333
@@ -523,7 +523,7 @@
           },
           {
             "label": "Lupa",
-            "dmg": 179313
+            "dmg": 165843
           },
           {
             "label": "TuneBreak",
@@ -555,10 +555,6 @@
           ],
           "Iuno": [
             {
-              "castType": "Echo",
-              "dmg": 17448
-            },
-            {
               "castType": "Intro",
               "dmg": 7601
             },
@@ -567,15 +563,15 @@
               "dmg": 354306
             },
             {
+              "castType": "Echo",
+              "dmg": 17448
+            },
+            {
               "castType": "Outro",
               "dmg": 4738
             }
           ],
           "Lupa": [
-            {
-              "castType": "Echo",
-              "dmg": 25331
-            },
             {
               "castType": "Skill",
               "dmg": 28408
@@ -583,6 +579,10 @@
             {
               "castType": "Liberation",
               "dmg": 101076
+            },
+            {
+              "castType": "Echo",
+              "dmg": 11861
             },
             {
               "castType": "Basic",
@@ -649,16 +649,16 @@
           ],
           "Iuno": [
             {
-              "castType": "Echo",
-              "dmg": 17448
-            },
-            {
               "castType": "Intro",
               "dmg": 7852
             },
             {
               "castType": "Liberation",
               "dmg": 354306
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17448
             },
             {
               "castType": "Outro",
@@ -671,6 +671,10 @@
               "dmg": 161568
             },
             {
+              "castType": "Echo",
+              "dmg": 13470
+            },
+            {
               "castType": "Skill",
               "dmg": 25653
             },
@@ -681,10 +685,6 @@
             {
               "castType": "Heavy",
               "dmg": 14644
-            },
-            {
-              "castType": "Echo",
-              "dmg": 13470
             }
           ]
         },
@@ -743,16 +743,16 @@
           ],
           "Iuno": [
             {
-              "castType": "Echo",
-              "dmg": 17448
-            },
-            {
               "castType": "Intro",
               "dmg": 7852
             },
             {
               "castType": "Liberation",
               "dmg": 354306
+            },
+            {
+              "castType": "Echo",
+              "dmg": 17448
             },
             {
               "castType": "Outro",
@@ -765,6 +765,10 @@
               "dmg": 161568
             },
             {
+              "castType": "Echo",
+              "dmg": 13470
+            },
+            {
               "castType": "Skill",
               "dmg": 25653
             },
@@ -775,10 +779,6 @@
             {
               "castType": "Heavy",
               "dmg": 14644
-            },
-            {
-              "castType": "Echo",
-              "dmg": 13470
             }
           ]
         },
@@ -837,10 +837,6 @@
           ],
           "Iuno": [
             {
-              "castType": "Echo",
-              "dmg": 87240
-            },
-            {
               "castType": "Intro",
               "dmg": 39009
             },
@@ -849,15 +845,15 @@
               "dmg": 1515949
             },
             {
+              "castType": "Echo",
+              "dmg": 87240
+            },
+            {
               "castType": "Outro",
               "dmg": 18952
             }
           ],
           "Lupa": [
-            {
-              "castType": "Echo",
-              "dmg": 65741
-            },
             {
               "castType": "Skill",
               "dmg": 131020
@@ -865,6 +861,10 @@
             {
               "castType": "Liberation",
               "dmg": 747348
+            },
+            {
+              "castType": "Echo",
+              "dmg": 65741
             },
             {
               "castType": "Basic",
@@ -889,9 +889,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.416,
+      "stars": 1.421,
       "peak": 1.393,
-      "reactionLoss": 0.015
+      "reactionLoss": 0.016
     }
   }
 }

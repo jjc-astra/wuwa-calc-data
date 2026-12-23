@@ -508,7 +508,7 @@
       "openerDps": 81014.63694267516,
       "firstLoopDps": 99979.87088444158,
       "avgLoopDps": 99255.42930923175,
-      "twoMinDps": 87169.21666666666
+      "twoMinDps": 86813.46666666666
     },
     "contribution": {
       "opener": {
@@ -533,10 +533,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 42690
-            },
-            {
               "castType": "Liberation",
               "dmg": 1043232
             },
@@ -547,6 +543,10 @@
             {
               "castType": "Basic",
               "dmg": 15938
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42690
             },
             {
               "castType": "Skill",
@@ -635,10 +635,6 @@
               "dmg": 115803
             },
             {
-              "castType": "Echo",
-              "dmg": 42690
-            },
-            {
               "castType": "Liberation",
               "dmg": 1395492
             },
@@ -649,6 +645,10 @@
             {
               "castType": "Basic",
               "dmg": 19187
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42690
             }
           ],
           "Lynae": [
@@ -737,10 +737,6 @@
               "dmg": 115803
             },
             {
-              "castType": "Echo",
-              "dmg": 42690
-            },
-            {
               "castType": "Liberation",
               "dmg": 1395492
             },
@@ -751,6 +747,10 @@
             {
               "castType": "Basic",
               "dmg": 19187
+            },
+            {
+              "castType": "Echo",
+              "dmg": 42690
             }
           ],
           "Lynae": [
@@ -817,7 +817,7 @@
         "team": [
           {
             "label": "Hiyuki",
-            "dmg": 7202623
+            "dmg": 7159933
           },
           {
             "label": "Lynae",
@@ -835,10 +835,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 213450
-            },
-            {
               "castType": "Liberation",
               "dmg": 5290075
             },
@@ -849,6 +845,10 @@
             {
               "castType": "Basic",
               "dmg": 92686
+            },
+            {
+              "castType": "Echo",
+              "dmg": 170760
             },
             {
               "castType": "Skill",
@@ -921,9 +921,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.165,
+      "stars": 2.149,
       "peak": 2.184,
-      "reactionLoss": 0.018
+      "reactionLoss": 0.015
     }
   }
 }

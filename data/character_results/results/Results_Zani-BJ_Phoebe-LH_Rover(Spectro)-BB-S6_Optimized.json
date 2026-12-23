@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 42053.433782712134,
+      "openerDps": 41779.175257731964,
       "firstLoopDps": 61046.270718232045,
-      "avgLoopDps": 70136.65333333334,
-      "twoMinDps": 63621.11666666667
+      "avgLoopDps": 70175.08,
+      "twoMinDps": 63573.083333333336
     },
     "contribution": {
       "opener": {
@@ -520,10 +520,6 @@
           {
             "label": "Phoebe",
             "dmg": 98510
-          },
-          {
-            "label": "Rover (Spectro)",
-            "dmg": 5764
           }
         ],
         "units": {
@@ -545,12 +541,12 @@
               "dmg": 8310
             },
             {
-              "castType": "Echo",
-              "dmg": 23269
-            },
-            {
               "castType": "Liberation",
               "dmg": 20800
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23269
             },
             {
               "castType": "Heavy",
@@ -583,12 +579,7 @@
               "dmg": 6085
             }
           ],
-          "Rover (Spectro)": [
-            {
-              "castType": "Echo",
-              "dmg": 5764
-            }
-          ]
+          "Rover (Spectro)": []
         },
         "fieldTime": {
           "Phoebe": 7.733333333333333,
@@ -686,12 +677,12 @@
               "dmg": 41721
             },
             {
-              "castType": "Skill",
-              "dmg": 19032
-            },
-            {
               "castType": "Echo",
               "dmg": 5764
+            },
+            {
+              "castType": "Skill",
+              "dmg": 19032
             }
           ]
         },
@@ -714,7 +705,7 @@
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 77462.83333333333
+            "dmg": 78423.5
           },
           {
             "label": "TuneBreak",
@@ -792,12 +783,12 @@
               "dmg": 44647
             },
             {
-              "castType": "Skill",
-              "dmg": 21367.5
+              "castType": "Echo",
+              "dmg": 5764
             },
             {
-              "castType": "Echo",
-              "dmg": 4803.333333333333
+              "castType": "Skill",
+              "dmg": 21367.5
             }
           ]
         },
@@ -820,7 +811,7 @@
           },
           {
             "label": "Rover (Spectro)",
-            "dmg": 315012
+            "dmg": 309248
           },
           {
             "label": "TuneBreak",
@@ -846,12 +837,12 @@
               "dmg": 49678
             },
             {
-              "castType": "Echo",
-              "dmg": 132733
-            },
-            {
               "castType": "Liberation",
               "dmg": 461720
+            },
+            {
+              "castType": "Echo",
+              "dmg": 132733
             },
             {
               "castType": "Heavy",
@@ -890,16 +881,16 @@
           ],
           "Rover (Spectro)": [
             {
-              "castType": "Echo",
-              "dmg": 28820
-            },
-            {
               "castType": "Intro",
               "dmg": 26144
             },
             {
               "castType": "Liberation",
               "dmg": 175662
+            },
+            {
+              "castType": "Echo",
+              "dmg": 23056
             },
             {
               "castType": "Skill",
@@ -923,9 +914,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.893,
+      "stars": 1.89,
       "peak": 1.781,
-      "reactionLoss": 0.027
+      "reactionLoss": 0.026
     }
   }
 }

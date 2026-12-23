@@ -533,10 +533,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 41785
-            },
-            {
               "castType": "Liberation",
               "dmg": 1091910
             },
@@ -547,6 +543,10 @@
             {
               "castType": "Basic",
               "dmg": 15507
+            },
+            {
+              "castType": "Echo",
+              "dmg": 41785
             },
             {
               "castType": "Skill",
@@ -639,10 +639,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 41785
-            },
-            {
               "castType": "Liberation",
               "dmg": 1477959
             },
@@ -653,6 +649,10 @@
             {
               "castType": "Basic",
               "dmg": 18781
+            },
+            {
+              "castType": "Echo",
+              "dmg": 41785
             },
             {
               "castType": "Skill",
@@ -749,10 +749,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 41785
-            },
-            {
               "castType": "Liberation",
               "dmg": 1477959
             },
@@ -763,6 +759,10 @@
             {
               "castType": "Basic",
               "dmg": 18781
+            },
+            {
+              "castType": "Echo",
+              "dmg": 41785
             },
             {
               "castType": "Skill",
@@ -859,10 +859,6 @@
         "units": {
           "Hiyuki": [
             {
-              "castType": "Echo",
-              "dmg": 208925
-            },
-            {
               "castType": "Liberation",
               "dmg": 5760937
             },
@@ -873,6 +869,10 @@
             {
               "castType": "Basic",
               "dmg": 90631
+            },
+            {
+              "castType": "Echo",
+              "dmg": 208925
             },
             {
               "castType": "Skill",
@@ -953,9 +953,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.976,
+      "stars": 1.982,
       "peak": 2.168,
-      "reactionLoss": 0.019
+      "reactionLoss": 0.02
     }
   }
 }
