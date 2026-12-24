@@ -1257,6 +1257,7 @@
     "castTypes": ["Liberation"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitMults": ["136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%"],
+    "hitCondition": "IF (@Hit.IsLatestCast)",
     "damageTimeframe": {
       "start": 158,
       "end": 1838
@@ -1270,6 +1271,7 @@
     "castTypes": ["Liberation"],
     "dmgTypes": ["Fusion", "Liberation"],
     "hitMults": ["136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%", "136.33%"],
+    "hitCondition": "IF (@Hit.IsLatestCast)",
     "damageTimeframe": {
       "start": 158,
       "end": 1777

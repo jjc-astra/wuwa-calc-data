@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "3f35c8c588059de1",
+  "hash": "647b58ef4d9c02cb",
   "build": "default",
   "rotationType": "default",
   "author": "ChemCalcs",
@@ -23,6 +23,10 @@
           "mainStat": "CR Rate",
           "substats": [
             {
+              "name": "ER %",
+              "value": 9.2
+            },
+            {
               "name": "CR DMG",
               "value": 15
             },
@@ -37,10 +41,6 @@
             {
               "name": "ATK %",
               "value": 8.6
-            },
-            {
-              "name": "ATK",
-              "value": 40
             }
           ]
         },
@@ -79,14 +79,14 @@
             {
               "name": "CR Rate",
               "value": 7.5
+            },
+            {
+              "name": "ATK",
+              "value": 40
             },
             {
               "name": "HP %",
               "value": 8.6
-            },
-            {
-              "name": "N/A",
-              "value": ""
             },
             {
               "name": "N/A",
@@ -154,7 +154,7 @@
         "percentDef": 0,
         "critRate": 59.5,
         "critDamage": 75,
-        "energyRegen": 0,
+        "energyRegen": 9.2,
         "healingBonus": 0,
         "skillDmgBonus": 0,
         "basicDmgBonus": 0,
@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 55723.79288833438,
-      "firstLoopDps": 96633.06370070777,
-      "avgLoopDps": 84146.54714475432,
-      "twoMinDps": 80607.925
+      "openerDps": 55485.75197889182,
+      "firstLoopDps": 77132.43027888445,
+      "avgLoopDps": 85713.08100929615,
+      "twoMinDps": 79290.48333333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Denia",
-            "dmg": 605672
+            "dmg": 581453
           },
           {
             "label": "Lynae",
-            "dmg": 632222
+            "dmg": 569627
           },
           {
             "label": "Mornye",
@@ -546,7 +546,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 534337
+              "dmg": 510118
             },
             {
               "castType": "Echo",
@@ -568,15 +568,15 @@
             },
             {
               "castType": "Basic",
-              "dmg": 465448
+              "dmg": 401900
             },
             {
               "castType": "Outro",
-              "dmg": 8076
+              "dmg": 7442
             },
             {
               "castType": "Echo",
-              "dmg": 19650
+              "dmg": 21237
             }
           ],
           "Mornye": [
@@ -604,24 +604,24 @@
         },
         "fieldTime": {
           "Mornye": 6.966666666666667,
-          "Lynae": 15.25,
+          "Lynae": 13.8,
           "Denia": 4.5
         },
-        "duration": 26.716666666666665
+        "duration": 25.266666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Denia",
-            "dmg": 889170
+            "dmg": 881030
           },
           {
             "label": "Lynae",
-            "dmg": 407942
+            "dmg": 730794
           },
           {
             "label": "Mornye",
-            "dmg": 170347
+            "dmg": 198824
           },
           {
             "label": "TuneBreak",
@@ -632,7 +632,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 793419
+              "dmg": 794564
             },
             {
               "castType": "Intro",
@@ -640,11 +640,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 20522
+              "dmg": 16174
             },
             {
               "castType": "Skill",
-              "dmg": 18142
+              "dmg": 13205
             },
             {
               "castType": "Echo",
@@ -653,12 +653,16 @@
           ],
           "Lynae": [
             {
+              "castType": "Basic",
+              "dmg": 480249
+            },
+            {
               "castType": "Outro",
-              "dmg": 20587
+              "dmg": 19943
             },
             {
               "castType": "Intro",
-              "dmg": 20250
+              "dmg": 54552
             },
             {
               "castType": "Liberation",
@@ -666,11 +670,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 25105
-            },
-            {
-              "castType": "Basic",
-              "dmg": 234230
+              "dmg": 68280
             },
             {
               "castType": "Echo",
@@ -684,19 +684,19 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 139120
+              "dmg": 165126
             },
             {
               "castType": "Basic",
-              "dmg": 7613
+              "dmg": 7992
             },
             {
               "castType": "Skill",
-              "dmg": 4048
+              "dmg": 4844
             },
             {
               "castType": "Heavy",
-              "dmg": 6579
+              "dmg": 7875
             },
             {
               "castType": "Echo",
@@ -706,159 +706,159 @@
         },
         "fieldTime": {
           "Mornye": 5.033333333333333,
-          "Lynae": 6.95,
+          "Lynae": 15.566666666666666,
           "Denia": 4.5
         },
-        "duration": 16.483333333333334
+        "duration": 25.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Denia",
-            "dmg": 486402.3333333333
+            "dmg": 927428
           },
           {
             "label": "Lynae",
-            "dmg": 414728.6666666667
+            "dmg": 826573.5
           },
           {
             "label": "Mornye",
-            "dmg": 92220.16666666667
+            "dmg": 209332.83333333334
           },
           {
             "label": "TuneBreak",
-            "dmg": 62688
+            "dmg": 188064
           }
         ],
         "units": {
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 435459.8333333333
+              "dmg": 829359.3333333334
             },
             {
               "castType": "Intro",
-              "dmg": 7249.666666666667
+              "dmg": 16590
             },
             {
               "castType": "Basic",
-              "dmg": 10864.666666666666
+              "dmg": 20297.166666666668
             },
             {
               "castType": "Skill",
-              "dmg": 9604.666666666666
+              "dmg": 17326
             },
             {
               "castType": "Echo",
-              "dmg": 23223.5
+              "dmg": 43855.5
             }
           ],
           "Lynae": [
             {
+              "castType": "Basic",
+              "dmg": 557115.5
+            },
+            {
               "castType": "Outro",
-              "dmg": 10547.666666666666
+              "dmg": 20737.5
             },
             {
               "castType": "Intro",
-              "dmg": 29264
+              "dmg": 57223.333333333336
             },
             {
               "castType": "Liberation",
-              "dmg": 43228.333333333336
+              "dmg": 90268.33333333333
             },
             {
               "castType": "Skill",
-              "dmg": 36625
-            },
-            {
-              "castType": "Basic",
-              "dmg": 279743.6666666667
+              "dmg": 71386
             },
             {
               "castType": "Echo",
-              "dmg": 15320
+              "dmg": 29842.833333333332
             }
           ],
           "Mornye": [
             {
               "castType": "Intro",
-              "dmg": 3000.1666666666665
+              "dmg": 6485.333333333333
             },
             {
               "castType": "Liberation",
-              "dmg": 75842.66666666667
+              "dmg": 173312
             },
             {
               "castType": "Basic",
-              "dmg": 3816.1666666666665
+              "dmg": 8387.666666666666
             },
             {
               "castType": "Skill",
-              "dmg": 2220
+              "dmg": 5086
             },
             {
               "castType": "Heavy",
-              "dmg": 3607.6666666666665
+              "dmg": 8265.333333333334
             },
             {
               "castType": "Echo",
-              "dmg": 3733.5
+              "dmg": 7796.5
             }
           ]
         },
         "fieldTime": {
-          "Mornye": 2.5166666666666666,
-          "Lynae": 7.783333333333334,
-          "Denia": 2.25
+          "Mornye": 5.033333333333333,
+          "Lynae": 15.566666666666668,
+          "Denia": 4.5
         },
-        "duration": 12.549999999999999
+        "duration": 25.099999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Denia",
-            "dmg": 4512846
+            "dmg": 4239181
           },
           {
             "label": "Lynae",
-            "dmg": 3654839
+            "dmg": 3578830
           },
           {
             "label": "Mornye",
-            "dmg": 809430
+            "dmg": 875635
           },
           {
             "label": "TuneBreak",
-            "dmg": 695836
+            "dmg": 821212
           }
         ],
         "units": {
           "Denia": [
             {
               "castType": "Intro",
-              "dmg": 70701
+              "dmg": 76931
             },
             {
               "castType": "Basic",
-              "dmg": 101499
+              "dmg": 94123
             },
             {
               "castType": "Skill",
-              "dmg": 92077
+              "dmg": 83158
             },
             {
               "castType": "Liberation",
-              "dmg": 4030264
+              "dmg": 3779610
             },
             {
               "castType": "Echo",
-              "dmg": 218305
+              "dmg": 205359
             }
           ],
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 266445
+              "dmg": 244047
             },
             {
               "castType": "Liberation",
@@ -866,37 +866,37 @@
             },
             {
               "castType": "Skill",
-              "dmg": 323410
+              "dmg": 292490
             },
             {
               "castType": "Basic",
-              "dmg": 2423470
+              "dmg": 2406776
             },
             {
               "castType": "Outro",
-              "dmg": 93104
+              "dmg": 89427
             },
             {
               "castType": "Echo",
-              "dmg": 143060
+              "dmg": 140740
             }
           ],
           "Mornye": [
             {
               "castType": "Basic",
-              "dmg": 34806
+              "dmg": 36761
             },
             {
               "castType": "Heavy",
-              "dmg": 32656
+              "dmg": 35499
             },
             {
               "castType": "Liberation",
-              "dmg": 662545
+              "dmg": 720990
             },
             {
               "castType": "Skill",
-              "dmg": 19424
+              "dmg": 21172
             },
             {
               "castType": "Echo",
@@ -904,7 +904,7 @@
             },
             {
               "castType": "Intro",
-              "dmg": 24162
+              "dmg": 25376
             }
           ]
         },
@@ -918,16 +918,12 @@
     },
     "issues": {
       "errors": [],
-      "warnings": [
-        "Stagecraft Form Stage 4: Combo requirement not met: needs Stagecraft Form Stage 3 or Intro: It's Been A While! first, not Tune Break.",
-        "Polychrome Leap 2: Combo requirement not met: needs Polychrome Leap 1 first, not nothing.",
-        "Polychrome Leap 3: Combo requirement not met: needs Polychrome Leap 2 first, not nothing."
-      ]
+      "warnings": []
     },
     "difficulty": {
-      "stars": 2.058,
-      "peak": 1.736,
-      "reactionLoss": 0.01
+      "stars": 2.13,
+      "peak": 1.891,
+      "reactionLoss": 0.019
     }
   }
 }

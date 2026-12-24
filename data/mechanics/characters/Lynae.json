@@ -532,7 +532,7 @@
   "Lynae_Kaleidoscopic Parade Mid-air Heavy Attack": {
     "name": "Kaleidoscopic Parade Mid-air Heavy Attack",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && !@Self.HasBuff(@Lynae(Mid-air Heavy Spent)))",
     "castTypes": ["Heavy"],
     "dmgTypes": ["Spectro", "Basic"],
     "hitResources": {
@@ -540,6 +540,15 @@
       "concerto": [1.86, 1.86, 1.86, 1.86, 1.86, 1.86, 1.86],
       "tune": [0.1646, 0.1646, 0.1646, 0.1646, 0.1646, 0.1646, 0.1646]
     },
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Lynae_Mid-air Heavy Spent",
+        "label": "Mid-air Heavy Spent",
+        "target": "@Self",
+        "duration": "@Default.PermanentDuration"
+      }
+    ],
     "hitMults": ["34.77%", "34.77%", "34.77%", "34.77%", "34.77%", "34.77%", "34.77%"],
     "input": "Basic",
     "inputType": "Hold",
@@ -574,6 +583,14 @@
         "time": 25
       }
     ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lynae_Leap Step",
+        "action": "set",
+        "value": 1
+      }
+    ],
     "hitMults": ["33.80%", "33.80%", "33.80%"],
     "input": "Jump",
     "priority": "@Default.SkillPriority + 2",
@@ -596,7 +613,7 @@
   "Lynae_Polychrome Leap 2": {
     "name": "Polychrome Leap 2",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Polychrome Leap 1)))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && ANY(@Self.Follows(@Lynae(Polychrome Leap 1)), @Self.Tracker(Lynae_Leap Step) == 1))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
@@ -608,6 +625,14 @@
       "concerto": [0.9, 0.9, 0.9, 0.9, 0.9, 0.9],
       "tune": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08]
     },
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lynae_Leap Step",
+        "action": "set",
+        "value": 2
+      }
+    ],
     "hitMults": ["16.90%", "16.90%", "16.90%", "16.90%", "16.90%", "16.90%"],
     "input": "Jump",
     "stanceReq": "Midair",
@@ -625,7 +650,7 @@
   "Lynae_Polychrome Leap 3": {
     "name": "Polychrome Leap 3",
     "category": "Forte Circuit",
-    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && @Self.Follows(@Lynae(Polychrome Leap 2)))",
+    "triggerRule": "IF (@Self.HasBuff(@Lynae(Kaleidoscopic Parade)) && ANY(@Self.Follows(@Lynae(Polychrome Leap 2)), @Self.Tracker(Lynae_Leap Step) == 2))",
     "castTypes": ["Basic"],
     "dmgTypes": ["Spectro", "Basic"],
     "castResources": {
@@ -641,6 +666,14 @@
       {
         "time": 14,
         "hits": 8
+      }
+    ],
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lynae_Leap Step",
+        "action": "set",
+        "value": 3
       }
     ],
     "hitMults": ["13.10%", "13.10%", "13.10%", "13.10%", "13.10%", "13.10%", "13.10%", "13.10%"],
@@ -761,6 +794,35 @@
       "end": 42
     },
     "stanceResult": "Grounded"
+  },
+  "Lynae_Polychrome Leap (Restart)": {
+    "name": "Polychrome Leap (Restart)",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @System(Jump)], OnSwapOut[Self])",
+    "effects": [
+      {
+        "type": "tracker",
+        "name": "Lynae_Leap Step",
+        "action": "set",
+        "value": 0
+      }
+    ]
+  },
+  "Lynae_Mid-air Heavy Charge": {
+    "name": "Mid-air Heavy Charge",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "OnCast[Self] IF (!@Self.IsMidair)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lynae_Mid-air Heavy Spent",
+        "target": "@Self",
+        "value": "ALL"
+      }
+    ]
   },
   "Lynae_Lumiflow": {
     "name": "Lumiflow",
@@ -1385,6 +1447,21 @@
         "value": "30%",
         "maxStacks": 3,
         "applyTo": ["@Lynae(Visual Impact)", "@Lynae(Iridescent Splash)"]
+      }
+    ]
+  },
+  "Lynae_Sequence 6: Painted in My True Color (Mid-air Heavy)": {
+    "name": "Sequence 6: Painted in My True Color (Mid-air Heavy)",
+    "category": "Resonance Chain",
+    "isPassive": true,
+    "triggerRule": "ANY(OnCast[Self, @Lynae(Polychrome Leap 1)], OnCast[Self, @Lynae(Polychrome Leap 2)], OnCast[Self, @Lynae(Polychrome Leap 3)]) IF (@Self.Sequence >= 6)",
+    "effects": [
+      {
+        "type": "buffAction",
+        "action": "remove",
+        "name": "Lynae_Mid-air Heavy Spent",
+        "target": "@Self",
+        "value": "ALL"
       }
     ]
   },
