@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 70799.62311557788,
-      "firstLoopDps": 97694.3007222587,
-      "avgLoopDps": 102668.05573988057,
-      "twoMinDps": 86534.975
+      "firstLoopDps": 97688.86408404465,
+      "avgLoopDps": 102664.02123424022,
+      "twoMinDps": 86531.29166666667
     },
     "contribution": {
       "opener": {
@@ -607,6 +607,7 @@
           "Lynae": 6.533333333333333,
           "Qingxiao": 12.883333333333333
         },
+        "waitTime": 0,
         "duration": 26.533333333333335
       },
       "firstLoop": {
@@ -621,7 +622,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 104437
+            "dmg": 104299
           },
           {
             "label": "TuneBreak",
@@ -692,7 +693,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 82375
+              "dmg": 82237
             },
             {
               "castType": "Basic",
@@ -713,10 +714,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 6.016666666666667,
+          "Mornye": 5.616666666666666,
           "Lynae": 6.533333333333333,
           "Qingxiao": 12.833333333333334
         },
+        "waitTime": 0.4,
         "duration": 25.383333333333333
       },
       "avgLoop": {
@@ -731,7 +733,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 121034
+            "dmg": 120932.66666666667
           },
           {
             "label": "TuneBreak",
@@ -802,7 +804,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 97972.66666666667
+              "dmg": 97871.33333333333
             },
             {
               "castType": "Basic",
@@ -824,9 +826,10 @@
         },
         "fieldTime": {
           "Mornye": 5.333333333333333,
-          "Lynae": 6.8999999999999995,
+          "Lynae": 6.533333333333334,
           "Qingxiao": 12.883333333333333
         },
+        "waitTime": 0.3666666666666667,
         "duration": 25.116666666666664
       },
       "twoMin": {
@@ -841,7 +844,7 @@
           },
           {
             "label": "Mornye",
-            "dmg": 522273
+            "dmg": 521831
           },
           {
             "label": "TuneBreak",
@@ -916,7 +919,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 419138
+              "dmg": 418696
             },
             {
               "castType": "Skill",
@@ -933,10 +936,11 @@
           ]
         },
         "fieldTime": {
-          "Mornye": 29.133333333333333,
-          "Lynae": 33.766666666666666,
+          "Mornye": 28.733333333333334,
+          "Lynae": 32.666666666666664,
           "Qingxiao": 57.1
         },
+        "waitTime": 1.5,
         "duration": 120
       }
     },

@@ -583,6 +583,7 @@
           "Shorekeeper": 5.2,
           "Qiuyuan": 5.883333333333334
         },
+        "waitTime": 0,
         "duration": 25.65
       },
       "firstLoop": {
@@ -661,10 +662,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.75,
-          "Qiuyuan": 5.883333333333334,
+          "Shorekeeper": 4,
+          "Qiuyuan": 5.833333333333333,
           "Galbrena": 14.05
         },
+        "waitTime": 0.8,
         "duration": 24.683333333333334
       },
       "avgLoop": {
@@ -743,10 +745,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.961111111111111,
-          "Qiuyuan": 5.883333333333333,
+          "Shorekeeper": 4,
+          "Qiuyuan": 5.833333333333333,
           "Galbrena": 14.049999999999999
         },
+        "waitTime": 1.011111111111111,
         "duration": 24.894444444444446
       },
       "twoMin": {
@@ -826,9 +829,10 @@
         },
         "fieldTime": {
           "Galbrena": 65.43333333333334,
-          "Shorekeeper": 25.15,
-          "Qiuyuan": 29.416666666666668
+          "Shorekeeper": 21.2,
+          "Qiuyuan": 29.216666666666665
         },
+        "waitTime": 4.15,
         "duration": 120
       }
     },

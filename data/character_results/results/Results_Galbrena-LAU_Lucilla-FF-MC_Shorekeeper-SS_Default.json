@@ -591,6 +591,7 @@
           "Shorekeeper": 5.2,
           "Lucilla": 7.783333333333333
         },
+        "waitTime": 0,
         "duration": 25.733333333333334
       },
       "firstLoop": {
@@ -681,10 +682,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.666666666666667,
+          "Shorekeeper": 4,
           "Lucilla": 7.783333333333333,
           "Galbrena": 13.166666666666666
         },
+        "waitTime": 0.6666666666666666,
         "duration": 25.616666666666667
       },
       "avgLoop": {
@@ -775,10 +777,11 @@
           ]
         },
         "fieldTime": {
-          "Shorekeeper": 4.2555555555555555,
+          "Shorekeeper": 4,
           "Lucilla": 7.783333333333334,
           "Galbrena": 13.166666666666666
         },
+        "waitTime": 0.2555555555555556,
         "duration": 25.205555555555552
       },
       "twoMin": {
@@ -870,9 +873,10 @@
         },
         "fieldTime": {
           "Galbrena": 59.06666666666667,
-          "Shorekeeper": 22.016666666666666,
+          "Shorekeeper": 21.2,
           "Lucilla": 38.916666666666664
         },
+        "waitTime": 0.8166666666666667,
         "duration": 120
       }
     },

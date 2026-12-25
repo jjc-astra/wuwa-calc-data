@@ -596,9 +596,10 @@
         },
         "fieldTime": {
           "Yangyang Xuanling": 11.55,
-          "Shorekeeper": 4.6,
+          "Shorekeeper": 4.35,
           "Rebecca": 10.75
         },
+        "waitTime": 0.25,
         "duration": 26.9
       },
       "firstLoop": {
@@ -694,9 +695,10 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.3,
-          "Rebecca": 10.266666666666667,
+          "Rebecca": 10.216666666666667,
           "Yangyang Xuanling": 11.4
         },
+        "waitTime": 0.05,
         "duration": 25.966666666666665
       },
       "avgLoop": {
@@ -792,9 +794,10 @@
         },
         "fieldTime": {
           "Shorekeeper": 4.3,
-          "Rebecca": 10.266666666666667,
+          "Rebecca": 10.216666666666667,
           "Yangyang Xuanling": 11.4
         },
+        "waitTime": 0.049999999999999996,
         "duration": 25.96666666666667
       },
       "twoMin": {
@@ -890,9 +893,10 @@
         },
         "fieldTime": {
           "Yangyang Xuanling": 46.38333333333333,
-          "Shorekeeper": 21.8,
-          "Rebecca": 51.81666666666667
+          "Shorekeeper": 21.55,
+          "Rebecca": 51.61666666666667
         },
+        "waitTime": 0.45,
         "duration": 120
       }
     },
@@ -900,7 +904,7 @@
       "errors": [],
       "warnings": [
         "Basic Attack 1: Combo requirement not met: not next in combo.",
-        "Huntress 2: Combo requirement not met: needs Huntress 1 before it or Tactical Dodge: Huntress before it and Tracker(Interrupted Combo Step) == 1.",
+        "Huntress 2: Combo requirement not met: needs Huntress 1 first, not Tactical Dodge: Huntress.",
         "Tune Break: Tune Break prompt not available.",
         "Guts: Mid-air Attack: Stance mismatch: Requires Midair, but character is Grounded."
       ]

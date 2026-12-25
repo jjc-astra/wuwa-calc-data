@@ -591,6 +591,7 @@
           "Rebecca": 8.466666666666667,
           "Suoming": 13.433333333333334
         },
+        "waitTime": 0,
         "duration": 27.15
       },
       "firstLoop": {
@@ -678,9 +679,10 @@
         },
         "fieldTime": {
           "Shorekeeper": 3.8833333333333333,
-          "Rebecca": 7.683333333333334,
+          "Rebecca": 6.983333333333333,
           "Suoming": 13.433333333333334
         },
+        "waitTime": 0.7,
         "duration": 25
       },
       "avgLoop": {
@@ -768,9 +770,10 @@
         },
         "fieldTime": {
           "Shorekeeper": 3.8833333333333333,
-          "Rebecca": 7.683333333333334,
+          "Rebecca": 6.983333333333333,
           "Suoming": 13.433333333333332
         },
+        "waitTime": 0.7000000000000001,
         "duration": 25
       },
       "twoMin": {
@@ -858,16 +861,17 @@
         },
         "fieldTime": {
           "Shorekeeper": 20.783333333333335,
-          "Rebecca": 39.2,
+          "Rebecca": 36.4,
           "Suoming": 60.016666666666666
         },
+        "waitTime": 2.8,
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
       "warnings": [
-        "Guts 2: Combo requirement not met: needs Guts 1 before it or Tactical Dodge: Guts before it and Tracker(Interrupted Combo Step) == 1."
+        "Guts 2: Combo requirement not met: needs Guts 1 first, not Tactical Dodge: Guts."
       ]
     },
     "difficulty": {

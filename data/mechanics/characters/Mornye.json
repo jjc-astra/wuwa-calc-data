@@ -401,16 +401,6 @@
         "time": 80
       }
     ],
-    "effects": [
-      {
-        "type": "buff",
-        "name": "Mornye_Wide Field Observation Mode",
-        "label": "Wide Field Observation Mode",
-        "target": "@Self",
-        "duration": 30,
-        "removeOnSwap": true
-      }
-    ],
     "hitMults": ["44.14%", "99.02%"],
     "input": "Basic",
     "inputType": "Hold",
@@ -509,14 +499,6 @@
         "type": "resource",
         "name": "forte1",
         "value": -100
-      },
-      {
-        "type": "buff",
-        "name": "Mornye_Wide Field Observation Mode",
-        "label": "Wide Field Observation Mode",
-        "target": "@Self",
-        "duration": 30,
-        "removeOnSwap": true
       }
     ],
     "hitMults": ["202.79%"],
@@ -559,6 +541,22 @@
     ],
     "priority": "@Default.OutroPriority",
     "actionDuration": 0
+  },
+  "Mornye_Wide Field Observation Mode": {
+    "name": "Wide Field Observation Mode",
+    "category": "Forte Circuit",
+    "isPassive": true,
+    "triggerRule": "ANY(AfterHit(1)[@Mornye(Intro: Convergence)], AfterHit(2)[@Mornye(Geopotential Shift)]) IF (@Active.Name == @Self.Name)",
+    "effects": [
+      {
+        "type": "buff",
+        "name": "Mornye_Wide Field Observation Mode",
+        "label": "Wide Field Observation Mode",
+        "target": "@Self",
+        "duration": 30,
+        "removeOnSwap": true
+      }
+    ]
   },
   "Mornye_Syntony Field: Formation": {
     "name": "Syntony Field: Formation",
