@@ -193,7 +193,12 @@
     "scalar": "ATK",
     "input": "Basic",
     "stanceReq": "Midair",
-    "stanceResult": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 30
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 0,
     "actionDuration": 60,
@@ -427,7 +432,7 @@
     "hitMults": ["809.48%"],
     "scalar": "ATK",
     "input": "Liberation",
-    "stanceResult": "Grounded",
+    "stanceReq": "Grounded",
     "priority": 1000,
     "comboWindow": 22,
     "actionDuration": 97,

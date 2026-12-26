@@ -390,6 +390,12 @@
     "hitMults": ["101.53%", "25.39%", "25.39%", "25.39%", "76.15%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 61
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboOrder": 3,
     "comboWindow": 125,
@@ -399,8 +405,7 @@
       "start": 42,
       "end": 91
     },
-    "hitFrames": [66, 71, 76],
-    "stanceResult": "Grounded"
+    "hitFrames": [66, 71, 76]
   },
   "Brant_Mid-air Attack 1 (Flip)": {
     "name": "Mid-air Attack 1 (Flip)",
@@ -515,6 +520,12 @@
     "hitMults": ["200.35%", "133.57%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 9
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 28,
     "actionDuration": 40,
@@ -523,8 +534,7 @@
     "damageTimeframe": {
       "start": 9,
       "end": 23
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Brant_Plunging Attack": {
     "name": "Plunging Attack",
@@ -546,6 +556,12 @@
     "hitMults": ["104.78%"],
     "input": "Skill",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 29
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 25,
     "actionDuration": 45,
@@ -553,8 +569,7 @@
     "damageTimeframe": {
       "start": 32,
       "end": 32
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Brant_Returned from Ashes": {
     "name": "Returned from Ashes",
@@ -586,6 +601,16 @@
     ],
     "hitMults": ["47.22%", "47.22%", "94.44%", "188.87%", "188.87%", "1322.09%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 3
+      },
+      {
+        "stance": "Grounded",
+        "time": 106
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 72,
     "actionDuration": 138,
@@ -594,8 +619,7 @@
       "start": 15,
       "end": 115
     },
-    "hitFrames": [29, 49, 107, 110],
-    "stanceResult": "Grounded"
+    "hitFrames": [29, 49, 107, 110]
   },
   "Brant_Waves of Acclaims": {
     "name": "Waves of Acclaims",
@@ -710,6 +734,12 @@
     ],
     "hitMults": ["85.06%", "85.06%", "85.06%", "85.06%", "340.21%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 222
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 304,
     "actionDuration": 236,

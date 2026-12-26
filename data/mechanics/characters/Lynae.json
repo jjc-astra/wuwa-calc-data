@@ -150,6 +150,12 @@
     "hitMults": ["14.37%", "129.28%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 39
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -163,8 +169,7 @@
     "damageTimeframe": {
       "start": 26,
       "end": 41
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lynae_Spark Collision Lv. 1": {
     "name": "Spark Collision Lv. 1",
@@ -477,6 +482,12 @@
     "hitMults": ["14.37%", "129.28%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 38
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -490,8 +501,7 @@
     "damageTimeframe": {
       "start": 26,
       "end": 41
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lynae_Kaleidoscopic Parade Ground Heavy Attack": {
     "name": "Kaleidoscopic Parade Ground Heavy Attack",
@@ -720,6 +730,12 @@
     "input": "Basic",
     "altInputs": ["Skill"],
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 40
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "priorityTimeline": [
       {
@@ -733,8 +749,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 38
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lynae_Visual Impact": {
     "name": "Visual Impact",
@@ -778,6 +793,12 @@
     "input": "Basic",
     "altInputs": ["Skill"],
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 41
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -792,8 +813,7 @@
     "damageTimeframe": {
       "start": 42,
       "end": 42
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lynae_Polychrome Leap (Restart)": {
     "name": "Polychrome Leap (Restart)",
@@ -1054,6 +1074,7 @@
     ],
     "hitMults": ["87.48%", "87.48%", "87.48%", "87.48%", "87.48%", "87.48%", "87.48%", "87.48%", "87.48%", "87.48%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
       {

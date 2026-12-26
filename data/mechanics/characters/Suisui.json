@@ -169,6 +169,12 @@
     "hitMults": ["70.72%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 46,
     "actionDuration": 45,
@@ -176,8 +182,7 @@
     "damageTimeframe": {
       "start": 37,
       "end": 37
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Suisui_Skill - Zephyr Stance": {
     "name": "Skill - Zephyr Stance",
@@ -351,6 +356,12 @@
     "hitMults": ["107.65%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 31
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -364,8 +375,7 @@
     "damageTimeframe": {
       "start": 33,
       "end": 33
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Suisui_Swallow's Cut (Release)": {
     "name": "Swallow's Cut (Release)",
@@ -386,7 +396,13 @@
     "hitMults": ["107.65%"],
     "input": "Basic",
     "inputType": "Release",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 31
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -426,6 +442,12 @@
     "hitMults": ["11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "119.29%"],
     "input": "Basic",
     "inputType": "Hold",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 32,
     "actionDuration": 97,
@@ -455,7 +477,13 @@
     "hitMults": ["104.98%"],
     "input": "Basic",
     "inputType": "Hold",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 28
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 27,
     "actionDuration": 64,
@@ -485,6 +513,12 @@
     ],
     "hitMults": ["11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "11.93%", "71.58%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 18
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 91,
     "actionDuration": 54,
@@ -495,8 +529,7 @@
       "end": 57
     },
     "hitFrames": [30, 35, 40, 45, 50],
-    "shareCooldownWith": "Skill - Zephyr Stance",
-    "stanceResult": "Grounded"
+    "shareCooldownWith": "Skill - Zephyr Stance"
   },
   "Suisui_Drizzle 4 (Glacio Chafe)": {
     "name": "Drizzle 4 (Glacio Chafe)",
@@ -561,6 +594,12 @@
     "scalar": "HP",
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 10
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboWindow": 42,
     "actionDuration": 78,
@@ -613,6 +652,12 @@
     ],
     "hitMults": ["28.63%"],
     "scalar": "HP",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 10
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 33,
     "actionDuration": 78,
@@ -672,6 +717,12 @@
     "scalar": "HP",
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 10
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboWindow": 42,
     "actionDuration": 78,
@@ -737,6 +788,12 @@
     ],
     "hitMults": ["28.63%"],
     "scalar": "HP",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 10
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 33,
     "actionDuration": 78,
@@ -818,6 +875,12 @@
       }
     ],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 247
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 148,
     "actionDuration": 264,

@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 34161.346998535875,
-      "firstLoopDps": 40384.39127375088,
-      "avgLoopDps": 38977.32187287944,
-      "twoMinDps": 36365.675
+      "firstLoopDps": 40746.79802955665,
+      "avgLoopDps": 39070.97941642162,
+      "twoMinDps": 36483.541666666664
     },
     "contribution": {
       "opener": {
@@ -598,7 +598,7 @@
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 685099
+            "dmg": 693682
           },
           {
             "label": "Zhezhi",
@@ -621,7 +621,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 559349
+              "dmg": 567932
             },
             {
               "castType": "Liberation",
@@ -674,22 +674,22 @@
           ]
         },
         "fieldTime": {
-          "Verina": 2.7,
+          "Verina": 3.1166666666666667,
           "Jinhsi": 11.383333333333333,
           "Zhezhi": 6.933333333333334
         },
-        "waitTime": 2.6666666666666665,
+        "waitTime": 2.25,
         "duration": 23.683333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 680268.3333333334
+            "dmg": 682698.6666666666
           },
           {
             "label": "Zhezhi",
-            "dmg": 204617.66666666666
+            "dmg": 204487.66666666666
           },
           {
             "label": "Verina",
@@ -708,7 +708,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 554518.3333333334
+              "dmg": 556948.6666666666
             },
             {
               "castType": "Liberation",
@@ -722,7 +722,7 @@
           "Zhezhi": [
             {
               "castType": "Basic",
-              "dmg": 162412.66666666666
+              "dmg": 162282.66666666666
             },
             {
               "castType": "Intro",
@@ -761,22 +761,22 @@
           ]
         },
         "fieldTime": {
-          "Verina": 2.6999999999999997,
+          "Verina": 3.1166666666666667,
           "Jinhsi": 11.383333333333333,
           "Zhezhi": 6.933333333333334
         },
-        "waitTime": 3.5444444444444443,
+        "waitTime": 3.1277777777777778,
         "duration": 24.561111111111114
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3039450
+            "dmg": 3054179
           },
           {
             "label": "Zhezhi",
-            "dmg": 962364
+            "dmg": 961779
           },
           {
             "label": "Verina",
@@ -795,7 +795,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2419468
+              "dmg": 2434197
             },
             {
               "castType": "Liberation",
@@ -813,7 +813,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 753155
+              "dmg": 752570
             },
             {
               "castType": "Skill",
@@ -848,11 +848,11 @@
           ]
         },
         "fieldTime": {
-          "Verina": 13.883333333333333,
+          "Verina": 15.55,
           "Jinhsi": 56.166666666666664,
           "Zhezhi": 34.71666666666667
         },
-        "waitTime": 15.233333333333333,
+        "waitTime": 13.566666666666666,
         "duration": 120
       }
     },
@@ -866,9 +866,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.725,
+      "stars": 1.766,
       "peak": 1.482,
-      "reactionLoss": 0.011
+      "reactionLoss": 0.009
     }
   }
 }

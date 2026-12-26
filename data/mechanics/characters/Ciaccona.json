@@ -111,7 +111,7 @@
     ],
     "hitMults": ["61.14%", "61.14%", "61.14%", "61.14%"],
     "input": "Basic",
-    "stanceReq": "Any",
+    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
@@ -127,8 +127,7 @@
       "start": 18,
       "end": 67
     },
-    "hitFrames": [26, 34],
-    "stanceResult": "Grounded"
+    "hitFrames": [26, 34]
   },
   "Ciaccona_Quadruple Time Steps Mid-air Attack 1": {
     "name": "Quadruple Time Steps Mid-air Attack 1",
@@ -177,6 +176,12 @@
     "hitMults": ["24.46%", "24.46%", "24.46%", "24.46%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -214,6 +219,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 80,
     "actionDuration": 42,
@@ -221,8 +232,7 @@
     "damageTimeframe": {
       "start": 24,
       "end": 24
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Ciaccona_Quadruple Downbeat": {
     "name": "Quadruple Downbeat",
@@ -247,6 +257,12 @@
     "hitMults": ["31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "31.41%", "314.03%"],
     "input": "Basic",
     "inputType": "Hold",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 51
+      }
+    ],
     "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {
@@ -264,8 +280,7 @@
     "damageTimeframe": {
       "start": 45,
       "end": 165
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Ciaccona_Harmonic Allegro": {
     "name": "Harmonic Allegro",
@@ -295,8 +310,7 @@
       "start": 12,
       "end": 36
     },
-    "hitFrames": [12, 24],
-    "stanceResult": "Grounded"
+    "hitFrames": [12, 24]
   },
   "Ciaccona_Solo Concert": {
     "name": "Solo Concert",
@@ -350,6 +364,7 @@
     ],
     "hitMults": ["1100.42%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 2020,
     "actionDuration": 220,
@@ -361,7 +376,6 @@
       "start": 200,
       "end": 200
     },
-    "stanceResult": "Grounded",
     "shareCooldownWith": "Singer's Triple Cadenza (Yellow Tonic)"
   },
   "Ciaccona_Symphonic Poem: Green Tonic": {
@@ -433,6 +447,7 @@
     ],
     "hitMults": ["1100.42%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority - 1",
     "comboWindow": 2020,
     "actionDuration": 220,
@@ -444,7 +459,6 @@
       "start": 200,
       "end": 200
     },
-    "stanceResult": "Grounded",
     "shareCooldownWith": "Singer's Triple Cadenza (Green Tonic)"
   },
   "Ciaccona_Symphonic Poem: Yellow Tonic": {

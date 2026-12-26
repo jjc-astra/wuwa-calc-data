@@ -240,6 +240,12 @@
     "hitMults": ["116.91%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 32,
     "actionDuration": 42,
@@ -247,8 +253,7 @@
     "damageTimeframe": {
       "start": 36,
       "end": 36
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Qiuyuan_Heavy Attack": {
     "name": "Heavy Attack",
@@ -311,6 +316,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 3
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -359,7 +370,12 @@
     "hitMults": ["38.44%", "38.44%", "31.45%", "31.45%", "38.44%", "31.45%"],
     "input": "Basic",
     "inputType": "Hold",
-    "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 28
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 40,
     "actionDuration": 37,

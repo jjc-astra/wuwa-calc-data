@@ -110,6 +110,16 @@
     "hitMults": ["72.82%", "109.22%"],
     "input": "Basic",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 14
+      },
+      {
+        "stance": "Grounded",
+        "time": 43
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
     "comboWindow": 12,
@@ -139,7 +149,13 @@
     ],
     "hitMults": ["56.12%", "84.17%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 29
+      }
+    ],
     "priority": "@Default.BasicPriority + 1",
     "comboOrder": 1,
     "comboWindow": 31,
@@ -169,6 +185,12 @@
     "hitMults": ["104.94%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 2,
     "actionDuration": 45,
@@ -176,8 +198,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 38
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Rover (Electro)_Parry Stance": {
     "name": "Parry Stance",
@@ -237,6 +258,12 @@
     "hitMults": ["100.20%", "100.20%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 26
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 86,
     "actionDuration": 30,
@@ -919,6 +946,12 @@
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.BasicPriority + 2",
     "comboWindow": 51,
     "actionDuration": 28,
@@ -926,8 +959,7 @@
     "damageTimeframe": {
       "start": 20,
       "end": 20
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Rover (Electro)_Thrum of All Sounds: Aero Plunging Attack": {
     "name": "Thrum of All Sounds: Aero Plunging Attack",
@@ -950,6 +982,12 @@
     "input": "Skill",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 35
+      }
+    ],
     "priority": "@Default.BasicPriority + 2",
     "comboWindow": 12,
     "actionDuration": 50,
@@ -957,8 +995,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 38
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Rover (Electro)_Thrum of All Sounds (Healing)": {
     "name": "Thrum of All Sounds (Healing)",
@@ -1021,6 +1058,7 @@
     ],
     "hitMults": ["1192.86%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 224,
@@ -1031,8 +1069,7 @@
     "damageTimeframe": {
       "start": 190,
       "end": 190
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Rover (Electro)_Intro: Thunderous Fury": {
     "name": "Intro: Thunderous Fury",

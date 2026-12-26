@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 51243.90918065153,
-      "firstLoopDps": 66034.98007968128,
-      "avgLoopDps": 67298.52589641434,
-      "twoMinDps": 61490.958333333336
+      "openerDps": 51505.35044422508,
+      "firstLoopDps": 66523.34661354581,
+      "avgLoopDps": 67784.4754316069,
+      "twoMinDps": 61869.458333333336
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1435190
+            "dmg": 1444018
           },
           {
             "label": "Cantarella",
@@ -542,11 +542,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 868206
+              "dmg": 877359
             },
             {
               "castType": "Echo",
-              "dmg": 474579
+              "dmg": 474254
             }
           ],
           "Cantarella": [
@@ -592,17 +592,17 @@
         },
         "fieldTime": {
           "Phrolova": 18.783333333333335,
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Cantarella": 7.483333333333333
         },
-        "waitTime": 2.5166666666666666,
+        "waitTime": 2.3833333333333333,
         "duration": 33.766666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1349964
+            "dmg": 1362222
           },
           {
             "label": "Cantarella",
@@ -625,11 +625,11 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 486108
+              "dmg": 486003
             },
             {
               "castType": "Skill",
-              "dmg": 808940
+              "dmg": 821303
             },
             {
               "castType": "Basic",
@@ -678,18 +678,18 @@
           ]
         },
         "fieldTime": {
-          "Buling": 5.033333333333333,
+          "Buling": 5.166666666666667,
           "Cantarella": 7.433333333333334,
           "Phrolova": 9.566666666666666
         },
-        "waitTime": 3.066666666666667,
+        "waitTime": 2.933333333333333,
         "duration": 25.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1381991.6666666667
+            "dmg": 1394578
           },
           {
             "label": "Cantarella",
@@ -701,7 +701,7 @@
           },
           {
             "label": "System",
-            "dmg": 29262
+            "dmg": 28873
           },
           {
             "label": "TuneBreak",
@@ -712,11 +712,11 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 500063.3333333333
+              "dmg": 500028.3333333333
             },
             {
               "castType": "Skill",
-              "dmg": 825865.6666666666
+              "dmg": 838487
             },
             {
               "castType": "Basic",
@@ -765,18 +765,18 @@
           ]
         },
         "fieldTime": {
-          "Buling": 5.033333333333333,
+          "Buling": 5.166666666666667,
           "Cantarella": 7.433333333333334,
           "Phrolova": 9.566666666666666
         },
-        "waitTime": 3.0666666666666664,
+        "waitTime": 2.9333333333333336,
         "duration": 25.099999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 5968606
+            "dmg": 6015193
           },
           {
             "label": "Cantarella",
@@ -788,7 +788,7 @@
           },
           {
             "label": "System",
-            "dmg": 128986
+            "dmg": 127819
           },
           {
             "label": "TuneBreak",
@@ -803,11 +803,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 3345803
+              "dmg": 3392820
             },
             {
               "castType": "Echo",
-              "dmg": 2362210
+              "dmg": 2361780
             }
           ],
           "Cantarella": [
@@ -853,10 +853,10 @@
         },
         "fieldTime": {
           "Phrolova": 47.483333333333334,
-          "Buling": 25.116666666666667,
-          "Cantarella": 35.68333333333333
+          "Buling": 25.783333333333335,
+          "Cantarella": 35.55
         },
-        "waitTime": 11.716666666666667,
+        "waitTime": 11.183333333333334,
         "duration": 120
       }
     },
@@ -867,9 +867,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.801,
-      "peak": 1.787,
-      "reactionLoss": 0
+      "stars": 1.924,
+      "peak": 2.012,
+      "reactionLoss": 0.002
     }
   }
 }

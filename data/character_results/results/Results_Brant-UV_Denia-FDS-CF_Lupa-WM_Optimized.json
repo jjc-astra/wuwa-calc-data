@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 64898.08383233533,
-      "firstLoopDps": 68618.83561643836,
-      "avgLoopDps": 68942.59132420091,
-      "twoMinDps": 67432.25833333333
+      "openerDps": 63624.620811287474,
+      "firstLoopDps": 67746.69657879978,
+      "avgLoopDps": 67787.066741447,
+      "twoMinDps": 66921.625
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1208096
+            "dmg": 1205524
           },
           {
             "label": "Denia",
@@ -538,7 +538,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 1043391
+              "dmg": 1040819
             },
             {
               "castType": "Intro",
@@ -596,25 +596,25 @@
         },
         "fieldTime": {
           "Lupa": 4.466666666666667,
-          "Brant": 18.083333333333332,
+          "Brant": 18.6,
           "Denia": 5.233333333333333
         },
         "waitTime": 0.05,
-        "duration": 27.833333333333332
+        "duration": 28.35
       },
       "firstLoop": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1239976
+            "dmg": 1236912
           },
           {
             "label": "Denia",
-            "dmg": 346364
+            "dmg": 359152
           },
           {
             "label": "Lupa",
-            "dmg": 322548
+            "dmg": 322360
           },
           {
             "label": "System",
@@ -633,7 +633,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1044141
+              "dmg": 1041077
             },
             {
               "castType": "Intro",
@@ -651,7 +651,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 291397
+              "dmg": 304185
             },
             {
               "castType": "Basic",
@@ -681,7 +681,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 19696
+              "dmg": 19508
             },
             {
               "castType": "Echo",
@@ -691,25 +691,25 @@
         },
         "fieldTime": {
           "Lupa": 4.366666666666666,
-          "Brant": 17.55,
+          "Brant": 18.066666666666666,
           "Denia": 5.233333333333333
         },
         "waitTime": 2.05,
-        "duration": 29.2
+        "duration": 29.716666666666665
       },
       "avgLoop": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 1239976
+            "dmg": 1237526.6666666667
           },
           {
             "label": "Denia",
-            "dmg": 361166.6666666667
+            "dmg": 364960.6666666667
           },
           {
             "label": "Lupa",
-            "dmg": 322548
+            "dmg": 322485.3333333333
           },
           {
             "label": "System",
@@ -728,7 +728,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1044141
+              "dmg": 1041691.6666666666
             },
             {
               "castType": "Intro",
@@ -746,7 +746,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 306199.6666666667
+              "dmg": 309993.6666666667
             },
             {
               "castType": "Basic",
@@ -776,7 +776,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 19696
+              "dmg": 19633.333333333332
             },
             {
               "castType": "Echo",
@@ -786,25 +786,25 @@
         },
         "fieldTime": {
           "Lupa": 4.366666666666666,
-          "Brant": 17.55,
+          "Brant": 18.066666666666666,
           "Denia": 5.233333333333333
         },
         "waitTime": 2.0500000000000003,
-        "duration": 29.2
+        "duration": 29.71666666666667
       },
       "twoMin": {
         "team": [
           {
             "label": "Brant",
-            "dmg": 4969549
+            "dmg": 4920934
           },
           {
             "label": "Denia",
-            "dmg": 1402654
+            "dmg": 1401654
           },
           {
             "label": "Lupa",
-            "dmg": 1372634
+            "dmg": 1360973
           },
           {
             "label": "System",
@@ -819,7 +819,7 @@
           "Brant": [
             {
               "castType": "Basic",
-              "dmg": 4203189
+              "dmg": 4165894
             },
             {
               "castType": "Intro",
@@ -835,7 +835,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 107540
+              "dmg": 96220
             }
           ],
           "Denia": [
@@ -849,7 +849,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 1182661
+              "dmg": 1181661
             },
             {
               "castType": "Echo",
@@ -867,11 +867,11 @@
             },
             {
               "castType": "Basic",
-              "dmg": 69272
+              "dmg": 57799
             },
             {
               "castType": "Heavy",
-              "dmg": 76142
+              "dmg": 75954
             },
             {
               "castType": "Echo",
@@ -880,11 +880,11 @@
           ]
         },
         "fieldTime": {
-          "Lupa": 19.616666666666667,
-          "Brant": 71.2,
+          "Lupa": 18.7,
+          "Brant": 72.8,
           "Denia": 20.933333333333334
         },
-        "waitTime": 8.25,
+        "waitTime": 7.566666666666666,
         "duration": 120
       }
     },
@@ -893,13 +893,13 @@
       "warnings": [
         "Mid-air Attack 4: Combo requirement not met: needs Mid-air Attack 3 (Flip) first, not Mid-air Attack 3.",
         "Stagecraft Form Mid-air Attack: Stance mismatch: Requires Midair, but character is Grounded.",
-        "Mid-air Attack 1: Stance mismatch: Requires Midair, but character is Grounded."
+        "Flaming Star 1: Stance mismatch: Requires Grounded, but character is Midair."
       ]
     },
     "difficulty": {
-      "stars": 2.652,
-      "peak": 2.548,
-      "reactionLoss": 0.015
+      "stars": 2.878,
+      "peak": 2.55,
+      "reactionLoss": 0.066
     }
   }
 }

@@ -59,7 +59,7 @@
     "stanceChanges": [
       {
         "stance": "Grounded",
-        "time": 40
+        "time": 28
       }
     ],
     "priority": "@Default.HeavyPriority + 1",
@@ -184,16 +184,16 @@
     },
     "hitMults": ["113.33%"],
     "input": "Basic",
+    "comboWindow": "@Default.ComboWindow",
+    "actionDuration": 46,
+    "swapTiming": "@Default.SwapTime",
     "stanceReq": "Midair",
     "stanceChanges": [
       {
         "stance": "Grounded",
-        "time": 40
+        "time": 28
       }
-    ],
-    "comboWindow": "@Default.ComboWindow",
-    "actionDuration": 46,
-    "swapTiming": "@Default.SwapTime"
+    ]
   },
   "Lumi_Pounce": {
     "name": "Pounce",

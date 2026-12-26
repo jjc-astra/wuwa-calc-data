@@ -141,6 +141,12 @@
     "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 34
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 23,
     "actionDuration": 66,
@@ -148,8 +154,7 @@
     "damageTimeframe": {
       "start": 36,
       "end": 36
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Roccia_Heavy Attack (Charge)": {
     "name": "Heavy Attack (Charge)",
@@ -205,6 +210,12 @@
     "input": "Basic",
     "inputType": "Release",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 14
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 105,
     "actionDuration": 46,
@@ -212,13 +223,7 @@
     "damageTimeframe": {
       "start": 18,
       "end": 18
-    },
-    "stanceChanges": [
-      {
-        "stance": "Midair",
-        "time": 30
-      }
-    ]
+    }
   },
   "Roccia_Heavy Attack": {
     "name": "Heavy Attack",
@@ -270,6 +275,12 @@
     ],
     "hitMults": ["61.47%", "61.47%", "61.47%", "61.47%", "61.47%", "61.47%", "61.47%", "61.47%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 26
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 101,
     "actionDuration": 95,
@@ -279,13 +290,7 @@
       "start": 23,
       "end": 77
     },
-    "hitFrames": [31, 38, 46, 54, 62, 70],
-    "stanceChanges": [
-      {
-        "stance": "Midair",
-        "time": 91
-      }
-    ]
+    "hitFrames": [31, 38, 46, 54, 62, 70]
   },
   "Roccia_Real Fantasy 1": {
     "name": "Real Fantasy 1",
@@ -309,6 +314,16 @@
     "hitMults": ["322.08%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      },
+      {
+        "stance": "Midair",
+        "time": 42
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboWindow": 114,
     "actionDuration": 63,
@@ -316,17 +331,7 @@
     "damageTimeframe": {
       "start": 35,
       "end": 35
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 35
-      },
-      {
-        "stance": "Midair",
-        "time": 54
-      }
-    ]
+    }
   },
   "Roccia_Real Fantasy 1 (Landing)": {
     "name": "Real Fantasy 1 (Landing)",
@@ -394,6 +399,16 @@
     "hitMults": ["339.97%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      },
+      {
+        "stance": "Midair",
+        "time": 44
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboOrder": 1,
     "comboWindow": 114,
@@ -402,17 +417,7 @@
     "damageTimeframe": {
       "start": 34,
       "end": 34
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 34
-      },
-      {
-        "stance": "Midair",
-        "time": 52
-      }
-    ]
+    }
   },
   "Roccia_Real Fantasy 2 (Landing)": {
     "name": "Real Fantasy 2 (Landing)",
@@ -525,6 +530,16 @@
     "hitMults": ["357.86%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      },
+      {
+        "stance": "Midair",
+        "time": 46
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboOrder": 2,
     "comboWindow": 114,
@@ -534,16 +549,6 @@
       "start": 34,
       "end": 34
     },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 34
-      },
-      {
-        "stance": "Midair",
-        "time": 56
-      }
-    ],
     "variantOf": "Real Fantasy 3"
   },
   "Roccia_Reality Recreation": {
@@ -564,6 +569,16 @@
     "hitMults": ["357.86%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      },
+      {
+        "stance": "Midair",
+        "time": 46
+      }
+    ],
     "priority": "@Default.SkillPriority + 5",
     "comboOrder": 3,
     "comboWindow": 114,
@@ -572,17 +587,7 @@
     "damageTimeframe": {
       "start": 34,
       "end": 34
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 34
-      },
-      {
-        "stance": "Midair",
-        "time": 55
-      }
-    ]
+    }
   },
   "Roccia_Reality Recreation (Landing)": {
     "name": "Reality Recreation (Landing)",
@@ -668,6 +673,7 @@
     ],
     "hitMults": ["278.34%", "278.34%", "278.34%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 200,

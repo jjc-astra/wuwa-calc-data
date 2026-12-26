@@ -481,6 +481,12 @@
     "hitMults": ["143.15%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 44
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 18,
     "actionDuration": 52,
@@ -488,8 +494,7 @@
     "damageTimeframe": {
       "start": 46,
       "end": 46
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Galbrena_Mid-air Attack: Hellsent Barrage": {
     "name": "Mid-air Attack: Hellsent Barrage",
@@ -511,6 +516,12 @@
     "hitMults": ["159.05%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 44
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 18,
     "actionDuration": 52,
@@ -518,8 +529,7 @@
     "damageTimeframe": {
       "start": 46,
       "end": 46
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Galbrena_Hellstride": {
     "name": "Hellstride",
@@ -570,10 +580,20 @@
       {
         "time": 17,
         "hits": 2
+      },
+      {
+        "time": 28,
+        "hits": 2
       }
     ],
     "hitMults": ["10.74%", "25.04%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 28
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -589,13 +609,7 @@
       "start": 12,
       "end": 32
     },
-    "shareCooldownWith": "Ravage",
-    "stanceChanges": [
-      {
-        "stance": "Midair",
-        "time": 17
-      }
-    ]
+    "shareCooldownWith": "Ravage"
   },
   "Galbrena_Ravage": {
     "name": "Ravage",
@@ -613,10 +627,20 @@
       {
         "time": 17,
         "hits": 2
+      },
+      {
+        "time": 28,
+        "hits": 2
       }
     ],
     "hitMults": ["10.74%", "25.04%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 28
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -636,13 +660,7 @@
       "start": 12,
       "end": 32
     },
-    "shareCooldownWith": "Encroach",
-    "stanceChanges": [
-      {
-        "stance": "Midair",
-        "time": 17
-      }
-    ]
+    "shareCooldownWith": "Encroach"
   },
   "Galbrena_Ascent of Malice": {
     "name": "Ascent of Malice",

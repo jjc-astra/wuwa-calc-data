@@ -107,6 +107,12 @@
     "hitMults": ["41.99%", "62.99%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 49
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 230,
     "actionDuration": 65,
@@ -114,8 +120,7 @@
     "damageTimeframe": {
       "start": 10,
       "end": 51
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Cantarella_Heavy Attack": {
     "name": "Heavy Attack",
@@ -137,6 +142,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 18
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 94,
     "actionDuration": 50,
@@ -175,7 +186,13 @@
     "hitMults": ["53.05%", "53.05%"],
     "input": "Basic",
     "inputType": "Hold",
-    "stanceResult": "Midair",
+    "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 17
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 222,
     "actionDuration": 43,
@@ -331,6 +348,12 @@
     "hitMults": ["41.99%", "62.99%"],
     "input": "Jump",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 51
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
@@ -348,8 +371,7 @@
     "damageTimeframe": {
       "start": 10,
       "end": 51
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Cantarella_Mirage (Healing)": {
     "name": "Mirage (Healing)",
@@ -690,6 +712,12 @@
     ],
     "hitMults": ["376.00%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 214
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 214,

@@ -143,6 +143,12 @@
     "hitMults": ["114.52%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 34
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -156,13 +162,7 @@
     "damageTimeframe": {
       "start": 43,
       "end": 43
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 43
-      }
-    ]
+    }
   },
   "Lily_Nightmare Blend": {
     "name": "Nightmare Blend",
@@ -301,6 +301,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 5
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
@@ -460,7 +466,13 @@
     "hitMults": ["35.79%"],
     "scalar": "HP",
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 40
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -599,6 +611,12 @@
       }
     ],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 300
+      }
+    ],
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
       {

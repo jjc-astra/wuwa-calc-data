@@ -166,6 +166,12 @@
     "hitMults": ["104.98%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 43
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -179,8 +185,7 @@
     "damageTimeframe": {
       "start": 48,
       "end": 48
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Zani_Heavy Attack": {
     "name": "Heavy Attack",

@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 99247.64940239044,
-      "firstLoopDps": 105742.02323991798,
-      "avgLoopDps": 104681.27268653372,
-      "twoMinDps": 96782.875
+      "firstLoopDps": 105452.46770904148,
+      "avgLoopDps": 104587.89085215835,
+      "twoMinDps": 96795.49166666667
     },
     "contribution": {
       "opener": {
@@ -618,7 +618,7 @@
           },
           {
             "label": "System",
-            "dmg": 27248
+            "dmg": 34248
           },
           {
             "label": "TuneBreak",
@@ -690,12 +690,12 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Suoming": 8.8,
           "Hsin": 10.316666666666666
         },
         "waitTime": 0.2833333333333333,
-        "duration": 24.383333333333333
+        "duration": 24.516666666666666
       },
       "avgLoop": {
         "team": [
@@ -713,7 +713,7 @@
           },
           {
             "label": "System",
-            "dmg": 30904.333333333332
+            "dmg": 33237.333333333336
           },
           {
             "label": "TuneBreak",
@@ -785,12 +785,12 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Suoming": 8.799999999999999,
           "Hsin": 10.316666666666666
         },
-        "waitTime": 0.6944444444444445,
-        "duration": 24.794444444444448
+        "waitTime": 0.6055555555555555,
+        "duration": 24.83888888888889
       },
       "twoMin": {
         "team": [
@@ -808,7 +808,7 @@
           },
           {
             "label": "System",
-            "dmg": 150418
+            "dmg": 151932
           },
           {
             "label": "TuneBreak",
@@ -880,11 +880,11 @@
           ]
         },
         "fieldTime": {
-          "Buling": 24.466666666666665,
+          "Buling": 25,
           "Suoming": 44.016666666666666,
-          "Hsin": 48.25
+          "Hsin": 48.11666666666667
         },
-        "waitTime": 3.2666666666666666,
+        "waitTime": 2.8666666666666667,
         "duration": 120
       }
     },
@@ -893,9 +893,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.492,
-      "peak": 1.648,
-      "reactionLoss": 0.017
+      "stars": 1.583,
+      "peak": 1.821,
+      "reactionLoss": 0.02
     }
   }
 }

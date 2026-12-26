@@ -127,7 +127,6 @@
       "end": 61
     },
     "hitFrames": [24, 27, 32],
-    "stanceResult": "Grounded",
     "variantOf": "Rending Lunge"
   },
   "Chisa_Death Snip": {
@@ -303,6 +302,12 @@
     "hitMults": ["73.96%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 30
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -320,8 +325,7 @@
     "damageTimeframe": {
       "start": 33,
       "end": 33
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Chisa_Heavy Attack": {
     "name": "Heavy Attack",
@@ -344,6 +348,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 10
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 60,
     "actionDuration": 44,
@@ -351,8 +361,7 @@
     "damageTimeframe": {
       "start": 12,
       "end": 31
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Chisa_Severed Facet": {
     "name": "Severed Facet",
@@ -382,8 +391,7 @@
     "damageTimeframe": {
       "start": 29,
       "end": 36
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Chisa_Hanging Finality": {
     "name": "Hanging Finality",
@@ -405,6 +413,12 @@
     "hitMults": ["11.93%", "23.86%", "23.86%", "59.65%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 54
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 62,
     "actionDuration": 77,
@@ -413,8 +427,7 @@
       "start": 6,
       "end": 70
     },
-    "hitFrames": [21, 64],
-    "stanceResult": "Grounded"
+    "hitFrames": [21, 64]
   },
   "Chisa_Eye of Unraveling": {
     "name": "Eye of Unraveling",

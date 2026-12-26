@@ -505,21 +505,21 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 52585.02467917078,
-      "firstLoopDps": 67004.74103585657,
-      "avgLoopDps": 68066.28154050466,
-      "twoMinDps": 62902
+      "openerDps": 52491.17472852912,
+      "firstLoopDps": 66841.07569721116,
+      "avgLoopDps": 67896.50730411687,
+      "twoMinDps": 62887.425
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1202188
+            "dmg": 1198460
           },
           {
             "label": "Cantarella",
-            "dmg": 293924
+            "dmg": 294483
           },
           {
             "label": "Roccia",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 444410
+              "dmg": 440682
             }
           ],
           "Cantarella": [
@@ -560,7 +560,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 250668
+              "dmg": 251227
             },
             {
               "castType": "Heavy",
@@ -596,17 +596,17 @@
         },
         "fieldTime": {
           "Phrolova": 18.783333333333335,
-          "Roccia": 6.15,
+          "Roccia": 5.85,
           "Cantarella": 8.583333333333334
         },
-        "waitTime": 0.25,
+        "waitTime": 0.55,
         "duration": 33.766666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1083514
+            "dmg": 1079406
           },
           {
             "label": "Cantarella",
@@ -625,7 +625,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 457606
+              "dmg": 453498
             },
             {
               "castType": "Skill",
@@ -686,18 +686,18 @@
           ]
         },
         "fieldTime": {
-          "Roccia": 6.15,
+          "Roccia": 5.85,
           "Cantarella": 8.483333333333333,
           "Phrolova": 9.566666666666666
         },
-        "waitTime": 0.9,
+        "waitTime": 1.2,
         "duration": 25.1
       },
       "avgLoop": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 1110158.6666666667
+            "dmg": 1105897.3333333333
           },
           {
             "label": "Cantarella",
@@ -716,7 +716,7 @@
           "Phrolova": [
             {
               "castType": "Echo",
-              "dmg": 471145
+              "dmg": 466883.6666666667
             },
             {
               "castType": "Skill",
@@ -777,22 +777,22 @@
           ]
         },
         "fieldTime": {
-          "Roccia": 6.1499999999999995,
+          "Roccia": 5.8500000000000005,
           "Cantarella": 8.483333333333333,
           "Phrolova": 9.566666666666666
         },
-        "waitTime": 0.9,
+        "waitTime": 1.2,
         "duration": 25.099999999999998
       },
       "twoMin": {
         "team": [
           {
             "label": "Phrolova",
-            "dmg": 4840315
+            "dmg": 4835445
           },
           {
             "label": "Cantarella",
-            "dmg": 1307487
+            "dmg": 1310608
           },
           {
             "label": "Roccia",
@@ -815,7 +815,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 2165496
+              "dmg": 2160626
             }
           ],
           "Cantarella": [
@@ -833,7 +833,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 1080347
+              "dmg": 1083468
             },
             {
               "castType": "Heavy",
@@ -869,10 +869,10 @@
         },
         "fieldTime": {
           "Phrolova": 47.483333333333334,
-          "Roccia": 30.75,
-          "Cantarella": 38.81666666666667
+          "Roccia": 29.25,
+          "Cantarella": 39.11666666666667
         },
-        "waitTime": 2.95,
+        "waitTime": 4.15,
         "duration": 120
       }
     },
@@ -883,9 +883,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.57,
-      "peak": 1.462,
-      "reactionLoss": 0.008
+      "stars": 1.528,
+      "peak": 1.354,
+      "reactionLoss": 0.006
     }
   }
 }

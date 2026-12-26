@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 50036.53179190752,
-      "firstLoopDps": 54101.63599182004,
-      "avgLoopDps": 54050.73203492277,
-      "twoMinDps": 50403.2
+      "firstLoopDps": 53651.61028416779,
+      "avgLoopDps": 53901.89370254578,
+      "twoMinDps": 50258.175
     },
     "contribution": {
       "opener": {
@@ -618,7 +618,7 @@
           },
           {
             "label": "System",
-            "dmg": 27512
+            "dmg": 26345
           },
           {
             "label": "TuneBreak",
@@ -690,12 +690,12 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
-          "Zhezhi": 6.933333333333334,
+          "Buling": 5.116666666666666,
+          "Zhezhi": 6.983333333333333,
           "Carlotta": 12.533333333333333
         },
         "waitTime": 0,
-        "duration": 24.45
+        "duration": 24.633333333333333
       },
       "avgLoop": {
         "team": [
@@ -709,11 +709,11 @@
           },
           {
             "label": "Buling",
-            "dmg": 30153.666666666668
+            "dmg": 30143
           },
           {
             "label": "System",
-            "dmg": 27512
+            "dmg": 27123
           },
           {
             "label": "TuneBreak",
@@ -780,7 +780,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2448.6666666666665
+              "dmg": 2438
             },
             {
               "castType": "Echo",
@@ -789,18 +789,18 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
-          "Zhezhi": 6.933333333333334,
+          "Buling": 5.116666666666666,
+          "Zhezhi": 6.95,
           "Carlotta": 12.533333333333333
         },
-        "waitTime": 0.3666666666666667,
-        "duration": 24.816666666666666
+        "waitTime": 0.2777777777777778,
+        "duration": 24.87777777777778
       },
       "twoMin": {
         "team": [
           {
             "label": "Carlotta",
-            "dmg": 4496315
+            "dmg": 4480111
           },
           {
             "label": "Zhezhi",
@@ -808,11 +808,11 @@
           },
           {
             "label": "Buling",
-            "dmg": 143020
+            "dmg": 142988
           },
           {
             "label": "System",
-            "dmg": 120236
+            "dmg": 119069
           },
           {
             "label": "TuneBreak",
@@ -823,7 +823,7 @@
           "Carlotta": [
             {
               "castType": "Skill",
-              "dmg": 4099806
+              "dmg": 4083602
             },
             {
               "castType": "Intro",
@@ -871,7 +871,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 11531
+              "dmg": 11499
             },
             {
               "castType": "Liberation",
@@ -888,22 +888,25 @@
           ]
         },
         "fieldTime": {
-          "Carlotta": 58.81666666666667,
-          "Buling": 24.466666666666665,
-          "Zhezhi": 34.71666666666667
+          "Carlotta": 58.63333333333333,
+          "Buling": 25,
+          "Zhezhi": 34.766666666666666
         },
-        "waitTime": 2,
+        "waitTime": 1.6,
         "duration": 120
       }
     },
     "issues": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Basic Attack 1: Combo requirement not met: not next in combo.",
+        "Basic Attack 1: Stance mismatch: Requires Grounded, but character is Midair."
+      ]
     },
     "difficulty": {
-      "stars": 1.912,
-      "peak": 1.883,
-      "reactionLoss": 0.005
+      "stars": 2.069,
+      "peak": 2.118,
+      "reactionLoss": 0.015
     }
   }
 }

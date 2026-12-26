@@ -178,6 +178,12 @@
     "hitMults": ["29.59%", "44.38%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -191,13 +197,7 @@
     "damageTimeframe": {
       "start": 22,
       "end": 37
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 32
-      }
-    ]
+    }
   },
   "Denia_Stagecraft Form Heavy Attack": {
     "name": "Stagecraft Form Heavy Attack",
@@ -743,6 +743,12 @@
     "hitMults": ["53.31%", "124.38%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 23
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -758,12 +764,6 @@
       "start": 14,
       "end": 36
     },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 44
-      }
-    ],
     "variantOf": "Mid-air Breakdown Form Stage 4"
   },
   "Denia_Mid-air Breakdown Form Heavy Attack (Void Particle)": {
@@ -921,6 +921,12 @@
     "hitMults": ["35.54%", "82.92%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 23
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -935,13 +941,7 @@
     "damageTimeframe": {
       "start": 14,
       "end": 36
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 44
-      }
-    ]
+    }
   },
   "Denia_Mid-air Breakdown Form Heavy Attack": {
     "name": "Mid-air Breakdown Form Heavy Attack",
@@ -1005,6 +1005,12 @@
     ],
     "hitMults": ["31.10%", "14.52%", "14.52%", "14.52%", "14.52%", "14.52%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -1042,6 +1048,12 @@
     ],
     "hitMults": ["34.68%", "34.68%", "34.68%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 38,
     "actionDuration": 57,

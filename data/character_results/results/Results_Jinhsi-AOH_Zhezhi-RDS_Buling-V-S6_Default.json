@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 36396.24454148472,
-      "firstLoopDps": 41957.64,
-      "avgLoopDps": 41346.89333333333,
-      "twoMinDps": 38068.36666666667
+      "firstLoopDps": 41956.36,
+      "avgLoopDps": 41703.37333333334,
+      "twoMinDps": 38363.05
     },
     "contribution": {
       "opener": {
@@ -614,7 +614,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 30879
+            "dmg": 30847
           },
           {
             "label": "System",
@@ -681,7 +681,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2598
+              "dmg": 2566
             },
             {
               "castType": "Echo",
@@ -690,18 +690,18 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Jinhsi": 11.383333333333333,
           "Zhezhi": 6.933333333333334
         },
-        "waitTime": 1.7,
+        "waitTime": 1.5666666666666667,
         "duration": 25
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 696144
+            "dmg": 705066.6666666666
           },
           {
             "label": "Zhezhi",
@@ -709,7 +709,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 30397
+            "dmg": 30386.333333333332
           },
           {
             "label": "System",
@@ -724,7 +724,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 574025
+              "dmg": 582947.6666666666
             },
             {
               "castType": "Intro",
@@ -776,7 +776,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2512.6666666666665
+              "dmg": 2502
             },
             {
               "castType": "Echo",
@@ -785,18 +785,18 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Jinhsi": 11.383333333333333,
           "Zhezhi": 6.933333333333334
         },
-        "waitTime": 1.7,
+        "waitTime": 1.5666666666666667,
         "duration": 25
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3050413
+            "dmg": 3085807
           },
           {
             "label": "Zhezhi",
@@ -804,7 +804,7 @@
           },
           {
             "label": "Buling",
-            "dmg": 143243
+            "dmg": 143211
           },
           {
             "label": "System",
@@ -823,7 +823,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2448586
+              "dmg": 2483980
             },
             {
               "castType": "Liberation",
@@ -863,7 +863,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 11723
+              "dmg": 11691
             },
             {
               "castType": "Liberation",
@@ -880,11 +880,11 @@
           ]
         },
         "fieldTime": {
-          "Buling": 24.466666666666665,
+          "Buling": 25,
           "Jinhsi": 54.016666666666666,
           "Zhezhi": 34.71666666666667
         },
-        "waitTime": 6.8,
+        "waitTime": 6.266666666666667,
         "duration": 120
       }
     },
@@ -896,8 +896,8 @@
       ]
     },
     "difficulty": {
-      "stars": 1.843,
-      "peak": 1.72,
+      "stars": 1.923,
+      "peak": 1.912,
       "reactionLoss": 0
     }
   }

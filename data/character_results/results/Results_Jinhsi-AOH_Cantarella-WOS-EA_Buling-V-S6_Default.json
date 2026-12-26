@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 41671.23229461756,
-      "firstLoopDps": 44231.62698412698,
-      "avgLoopDps": 43989.537037037044,
-      "twoMinDps": 41958.25
+      "firstLoopDps": 44237.89682539683,
+      "avgLoopDps": 44242.84391534392,
+      "twoMinDps": 42195.99166666667
     },
     "contribution": {
       "opener": {
@@ -606,11 +606,11 @@
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 748047
+            "dmg": 748126
           },
           {
             "label": "Cantarella",
-            "dmg": 243699
+            "dmg": 243778
           },
           {
             "label": "Buling",
@@ -629,7 +629,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 619873
+              "dmg": 619952
             },
             {
               "castType": "Intro",
@@ -647,7 +647,7 @@
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 197844
+              "dmg": 197923
             },
             {
               "castType": "Intro",
@@ -690,22 +690,22 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Jinhsi": 11.383333333333333,
           "Cantarella": 7.566666666666666
         },
-        "waitTime": 1.2666666666666666,
+        "waitTime": 1.1333333333333333,
         "duration": 25.2
       },
       "avgLoop": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 741794.3333333334
+            "dmg": 748126
           },
           {
             "label": "Cantarella",
-            "dmg": 243726.33333333334
+            "dmg": 243778
           },
           {
             "label": "Buling",
@@ -724,7 +724,7 @@
           "Jinhsi": [
             {
               "castType": "Skill",
-              "dmg": 613620.3333333334
+              "dmg": 619952
             },
             {
               "castType": "Intro",
@@ -742,7 +742,7 @@
           "Cantarella": [
             {
               "castType": "Basic",
-              "dmg": 197871.33333333334
+              "dmg": 197923
             },
             {
               "castType": "Intro",
@@ -785,22 +785,22 @@
           ]
         },
         "fieldTime": {
-          "Buling": 4.983333333333333,
+          "Buling": 5.116666666666666,
           "Jinhsi": 11.383333333333333,
           "Cantarella": 7.566666666666666
         },
-        "waitTime": 1.2666666666666666,
+        "waitTime": 1.1333333333333333,
         "duration": 25.2
       },
       "twoMin": {
         "team": [
           {
             "label": "Jinhsi",
-            "dmg": 3235725
+            "dmg": 3264099
           },
           {
             "label": "Cantarella",
-            "dmg": 1203932
+            "dmg": 1204087
           },
           {
             "label": "Buling",
@@ -823,7 +823,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2609071
+              "dmg": 2637445
             },
             {
               "castType": "Liberation",
@@ -849,7 +849,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 975797
+              "dmg": 975952
             },
             {
               "castType": "Heavy",
@@ -880,11 +880,11 @@
           ]
         },
         "fieldTime": {
-          "Buling": 24.466666666666665,
+          "Buling": 25,
           "Jinhsi": 52.583333333333336,
           "Cantarella": 37.88333333333333
         },
-        "waitTime": 5.066666666666666,
+        "waitTime": 4.533333333333333,
         "duration": 120
       }
     },
@@ -897,9 +897,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.726,
-      "peak": 1.741,
-      "reactionLoss": 0
+      "stars": 1.843,
+      "peak": 1.931,
+      "reactionLoss": 0.011
     }
   }
 }

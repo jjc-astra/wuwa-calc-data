@@ -375,6 +375,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 29
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -409,6 +415,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 27
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -422,8 +434,7 @@
     "damageTimeframe": {
       "start": 31,
       "end": 31
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Verina_Heavy Attack: Starflower Blooms": {
     "name": "Heavy Attack: Starflower Blooms",
@@ -456,6 +467,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 29
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -469,8 +486,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 49
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Verina_Botany Experiment": {
     "name": "Botany Experiment",
@@ -530,6 +546,7 @@
     ],
     "hitMults": ["198.81%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 150,
@@ -540,8 +557,7 @@
     "damageTimeframe": {
       "start": 58,
       "end": 58
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Verina_Photosynthesis Mark (Applied)": {
     "name": "Photosynthesis Mark (Applied)",
@@ -618,6 +634,16 @@
       }
     ],
     "hitMults": ["99.41%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 53
+      },
+      {
+        "stance": "Grounded",
+        "time": 94
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {

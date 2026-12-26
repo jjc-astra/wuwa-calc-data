@@ -148,6 +148,12 @@
     "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 39
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -162,8 +168,7 @@
     "damageTimeframe": {
       "start": 39,
       "end": 39
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Zhezhi_Heavy Attack": {
     "name": "Heavy Attack",
@@ -255,6 +260,12 @@
     "hitMults": ["98.42%", "98.42%", "98.42%"],
     "input": "Skill",
     "inputType": "Hold",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -271,7 +282,6 @@
       "end": 38
     },
     "shareCooldownWith": "Manifestation",
-    "stanceResult": "Midair",
     "variantOf": "Manifestation"
   },
   "Zhezhi_Phantasmic Imprint - Left and Right": {

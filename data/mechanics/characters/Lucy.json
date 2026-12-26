@@ -194,6 +194,12 @@
     "hitMults": ["58.16%", "58.16%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 69
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -207,8 +213,7 @@
     "damageTimeframe": {
       "start": 74,
       "end": 79
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lucy_Locked Thread Heavy Attack 1": {
     "name": "Locked Thread Heavy Attack 1",
@@ -386,6 +391,16 @@
     "hitMults": ["30.86%", "30.86%", "61.72%", "61.72%", "61.72%", "61.72%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 9
+      },
+      {
+        "stance": "Grounded",
+        "time": 52
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -629,6 +644,12 @@
     "hitMults": ["62.63%", "62.63%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
@@ -646,8 +667,7 @@
     "damageTimeframe": {
       "start": 34,
       "end": 43
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lucy_Heavy Attack: Single Threading": {
     "name": "Heavy Attack: Single Threading",
@@ -670,6 +690,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 6
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 71,
     "actionDuration": 67,
@@ -703,6 +729,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 9
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 71,
     "actionDuration": 67,
@@ -742,7 +774,13 @@
     ],
     "hitMults": ["59.65%", "59.65%", "59.65%", "59.65%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 10,
     "actionDuration": 61,
@@ -782,7 +820,13 @@
     ],
     "hitMults": ["(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%", "(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%", "(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%", "(59.65 * (@Self.Sequence >= 2 ? 6.6 : 3.7))%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 10,
     "actionDuration": 61,

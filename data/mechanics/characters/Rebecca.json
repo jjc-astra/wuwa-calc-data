@@ -655,11 +655,11 @@
     "stanceChanges": [
       {
         "stance": "Midair",
-        "time": 36
+        "time": 38
       },
       {
         "stance": "Grounded",
-        "time": 100
+        "time": 96
       }
     ],
     "priority": "@Default.SkillPriority",
@@ -775,7 +775,6 @@
       }
     ],
     "hitMults": ["27.04%", "27.04%", "27.04%", "27.04%", "27.04%", "27.04%", "40.56%", "67.60%"],
-    "stanceReq": "Grounded",
     "priority": "@Default.IntroPriority",
     "comboWindow": 24,
     "actionDuration": 96,
@@ -823,7 +822,16 @@
       }
     ],
     "hitMults": ["10.14%", "30.42%", "40.56%", "40.56%", "40.56%", "40.56%"],
-    "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 30
+      },
+      {
+        "stance": "Grounded",
+        "time": 88
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 0,
     "actionDuration": 89,

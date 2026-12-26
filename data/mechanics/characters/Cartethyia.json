@@ -175,6 +175,12 @@
     "hitMults": ["6.89%", "6.89%", "6.89%", "8.86%"],
     "scalar": "HP",
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 3
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 0,
     "actionDuration": 61,
@@ -184,8 +190,7 @@
       "start": 4,
       "end": 40
     },
-    "hitFrames": [13, 22],
-    "stanceResult": "Midair"
+    "hitFrames": [13, 22]
   },
   "Cartethyia_Plunging Attack": {
     "name": "Plunging Attack",
@@ -207,6 +212,12 @@
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 82,
     "actionDuration": 45,
@@ -214,8 +225,7 @@
     "damageTimeframe": {
       "start": 32,
       "end": 32
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Cartethyia_Plunging Attack (1 Sword Shadow)": {
     "name": "Plunging Attack (1 Sword Shadow)",
@@ -237,6 +247,12 @@
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 82,
     "actionDuration": 45,
@@ -245,7 +261,6 @@
       "start": 32,
       "end": 32
     },
-    "stanceResult": "Grounded",
     "variantOf": "Plunging Attack"
   },
   "Cartethyia_Plunging Attack (2 Sword Shadows)": {
@@ -269,6 +284,12 @@
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 76,
     "actionDuration": 51,
@@ -278,7 +299,6 @@
       "end": 48
     },
     "hitFrames": [41],
-    "stanceResult": "Grounded",
     "variantOf": "Plunging Attack"
   },
   "Cartethyia_Plunging Attack (3 Sword Shadows)": {
@@ -302,6 +322,12 @@
     "scalar": "HP",
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 76,
     "actionDuration": 51,
@@ -310,7 +336,6 @@
       "start": 32,
       "end": 52
     },
-    "stanceResult": "Grounded",
     "variantOf": "Plunging Attack"
   },
   "Cartethyia_Power of Discord (Gained)": {
@@ -734,6 +759,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 41
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboOrder": 2,
     "comboWindow": 46,
@@ -742,8 +773,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 38
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Cartethyia_Tempest Heavy Attack 1": {
     "name": "Tempest Heavy Attack 1",
@@ -842,6 +872,12 @@
     "scalar": "HP",
     "input": "Jump",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 15
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboWindow": 84,
     "actionDuration": 39,
@@ -849,8 +885,7 @@
     "damageTimeframe": {
       "start": 24,
       "end": 32
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Cartethyia_Sword to Answer Waves' Call": {
     "name": "Sword to Answer Waves' Call",
@@ -924,6 +959,12 @@
     "hitMults": ["1.86%", "1.86%", "7.03%", "7.03%", "7.03%"],
     "scalar": "HP",
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 47
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 55,
     "actionDuration": 101,
@@ -932,8 +973,7 @@
       "start": 50,
       "end": 92
     },
-    "hitFrames": [56, 80, 86],
-    "stanceResult": "Grounded"
+    "hitFrames": [56, 80, 86]
   },
   "Cartethyia_Aero Erosion Burst (Trigger)": {
     "name": "Aero Erosion Burst (Trigger)",
@@ -1018,8 +1058,7 @@
     "cooldown": 25,
     "freezeTime": 198,
     "swapTiming": 198,
-    "motionStop": 198,
-    "stanceResult": "Grounded"
+    "motionStop": 198
   },
   "Cartethyia_Blade of Howling Squall": {
     "name": "Blade of Howling Squall",
@@ -1368,6 +1407,12 @@
     "scalar": "HP",
     "input": "Liberation",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 30
+      }
+    ],
     "priority": "@Default.SkillPriority + 5",
     "priorityTimeline": [
       {
@@ -1382,8 +1427,7 @@
     "damageTimeframe": {
       "start": 32,
       "end": 32
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Cartethyia_Mandate of Divinity": {
     "name": "Mandate of Divinity",

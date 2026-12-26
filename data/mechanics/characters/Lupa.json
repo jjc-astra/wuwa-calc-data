@@ -202,6 +202,12 @@
     "hitMults": ["28.48%", "28.48%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 46
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
@@ -220,13 +226,7 @@
     "damageTimeframe": {
       "start": 19,
       "end": 50
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 50
-      }
-    ]
+    }
   },
   "Lupa_Flaming Star Mid-air Attack 1 (Follow-up)": {
     "name": "Flaming Star Mid-air Attack 1 (Follow-up)",
@@ -248,6 +248,12 @@
     "hitMults": ["76.73%"],
     "input": "Jump",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 30,
     "actionDuration": 30,
@@ -255,8 +261,7 @@
     "damageTimeframe": {
       "start": 14,
       "end": 14
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Lupa_Plunging Attack": {
     "name": "Plunging Attack",
@@ -278,6 +283,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 37
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
@@ -296,8 +307,7 @@
       "start": 26,
       "end": 55
     },
-    "hitFrames": [40],
-    "stanceResult": "Grounded"
+    "hitFrames": [40]
   },
   "Lupa_Starfall": {
     "name": "Starfall",
@@ -383,6 +393,12 @@
     "hitMults": ["28.48%", "28.48%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 47
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
@@ -401,13 +417,7 @@
     "damageTimeframe": {
       "start": 32,
       "end": 50
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 50
-      }
-    ]
+    }
   },
   "Lupa_Heavy Attack: Wolf's Gnawing": {
     "name": "Heavy Attack: Wolf's Gnawing",
@@ -547,6 +557,16 @@
     ],
     "hitMults": ["140.77%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      },
+      {
+        "stance": "Grounded",
+        "time": 49
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -561,8 +581,7 @@
     "damageTimeframe": {
       "start": 28,
       "end": 28
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lupa_Feral Fang": {
     "name": "Feral Fang",
@@ -582,6 +601,16 @@
     ],
     "hitMults": ["(313.61 * (@Self.HasBuff(@Lupa(Mark)) ? 1.5 : 1))%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      },
+      {
+        "stance": "Grounded",
+        "time": 40
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -595,8 +624,7 @@
     "damageTimeframe": {
       "start": 44,
       "end": 44
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lupa_Feral Fang (Used)": {
     "name": "Feral Fang (Used)",
@@ -657,6 +685,12 @@
     "hitMults": ["304.46%"],
     "input": "Skill",
     "altInputs": ["Basic"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 12
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -670,8 +704,7 @@
     "damageTimeframe": {
       "start": 48,
       "end": 48
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Lupa_Dance With the Wolf": {
     "name": "Dance With the Wolf",
@@ -944,6 +977,12 @@
     ],
     "hitMults": ["820.44%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 211
+      }
+    ],
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
       {
@@ -1002,6 +1041,12 @@
       }
     ],
     "hitMults": ["29.76%", "42.16%", "42.16%", "42.16%", "42.16%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 5
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "priorityTimeline": [
       {
@@ -1017,8 +1062,7 @@
       "start": 24,
       "end": 47
     },
-    "hitFrames": [34, 38, 43],
-    "stanceResult": "Midair"
+    "hitFrames": [34, 38, 43]
   },
   "Lupa_Intro: Nowhere to Run!": {
     "name": "Intro: Nowhere to Run!",

@@ -141,6 +141,12 @@
     "hitMults": ["98.61%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 30,
     "actionDuration": 53,
@@ -148,8 +154,7 @@
     "damageTimeframe": {
       "start": 34,
       "end": 34
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Yangyang Xuanling_Feather Sword 1": {
     "name": "Feather Sword 1",
@@ -295,6 +300,12 @@
     "hitMults": ["98.61%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 30,
     "actionDuration": 53,
@@ -302,8 +313,7 @@
     "damageTimeframe": {
       "start": 34,
       "end": 34
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Yangyang Xuanling_Melody (Start)": {
     "name": "Melody (Start)",
@@ -573,6 +583,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 66,
     "actionDuration": 45,
@@ -580,8 +596,7 @@
     "damageTimeframe": {
       "start": 36,
       "end": 45
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Yangyang Xuanling_Feather Fall": {
     "name": "Feather Fall",
@@ -614,6 +629,12 @@
     "hitMults": ["14.80%", "14.80%", "14.80%", "66.57%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 48
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 30,
     "actionDuration": 76,
@@ -622,8 +643,7 @@
       "start": 10,
       "end": 58
     },
-    "hitFrames": [19, 28],
-    "stanceResult": "Grounded"
+    "hitFrames": [19, 28]
   },
   "Yangyang Xuanling_Havoc in Bloom 1": {
     "name": "Havoc in Bloom 1",
@@ -645,6 +665,12 @@
     "hitMults": ["39.79%", "39.79%", "39.79%"],
     "input": "Basic",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 10
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 24,
     "actionDuration": 38,
@@ -672,6 +698,7 @@
     ],
     "hitMults": ["89.25%", "66.94%", "66.94%"],
     "input": "Basic",
+    "stanceReq": "Midair",
     "priority": "@Default.SkillPriority + 2",
     "comboOrder": 1,
     "comboWindow": 51,
@@ -700,6 +727,13 @@
     ],
     "hitMults": ["23.98%", "23.98%", "23.98%", "23.98%", "23.98%", "279.69%"],
     "input": "Basic",
+    "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 35
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboOrder": 2,
     "comboWindow": 30,

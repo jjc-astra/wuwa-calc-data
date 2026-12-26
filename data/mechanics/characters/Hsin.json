@@ -236,6 +236,16 @@
     ],
     "hitMults": ["25.06%", "25.06%", "25.06%", "16.71%", "16.71%", "58.46%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 42
+      },
+      {
+        "stance": "Grounded",
+        "time": 82
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 85,
     "actionDuration": 95,
@@ -687,7 +697,6 @@
     ],
     "hitMults": ["12.55%", "12.55%", "37.65%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboWindow": 107,
     "actionDuration": 45,
@@ -723,7 +732,6 @@
     ],
     "hitMults": ["34.80%", "34.80%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
     "comboWindow": 145,
@@ -753,7 +761,6 @@
     ],
     "hitMults": ["9.11%", "27.31%", "9.11%", "27.31%", "9.11%", "27.31%", "9.11%", "27.31%", "18.21%", "18.21%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
     "comboWindow": 196,
@@ -785,7 +792,6 @@
     "hitMults": ["53.93%", "53.93%"],
     "input": "Basic",
     "inputType": "Hold",
-    "stanceReq": "Grounded",
     "priority": "@Default.HeavyPriority",
     "comboWindow": 69,
     "actionDuration": 43,
@@ -815,6 +821,12 @@
     "hitMults": ["35.03%", "52.54%"],
     "input": "Jump",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.JumpPriority + 1",
     "comboWindow": 184,
     "actionDuration": 38,
@@ -822,8 +834,7 @@
     "damageTimeframe": {
       "start": 22,
       "end": 34
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Hsin_Mid-air Attack: Illumining Form": {
     "name": "Mid-air Attack: Illumining Form",
@@ -845,6 +856,12 @@
     "hitMults": ["13.47%", "8.98%"],
     "input": "Skill",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 30
+      }
+    ],
     "priority": "@Default.SkillPriority + 5",
     "priorityTimeline": [
       {
@@ -863,13 +880,7 @@
     "damageTimeframe": {
       "start": 31,
       "end": 47
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 47
-      }
-    ]
+    }
   },
   "Hsin_Modular Heartlock": {
     "name": "Modular Heartlock",
@@ -949,6 +960,12 @@
     "hitMults": ["17.95%", "35.89%", "35.89%", "44.86%", "44.86%", "179.43%", "179.43%", "179.43%", "179.43%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 153,
     "actionDuration": 152,
@@ -982,7 +999,12 @@
     ],
     "hitMults": ["28.86%", "28.86%", "28.86%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 366,
     "actionDuration": 35,
@@ -1012,7 +1034,7 @@
     ],
     "hitMults": ["38.23%", "38.23%", "38.23%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
     "comboOrder": 1,
     "comboWindow": 514,
@@ -1063,7 +1085,7 @@
     ],
     "hitMults": ["21.35%", "21.35%", "21.35%", "21.35%", "21.35%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
     "comboOrder": 2,
     "comboWindow": 143,
@@ -1094,7 +1116,7 @@
     ],
     "hitMults": ["16.64%", "16.64%", "16.64%", "16.64%", "16.64%", "16.64%", "16.64%", "49.90%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceReq": "Midair",
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
     "priorityTimeline": [
@@ -1327,6 +1349,12 @@
     ],
     "hitMults": ["80.51%", "90.57%", "60.38%", "100.64%", "70.45%", "1610.12%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 302
+      }
+    ],
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
       {
@@ -1380,7 +1408,12 @@
     ],
     "hitMults": ["15.15%", "15.15%", "68.14%", "53.00%"],
     "input": "Liberation",
-    "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 41
+      }
+    ],
     "priority": "@Default.SkillPriority + 5",
     "priorityTimeline": [
       {
@@ -1434,6 +1467,12 @@
     "hitMults": ["35.03%", "52.54%"],
     "input": "Liberation",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.SkillPriority + 5",
     "priorityTimeline": [
       {
@@ -1448,8 +1487,7 @@
     "damageTimeframe": {
       "start": 22,
       "end": 34
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Hsin_Resonance Mode: Electro Flare": {
     "name": "Resonance Mode: Electro Flare",
@@ -1687,6 +1725,12 @@
       }
     ],
     "hitMults": ["5.66%", "11.32%", "11.32%", "14.15%", "14.15%", "56.59%", "56.59%", "56.59%", "56.59%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 153,
     "actionDuration": 152,
@@ -1757,6 +1801,12 @@
       }
     ],
     "hitMults": ["15.73%", "31.45%", "31.45%", "39.31%", "39.31%", "157.22%", "157.22%", "157.22%", "157.22%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 153,
     "actionDuration": 152,
@@ -1807,6 +1857,12 @@
       }
     ],
     "hitMults": ["15.73%", "31.45%", "31.45%", "39.31%", "39.31%", "157.22%", "157.22%", "157.22%", "157.22%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 13
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 153,
     "actionDuration": 152,

@@ -125,6 +125,12 @@
     "hitMults": ["127.24%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 34
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 20,
     "actionDuration": 63,
@@ -132,8 +138,7 @@
     "damageTimeframe": {
       "start": 48,
       "end": 48
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Phrolova_Heavy Attack": {
     "name": "Heavy Attack",

@@ -248,6 +248,12 @@
     "hitMults": ["123.27%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 24
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
@@ -261,8 +267,7 @@
     "damageTimeframe": {
       "start": 28,
       "end": 28
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lingyang_Heavy Attack": {
     "name": "Heavy Attack",
@@ -284,6 +289,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 22
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 32,
     "actionDuration": 51,
@@ -291,8 +302,7 @@
     "damageTimeframe": {
       "start": 22,
       "end": 22
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Lingyang_Tail Strike": {
     "name": "Tail Strike",
@@ -322,6 +332,12 @@
     "hitMults": ["174.96%", "174.96%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 20
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "priorityTimeline": [
       {
@@ -336,8 +352,7 @@
     "damageTimeframe": {
       "start": 24,
       "end": 57
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Lingyang_Furious Punches (Ready)": {
     "name": "Furious Punches (Ready)",
@@ -508,6 +523,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 22
+      }
+    ],
     "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 42,
     "actionDuration": 54,
@@ -515,8 +536,7 @@
     "damageTimeframe": {
       "start": 24,
       "end": 24
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Lingyang_Striding Lion": {
     "name": "Striding Lion",
@@ -568,6 +588,12 @@
     ],
     "hitMults": ["172.37%"],
     "input": "Basic",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 22
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -581,8 +607,7 @@
     "damageTimeframe": {
       "start": 24,
       "end": 24
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Lingyang_Lion's Spirit (Draining)": {
     "name": "Lion's Spirit (Draining)",

@@ -505,10 +505,10 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 67549.92366412214,
-      "firstLoopDps": 74068.08510638298,
-      "avgLoopDps": 74068.08510638298,
-      "twoMinDps": 66022.30833333333
+      "openerDps": 68332.35521235522,
+      "firstLoopDps": 74152.49500998003,
+      "avgLoopDps": 74239.57361758828,
+      "twoMinDps": 67088.725
     },
     "contribution": {
       "opener": {
@@ -593,16 +593,16 @@
         "fieldTime": {
           "Yangyang Xuanling": 11.55,
           "Chisa": 8.5,
-          "Roccia": 6.15
+          "Roccia": 5.85
         },
         "waitTime": 0,
-        "duration": 26.2
+        "duration": 25.9
       },
       "firstLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1358757
+            "dmg": 1359637
           },
           {
             "label": "Roccia",
@@ -637,7 +637,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1214756
+              "dmg": 1215636
             }
           ],
           "Roccia": [
@@ -687,17 +687,17 @@
         },
         "fieldTime": {
           "Chisa": 7.516666666666667,
-          "Roccia": 6.15,
+          "Roccia": 5.85,
           "Yangyang Xuanling": 11.4
         },
-        "waitTime": 0,
-        "duration": 25.066666666666666
+        "waitTime": 0.2833333333333333,
+        "duration": 25.05
       },
       "avgLoop": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 1358757
+            "dmg": 1359343.6666666667
           },
           {
             "label": "Roccia",
@@ -732,7 +732,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 1214756
+              "dmg": 1215342.6666666667
             }
           ],
           "Roccia": [
@@ -782,17 +782,17 @@
         },
         "fieldTime": {
           "Chisa": 7.516666666666667,
-          "Roccia": 6.1499999999999995,
+          "Roccia": 5.8500000000000005,
           "Yangyang Xuanling": 11.4
         },
-        "waitTime": 0,
-        "duration": 25.066666666666666
+        "waitTime": 0.25,
+        "duration": 25.016666666666666
       },
       "twoMin": {
         "team": [
           {
             "label": "Yangyang Xuanling",
-            "dmg": 5563406
+            "dmg": 5691376
           },
           {
             "label": "Roccia",
@@ -811,7 +811,7 @@
           "Yangyang Xuanling": [
             {
               "castType": "Heavy",
-              "dmg": 4887526
+              "dmg": 5010320
             },
             {
               "castType": "Intro",
@@ -823,7 +823,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 136308
+              "dmg": 141484
             },
             {
               "castType": "Outro",
@@ -876,11 +876,11 @@
           ]
         },
         "fieldTime": {
-          "Yangyang Xuanling": 50.68333333333333,
+          "Yangyang Xuanling": 51.2,
           "Chisa": 38.56666666666667,
-          "Roccia": 30.75
+          "Roccia": 29.25
         },
-        "waitTime": 0,
+        "waitTime": 0.9833333333333333,
         "duration": 120
       }
     },
@@ -891,9 +891,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.541,
-      "peak": 1.25,
-      "reactionLoss": 0.009
+      "stars": 1.518,
+      "peak": 1.182,
+      "reactionLoss": 0.02
     }
   }
 }

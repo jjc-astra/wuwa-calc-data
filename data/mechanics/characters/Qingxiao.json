@@ -239,6 +239,12 @@
     "hitMults": ["86.29%"],
     "input": "Jump",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 54,
     "actionDuration": 63,
@@ -246,8 +252,7 @@
     "damageTimeframe": {
       "start": 39,
       "end": 39
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Qingxiao_Judgement": {
     "name": "Judgement",
@@ -268,6 +273,16 @@
     "hitMults": ["20.88%", "20.88%", "97.42%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      },
+      {
+        "stance": "Grounded",
+        "time": 73
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 64,
     "actionDuration": 81,
@@ -375,6 +390,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 60
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 36,
     "actionDuration": 137,
@@ -383,8 +404,7 @@
       "start": 26,
       "end": 109
     },
-    "hitFrames": [35, 43, 44, 52, 54, 61, 63, 72],
-    "stanceResult": "Midair"
+    "hitFrames": [35, 43, 44, 52, 54, 61, 63, 72]
   },
   "Qingxiao_Ephemeral Transcendence 1": {
     "name": "Ephemeral Transcendence 1",
@@ -1077,6 +1097,12 @@
       }
     ],
     "hitMults": ["39.79%", "46.42%", "46.42%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 30
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 63,
     "actionDuration": 64,
@@ -1086,8 +1112,7 @@
       "start": 35,
       "end": 52
     },
-    "hitFrames": [43],
-    "stanceResult": "Midair"
+    "hitFrames": [43]
   },
   "Qingxiao_Outro: Lingering Song": {
     "name": "Outro: Lingering Song",

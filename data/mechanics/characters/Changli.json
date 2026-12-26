@@ -256,6 +256,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 34
+      }
+    ],
     "priority": "@Default.HeavyPriority",
     "comboWindow": 85,
     "actionDuration": 47,
@@ -264,8 +270,7 @@
       "start": 14,
       "end": 35
     },
-    "hitFrames": [20, 26],
-    "stanceResult": "Midair"
+    "hitFrames": [20, 26]
   },
   "Changli_Mid-air Heavy Attack": {
     "name": "Mid-air Heavy Attack",
@@ -286,6 +291,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 37
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -299,8 +310,7 @@
     "damageTimeframe": {
       "start": 42,
       "end": 42
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Changli_Tripartite Flames": {
     "name": "Tripartite Flames",
@@ -335,6 +345,16 @@
     ],
     "hitMults": ["81.88%", "81.88%", "81.88%", "163.76%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 34
+      },
+      {
+        "stance": "Grounded",
+        "time": 70
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -355,7 +375,6 @@
       "end": 74
     },
     "hitFrames": [18, 27],
-    "stanceResult": "Grounded",
     "maxCharges": 2
   },
   "Changli_True Sight": {
@@ -542,6 +561,12 @@
     ],
     "hitMults": ["1212.75%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 191
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 107,
     "actionDuration": 191,
@@ -642,6 +667,12 @@
       }
     ],
     "hitMults": ["44.50%", "25.96%", "25.96%", "25.96%", "25.96%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 0
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 72,
     "actionDuration": 45,
@@ -651,8 +682,7 @@
       "start": 6,
       "end": 35
     },
-    "hitFrames": [18, 24, 29],
-    "stanceResult": "Midair"
+    "hitFrames": [18, 24, 29]
   },
   "Changli_Outro: Strategy of Duality": {
     "name": "Outro: Strategy of Duality",

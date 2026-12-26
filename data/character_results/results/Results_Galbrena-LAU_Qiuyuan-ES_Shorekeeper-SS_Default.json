@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 65749.12280701754,
-      "firstLoopDps": 72216.01620526671,
-      "avgLoopDps": 71754.29591609015,
-      "twoMinDps": 67262.25833333333
+      "openerDps": 65250.774193548394,
+      "firstLoopDps": 72182.79540850777,
+      "avgLoopDps": 71721.35683999107,
+      "twoMinDps": 67234.925
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1415270
+            "dmg": 1414450
           },
           {
             "label": "Qiuyuan",
@@ -534,7 +534,7 @@
           "Galbrena": [
             {
               "castType": "Heavy",
-              "dmg": 385990
+              "dmg": 385170
             },
             {
               "castType": "Intro",
@@ -579,18 +579,18 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 14.566666666666666,
+          "Galbrena": 14.75,
           "Shorekeeper": 5.2,
           "Qiuyuan": 5.883333333333334
         },
         "waitTime": 0,
-        "duration": 25.65
+        "duration": 25.833333333333332
       },
       "firstLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1468714
+            "dmg": 1467894
           },
           {
             "label": "Qiuyuan",
@@ -617,7 +617,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 383888
+              "dmg": 383068
             },
             {
               "castType": "Echo",
@@ -664,16 +664,16 @@
         "fieldTime": {
           "Shorekeeper": 4,
           "Qiuyuan": 5.833333333333333,
-          "Galbrena": 14.05
+          "Galbrena": 14.233333333333333
         },
-        "waitTime": 0.8,
+        "waitTime": 0.6166666666666667,
         "duration": 24.683333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1472465.3333333333
+            "dmg": 1471645.3333333333
           },
           {
             "label": "Qiuyuan",
@@ -700,7 +700,7 @@
             },
             {
               "castType": "Heavy",
-              "dmg": 383888
+              "dmg": 383068
             },
             {
               "castType": "Echo",
@@ -747,16 +747,16 @@
         "fieldTime": {
           "Shorekeeper": 4,
           "Qiuyuan": 5.833333333333333,
-          "Galbrena": 14.049999999999999
+          "Galbrena": 14.233333333333334
         },
-        "waitTime": 1.011111111111111,
+        "waitTime": 0.8277777777777778,
         "duration": 24.894444444444446
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 6610367
+            "dmg": 6607087
           },
           {
             "label": "Qiuyuan",
@@ -775,7 +775,7 @@
           "Galbrena": [
             {
               "castType": "Heavy",
-              "dmg": 1784496
+              "dmg": 1781216
             },
             {
               "castType": "Intro",
@@ -828,11 +828,11 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 65.43333333333334,
+          "Galbrena": 66.16666666666667,
           "Shorekeeper": 21.2,
           "Qiuyuan": 29.216666666666665
         },
-        "waitTime": 4.15,
+        "waitTime": 3.4166666666666665,
         "duration": 120
       }
     },
@@ -841,9 +841,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.157,
-      "peak": 1.994,
-      "reactionLoss": 0.009
+      "stars": 2.201,
+      "peak": 1.999,
+      "reactionLoss": 0.018
     }
   }
 }

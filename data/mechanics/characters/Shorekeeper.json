@@ -139,6 +139,12 @@
     "hitMults": ["73.96%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 41
+      }
+    ],
     "priority": "@Default.HeavyPriority + 1",
     "comboWindow": 62,
     "actionDuration": 50,
@@ -146,13 +152,7 @@
     "damageTimeframe": {
       "start": 46,
       "end": 46
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 46
-      }
-    ]
+    }
   },
   "Shorekeeper_Collapsed Core": {
     "name": "Collapsed Core",
@@ -257,6 +257,12 @@
     "hitMults": ["73.96%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 41
+      }
+    ],
     "priority": "@Default.HeavyPriority + 11",
     "comboWindow": 62,
     "actionDuration": 50,
@@ -264,13 +270,7 @@
     "damageTimeframe": {
       "start": 46,
       "end": 46
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 46
-      }
-    ]
+    }
   },
   "Shorekeeper_Flare Star Butterflies": {
     "name": "Flare Star Butterflies",
@@ -348,7 +348,6 @@
     ],
     "hitMults": ["31.31%", "31.31%", "31.31%", "31.31%", "31.31%"],
     "input": "Skill",
-    "stanceReq": "Any",
     "priority": "@Default.SkillPriority",
     "comboWindow": 37,
     "actionDuration": 39,
@@ -436,6 +435,7 @@
       }
     ],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 207,

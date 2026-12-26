@@ -132,6 +132,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 37
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 12,
     "actionDuration": 50,
@@ -139,8 +145,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 38
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Rover (Aero)_Heavy Attack": {
     "name": "Heavy Attack",
@@ -192,6 +197,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 12
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 16,
     "actionDuration": 38,
@@ -199,8 +210,7 @@
     "damageTimeframe": {
       "start": 8,
       "end": 20
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Rover (Aero)_Cloudburst Dance 1": {
     "name": "Cloudburst Dance 1",
@@ -304,6 +314,12 @@
     "hitMults": ["66.44%", "99.66%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -318,8 +334,7 @@
     "damageTimeframe": {
       "start": 20,
       "end": 41
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Rover (Aero)_Skyfall Severance": {
     "name": "Skyfall Severance",
@@ -350,8 +365,7 @@
       "start": 9,
       "end": 45
     },
-    "hitFrames": [19, 28],
-    "stanceResult": "Grounded"
+    "hitFrames": [19, 28]
   },
   "Rover (Aero)_Skyfall Severance: Aero Erosion (+1)": {
     "name": "Skyfall Severance: Aero Erosion (+1)",
@@ -478,6 +492,7 @@
     ],
     "hitMults": ["34.30%", "34.30%", "34.30%", "34.30%", "34.30%"],
     "input": "Skill",
+    "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 34,
     "actionDuration": 63,
@@ -486,8 +501,7 @@
       "start": 6,
       "end": 27
     },
-    "hitFrames": [11, 17, 22],
-    "stanceResult": "Grounded"
+    "hitFrames": [11, 17, 22]
   },
   "Rover (Aero)_Unbound Flow (Stage 2)": {
     "name": "Unbound Flow (Stage 2)",
@@ -510,6 +524,7 @@
     ],
     "hitMults": ["723.03%"],
     "input": "Skill",
+    "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -524,8 +539,7 @@
     "damageTimeframe": {
       "start": 12,
       "end": 12
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Rover (Aero)_Unbound Flow (Stage 2) (Off-Field)": {
     "name": "Unbound Flow (Stage 2) (Off-Field)",
@@ -638,6 +652,12 @@
       }
     ],
     "hitMults": ["79.53%", "119.29%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 36
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 19,
     "actionDuration": 85,
@@ -646,8 +666,7 @@
     "damageTimeframe": {
       "start": 37,
       "end": 56
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Rover (Aero)_Outro: Storm's Echo": {
     "name": "Outro: Storm's Echo",

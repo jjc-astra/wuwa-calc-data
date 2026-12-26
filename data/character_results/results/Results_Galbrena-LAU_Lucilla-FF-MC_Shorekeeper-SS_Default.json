@@ -505,17 +505,17 @@
   },
   "results": {
     "dpsStats": {
-      "openerDps": 62638.63989637305,
+      "openerDps": 62134.72668810289,
       "firstLoopDps": 70906.96161353285,
-      "avgLoopDps": 72063.47806920874,
-      "twoMinDps": 66891.24166666667
+      "avgLoopDps": 71810.23500988359,
+      "twoMinDps": 65631.10833333334
     },
     "contribution": {
       "opener": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 1365861
+            "dmg": 1364285
           },
           {
             "label": "Lucilla",
@@ -542,7 +542,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 1030881
+              "dmg": 1029305
             },
             {
               "castType": "Basic",
@@ -587,12 +587,12 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 12.75,
+          "Galbrena": 12.933333333333334,
           "Shorekeeper": 5.2,
           "Lucilla": 7.783333333333333
         },
         "waitTime": 0,
-        "duration": 25.733333333333334
+        "duration": 25.916666666666668
       },
       "firstLoop": {
         "team": [
@@ -684,9 +684,9 @@
         "fieldTime": {
           "Shorekeeper": 4,
           "Lucilla": 7.783333333333333,
-          "Galbrena": 13.166666666666666
+          "Galbrena": 13.35
         },
-        "waitTime": 0.6666666666666666,
+        "waitTime": 0.48333333333333334,
         "duration": 25.616666666666667
       },
       "avgLoop": {
@@ -779,16 +779,16 @@
         "fieldTime": {
           "Shorekeeper": 4,
           "Lucilla": 7.783333333333334,
-          "Galbrena": 13.166666666666666
+          "Galbrena": 13.35
         },
-        "waitTime": 0.2555555555555556,
-        "duration": 25.205555555555552
+        "waitTime": 0.16111111111111112,
+        "duration": 25.294444444444448
       },
       "twoMin": {
         "team": [
           {
             "label": "Galbrena",
-            "dmg": 6421697
+            "dmg": 6270481
           },
           {
             "label": "Lucilla",
@@ -811,7 +811,7 @@
           "Galbrena": [
             {
               "castType": "Heavy",
-              "dmg": 1616925
+              "dmg": 1558997
             },
             {
               "castType": "Intro",
@@ -819,7 +819,7 @@
             },
             {
               "castType": "Echo",
-              "dmg": 4500565
+              "dmg": 4407277
             },
             {
               "castType": "Basic",
@@ -872,11 +872,11 @@
           ]
         },
         "fieldTime": {
-          "Galbrena": 59.06666666666667,
+          "Galbrena": 59.4,
           "Shorekeeper": 21.2,
           "Lucilla": 38.916666666666664
         },
-        "waitTime": 0.8166666666666667,
+        "waitTime": 0.48333333333333334,
         "duration": 120
       }
     },
@@ -885,9 +885,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 2.213,
-      "peak": 2.077,
-      "reactionLoss": 0.053
+      "stars": 2.149,
+      "peak": 2.081,
+      "reactionLoss": 0.039
     }
   }
 }

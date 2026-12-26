@@ -136,6 +136,12 @@
     "hitMults": ["73.96%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 42
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -149,8 +155,7 @@
     "damageTimeframe": {
       "start": 39,
       "end": 39
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Buling_Trigram: Mountain": {
     "name": "Trigram: Mountain",
@@ -472,6 +477,7 @@
     ],
     "hitMults": ["357.86%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
       {
@@ -541,6 +547,7 @@
     ],
     "hitMults": ["536.79%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority + 1",
     "priorityTimeline": [
       {

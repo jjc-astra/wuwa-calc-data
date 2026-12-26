@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 60469.80422866092,
-      "firstLoopDps": 48430.82556591211,
-      "avgLoopDps": 48474.54908929365,
-      "twoMinDps": 44618.175
+      "firstLoopDps": 48612.58322237017,
+      "avgLoopDps": 48656.46823633941,
+      "twoMinDps": 44769.84166666667
     },
     "contribution": {
       "opener": {
@@ -610,7 +610,7 @@
           },
           {
             "label": "Mortefi",
-            "dmg": 184953
+            "dmg": 189503
           },
           {
             "label": "Verina",
@@ -651,7 +651,7 @@
           "Mortefi": [
             {
               "castType": "Liberation",
-              "dmg": 110409
+              "dmg": 114959
             },
             {
               "castType": "Intro",
@@ -690,11 +690,11 @@
           ]
         },
         "fieldTime": {
-          "Verina": 2.5,
+          "Verina": 2.9166666666666665,
           "Mortefi": 5.233333333333333,
           "Lucy": 11.966666666666667
         },
-        "waitTime": 5.333333333333333,
+        "waitTime": 4.916666666666667,
         "duration": 25.033333333333335
       },
       "avgLoop": {
@@ -705,7 +705,7 @@
           },
           {
             "label": "Mortefi",
-            "dmg": 184970.33333333334
+            "dmg": 189520.33333333334
           },
           {
             "label": "Verina",
@@ -746,7 +746,7 @@
           "Mortefi": [
             {
               "castType": "Liberation",
-              "dmg": 110426.33333333333
+              "dmg": 114976.33333333333
             },
             {
               "castType": "Intro",
@@ -785,11 +785,11 @@
           ]
         },
         "fieldTime": {
-          "Verina": 2.5,
+          "Verina": 2.9166666666666665,
           "Mortefi": 5.233333333333333,
           "Lucy": 11.966666666666667
         },
-        "waitTime": 5.311111111111111,
+        "waitTime": 4.894444444444445,
         "duration": 25.01111111111111
       },
       "twoMin": {
@@ -800,7 +800,7 @@
           },
           {
             "label": "Mortefi",
-            "dmg": 898955
+            "dmg": 917155
           },
           {
             "label": "Verina",
@@ -849,7 +849,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 527090
+              "dmg": 545290
             },
             {
               "castType": "Basic",
@@ -881,10 +881,10 @@
         },
         "fieldTime": {
           "Lucy": 59.75,
-          "Verina": 12.883333333333333,
+          "Verina": 14.55,
           "Mortefi": 26.166666666666668
         },
-        "waitTime": 21.2,
+        "waitTime": 19.533333333333335,
         "duration": 120
       }
     },
@@ -896,9 +896,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.473,
+      "stars": 1.534,
       "peak": 1.359,
-      "reactionLoss": 0.003
+      "reactionLoss": 0.004
     }
   }
 }

@@ -136,6 +136,12 @@
     "hitMults": ["12.33%", "24.66%", "86.29%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 47
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -150,8 +156,7 @@
       "start": 7,
       "end": 52
     },
-    "hitFrames": [38],
-    "stanceResult": "Grounded"
+    "hitFrames": [38]
   },
   "Jinhsi_Heavy Attack": {
     "name": "Heavy Attack",
@@ -419,6 +424,12 @@
     ],
     "hitMults": ["18.67%", "18.67%", "18.67%", "18.67%", "18.67%", "18.67%", "74.67%"],
     "input": "Basic",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 12
+      }
+    ],
     "priority": "@Default.BasicPriority + 1",
     "comboWindow": 62,
     "actionDuration": 87,
@@ -503,6 +514,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "altInputs": ["Basic"],
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 37
+      }
+    ],
     "priority": "@Default.BasicPriority + 1",
     "priorityTimeline": [
       {
@@ -570,6 +587,12 @@
     ],
     "hitMults": ["19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "19.89%", "(347.92 + 44.54 * @Self.Tracker(Jinhsi_Incandescence Spent))%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 93
+      }
+    ],
     "priority": "@Default.LibPriority + 3",
     "comboWindow": 30,
     "actionDuration": 174,
@@ -880,6 +903,12 @@
       }
     ],
     "hitMults": ["159.05%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 60
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 30,
     "actionDuration": 60,

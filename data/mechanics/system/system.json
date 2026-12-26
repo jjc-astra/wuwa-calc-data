@@ -53,6 +53,17 @@
       }
     ],
     "hitMults": ["1600%"],
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 90
+      },
+      {
+        "stance": "Midair",
+        "time": 90,
+        "triggerRule": "IF (@Self.Name == 'Luuk' || @Self.Name == 'Brant' || @Self.HasBuff(@Mornye(Wide Field Observation Mode)) || @Self.HasBuff(@Cantarella(Mirage)))"
+      }
+    ],
     "priority": "@Default.IntroPriority - 10",
     "actionDuration": 94,
     "freezeTime": 94,

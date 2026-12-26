@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "hash": "de570e6ec6a219a8",
+  "hash": "2f5bc5646d9a273e",
   "build": "default",
   "rotationType": "optimized",
   "author": "dark violet fairy",
@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 44706.874221668746,
-      "firstLoopDps": 61406.746031746035,
-      "avgLoopDps": 65778.15159574468,
-      "twoMinDps": 63317.00833333333
+      "firstLoopDps": 62292.182539682544,
+      "avgLoopDps": 65615.1994680851,
+      "twoMinDps": 62873.625
     },
     "contribution": {
       "opener": {
@@ -597,16 +597,16 @@
         "fieldTime": {
           "Lynae": 5.4,
           "Mornye": 5.783333333333333,
-          "Denia": 13.433333333333334
+          "Denia": 13.133333333333333
         },
-        "waitTime": 2.15,
+        "waitTime": 2.45,
         "duration": 26.766666666666666
       },
       "firstLoop": {
         "team": [
           {
             "label": "Denia",
-            "dmg": 952263
+            "dmg": 974576
           },
           {
             "label": "Lynae",
@@ -625,7 +625,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 740489
+              "dmg": 762802
             },
             {
               "castType": "Echo",
@@ -709,11 +709,11 @@
         "team": [
           {
             "label": "Denia",
-            "dmg": 1000172.3333333334
+            "dmg": 1006549.3333333334
           },
           {
             "label": "Lynae",
-            "dmg": 388268.3333333333
+            "dmg": 377806.6666666667
           },
           {
             "label": "Mornye",
@@ -728,7 +728,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 787861.3333333334
+              "dmg": 794238.3333333334
             },
             {
               "castType": "Echo",
@@ -750,19 +750,19 @@
           "Lynae": [
             {
               "castType": "Intro",
-              "dmg": 19253.333333333332
+              "dmg": 18295.666666666668
             },
             {
               "castType": "Skill",
-              "dmg": 23920
+              "dmg": 22518.666666666668
             },
             {
               "castType": "Liberation",
-              "dmg": 77736.66666666667
+              "dmg": 73336.66666666667
             },
             {
               "castType": "Basic",
-              "dmg": 229337.66666666666
+              "dmg": 225635
             },
             {
               "castType": "Outro",
@@ -812,11 +812,11 @@
         "team": [
           {
             "label": "Denia",
-            "dmg": 4436712
+            "dmg": 4432851
           },
           {
             "label": "Lynae",
-            "dmg": 1897069
+            "dmg": 1847724
           },
           {
             "label": "Mornye",
@@ -831,7 +831,7 @@
           "Denia": [
             {
               "castType": "Liberation",
-              "dmg": 3618270
+              "dmg": 3604029
             },
             {
               "castType": "Intro",
@@ -839,7 +839,7 @@
             },
             {
               "castType": "Basic",
-              "dmg": 515429
+              "dmg": 525809
             },
             {
               "castType": "Echo",
@@ -853,19 +853,19 @@
           "Lynae": [
             {
               "castType": "Basic",
-              "dmg": 1139945
+              "dmg": 1122514
             },
             {
               "castType": "Liberation",
-              "dmg": 356220
+              "dmg": 335510
             },
             {
               "castType": "Intro",
-              "dmg": 94537
+              "dmg": 89927
             },
             {
               "castType": "Skill",
-              "dmg": 117595
+              "dmg": 111001
             },
             {
               "castType": "Outro",
@@ -917,9 +917,9 @@
       "warnings": []
     },
     "difficulty": {
-      "stars": 1.688,
+      "stars": 1.689,
       "peak": 1.717,
-      "reactionLoss": 0.006
+      "reactionLoss": 0.001
     }
   }
 }

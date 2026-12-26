@@ -145,6 +145,12 @@
     "hitMults": ["59.65%", "59.65%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 37
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -158,8 +164,7 @@
     "damageTimeframe": {
       "start": 26,
       "end": 45
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Augusta_Heavy Attack: Steelclash": {
     "name": "Heavy Attack: Steelclash",
@@ -352,6 +357,12 @@
     ],
     "hitMults": ["139.17%", "139.17%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 3
+      }
+    ],
     "priority": "@Default.SkillPriority + 3",
     "comboWindow": 34,
     "actionDuration": 48,
@@ -359,8 +370,7 @@
     "damageTimeframe": {
       "start": 27,
       "end": 39
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Augusta_Undying Sunlight: Leap": {
     "name": "Undying Sunlight: Leap",
@@ -417,6 +427,12 @@
     "input": "Skill",
     "altInputs": ["Basic"],
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 54
+      }
+    ],
     "priority": "@Default.SkillPriority + 5",
     "comboOrder": 2,
     "comboWindow": 0,
@@ -425,8 +441,7 @@
     "damageTimeframe": {
       "start": 38,
       "end": 69
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Augusta_Blazing Valor": {
     "name": "Blazing Valor",
@@ -473,6 +488,7 @@
     ],
     "hitMults": ["32.99%", "32.99%", "131.94%", "131.94%", "131.94%", "32.99%", "32.99%", "571.70%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.SkillPriority + 4",
     "comboWindow": 18,
     "actionDuration": 106,
@@ -482,8 +498,7 @@
       "start": 4,
       "end": 85
     },
-    "hitFrames": [10, 22, 28, 34, 62, 68],
-    "stanceResult": "Grounded"
+    "hitFrames": [10, 22, 28, 34, 62, 68]
   },
   "Augusta_Sublime is the Sun": {
     "name": "Sublime is the Sun",
@@ -511,6 +526,7 @@
     "hitMults": ["119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "119.29%", "238.58%", "894.65%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%", "5.97%"],
     "input": "Liberation",
     "inputType": "Hold",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority + 1",
     "comboWindow": 0,
     "actionDuration": 503,
@@ -522,8 +538,7 @@
       "start": 100,
       "end": 477
     },
-    "hitFrames": [116, 141, 161, 178, 204, 225, 241, 268, 389, 425, 435, 440, 444, 449, 454, 458, 463, 468, 472],
-    "stanceResult": "Grounded"
+    "hitFrames": [116, 141, 161, 178, 204, 225, 241, 268, 389, 425, 435, 440, 444, 449, 454, 458, 463, 468, 472]
   },
   "Augusta_Crown of Wills (End)": {
     "name": "Crown of Wills (End)",

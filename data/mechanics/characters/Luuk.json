@@ -141,6 +141,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 24
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "priorityTimeline": [
       {
@@ -154,8 +160,7 @@
     "damageTimeframe": {
       "start": 24,
       "end": 24
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Luuk_Mid-air Attack 1": {
     "name": "Mid-air Attack 1",
@@ -343,6 +348,12 @@
     "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 38
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
     "comboWindow": 15,
@@ -351,8 +362,7 @@
     "damageTimeframe": {
       "start": 40,
       "end": 40
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Luuk_Plunging Attack": {
     "name": "Plunging Attack",
@@ -374,6 +384,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 38
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 15,
     "actionDuration": 60,
@@ -381,8 +397,7 @@
     "damageTimeframe": {
       "start": 40,
       "end": 40
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Luuk_Golden Reflux": {
     "name": "Golden Reflux",
@@ -403,6 +418,12 @@
     ],
     "hitMults": ["201.20%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 7
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 82,
     "actionDuration": 68,
@@ -488,6 +509,12 @@
     ],
     "hitMults": ["26.56%", "26.56%", "26.56%", "26.56%", "26.56%", "88.53%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 46,
     "actionDuration": 81,
@@ -544,6 +571,12 @@
     ],
     "hitMults": ["55.78%", "55.78%", "55.78%", "55.78%", "55.78%", "185.91%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 46,
     "actionDuration": 81,
@@ -599,6 +632,12 @@
     ],
     "hitMults": ["95.91%", "95.91%", "95.91%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 112,
     "actionDuration": 81,
@@ -654,6 +693,12 @@
     ],
     "hitMults": ["201.40%", "201.40%", "201.40%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "comboWindow": 112,
     "actionDuration": 81,
@@ -715,6 +760,12 @@
     ],
     "hitMults": ["354.11%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -784,6 +835,12 @@
     ],
     "hitMults": ["743.62%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 1",
     "priorityTimeline": [
       {
@@ -832,6 +889,12 @@
     ],
     "hitMults": ["155.47%"],
     "input": "Basic",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 7
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "comboWindow": 82,
     "actionDuration": 68,
@@ -839,8 +902,7 @@
     "damageTimeframe": {
       "start": 46,
       "end": 46
-    },
-    "stanceResult": "Midair"
+    }
   },
   "Luuk_Gavel of Earthshaker": {
     "name": "Gavel of Earthshaker",
@@ -870,6 +932,12 @@
     "hitMults": ["306.90%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 23
+      }
+    ],
     "priority": "@Default.BasicPriority + 2",
     "comboWindow": 15,
     "actionDuration": 41,
@@ -877,8 +945,7 @@
     "damageTimeframe": {
       "start": 26,
       "end": 26
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Luuk_Gavel of Earthshaker (Aureate Judge)": {
     "name": "Gavel of Earthshaker (Aureate Judge)",
@@ -907,6 +974,12 @@
     "hitMults": ["644.48%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 23
+      }
+    ],
     "priority": "@Default.BasicPriority + 2",
     "comboWindow": 15,
     "actionDuration": 41,
@@ -915,7 +988,6 @@
       "start": 26,
       "end": 26
     },
-    "stanceResult": "Grounded",
     "variantOf": "Gavel of Earthshaker"
   },
   "Luuk_Ichor Deposit (Set)": {
@@ -1052,6 +1124,12 @@
     ],
     "hitMults": ["(745.54 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%", "(49.71 * (1 + 0.25 * @Self.BuffStacks(@Luuk(Endnotes on the Endgame)) + (@Self.Sequence >= 2 ? 0.6 : 0)))%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 241
+      }
+    ],
     "priority": "@Default.LibPriority",
     "comboWindow": 15,
     "actionDuration": 247,
@@ -1063,8 +1141,7 @@
       "start": 230,
       "end": 242
     },
-    "hitFrames": [232, 234, 237, 239],
-    "stanceResult": "Grounded"
+    "hitFrames": [232, 234, 237, 239]
   },
   "Luuk_Endnotes on the Endgame (Spent)": {
     "name": "Endnotes on the Endgame (Spent)",

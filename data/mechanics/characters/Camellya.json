@@ -109,7 +109,6 @@
     ],
     "hitMults": ["24.70%", "24.70%", "24.70%", "24.70%", "24.70%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboOrder": 3,
     "comboWindow": 100,
@@ -140,7 +139,12 @@
     ],
     "hitMults": ["48.17%", "48.17%", "48.17%", "48.17%"],
     "input": "Basic",
-    "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 45
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboOrder": 4,
     "comboWindow": 30,
@@ -172,7 +176,6 @@
     "hitMults": ["24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%", "24.70%"],
     "input": "Basic",
     "inputType": "Hold",
-    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority + 1",
     "priorityTimeline": [
       {
@@ -211,6 +214,12 @@
     "hitMults": ["65.61%", "65.61%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 37
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -228,8 +237,7 @@
     "damageTimeframe": {
       "start": 29,
       "end": 38
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Camellya_Heavy Attack: Pruning": {
     "name": "Heavy Attack: Pruning",
@@ -252,6 +260,12 @@
     "input": "Basic",
     "inputType": "Hold",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 68
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 24,
     "actionDuration": 87,
@@ -547,6 +561,12 @@
     ],
     "hitMults": ["52.61%", "52.61%", "52.61%", "52.61%", "52.61%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 66
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -562,8 +582,7 @@
       "start": 14,
       "end": 71
     },
-    "hitFrames": [24, 32, 63],
-    "stanceResult": "Grounded"
+    "hitFrames": [24, 32, 63]
   },
   "Camellya_Crimson Pistil": {
     "name": "Crimson Pistil",
@@ -689,6 +708,12 @@
     ],
     "hitMults": ["1262.45%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 2
+      }
+    ],
     "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {
@@ -823,6 +848,12 @@
       }
     ],
     "hitMults": ["198.81%"],
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 50
+      }
+    ],
     "priority": "@Default.IntroPriority",
     "comboWindow": 31,
     "actionDuration": 77,
@@ -1052,6 +1083,12 @@
     ],
     "hitMults": ["1262.45%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 2
+      }
+    ],
     "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {

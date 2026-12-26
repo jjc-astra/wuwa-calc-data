@@ -223,6 +223,12 @@
     "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -236,8 +242,7 @@
     "damageTimeframe": {
       "start": 36,
       "end": 36
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Carlotta_Mid-air Attack (Chromatic Splendor)": {
     "name": "Mid-air Attack (Chromatic Splendor)",
@@ -258,6 +263,12 @@
     "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -272,7 +283,6 @@
       "start": 39,
       "end": 39
     },
-    "stanceResult": "Grounded",
     "variantOf": "Mid-air Attack"
   },
   "Carlotta_Customary Greetings": {
@@ -531,6 +541,12 @@
     "hitMults": ["112.73%", "112.73%", "338.18%"],
     "input": "Skill",
     "stanceReq": "Grounded",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "priorityTimeline": [
       {
@@ -545,13 +561,7 @@
       "start": 40,
       "end": 82
     },
-    "hitFrames": [53],
-    "stanceChanges": [
-      {
-        "stance": "Midair",
-        "time": 82
-      }
-    ]
+    "hitFrames": [53]
   },
   "Carlotta_Dispersion": {
     "name": "Dispersion",
@@ -747,6 +757,7 @@
     "hitMults": ["183.64%", "14.50%", "14.50%", "14.50%", "14.50%"],
     "input": "Liberation",
     "altInputs": ["Basic"],
+    "stanceReq": "Grounded",
     "priority": "@Default.BasicPriority",
     "comboWindow": 70,
     "actionDuration": 70,
@@ -755,8 +766,7 @@
       "start": 40,
       "end": 83
     },
-    "hitFrames": [81, 81, 83],
-    "stanceResult": "Grounded"
+    "hitFrames": [81, 81, 83]
   },
   "Carlotta_Fatal Finale": {
     "name": "Fatal Finale",

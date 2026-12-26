@@ -193,6 +193,12 @@
     "hitMults": ["46.23%", "46.23%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 34
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -206,8 +212,7 @@
     "damageTimeframe": {
       "start": 37,
       "end": 62
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Phoebe_Heavy Attack": {
     "name": "Heavy Attack",
@@ -640,6 +645,7 @@
     },
     "hitMults": ["401.60%"],
     "input": "Liberation",
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 220,
@@ -650,8 +656,7 @@
     "damageTimeframe": {
       "start": 186,
       "end": 186
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Phoebe_Dawn of Enlightenment (Enhancements)": {
     "name": "Dawn of Enlightenment (Enhancements)",

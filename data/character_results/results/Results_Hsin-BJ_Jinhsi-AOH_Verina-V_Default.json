@@ -506,9 +506,9 @@
   "results": {
     "dpsStats": {
       "openerDps": 58704.07817589577,
-      "firstLoopDps": 68049.637919684,
-      "avgLoopDps": 68049.637919684,
-      "twoMinDps": 62624.333333333336
+      "firstLoopDps": 66936.56735751295,
+      "avgLoopDps": 66936.56735751295,
+      "twoMinDps": 62355.23333333333
     },
     "contribution": {
       "opener": {
@@ -598,7 +598,7 @@
         "team": [
           {
             "label": "Hsin",
-            "dmg": 875573
+            "dmg": 875284
           },
           {
             "label": "Jinhsi",
@@ -621,11 +621,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 754505
+              "dmg": 754280
             },
             {
               "castType": "Liberation",
-              "dmg": 17753
+              "dmg": 17689
             },
             {
               "castType": "Basic",
@@ -674,18 +674,18 @@
           ]
         },
         "fieldTime": {
-          "Verina": 2.5,
+          "Verina": 2.9166666666666665,
           "Jinhsi": 11.383333333333333,
           "Hsin": 10.316666666666666
         },
         "waitTime": 1.1166666666666667,
-        "duration": 25.316666666666666
+        "duration": 25.733333333333334
       },
       "avgLoop": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 875573
+            "dmg": 875284
           },
           {
             "label": "Jinhsi",
@@ -708,11 +708,11 @@
             },
             {
               "castType": "Skill",
-              "dmg": 754505
+              "dmg": 754280
             },
             {
               "castType": "Liberation",
-              "dmg": 17753
+              "dmg": 17689
             },
             {
               "castType": "Basic",
@@ -761,22 +761,22 @@
           ]
         },
         "fieldTime": {
-          "Verina": 2.5,
+          "Verina": 2.9166666666666665,
           "Jinhsi": 11.383333333333333,
           "Hsin": 10.316666666666666
         },
         "waitTime": 1.1166666666666667,
-        "duration": 25.316666666666666
+        "duration": 25.733333333333334
       },
       "twoMin": {
         "team": [
           {
             "label": "Hsin",
-            "dmg": 3809595
+            "dmg": 3806877
           },
           {
             "label": "Jinhsi",
-            "dmg": 3380371
+            "dmg": 3350797
           },
           {
             "label": "Verina",
@@ -791,7 +791,7 @@
           "Hsin": [
             {
               "castType": "Skill",
-              "dmg": 3285816
+              "dmg": 3284916
             },
             {
               "castType": "Basic",
@@ -803,7 +803,7 @@
             },
             {
               "castType": "Liberation",
-              "dmg": 74136
+              "dmg": 72318
             },
             {
               "castType": "Echo",
@@ -817,7 +817,7 @@
             },
             {
               "castType": "Skill",
-              "dmg": 2683035
+              "dmg": 2653461
             },
             {
               "castType": "Liberation",
@@ -848,8 +848,8 @@
           ]
         },
         "fieldTime": {
-          "Verina": 12.883333333333333,
-          "Jinhsi": 55.13333333333333,
+          "Verina": 14.55,
+          "Jinhsi": 53.46666666666667,
           "Hsin": 46.4
         },
         "waitTime": 5.583333333333333,
@@ -863,9 +863,9 @@
       ]
     },
     "difficulty": {
-      "stars": 1.531,
-      "peak": 1.295,
-      "reactionLoss": 0.005
+      "stars": 1.579,
+      "peak": 1.355,
+      "reactionLoss": 0.007
     }
   }
 }

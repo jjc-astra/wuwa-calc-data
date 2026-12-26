@@ -282,6 +282,12 @@
     "hitMults": ["86.29%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 43
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -295,8 +301,7 @@
     "damageTimeframe": {
       "start": 42,
       "end": 42
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Aemeath_Heavy Attack: Aemeath Charged II": {
     "name": "Heavy Attack: Aemeath Charged II",
@@ -525,6 +530,16 @@
     ],
     "hitMults": ["16.33%", "16.33%", "16.33%", "114.28%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 7
+      },
+      {
+        "stance": "Grounded",
+        "time": 50
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 88,
     "actionDuration": 72,
@@ -533,8 +548,7 @@
       "start": 10,
       "end": 59
     },
-    "hitFrames": [52, 56],
-    "stanceResult": "Grounded"
+    "hitFrames": [52, 56]
   },
   "Aemeath_Seraphic Duet: Overture": {
     "name": "Seraphic Duet: Overture",

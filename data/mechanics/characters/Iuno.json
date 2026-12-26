@@ -116,6 +116,12 @@
     "hitMults": ["53.68%", "53.68%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -133,13 +139,7 @@
     "damageTimeframe": {
       "start": 29,
       "end": 37
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 47
-      }
-    ]
+    }
   },
   "Iuno_Enhanced Moon Ring 1": {
     "name": "Enhanced Moon Ring 1",
@@ -252,6 +252,12 @@
     "hitMults": ["53.68%", "53.68%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 36
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -269,13 +275,7 @@
     "damageTimeframe": {
       "start": 29,
       "end": 37
-    },
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 47
-      }
-    ]
+    }
   },
   "Iuno_Moonbow 1": {
     "name": "Moonbow 1",
@@ -295,6 +295,12 @@
     ],
     "hitMults": ["126.45%"],
     "input": "Basic",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 30,
     "actionDuration": 34,
@@ -390,6 +396,12 @@
     ],
     "hitMults": ["205.97%"],
     "input": "Basic",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.BasicPriority",
     "comboWindow": 30,
     "actionDuration": 34,
@@ -506,6 +518,12 @@
     ],
     "hitMults": ["250.51%"],
     "input": "Jump",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 30,
     "actionDuration": 86,
@@ -542,6 +560,20 @@
     ],
     "hitMults": ["79.18%", "79.18%", "79.18%", "79.18%"],
     "input": "Jump",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 39
+      },
+      {
+        "stance": "Midair",
+        "time": 63
+      },
+      {
+        "stance": "Grounded",
+        "time": 104
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 40,
     "actionDuration": 114,
@@ -599,6 +631,12 @@
     "hitMults": ["159.05%"],
     "input": "Basic",
     "inputType": "Hold",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority + 4",
     "priorityTimeline": [
       {
@@ -783,6 +821,12 @@
     ],
     "hitMults": ["219.79%", "219.79%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 30,
     "actionDuration": 85,
@@ -825,6 +869,12 @@
     ],
     "hitMults": ["319.19%", "319.19%"],
     "input": "Skill",
+    "stanceChanges": [
+      {
+        "stance": "Midair",
+        "time": 1
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 30,
     "actionDuration": 85,
@@ -866,6 +916,12 @@
     ],
     "hitMults": ["1093.46%"],
     "input": "Liberation",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 250
+      }
+    ],
     "priority": "@Default.LibPriority",
     "priorityTimeline": [
       {

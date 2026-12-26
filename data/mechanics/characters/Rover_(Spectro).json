@@ -139,6 +139,12 @@
     "hitMults": ["104.78%"],
     "input": "Basic",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 33
+      }
+    ],
     "priority": "@Default.SkillPriority + 2",
     "priorityTimeline": [
       {
@@ -152,8 +158,7 @@
     "damageTimeframe": {
       "start": 39,
       "end": 39
-    },
-    "stanceResult": "Grounded"
+    }
   },
   "Rover (Spectro)_Heavy Attack": {
     "name": "Heavy Attack",

@@ -141,7 +141,7 @@
     "stanceChanges": [
       {
         "stance": "Grounded",
-        "time": 0
+        "time": 33
       }
     ],
     "priority": "@Default.SkillPriority + 2",
@@ -520,7 +520,7 @@
     "stanceChanges": [
       {
         "stance": "Grounded",
-        "time": 0
+        "time": 31
       }
     ],
     "priority": "@Default.BasicPriority",
@@ -564,7 +564,7 @@
     "stanceChanges": [
       {
         "stance": "Grounded",
-        "time": 0
+        "time": 31
       }
     ],
     "priority": "@Default.BasicPriority",
@@ -739,7 +739,7 @@
     "stanceChanges": [
       {
         "stance": "Midair",
-        "time": 13
+        "time": 21
       }
     ],
     "priority": "@Default.SkillPriority",
@@ -778,6 +778,12 @@
     "hitMults": ["64.02%", "64.02%", "64.02%", "64.02%", "64.02%"],
     "input": "Skill",
     "stanceReq": "Midair",
+    "stanceChanges": [
+      {
+        "stance": "Grounded",
+        "time": 32
+      }
+    ],
     "priority": "@Default.SkillPriority",
     "comboWindow": 42,
     "actionDuration": 55,
@@ -959,12 +965,7 @@
     ],
     "hitMults": ["198.81%", "795.24%"],
     "input": "Liberation",
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 0
-      }
-    ],
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
@@ -1007,12 +1008,7 @@
     ],
     "hitMults": ["675.95%", "2703.82%"],
     "input": "Liberation",
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 0
-      }
-    ],
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
@@ -1057,12 +1053,7 @@
     "hitMults": ["357.86%", "1431.43%"],
     "input": "Liberation",
     "inputType": "Hold",
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 0
-      }
-    ],
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
@@ -1107,12 +1098,7 @@
     "hitMults": ["516.91%", "2067.62%"],
     "input": "Liberation",
     "inputType": "Hold",
-    "stanceChanges": [
-      {
-        "stance": "Grounded",
-        "time": 0
-      }
-    ],
+    "stanceReq": "Grounded",
     "priority": "@Default.LibPriority",
     "comboWindow": 0,
     "actionDuration": 360,
